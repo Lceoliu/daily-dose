@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:07:39.868824+00:00",
+  "generated_at": "2026-12-01T10:22:58.398369+00:00",
   "counts": {
     "github_trending": 10,
     "reddit": 0,
@@ -15,11 +15,11 @@
         "url": "https://github.com/obra/superpowers",
         "author": "obra",
         "summary": "An agentic skills framework & software development methodology that works.",
-        "published_at": "2026-11-30T03:07:34.450522+00:00",
+        "published_at": "2026-12-01T10:22:53.837119+00:00",
         "language": "Shell",
-        "score": 826,
-        "comment_count": 29399,
-        "total_stars": 329970,
+        "score": 911,
+        "comment_count": 29540,
+        "total_stars": 331195,
         "built_by": [
           "obra",
           "arittr",
@@ -27,8 +27,8 @@
           "clkao",
           "arimu1"
         ],
-        "content_context": "An agentic skills framework & software development methodology that works.\n\nLanguage: Shell\n\nStars today: 826\n\nTotal stars: 329970\n\nBuilt by: obra, arittr, claude, clkao, arimu1",
-        "trend_score": 86.84,
+        "content_context": "An agentic skills framework & software development methodology that works.\n\nLanguage: Shell\n\nStars today: 911\n\nTotal stars: 331195\n\nBuilt by: obra, arittr, claude, clkao, arimu1",
+        "trend_score": 86.85,
         "trend_breakdown": {
           "freshness": 1.0,
           "engagement": 1.0,
@@ -46,12 +46,12 @@
         "title": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "author": "firecrawl",
-        "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-        "published_at": "2026-11-30T03:07:34.450522+00:00",
+        "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "published_at": "2026-12-01T10:22:53.837119+00:00",
         "language": "TypeScript",
-        "score": 655,
-        "comment_count": 11320,
-        "total_stars": 213060,
+        "score": 794,
+        "comment_count": 11398,
+        "total_stars": 214067,
         "built_by": [
           "nickscamara",
           "mogery",
@@ -59,107 +59,11 @@
           "abimaelmartell",
           "claude"
         ],
-        "content_context": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.\n\nLanguage: TypeScript\n\nStars today: 655\n\nTotal stars: 213060\n\nBuilt by: nickscamara, mogery, rafaelsideguide, abimaelmartell, claude",
-        "trend_score": 84.32,
+        "content_context": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.\n\nLanguage: TypeScript\n\nStars today: 794\n\nTotal stars: 214067\n\nBuilt by: nickscamara, mogery, rafaelsideguide, abimaelmartell, claude",
+        "trend_score": 84.58,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.933,
-          "topic_overlap": 0.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "elementalsouls/Claude-BugHunter",
-        "url": "https://github.com/elementalsouls/Claude-BugHunter",
-        "author": "elementalsouls",
-        "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "published_at": "2026-11-30T03:07:34.450522+00:00",
-        "language": "Python",
-        "score": 1221,
-        "comment_count": 2959,
-        "total_stars": 28750,
-        "built_by": [
-          "claude",
-          "injectifytest",
-          "elementalsouls",
-          "github-actions",
-          "rudycelekli"
-        ],
-        "content_context": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.\n\nLanguage: Python\n\nStars today: 1221\n\nTotal stars: 28750\n\nBuilt by: claude, injectifytest, elementalsouls, github-actions, rudycelekli",
-        "trend_score": 83.17,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.903,
-          "topic_overlap": 0.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "HKUDS/CLI-Anything",
-        "url": "https://github.com/HKUDS/CLI-Anything",
-        "author": "HKUDS",
-        "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-        "published_at": "2026-11-30T03:07:34.450522+00:00",
-        "language": "Python",
-        "score": 622,
-        "comment_count": 6342,
-        "total_stars": 68273,
-        "built_by": [
-          "yuh-yang",
-          "claude",
-          "AiMiDi",
-          "omerarslan0",
-          "hito0512"
-        ],
-        "content_context": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\n\nLanguage: Python\n\nStars today: 622\n\nTotal stars: 68273\n\nBuilt by: yuh-yang, claude, AiMiDi, omerarslan0, hito0512",
-        "trend_score": 83.01,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.899,
-          "topic_overlap": 0.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "mvanhorn/last30days-skill",
-        "url": "https://github.com/mvanhorn/last30days-skill",
-        "author": "mvanhorn",
-        "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-        "published_at": "2026-11-30T03:07:34.450522+00:00",
-        "language": "Python",
-        "score": 552,
-        "comment_count": 6964,
-        "total_stars": 77577,
-        "built_by": [
-          "mvanhorn",
-          "claude",
-          "tmchow",
-          "iliaal",
-          "dependabot"
-        ],
-        "content_context": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary\n\nLanguage: Python\n\nStars today: 552\n\nTotal stars: 77577\n\nBuilt by: mvanhorn, claude, tmchow, iliaal, dependabot",
-        "trend_score": 82.89,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.896,
+          "engagement": 0.94,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -175,11 +79,11 @@
         "url": "https://github.com/jingyaogong/minimind",
         "author": "jingyaogong",
         "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-        "published_at": "2026-11-30T03:07:34.450522+00:00",
+        "published_at": "2026-12-01T10:22:53.837119+00:00",
         "language": "Python",
-        "score": 353,
-        "comment_count": 9649,
-        "total_stars": 73076,
+        "score": 681,
+        "comment_count": 9813,
+        "total_stars": 74033,
         "built_by": [
           "jingyaogong",
           "iomgaa-ycz",
@@ -187,11 +91,107 @@
           "basil-k-aji-dev",
           "readlnh"
         ],
-        "content_context": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\nLanguage: Python\n\nStars today: 353\n\nTotal stars: 73076\n\nBuilt by: jingyaogong, iomgaa-ycz, Linxiushen, basil-k-aji-dev, readlnh",
-        "trend_score": 82.42,
+        "content_context": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\nLanguage: Python\n\nStars today: 681\n\nTotal stars: 74033\n\nBuilt by: jingyaogong, iomgaa-ycz, Linxiushen, basil-k-aji-dev, readlnh",
+        "trend_score": 83.89,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.884,
+          "engagement": 0.922,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "elementalsouls/Claude-BugHunter",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "author": "elementalsouls",
+        "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "published_at": "2026-12-01T10:22:53.837119+00:00",
+        "language": "Python",
+        "score": 1516,
+        "comment_count": 3141,
+        "total_stars": 30805,
+        "built_by": [
+          "claude",
+          "elementalsouls",
+          "injectifytest",
+          "github-actions",
+          "rudycelekli"
+        ],
+        "content_context": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.\n\nLanguage: Python\n\nStars today: 1516\n\nTotal stars: 30805\n\nBuilt by: claude, elementalsouls, injectifytest, github-actions, rudycelekli",
+        "trend_score": 83.6,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.915,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "mvanhorn/last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "author": "mvanhorn",
+        "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+        "published_at": "2026-12-01T10:22:53.837119+00:00",
+        "language": "Python",
+        "score": 763,
+        "comment_count": 7094,
+        "total_stars": 78554,
+        "built_by": [
+          "mvanhorn",
+          "claude",
+          "tmchow",
+          "iliaal",
+          "dependabot"
+        ],
+        "content_context": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary\n\nLanguage: Python\n\nStars today: 763\n\nTotal stars: 78554\n\nBuilt by: mvanhorn, claude, tmchow, iliaal, dependabot",
+        "trend_score": 83.52,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.912,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "HKUDS/CLI-Anything",
+        "url": "https://github.com/HKUDS/CLI-Anything",
+        "author": "HKUDS",
+        "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "published_at": "2026-12-01T10:22:53.837119+00:00",
+        "language": "Python",
+        "score": 723,
+        "comment_count": 6469,
+        "total_stars": 69105,
+        "built_by": [
+          "yuh-yang",
+          "claude",
+          "AiMiDi",
+          "omerarslan0",
+          "hito0512"
+        ],
+        "content_context": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\n\nLanguage: Python\n\nStars today: 723\n\nTotal stars: 69105\n\nBuilt by: yuh-yang, claude, AiMiDi, omerarslan0, hito0512",
+        "trend_score": 83.2,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.904,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -207,11 +207,11 @@
         "url": "https://github.com/cathrynlavery/diagram-design",
         "author": "cathrynlavery",
         "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-        "published_at": "2026-11-30T03:07:34.450522+00:00",
+        "published_at": "2026-12-01T10:22:53.837119+00:00",
         "language": "HTML",
-        "score": 530,
-        "comment_count": 5195,
-        "total_stars": 75566,
+        "score": 683,
+        "comment_count": 5340,
+        "total_stars": 76666,
         "built_by": [
           "cathrynlavery",
           "github-actions",
@@ -219,11 +219,11 @@
           "mvanhorn",
           "claude"
         ],
-        "content_context": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\n\nLanguage: HTML\n\nStars today: 530\n\nTotal stars: 75566\n\nBuilt by: cathrynlavery, github-actions, rudycelekli, mvanhorn, claude",
-        "trend_score": 82.19,
+        "content_context": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\n\nLanguage: HTML\n\nStars today: 683\n\nTotal stars: 76666\n\nBuilt by: cathrynlavery, github-actions, rudycelekli, mvanhorn, claude",
+        "trend_score": 82.66,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.878,
+          "engagement": 0.89,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -239,11 +239,11 @@
         "url": "https://github.com/nginx/nginx",
         "author": "nginx",
         "summary": "The official NGINX Open Source repository.",
-        "published_at": "2026-11-30T03:07:34.450522+00:00",
+        "published_at": "2026-12-01T10:22:53.837119+00:00",
         "language": "C",
-        "score": 94,
-        "comment_count": 8592,
-        "total_stars": 33884,
+        "score": 143,
+        "comment_count": 8668,
+        "total_stars": 34078,
         "built_by": [
           "mdounin",
           "arut",
@@ -251,11 +251,11 @@
           "VBart",
           "pluknet"
         ],
-        "content_context": "The official NGINX Open Source repository.\n\nLanguage: C\n\nStars today: 94\n\nTotal stars: 33884\n\nBuilt by: mdounin, arut, vl-homutov, VBart, pluknet",
-        "trend_score": 78.84,
+        "content_context": "The official NGINX Open Source repository.\n\nLanguage: C\n\nStars today: 143\n\nTotal stars: 34078\n\nBuilt by: mdounin, arut, vl-homutov, VBart, pluknet",
+        "trend_score": 79.71,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.789,
+          "engagement": 0.812,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -271,11 +271,11 @@
         "url": "https://github.com/cursor/plugins",
         "author": "cursor",
         "summary": "Cursor plugin specification and official plugins",
-        "published_at": "2026-11-30T03:07:34.450522+00:00",
+        "published_at": "2026-12-01T10:22:53.837119+00:00",
         "language": "TypeScript",
-        "score": 175,
-        "comment_count": 2383,
-        "total_stars": 20413,
+        "score": 247,
+        "comment_count": 2454,
+        "total_stars": 20718,
         "built_by": [
           "cursoragent",
           "poteto",
@@ -283,11 +283,11 @@
           "minupalaniappan",
           "ericzakariasson"
         ],
-        "content_context": "Cursor plugin specification and official plugins\n\nLanguage: TypeScript\n\nStars today: 175\n\nTotal stars: 20413\n\nBuilt by: cursoragent, poteto, djiang-jq, minupalaniappan, ericzakariasson",
-        "trend_score": 77.8,
+        "content_context": "Cursor plugin specification and official plugins\n\nLanguage: TypeScript\n\nStars today: 247\n\nTotal stars: 20718\n\nBuilt by: cursoragent, poteto, djiang-jq, minupalaniappan, ericzakariasson",
+        "trend_score": 78.53,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.762,
+          "engagement": 0.781,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -303,11 +303,11 @@
         "url": "https://github.com/openvinotoolkit/openvino",
         "author": "openvinotoolkit",
         "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-        "published_at": "2026-11-30T03:07:34.450522+00:00",
+        "published_at": "2026-12-01T10:22:53.837119+00:00",
         "language": "C++",
-        "score": 101,
-        "comment_count": 3929,
-        "total_stars": 13179,
+        "score": 143,
+        "comment_count": 4004,
+        "total_stars": 13384,
         "built_by": [
           "ilya-lavrenov",
           "rkazants",
@@ -315,11 +315,11 @@
           "mvafin",
           "dependabot"
         ],
-        "content_context": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference\n\nLanguage: C++\n\nStars today: 101\n\nTotal stars: 13179\n\nBuilt by: ilya-lavrenov, rkazants, ilyachur, mvafin, dependabot",
-        "trend_score": 77.43,
+        "content_context": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference\n\nLanguage: C++\n\nStars today: 143\n\nTotal stars: 13384\n\nBuilt by: ilya-lavrenov, rkazants, ilyachur, mvafin, dependabot",
+        "trend_score": 78.15,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.752,
+          "engagement": 0.771,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -334,28 +334,26 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Small plugin for the PI agent – you might be able to say goodbye to your IDE",
-        "url": "https://github.com/examplecode/pi-coderef",
-        "author": "chengkaime",
-        "score": 5,
+        "title": "Show HN: Postcss-autofluid – fluid Tailwind styles via CSS function",
+        "url": "https://danieledep.github.io/autofluid-docs/",
+        "author": "dandep",
+        "score": 1,
         "comment_count": 0,
-        "published_at": "2026-11-30T02:48:11+00:00",
-        "summary": "Contribute to examplecode/pi-coderef development by creating an account on GitHub.",
-        "comment_highlights": [
-          "[dead]"
-        ],
+        "published_at": "2026-12-01T10:22:16+00:00",
+        "summary": "postcss-autofluid makes Tailwind and CSS responsive styles fluid between breakpoints, with no code changes.",
+        "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://github.com/examplecode/pi-coderef",
-          "page_title": "GitHub - examplecode/pi-coderef",
-          "page_description": "Contribute to examplecode/pi-coderef development by creating an account on GitHub.",
-          "page_excerpt": "Hand your pi agent a precise code reference instead of pasting code. Browse project files in the terminal, locate the exact lines visually, and insert an @file:line reference into your prompt — zero ambiguity about which code you mean.\n\nBuilt for the moments when you ask the agent to refactor a function, fix a bug in a specific block, or explain a few lines — just point at it.\n\nThe code view is read-only and syntax-highlighted with pi's own theme colors, so what you pick looks like what pi shows you. Navigation is Vim-flavored: j / k , Ctrl+D / Ctrl+U , Ctrl+F / Ctrl+B , g / G , / then n / N ."
+          "resolved_url": "https://danieledep.github.io/autofluid-docs/",
+          "page_title": "postcss-autofluid",
+          "page_description": "postcss-autofluid makes Tailwind and CSS responsive styles fluid between breakpoints, with no code changes.",
+          "page_excerpt": "Wood stove, a loft under the dormer windows and a deck that looks into the forest. Mornings are quiet enough to hear snow slide off the roof, and evenings end in the sauna, ten steps from the back door. Ski trails start at the gate; the village is a short walk. Two nights minimum.\n\nType and spacing in px , rem and em : margins, paddings, gaps and insets, font-size , line-height , letter-spacing , border radii, widths and heights. By default, only those in the utilities layer. The fluid styles add about 15% more CSS after compression.\n\nPercentages, viewport units, transforms, opacity. These are normally used as layout states, and smoothing them would break it. Each group can be opted in. To keep a single value stepped, mark it important, like md:mt-8! , or list the whole property in exclude ."
         },
-        "content_context": "Contribute to examplecode/pi-coderef development by creating an account on GitHub.\n\nHand your pi agent a precise code reference instead of pasting code. Browse project files in the terminal, locate the exact lines visually, and insert an @file:line reference into your prompt — zero ambiguity about which code you mean. Built for the moments when you ask the agent to refactor a function, fix a bug in a specific block, or explain a few lines — just point at it. The code view is read-only and syntax-highlighted with pi's own theme colors, so what you pick looks like what pi shows you. Navigation is Vim-flavored: j / k , Ctrl+D / Ctrl+U , Ctrl+F / Ctrl+B , g / G , / then n / N .\n\nHN comment: [dead]",
-        "trend_score": 57.97,
+        "content_context": "Experimental PostCSS plugin using native CSS custom functions (@function) to make any responsive style interpolate between breakpoints without any code changes.<p>CSS @function currently ships only in Chromium 139+, other browsers simply ignore the added CSS so nothing breaks.\n\npostcss-autofluid makes Tailwind and CSS responsive styles fluid between breakpoints, with no code changes.\n\nWood stove, a loft under the dormer windows and a deck that looks into the forest. Mornings are quiet enough to hear snow slide off the roof, and evenings end in the sauna, ten steps from the back door. Ski trails start at the gate; the village is a short walk. Two nights minimum. Type and spacing in px , rem and em : margins, paddings, gaps and insets, font-size , line-height , letter-spacing , border radii, widths and heights. By default, only those in the utilities layer. The fluid styles add about 15% more CSS after compression. Percentages, viewport units, transforms, opacity. These are normally used as layout states, and smoothing them would break it. Each group can be opted in. To keep a single value stepped, mark it important, like md:mt-8! , or list the whole property in exclude .",
+        "trend_score": 51.84,
         "trend_breakdown": {
-          "freshness": 0.986,
-          "engagement": 0.12,
-          "topic_overlap": 0.3,
+          "freshness": 1.0,
+          "engagement": 0.046,
+          "topic_overlap": 0.111,
           "source_weight": 0.9,
           "domain_weight": 1.18
         },
@@ -366,175 +364,91 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "I worked with Gemini Neon to set a new prime number world record",
-        "url": "https://github.com/atonalfreerider/grh-prime-prover/releases/tag/v1.1.0",
-        "author": "atonalfreerider",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-11-30T03:04:35+00:00",
-        "summary": "Verified Google Colab NVIDIA A100-SXM4-40GB world-record certification bundle using our Transposed Dynamic Shared-Memory CIOS CUDA prover (grh_cuda_prover.cu): NEW WORLD RECORD (1,500 digits / 4,9...",
-        "comment_highlights": [
-          "[dead]"
-        ],
-        "linked_context": {
-          "resolved_url": "https://github.com/atonalfreerider/grh-prime-prover/releases/tag/v1.1.0",
-          "page_title": "Release v1.1.0 — 1,500-Digit (4,980-Bit) Post-GRH World Record & A100 CUDA Prover · atonalfreerider/grh-prime-prover",
-          "page_description": "Verified Google Colab NVIDIA A100-SXM4-40GB world-record certification bundle using our Transposed Dynamic Shared-Memory CIOS CUDA prover (grh_cuda_prover.cu): NEW WORLD RECORD (1,500 digits / 4,9...",
-          "page_excerpt": "Verified Google Colab NVIDIA A100-SXM4-40GB world-record certification bundle using our Transposed Dynamic Shared-Memory CIOS CUDA prover ( grh_cuda_prover.cu ):"
-        },
-        "content_context": "Verified Google Colab NVIDIA A100-SXM4-40GB world-record certification bundle using our Transposed Dynamic Shared-Memory CIOS CUDA prover (grh_cuda_prover.cu): NEW WORLD RECORD (1,500 digits / 4,9...\n\nVerified Google Colab NVIDIA A100-SXM4-40GB world-record certification bundle using our Transposed Dynamic Shared-Memory CIOS CUDA prover ( grh_cuda_prover.cu ):\n\nHN comment: [dead]",
-        "trend_score": 54.13,
-        "trend_breakdown": {
-          "freshness": 0.998,
-          "engagement": 0.046,
-          "topic_overlap": 0.222,
-          "source_weight": 0.9,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Out on Parole: Small open-world crime game (GTA clone) in C and raylib",
-        "url": "https://github.com/shaydex-codes/outonparole",
-        "author": "doppp",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-11-30T02:57:46+00:00",
-        "summary": "Small open-world crime game in C and raylib. Contribute to shaydex-codes/outonparole development by creating an account on GitHub.",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://github.com/shaydex-codes/outonparole",
-          "page_title": "GitHub - shaydex-codes/outonparole: Small open-world crime game in C and raylib",
-          "page_description": "Small open-world crime game in C and raylib. Contribute to shaydex-codes/outonparole development by creating an account on GitHub.",
-          "page_excerpt": "Needs clang, python3 + numpy, raylib source in raw/raylib and the model/sound packs below in raw/ .\n\nWASD move / drive, mouse aim, LMB shoot, F get in/out, shift sprint, space jump / handbrake, R reload, Q/E weapons, C crouch, H horn, M map, V camera, tab radio, esc pause. Gamepad works too."
-        },
-        "content_context": "Small open-world crime game in C and raylib. Contribute to shaydex-codes/outonparole development by creating an account on GitHub.\n\nNeeds clang, python3 + numpy, raylib source in raw/raylib and the model/sound packs below in raw/ . WASD move / drive, mouse aim, LMB shoot, F get in/out, shift sprint, space jump / handbrake, R reload, Q/E weapons, C crouch, H horn, M map, V camera, tab radio, esc pause. Gamepad works too.",
-        "trend_score": 53.43,
-        "trend_breakdown": {
-          "freshness": 0.993,
-          "engagement": 0.046,
-          "topic_overlap": 0.2,
-          "source_weight": 0.9,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "A Gallery of World Models",
-        "url": "https://kleytoncosta.com/picks/wm-gallery",
-        "author": "kleytondacosta",
-        "score": 2,
-        "comment_count": 0,
-        "published_at": "2026-11-30T02:47:09+00:00",
-        "summary": "Research Scientist & Engineer",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://kleytoncosta.com/picks/wm-gallery",
-          "page_title": "Kleyton da Costa",
-          "page_description": "Research Scientist & Engineer",
-          "page_excerpt": null
-        },
-        "content_context": "Research Scientist & Engineer",
-        "trend_score": 48.24,
-        "trend_breakdown": {
-          "freshness": 0.986,
-          "engagement": 0.073,
-          "topic_overlap": 0.333,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Coveted Lego octopus found 29 years after cargo spill",
-        "url": "https://www.bbc.com/news/articles/cwkgr7k8e82mo",
-        "author": "wood_spirit",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-11-30T03:06:14+00:00",
-        "summary": "Adam Bailey finds a \"rare\" Lego octopus from a cargo spill that happened in 1997.",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://www.bbc.com/news/articles/cwkgr7k8e82mo",
-          "page_title": "'Holy grail' Lego octopus found up on Guernsey beach",
-          "page_description": "Adam Bailey finds a \"rare\" Lego octopus from a cargo spill that happened in 1997.",
-          "page_excerpt": "A Lego octopus, described as the \"holy grail\" of pieces from a cargo ship spill, has been found on a beach on Guernsey.\n\nAdam Bailey swims in the sea with his wife every day and came across the coveted object at Portinfer beach, a secluded cove on the west coast of the island.\n\nThe piece is likely to have come from a shipping container that fell off the Tokio Express cargo ship off Cornwall in 1997 , containing about five million bits of Lego."
-        },
-        "content_context": "Adam Bailey finds a \"rare\" Lego octopus from a cargo spill that happened in 1997.\n\nA Lego octopus, described as the \"holy grail\" of pieces from a cargo ship spill, has been found on a beach on Guernsey. Adam Bailey swims in the sea with his wife every day and came across the coveted object at Portinfer beach, a secluded cove on the west coast of the island. The piece is likely to have come from a shipping container that fell off the Tokio Express cargo ship off Cornwall in 1997 , containing about five million bits of Lego.",
-        "trend_score": 44.17,
-        "trend_breakdown": {
-          "freshness": 0.999,
-          "engagement": 0.046,
-          "topic_overlap": 0.125,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "1982 \"Thriller\" Music Video-Worn and Signed Red and Black Leather Jacket",
-        "url": "https://www.juliensauctions.com/en/items/2315162/michael-jackson-1982-thriller-music-video-worn-and-signed-red-and-black-leather-jacket-with-photo-an",
-        "author": "donsupreme",
-        "score": 3,
-        "comment_count": 0,
-        "published_at": "2026-11-30T02:58:37+00:00",
-        "summary": "The iconic black and candy red calf leather jacket, worn by Michael Jackson in the 1982 music video for his smash hit \"Thriller.\" The jacket featur...",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://www.juliensauctions.com/en/items/2315162/michael-jackson-1982-thriller-music-video-worn-and-signed-red-and-black-leather-jacket-with-photo-an",
-          "page_title": "Michael Jackson | 1982 \"Thriller\" Music Video-Worn and Signed Red and Black Leather Jacket with Photo and Trading Cards",
-          "page_description": "The iconic black and candy red calf leather jacket, worn by Michael Jackson in the 1982 music video for his smash hit \"Thriller.\" The jacket featur...",
-          "page_excerpt": "1982 \"Thriller\" Music Video-Worn and Signed Red and Black Leather Jacket with Photo and Trading Cards\n\nThe iconic black and candy red calf leather jacket, worn by Michael Jackson in the 1982 music video for his smash hit \"Thriller.\"\n\nThe jacket features silver buckles at the cuffs, a red silk lining, a trapunto-stitched collar, a snap-front closure, and signature winged shoulders. A \"Marc Laurent Paris\" label is present. The jacket is inscribed on the inside lining in black marker, \"To Bush and Dennis All My Love Michael Jackson.\" This jacket is one of two created for the video; the other was shredded and intentionally dist..."
-        },
-        "content_context": "The iconic black and candy red calf leather jacket, worn by Michael Jackson in the 1982 music video for his smash hit \"Thriller.\" The jacket featur...\n\n1982 \"Thriller\" Music Video-Worn and Signed Red and Black Leather Jacket with Photo and Trading Cards The iconic black and candy red calf leather jacket, worn by Michael Jackson in the 1982 music video for his smash hit \"Thriller.\" The jacket features silver buckles at the cuffs, a red silk lining, a trapunto-stitched collar, a snap-front closure, and signature winged shoulders. A \"Marc Laurent Paris\" label is present. The jacket is inscribed on the inside lining in black marker, \"To Bush and Dennis All My Love Michael Jackson.\" This jacket is one of two created for the video; the other was shredded and intentionally dist...",
-        "trend_score": 43.17,
-        "trend_breakdown": {
-          "freshness": 0.994,
-          "engagement": 0.093,
-          "topic_overlap": 0.0,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Pretraining a 2500 Elo chess Transformer",
-        "url": "https://erikschluntz.com/software/2026/11/28/chess-transformer.html",
-        "author": "eschluntz",
+        "title": "Playing Ranked Rocket League on Apple Silicon (Obelisk)",
+        "url": "https://github.com/Zagrios/Obelisk",
+        "author": "Zagrios",
         "score": 1,
         "comment_count": 1,
-        "published_at": "2026-11-30T02:45:12+00:00",
-        "summary": "In this project, I trained a transformer model to play chess at a 2545 Elo on Stockfish's engine scale using similar techniques as LLM pretraining.",
+        "published_at": "2026-12-01T10:18:00+00:00",
+        "summary": "Play every game you own in one place on your Mac, even some with anti-cheat. - Zagrios/Obelisk",
         "comment_highlights": [
-          "Hopefully this will be interesting for anyone applying Transformers to non-standard applications, or interested in modern AI techniques! During the project, I sped up training by 260x from my first baseline."
+          "I'm using Obelisk to do that, an open-source app I've made: <a href=\"https://github.com/Zagrios/Obelisk\" rel=\"nofollow\">https://github.com/Zagrios/Obelisk</a><p>EAC is not bypassed: Rocket League enables Easy Anti-Cheat for Linux (the Steam Deck / Proton support), and Obelisk runs the game throug..."
         ],
         "linked_context": {
-          "resolved_url": "https://erikschluntz.com/software/2026/11/28/chess-transformer.html",
-          "page_title": "Training a Chess Transformer - Erik Schluntz",
-          "page_description": "In this project, I trained a transformer model to play chess at a 2545 Elo on Stockfish's engine scale using similar techniques as LLM pretraining.",
-          "page_excerpt": "In this project, I trained a transformer model to play chess at a 2545 Elo on Stockfish’s engine scale using similar techniques as LLM pretraining. Over the course of the project, I sped up training by 23x, and improved learning by 11x, for an effective 260x compared to my first baseline. Hopefully this will be useful for anyone applying Transformer models to non-standard applications, or gener...\n\nThese can also be combined, where a direct prediction of good moves is used to prune the search tree and avoid exploring obviously bad branches.\n\nIn the spirit of imitating LLM pretraining, I’m directly predicting which move to take (“next token”) from the board (“prompt”)."
+          "resolved_url": "https://github.com/Zagrios/Obelisk",
+          "page_title": "GitHub - Zagrios/Obelisk: Play every game you own in one place on your Mac, even some with anti-cheat.",
+          "page_description": "Play every game you own in one place on your Mac, even some with anti-cheat. - Zagrios/Obelisk",
+          "page_excerpt": "One launcher for every store. Download, update and play your games from one app.\n\nWebsite · Download · Discord · Report a bug · Request a feature\n\nObelisk is a free game launcher for Macs with Apple silicon. Sign in with your Steam, Epic Games and GOG accounts, and every game you own shows up in one library, ready to download and play."
         },
-        "content_context": "In this project, I trained a transformer model to play chess at a 2545 Elo on Stockfish's engine scale using similar techniques as LLM pretraining.\n\nIn this project, I trained a transformer model to play chess at a 2545 Elo on Stockfish’s engine scale using similar techniques as LLM pretraining. Over the course of the project, I sped up training by 23x, and improved learning by 11x, for an effective 260x compared to my first baseline. Hopefully this will be useful for anyone applying Transformer models to non-standard applications, or gener... These can also be combined, where a direct prediction of good moves is used to prune the search tree and avoid exploring obviously bad branches. In the spirit of imitating LLM pretraining, I’m directly predicting which move to take (“next token”) from the board (“prompt”).\n\nHN comment: Hopefully this will be interesting for anyone applying Transformers to non-standard applications, or interested in modern AI techniques! During the project, I sped up training by 260x from my first baseline.",
-        "trend_score": 42.5,
+        "content_context": "Play every game you own in one place on your Mac, even some with anti-cheat. - Zagrios/Obelisk\n\nOne launcher for every store. Download, update and play your games from one app. Website · Download · Discord · Report a bug · Request a feature Obelisk is a free game launcher for Macs with Apple silicon. Sign in with your Steam, Epic Games and GOG accounts, and every game you own shows up in one library, ready to download and play.\n\nHN comment: I'm using Obelisk to do that, an open-source app I've made: <a href=\"https://github.com/Zagrios/Obelisk\" rel=\"nofollow\">https://github.com/Zagrios/Obelisk</a><p>EAC is not bypassed: Rocket League enables Easy Anti-Cheat for Linux (the Steam Deck / Proton support), and Obelisk runs the game throug...",
+        "trend_score": 50.71,
         "trend_breakdown": {
-          "freshness": 0.984,
+          "freshness": 0.997,
           "engagement": 0.083,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "AWS Launches AI-Native Docs, Sheets & Slides to Challenge Microsoft and Google",
+        "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+        "author": "daniel_iversen",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-01T10:12:16+00:00",
+        "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "page_title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google | TechCrunch",
+          "page_description": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+          "page_excerpt": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps.\n\nThe company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word documents, spreadsheets, and presentation tools. The apps are meant to let employees and AI agents work together on files in the cloud.\n\nAWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools. They can apparently update information, leave comments, respond to feedback, and make tracked changes directly inside files. The agents also have their own cursor, allowing employees to see exactly where an AI agent is working in a file."
+        },
+        "content_context": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.\n\nMicrosoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word documents, spreadsheets, and presentation tools. The apps are meant to let employees and AI agents work together on files in the cloud. AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools. They can apparently update information, leave comments, respond to feedback, and make tracked changes directly inside files. The agents also have their own cursor, allowing employees to see exactly where an AI agent is working in a file.",
+        "trend_score": 49.15,
+        "trend_breakdown": {
+          "freshness": 0.993,
+          "engagement": 0.046,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Show HN: Age of Empires II HD decompiled to C++, playable in the browser",
+        "url": "https://shellbear.me/aoe2/",
+        "author": "shellbear",
+        "score": 1,
+        "comment_count": 1,
+        "published_at": "2026-12-01T10:12:51+00:00",
+        "summary": "Random-map games against the computer on Yucatan, as the Aztecs or the Mayans, made in this browser from the free Age of Empires II: The Conquerors trial.\n\nHave Age of Empires II HD? Add your own game or drop its folder anywhere on this page to play every civilization and map. It stays in this browser; nothing is uploaded.\n\nAn unofficial fan project, not made, endorsed or supported by Microsoft. Age of Empires is a trademark of Microsoft. No game files are hosted here. Trial licence Buy the HD Edition",
+        "comment_highlights": [
+          "I decompiled the Age of Empires II HD engine back into C++ using claude code and many weeks... Then compiled it to WASM, so it can run in a browser.<p>Source decompiled code: <a href=\"https://github.com/shellbear/aoe2-web\" rel=\"nofollow\">https://github.com/shellbear/aoe2-web</a><p>You can provide..."
+        ],
+        "linked_context": {
+          "resolved_url": "https://shellbear.me/aoe2/",
+          "page_title": "Skirmish",
+          "page_description": null,
+          "page_excerpt": "Random-map games against the computer on Yucatan, as the Aztecs or the Mayans, made in this browser from the free Age of Empires II: The Conquerors trial.\n\nHave Age of Empires II HD? Add your own game or drop its folder anywhere on this page to play every civilization and map. It stays in this browser; nothing is uploaded.\n\nAn unofficial fan project, not made, endorsed or supported by Microsoft. Age of Empires is a trademark of Microsoft. No game files are hosted here. Trial licence Buy the HD Edition"
+        },
+        "content_context": "Random-map games against the computer on Yucatan, as the Aztecs or the Mayans, made in this browser from the free Age of Empires II: The Conquerors trial. Have Age of Empires II HD? Add your own game or drop its folder anywhere on this page to play every civilization and map. It stays in this browser; nothing is uploaded. An unofficial fan project, not made, endorsed or supported by Microsoft. Age of Empires is a trademark of Microsoft. No game files are hosted here. Trial licence Buy the HD Edition\n\nHN comment: I decompiled the Age of Empires II HD engine back into C++ using claude code and many weeks... Then compiled it to WASM, so it can run in a browser.<p>Source decompiled code: <a href=\"https://github.com/shellbear/aoe2-web\" rel=\"nofollow\">https://github.com/shellbear/aoe2-web</a><p>You can provide...",
+        "trend_score": 45.83,
+        "trend_breakdown": {
+          "freshness": 0.993,
+          "engagement": 0.083,
+          "topic_overlap": 0.167,
+          "source_weight": 0.9,
           "domain_weight": 1.0
         },
         "domains": []
@@ -542,24 +456,103 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Show HN: An early-warning system for when RSA kicks the bucket",
-        "url": "https://fucked.natey.sh",
-        "author": "imbobbytables",
-        "score": 2,
+        "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+        "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+        "author": "zeristor",
+        "score": 3,
         "comment_count": 0,
-        "published_at": "2026-11-30T02:51:38+00:00",
-        "summary": "Last checked 30 Nov 2026, 03:00 UTC",
+        "published_at": "2026-12-01T10:17:41+00:00",
+        "summary": "Within just 27 years of being formally described, humans had completely eradicated a marine mammal unlike anything seen today.",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://fucked.natey.sh/",
-          "page_title": "fucked? no",
-          "page_description": "Last checked 30 Nov 2026, 03:00 UTC",
-          "page_excerpt": "This page watches for early indicators of a practical RSA-2048 break. Every 10 minutes, it polls Google Trust Services, Let’s Encrypt, Chrome’s CRLSet, and Firefox’s OneCRL for revocations or blocks on monitored RSA certificates.\n\nA tripped check doesn't confirm a cryptographic break on its own, but it's a strong signal that something warrants immediate investigation."
+          "resolved_url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+          "page_title": "Steller’s sea cow: The first historical extinction of marine mammal at human hands | Natural History Museum",
+          "page_description": "Within just 27 years of being formally described, humans had completely eradicated a marine mammal unlike anything seen today.",
+          "page_excerpt": "Within just 27 years of being formally described, people had completely eradicated a marine mammal unlike anything seen today."
         },
-        "content_context": "Last checked 30 Nov 2026, 03:00 UTC\n\nThis page watches for early indicators of a practical RSA-2048 break. Every 10 minutes, it polls Google Trust Services, Let’s Encrypt, Chrome’s CRLSet, and Firefox’s OneCRL for revocations or blocks on monitored RSA certificates. A tripped check doesn't confirm a cryptographic break on its own, but it's a strong signal that something warrants immediate investigation.",
-        "trend_score": 42.36,
+        "content_context": "Within just 27 years of being formally described, humans had completely eradicated a marine mammal unlike anything seen today.\n\nWithin just 27 years of being formally described, people had completely eradicated a marine mammal unlike anything seen today.",
+        "trend_score": 45.05,
         "trend_breakdown": {
-          "freshness": 0.989,
+          "freshness": 0.996,
+          "engagement": 0.092,
+          "topic_overlap": 0.1,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "How many times a week are the streets of Washington swept?",
+        "url": "https://attilabatorfy.substack.com/p/how-many-times-a-week-are-the-streets",
+        "author": "TanZeng",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-01T10:14:46+00:00",
+        "summary": null,
+        "comment_highlights": [],
+        "linked_context": {},
+        "content_context": null,
+        "trend_score": 44.72,
+        "trend_breakdown": {
+          "freshness": 0.994,
+          "engagement": 0.046,
+          "topic_overlap": 0.167,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Carbon nanotube could replace copper in batteries, boosting energy density 25%",
+        "url": "https://news.rice.edu/news/2026/lighter-materials-could-lead-more-powerful-lithium-ion-batteries",
+        "author": "giuliomagnifico",
+        "score": 3,
+        "comment_count": 0,
+        "published_at": "2026-12-01T10:16:57+00:00",
+        "summary": "Researchers at Rice and IMDEA Materials Institute in Spain have demonstrated a promising approach to building lighter, higher capacity lithium-ion batteries by replacing a conventional copper component with an ultrathin fabric made from carbon nanotubes.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://news.rice.edu/news/2026/lighter-materials-could-lead-more-powerful-lithium-ion-batteries",
+          "page_title": "Lighter materials could lead to more powerful lithium-ion batteries",
+          "page_description": "Researchers at Rice and IMDEA Materials Institute in Spain have demonstrated a promising approach to building lighter, higher capacity lithium-ion batteries by replacing a conventional copper component with an ultrathin fabric made from carbon nanotubes.",
+          "page_excerpt": "What if one way to make batteries more powerful wasn’t to pack in more energy-storing materials but to eliminate some of the weight that doesn’t store energy at all?\n\nResearchers at Rice University and IMDEA Materials Institute in Spain have demonstrated a promising approach to building lighter, higher capacity lithium-ion batteries by replacing a conventional copper component with an ultrathin fabric made from carbon nanotubes. The design could increase battery energy density, which is the amount of energy stored relative to weight, by approximately 25%, ac...\n\nThe findings, published in ACS Applied Energy Materials and featured on the journal’s cover, could help pave the way for longer-range electric vehicles, lighter portable electronics and more efficient energy storage systems."
+        },
+        "content_context": "Researchers at Rice and IMDEA Materials Institute in Spain have demonstrated a promising approach to building lighter, higher capacity lithium-ion batteries by replacing a conventional copper component with an ultrathin fabric made from carbon nanotubes.\n\nWhat if one way to make batteries more powerful wasn’t to pack in more energy-storing materials but to eliminate some of the weight that doesn’t store energy at all? Researchers at Rice University and IMDEA Materials Institute in Spain have demonstrated a promising approach to building lighter, higher capacity lithium-ion batteries by replacing a conventional copper component with an ultrathin fabric made from carbon nanotubes. The design could increase battery energy density, which is the amount of energy stored relative to weight, by approximately 25%, ac... The findings, published in ACS Applied Energy Materials and featured on the journal’s cover, could help pave the way for longer-range electric vehicles, lighter portable electronics and more efficient energy storage systems.",
+        "trend_score": 43.23,
+        "trend_breakdown": {
+          "freshness": 0.996,
+          "engagement": 0.092,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "A.I. Cracked the Riemann Hypothesis. The Proof Is 17M Lines Long",
+        "url": "https://www.smithsonianmag.com/innovation/ai-cracked-the-riemann-hypothesis-the-most-famous-unsolved-math-problem-the-proof-is-17-million-lines-long-180989939/",
+        "author": "AlenaSato",
+        "score": 2,
+        "comment_count": 0,
+        "published_at": "2026-12-01T10:17:22+00:00",
+        "summary": "Mathematicians have puzzled over the problem since the 19th century. An Anthropic researcher has used Claude to produce a proof, but humans may need years to understand how it works",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://www.smithsonianmag.com/innovation/ai-cracked-the-riemann-hypothesis-the-most-famous-unsolved-math-problem-the-proof-is-17-million-lines-long-180989939/",
+          "page_title": "A.I. Cracked the Riemann Hypothesis, the Most Famous Unsolved Math Problem. The Proof Is 17 Million Lines Long",
+          "page_description": "Mathematicians have puzzled over the problem since the 19th century. An Anthropic researcher has used Claude to produce a proof, but humans may need years to understand how it works",
+          "page_excerpt": "If you fell into a magical slumber for hundreds of years, what would you want to know when you finally woke up? As the story goes, the German mathematician David Hilbert pondered this question in the early 1900s, and he had a ready answer : “I would ask whether anyone had proved the Riemann hypothesis .”\n\nBut if Hilbert, who died in 1943, had managed to enter hibernation, he may not have needed to sleep for centuries. On November 20, Levent Alpöge , a mathematician at Anthropic, announced that he had used the company’s artificial intelligence models to produce a proof of the hypothesis that had stumped generations of mathematicians.\n\n“This problem has been the sacred object in mathematics for me since my childhood,” Alpöge wrote. He had been working with A.I. tools for months, but last week he approached a breakthrough. “Claude far outpaced me near the finish line,” he added. “No, Claude flew, and danced, and sparkled near that finish line.”"
+        },
+        "content_context": "Mathematicians have puzzled over the problem since the 19th century. An Anthropic researcher has used Claude to produce a proof, but humans may need years to understand how it works\n\nIf you fell into a magical slumber for hundreds of years, what would you want to know when you finally woke up? As the story goes, the German mathematician David Hilbert pondered this question in the early 1900s, and he had a ready answer : “I would ask whether anyone had proved the Riemann hypothesis .” But if Hilbert, who died in 1943, had managed to enter hibernation, he may not have needed to sleep for centuries. On November 20, Levent Alpöge , a mathematician at Anthropic, announced that he had used the company’s artificial intelligence models to produce a proof of the hypothesis that had stumped generations of mathematicians. “This problem has been the sacred object in mathematics for me since my childhood,” Alpöge wrote. He had been working with A.I. tools for months, but last week he approached a breakthrough. “Claude far outpaced me near the finish line,” he added. “No, Claude flew, and danced, and sparkled near that finish line.”",
+        "trend_score": 42.64,
+        "trend_breakdown": {
+          "freshness": 0.996,
           "engagement": 0.073,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
@@ -570,24 +563,24 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Neuralink ALS Trial Approved",
-        "url": "https://podnews.app/clip/5Ea2LyiryRY/454",
-        "author": "nsemikey",
+        "title": "You have to be disagreeable to use AI well",
+        "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+        "author": "PraddyChippzz",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-11-30T03:06:28+00:00",
-        "summary": "Watch Neuralink ALS trial approved from Agh, Google Made It Worse!, 7:34 to 8:14.",
+        "published_at": "2026-12-01T10:17:34+00:00",
+        "summary": "Like the palantir from The Lord of the Rings, using AI requires strength of will. If you master it, it can be a powerful tool, but if you’re not careful it will…",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://podnews.app/clip/5Ea2LyiryRY/454",
-          "page_title": "Neuralink ALS trial approved – TechLinked | Podcast News Clips",
-          "page_description": "Watch Neuralink ALS trial approved from Agh, Google Made It Worse!, 7:34 to 8:14.",
-          "page_excerpt": null
+          "resolved_url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+          "page_title": "You have to be disagreeable to use AI well",
+          "page_description": "Like the palantir from The Lord of the Rings, using AI requires strength of will. If you master it, it can be a powerful tool, but if you’re not careful it will…",
+          "page_excerpt": "Like the palantir 1 from The Lord of the Rings, using AI requires strength of will. If you master it, it can be a powerful tool, but if you’re not careful it will end up mastering you. The trick of using a palantir has nothing to do with intelligence. Saruman and Denethor were great minds, and both were broken by the palantir, seeing only what Sauron wanted them to see. Aragorn was able to use...\n\nLarge language models are the same. They are smarter than you or me in any number of areas. Certainly they know more facts than any human alive, and will casually adopt an authoritative air on any topic you care to suggest. But you cannot trust them. To use them effectively, you must be constantly disagreeing with them.\n\nDisagreeing with someone smarter than you is not an easy trick. It requires maintaining a kind of unreasonable confidence — unreasonable because you must maintain it in the face of someone who is clearly more knowledgeable — over long periods of time. In short, it requires..."
         },
-        "content_context": "Watch Neuralink ALS trial approved from Agh, Google Made It Worse!, 7:34 to 8:14.",
-        "trend_score": 41.93,
+        "content_context": "Like the palantir from The Lord of the Rings, using AI requires strength of will. If you master it, it can be a powerful tool, but if you’re not careful it will…\n\nLike the palantir 1 from The Lord of the Rings, using AI requires strength of will. If you master it, it can be a powerful tool, but if you’re not careful it will end up mastering you. The trick of using a palantir has nothing to do with intelligence. Saruman and Denethor were great minds, and both were broken by the palantir, seeing only what Sauron wanted them to see. Aragorn was able to use... Large language models are the same. They are smarter than you or me in any number of areas. Certainly they know more facts than any human alive, and will casually adopt an authoritative air on any topic you care to suggest. But you cannot trust them. To use them effectively, you must be constantly disagreeing with them. Disagreeing with someone smarter than you is not an easy trick. It requires maintaining a kind of unreasonable confidence — unreasonable because you must maintain it in the face of someone who is clearly more knowledgeable — over long periods of time. In short, it requires...",
+        "trend_score": 41.8,
         "trend_breakdown": {
-          "freshness": 0.999,
+          "freshness": 0.996,
           "engagement": 0.046,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
@@ -598,24 +591,24 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "WPML vs. Gato: what it's like to translate a WooCommerce shop with each",
-        "url": "https://gatoaitranslations.com/blog/wpml-vs-gato-ai-translations",
-        "author": "leoloso",
+        "title": "Sleeping Beauty and ChatGPT",
+        "url": "https://blog.tanyakhovanova.com/2026/10/sleeping-beauty-and-chatgpt/",
+        "author": "Letterui",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-11-30T03:00:00+00:00",
-        "summary": "I translated the same T-shirt shop into Spanish with WPML and with Gato AI Translations for Polylang, and counted the steps, the screens and the minutes: the setup, a page, a product, an Elementor page, a hand edit, the next day's update, and the bill as the site grows.",
+        "published_at": "2026-12-01T10:11:18+00:00",
+        "summary": "Mathematics, applications of mathematics to life in general, and my life as a mathematician.\n\nPuzzle. Sleeping Beauty agrees to take part in an experiment. On Sunday, she is put to sleep, and a fair coin is tossed. If it lands heads, she is awakened on Monday only. If it lands tails, she is awakened on both Monday and Tuesday. After each awakening, she is put back to sleep and given a drug that erases her memory of that awakening. She knows the rules of the experiment, but during each a...\n\nThe answer is 1/3. I won’t repeat the details here; explanations are easy to find. Yet plenty of people insist that the answer is 1/2. Apparently, if enough people argue with the correct answer, a problem gets promoted to a paradox.",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://gatoaitranslations.com/blog/wpml-vs-gato-ai-translations",
-          "page_title": "🥊 WPML vs Gato AI Translations: what it's like to translate a WooCommerce shop with each | Gato AI Translations for Polylang",
-          "page_description": "I translated the same T-shirt shop into Spanish with WPML and with Gato AI Translations for Polylang, and counted the steps, the screens and the minutes: the setup, a page, a product, an Elementor page, a hand edit, the next day's update, and the bill as the site grows.",
-          "page_excerpt": "WPML is the biggest name in WordPress translation, and plenty of people ask me how my plugin compares with it. So I translated the same shop into Spanish twice: once with WPML , and once with Gato AI Translations for Polylang .\n\nThis time I didn't judge the quality of the Spanish. My WPML account had 500 free AI words, so I compared what it's like to use each one instead, counting the steps, the screens and the minutes.\n\nThe test site is a small screen-printing shop, Saltmarsh Tee Co. , with:"
+          "resolved_url": "https://blog.tanyakhovanova.com/2026/10/sleeping-beauty-and-chatgpt/",
+          "page_title": "Tanya Khovanova's Math Blog » Blog Archive » Sleeping Beauty and ChatGPT",
+          "page_description": null,
+          "page_excerpt": "Mathematics, applications of mathematics to life in general, and my life as a mathematician.\n\nPuzzle. Sleeping Beauty agrees to take part in an experiment. On Sunday, she is put to sleep, and a fair coin is tossed. If it lands heads, she is awakened on Monday only. If it lands tails, she is awakened on both Monday and Tuesday. After each awakening, she is put back to sleep and given a drug that erases her memory of that awakening. She knows the rules of the experiment, but during each a...\n\nThe answer is 1/3. I won’t repeat the details here; explanations are easy to find. Yet plenty of people insist that the answer is 1/2. Apparently, if enough people argue with the correct answer, a problem gets promoted to a paradox."
         },
-        "content_context": "I translated the same T-shirt shop into Spanish with WPML and with Gato AI Translations for Polylang, and counted the steps, the screens and the minutes: the setup, a page, a product, an Elementor page, a hand edit, the next day's update, and the bill as the site grows.\n\nWPML is the biggest name in WordPress translation, and plenty of people ask me how my plugin compares with it. So I translated the same shop into Spanish twice: once with WPML , and once with Gato AI Translations for Polylang . This time I didn't judge the quality of the Spanish. My WPML account had 500 free AI words, so I compared what it's like to use each one instead, counting the steps, the screens and the minutes. The test site is a small screen-printing shop, Saltmarsh Tee Co. , with:",
-        "trend_score": 41.75,
+        "content_context": "Mathematics, applications of mathematics to life in general, and my life as a mathematician. Puzzle. Sleeping Beauty agrees to take part in an experiment. On Sunday, she is put to sleep, and a fair coin is tossed. If it lands heads, she is awakened on Monday only. If it lands tails, she is awakened on both Monday and Tuesday. After each awakening, she is put back to sleep and given a drug that erases her memory of that awakening. She knows the rules of the experiment, but during each a... The answer is 1/3. I won’t repeat the details here; explanations are easy to find. Yet plenty of people insist that the answer is 1/2. Apparently, if enough people argue with the correct answer, a problem gets promoted to a paradox.",
+        "trend_score": 41.62,
         "trend_breakdown": {
-          "freshness": 0.995,
+          "freshness": 0.992,
           "engagement": 0.046,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
@@ -626,50 +619,75 @@
     ],
     "news": [
       {
-        "source": "The New York Times",
+        "source": "AP News",
         "category": "news",
-        "title": "Right-Wing Bloc Wins Spanish Election, Defeating Sánchez - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1obm5idE84MnZhcEo2ZjhPWkZLMDNWSDMtSVRQVmZwQ2lFbTRueTZCT3VQdm9EaExaaXNKTDV1WWJuLTcwWFJaQWJXZHExT0JHX2JrN1Ryem42bG5ZcmhZMWppVDVQbjIteXRRVlVJS3BaZ1c0NWtF?oc=5",
-        "published_at": "2026-11-30T01:53:33+00:00",
-        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Right-Wing Bloc Wins Spanish Election, Defeating Sánchez；Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election；Spain’s far right hasn’t governed since Franco. Immigration fears could change that。",
+        "title": "A powerful storm is likely to bring life-threatening flooding across Los Angeles - AP News",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2ZJSWJndFFsbmJfYWFMV2Zka19hYzg0WXlKc2p4eEJBMTZXYmZwaWkzVVJQMXlBUFEtSkFYUDdWVHkzcVg5Wm52cVN0R2plaEZad3dWaWl0S0d2TWphcjEzY1NBZDFFVlphZl8tNUU1MUhBOTBBS1RYdEVWd3dHZ0dKTzNJelZfdDc2M19idlhOc0pzdE9sT0VkM3loX3dmTGdEdw?oc=5",
+        "published_at": "2026-12-01T06:12:00+00:00",
+        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：A powerful storm is likely to bring life-threatening flooding across Los Angeles；SoCal superstorm: Evacuations, safety warnings；Hundreds of Los Angeles County residents ordered to evacuate ahead of flash-flood threat。",
         "related_headlines": [
-          "Right-Wing Bloc Wins Spanish Election, Defeating Sánchez",
-          "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
-          "Spain’s far right hasn’t governed since Franco. Immigration fears could change that",
-          "Spain shifts right as PP wins election and Vox emerges as kingmaker – as it happened",
-          "Spain's conservatives and far right head for power, after eight years of Pedro Sánchez"
+          "A powerful storm is likely to bring life-threatening flooding across Los Angeles",
+          "SoCal superstorm: Evacuations, safety warnings",
+          "Hundreds of Los Angeles County residents ordered to evacuate ahead of flash-flood threat",
+          "Storm will bring treacherous roads, high winds and a whole lot of water. What you need to know",
+          "Los Angeles braces for 'life-threatening' storms and flash floods"
         ],
-        "content_context": "Right-Wing Bloc Wins Spanish Election, Defeating Sánchez - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Right-Wing Bloc Wins Spanish Election, Defeating Sánchez；Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election；Spain’s far right hasn’t governed since Franco. Immigration fears could change that。\n\nRelated coverage: Right-Wing Bloc Wins Spanish Election, Defeating Sánchez\n\nRelated coverage: Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election\n\nRelated coverage: Spain’s far right hasn’t governed since Franco. Immigration fears could change that\n\nRelated coverage: Spain shifts right as PP wins election and Vox emerges as kingmaker – as it happened\n\nRelated coverage: Spain's conservatives and far right head for power, after eight years of Pedro Sánchez",
-        "trend_score": 38.51,
+        "content_context": "A powerful storm is likely to bring life-threatening flooding across Los Angeles - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：A powerful storm is likely to bring life-threatening flooding across Los Angeles；SoCal superstorm: Evacuations, safety warnings；Hundreds of Los Angeles County residents ordered to evacuate ahead of flash-flood threat。\n\nRelated coverage: A powerful storm is likely to bring life-threatening flooding across Los Angeles\n\nRelated coverage: SoCal superstorm: Evacuations, safety warnings\n\nRelated coverage: Hundreds of Los Angeles County residents ordered to evacuate ahead of flash-flood threat\n\nRelated coverage: Storm will bring treacherous roads, high winds and a whole lot of water. What you need to know\n\nRelated coverage: Los Angeles braces for 'life-threatening' storms and flash floods",
+        "trend_score": 31.18,
         "trend_breakdown": {
-          "freshness": 0.949,
+          "freshness": 0.826,
           "engagement": 0.0,
-          "topic_overlap": 0.273,
+          "topic_overlap": 0.091,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
         "domains": []
       },
       {
-        "source": "AP News",
+        "source": "Axios",
         "category": "news",
-        "title": "Aftershocks expected to continue following California's magnitude 5 earthquakes, authorities say - AP News",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNakhpa2dybTQydkRFZE5oenpmSEQtQnRMbzB1SFpaREZkMFZoaEVsMDk3M1ZuSVBreEFLbGk3OU1oZEhsTXdqOWt5WV90MDZJc3NRN202REJWbXExOU5WdnVDdmV3dVJ3M19EQmh6dWN4MGpNcFF0S2Qzc0ExQWZqYS1TZ0NxSDJ0djh4ZkNoa3dTZG04em5kMnAzTkc5dw?oc=5",
-        "published_at": "2026-11-30T00:26:00+00:00",
-        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Aftershocks expected to continue following California's magnitude 5 earthquakes, authorities say；5.0-magnitude earthquake, aftershocks rattle SoCal: USGS；Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast。",
+        "title": "What's at stake in the Supreme Court's review of AR-15 bans - Axios",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFMlFsb3ZvTmozOXJtYTJ2MUFQcWdyakpIdkthMU1HTndvTS1Zc1NGQlotTmZzSjV5UGVXdDBTVTRheWZHYUROVktiQWpRS193bVFnNVpjeExLT1RKSzBvU0hEUDg4NUJFQS04VFhBTWtDUGxEaEF4cG9CNy1wdw?oc=5",
+        "published_at": "2026-12-01T04:24:28+00:00",
+        "summary": "Axios 头条聚焦该事件，Google News 同时聚合到这些相关表述：What's at stake in the Supreme Court's review of AR-15 bans；Opinion | Is the Supreme Court Really About to Say Assault Weapons Can’t Be Banned?；WATCH: The Supreme Court case that could change America’s gun laws。",
         "related_headlines": [
-          "Aftershocks expected to continue following California's magnitude 5 earthquakes, authorities say",
-          "5.0-magnitude earthquake, aftershocks rattle SoCal: USGS",
-          "Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast",
-          "Magnitude 5.0 earthquake rattles Southern California. Shaking continues with aftershocks",
-          "Over 100 aftershocks felt after 5.0 earthquake strikes off the coast near Los Angeles"
+          "What's at stake in the Supreme Court's review of AR-15 bans",
+          "Opinion | Is the Supreme Court Really About to Say Assault Weapons Can’t Be Banned?",
+          "WATCH: The Supreme Court case that could change America’s gun laws",
+          "What the Supreme Court’s big AR-15 case could mean for Congress",
+          "Connecticut state leaders, advocates rally in support of AR-15 ban ahead of Supreme Court arguments"
         ],
-        "content_context": "Aftershocks expected to continue following California's magnitude 5 earthquakes, authorities say - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Aftershocks expected to continue following California's magnitude 5 earthquakes, authorities say；5.0-magnitude earthquake, aftershocks rattle SoCal: USGS；Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast。\n\nRelated coverage: Aftershocks expected to continue following California's magnitude 5 earthquakes, authorities say\n\nRelated coverage: 5.0-magnitude earthquake, aftershocks rattle SoCal: USGS\n\nRelated coverage: Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast\n\nRelated coverage: Magnitude 5.0 earthquake rattles Southern California. Shaking continues with aftershocks\n\nRelated coverage: Over 100 aftershocks felt after 5.0 earthquake strikes off the coast near Los Angeles",
-        "trend_score": 38.36,
+        "content_context": "What's at stake in the Supreme Court's review of AR-15 bans - Axios\n\nAxios 头条聚焦该事件，Google News 同时聚合到这些相关表述：What's at stake in the Supreme Court's review of AR-15 bans；Opinion | Is the Supreme Court Really About to Say Assault Weapons Can’t Be Banned?；WATCH: The Supreme Court case that could change America’s gun laws。\n\nRelated coverage: What's at stake in the Supreme Court's review of AR-15 bans\n\nRelated coverage: Opinion | Is the Supreme Court Really About to Say Assault Weapons Can’t Be Banned?\n\nRelated coverage: WATCH: The Supreme Court case that could change America’s gun laws\n\nRelated coverage: What the Supreme Court’s big AR-15 case could mean for Congress\n\nRelated coverage: Connecticut state leaders, advocates rally in support of AR-15 ban ahead of Supreme Court arguments",
+        "trend_score": 27.04,
         "trend_breakdown": {
-          "freshness": 0.888,
+          "freshness": 0.751,
           "engagement": 0.0,
-          "topic_overlap": 0.4,
+          "topic_overlap": 0.0,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "6abc Philadelphia",
+        "category": "news",
+        "title": "Sean Higgins case: NJ driver charged with killing Gaudreau brothers takes plea deal, avoiding January 2027 trial - 6abc Philadelphia",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTE85Y0hZemIwUVE2VVpXV2xwLXhVV3dVVUh6VF9oM1NseFNQd0I0S2M3am5xc2RzVk96MWhBZDZldGtWdkhwN0RlNHRjMmdESVNCbktXV09oUEIwb2daS0NYNjl1N0VXaU9RSG02VnRLQVNzVFZpVFlRNU9ZYjZwSG8zUURGSDdoZnhuTGp5dGt3NVQzUTFEdXM0bzVHMy00Y0hvYjU5N1lmWlpqUHfSAbMBQVVfeXFMTTBwdEtnNV9QS2VOcC1GRjNURFcwMU5Ia2hUTVdxd2xjN3hCYWtMbDVVTmxna2JxWFF0dXFKSjJ1R1J6Y1Yxd0RTSjdxRjRHbThlNlZfZm54RHVFRUtmWTh2OEtwYWdqLVVEOGdZVlg2akY0TGlnTTZ0Q2k2TEF5ZG8wYVJTWExQU1drRnlrYmF2eW0xQ0JMNUJOSm9jcXBkT0N6SUpuMDIyZWc4ZUlBNUphSEE?oc=5",
+        "published_at": "2026-12-01T03:19:39+00:00",
+        "summary": "6abc Philadelphia 头条聚焦该事件，Google News 同时聚合到这些相关表述：Sean Higgins case: NJ driver charged with killing Gaudreau brothers takes plea deal, avoiding January 2027 trial；Man charged in death of Gaudreau brothers agrees to plead guilty；US man pleads guilty to crash that killed NHL star and brother。",
+        "related_headlines": [
+          "Sean Higgins case: NJ driver charged with killing Gaudreau brothers takes plea deal, avoiding January 2027 trial",
+          "Man charged in death of Gaudreau brothers agrees to plead guilty",
+          "US man pleads guilty to crash that killed NHL star and brother",
+          "Driver charged with killing Johnny and Matthew Gaudreau enters guilty plea, avoiding trial",
+          "Driver pleads guilty to killing NHL player Gaudreau and his brother in crash"
+        ],
+        "content_context": "Sean Higgins case: NJ driver charged with killing Gaudreau brothers takes plea deal, avoiding January 2027 trial - 6abc Philadelphia\n\n6abc Philadelphia 头条聚焦该事件，Google News 同时聚合到这些相关表述：Sean Higgins case: NJ driver charged with killing Gaudreau brothers takes plea deal, avoiding January 2027 trial；Man charged in death of Gaudreau brothers agrees to plead guilty；US man pleads guilty to crash that killed NHL star and brother。\n\nRelated coverage: Sean Higgins case: NJ driver charged with killing Gaudreau brothers takes plea deal, avoiding January 2027 trial\n\nRelated coverage: Man charged in death of Gaudreau brothers agrees to plead guilty\n\nRelated coverage: US man pleads guilty to crash that killed NHL star and brother\n\nRelated coverage: Driver charged with killing Johnny and Matthew Gaudreau enters guilty plea, avoiding trial\n\nRelated coverage: Driver pleads guilty to killing NHL player Gaudreau and his brother in crash",
+        "trend_score": 26.36,
+        "trend_breakdown": {
+          "freshness": 0.706,
+          "engagement": 0.0,
+          "topic_overlap": 0.059,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
@@ -678,21 +696,43 @@
       {
         "source": "The Washington Post",
         "category": "news",
-        "title": "Elon Musk must answer for Iran’s Starlink use, key House Democrat says - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSDZSQVJfX0ZmR2szRER4UE9sZGtBV0JYWklFMF9pWEhLZjNKTGE0czE1Vl8zak13X1l1clBBbDBrRDNmVjRSczhXYmJONTN1WG1EREJvck5IOGYzcHZScGlCQUt1MldSZGRzSjZQc1hSN2YxaDBQamxabDlrem9Ka0tNX0FnQ2oxNUhDVXhOVzB6djBkakhydjZHR3lKTDRjR1FHcmFnclpVUmVnZlZnWEc2YnN4MnM?oc=5",
-        "published_at": "2026-11-30T00:28:05+00:00",
-        "summary": "The Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：Elon Musk must answer for Iran’s Starlink use, key House Democrat says；Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction；Iran War Updates: SpaceX denies report that Iran used Starlink in attacks against U.S.。",
+        "title": "Judge halts Fort Hood shooter’s execution three days before firing squad - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGtkUGl3RmdiTkFnNEM1c3VaNDJ5VHE4cFhUbzNvWFEyQzNKUmxpb1lSYXpPVzJvQXd4QjIzV2k0YzZvT09iRXlRUDU1d01McWNZY05ucVlRbDhyNVd1NnhiaS1sMFZsMVA5QU1JZ0ZGT0RlWUc3bUlzRnJnNzZIcDBLMEZQek9WcEM1YTEwMTlOZUNXQmZoRExVQ0tCN0tYMkdjVXBSTzNlWjRiOEp6WERvR1hLOTI1QnNjalhfTVQ?oc=5",
+        "published_at": "2026-12-01T03:01:00+00:00",
+        "summary": "The Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：Judge halts Fort Hood shooter’s execution three days before firing squad；Pete Hegseth Is Reviving Firing Squads. Here’s What Happened the Last Time.；Fort Hood shooter Nidal Hasan avoids his execution — for now. Here’s what comes next as he prepares to argue his fate。",
         "related_headlines": [
-          "Elon Musk must answer for Iran’s Starlink use, key House Democrat says",
-          "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-          "Iran War Updates: SpaceX denies report that Iran used Starlink in attacks against U.S.",
-          "Did Iran use Musk’s Starlink in attacks against US forces?",
-          "SpaceX says Washington Post reporting Iran used Starlink to attack US forces is 'patently false'"
+          "Judge halts Fort Hood shooter’s execution three days before firing squad",
+          "Pete Hegseth Is Reviving Firing Squads. Here’s What Happened the Last Time.",
+          "Fort Hood shooter Nidal Hasan avoids his execution — for now. Here’s what comes next as he prepares to argue his fate",
+          "Guantanamo Bar Veterans Converge on Nidal Hasan Habeas Challenge",
+          "Executing Fort Hood shooter by firing squad sends wrong message | Opinion"
         ],
-        "content_context": "Elon Musk must answer for Iran’s Starlink use, key House Democrat says - The Washington Post\n\nThe Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：Elon Musk must answer for Iran’s Starlink use, key House Democrat says；Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction；Iran War Updates: SpaceX denies report that Iran used Starlink in attacks against U.S.。\n\nRelated coverage: Elon Musk must answer for Iran’s Starlink use, key House Democrat says\n\nRelated coverage: Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction\n\nRelated coverage: Iran War Updates: SpaceX denies report that Iran used Starlink in attacks against U.S.\n\nRelated coverage: Did Iran use Musk’s Starlink in attacks against US forces?\n\nRelated coverage: SpaceX says Washington Post reporting Iran used Starlink to attack US forces is 'patently false'",
-        "trend_score": 34.47,
+        "content_context": "Judge halts Fort Hood shooter’s execution three days before firing squad - The Washington Post\n\nThe Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：Judge halts Fort Hood shooter’s execution three days before firing squad；Pete Hegseth Is Reviving Firing Squads. Here’s What Happened the Last Time.；Fort Hood shooter Nidal Hasan avoids his execution — for now. Here’s what comes next as he prepares to argue his fate。\n\nRelated coverage: Judge halts Fort Hood shooter’s execution three days before firing squad\n\nRelated coverage: Pete Hegseth Is Reviving Firing Squads. Here’s What Happened the Last Time.\n\nRelated coverage: Fort Hood shooter Nidal Hasan avoids his execution — for now. Here’s what comes next as he prepares to argue his fate\n\nRelated coverage: Guantanamo Bar Veterans Converge on Nidal Hasan Habeas Challenge\n\nRelated coverage: Executing Fort Hood shooter by firing squad sends wrong message | Opinion",
+        "trend_score": 26.18,
         "trend_breakdown": {
-          "freshness": 0.889,
+          "freshness": 0.693,
+          "engagement": 0.0,
+          "topic_overlap": 0.077,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "NPR",
+        "category": "news",
+        "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China - NPR",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT25hMmQtVDBDdW10cUtRbkNweTR6OHlKdGFvUGtNSU1zWlFKcENEa1Q4aXJxWktad3FER3pqTWgwTGNNMG5iQ3FTSkRvXzZ0dnZZVFBlYkFuR2t1dlkxeGRWRTl2Q24tZk5WMFhPUG1ZdW1wZFJ5a2lidDJoVEtlRjZ1WjNfSlVIbmhneUlROG9xaDlsb0szYklibU1ONVl0NmlfZnQ3TQ?oc=5",
+        "published_at": "2026-12-01T01:47:24+00:00",
+        "summary": "NPR 头条聚焦该事件，Google News 同时聚合到这些相关表述：North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China；See more headlines & perspectives on Google News。",
+        "related_headlines": [
+          "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+          "See more headlines & perspectives on Google News"
+        ],
+        "content_context": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China - NPR\n\nNPR 头条聚焦该事件，Google News 同时聚合到这些相关表述：North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China；See more headlines & perspectives on Google News。\n\nRelated coverage: North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China\n\nRelated coverage: See more headlines & perspectives on Google News",
+        "trend_score": 25.57,
+        "trend_breakdown": {
+          "freshness": 0.642,
           "engagement": 0.0,
           "topic_overlap": 0.154,
           "source_weight": 0.8,
@@ -701,45 +741,73 @@
         "domains": []
       },
       {
-        "source": "Los Angeles Times",
+        "source": "The Hill",
         "category": "news",
-        "title": "Big storm to hit Southern California Monday night into Tuesday. What you need to know - Los Angeles Times",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNenVsUkU1b0NCUnQzMG1xeDNUUXRvempfc3RObUJVYzdkTHlRaVR0aFduY3oyU25kcXpZd3Z2LXVSeGZUdFlVeS05LVJveDFzMWE3cnJiNjk3cjJvaWRpajFrZTRCY2lkejViOE9BX2YyZTBicFhUaXBPYkt0dllLODNoeHdKaldHYktMaHJ6Yi1heHJBOGhoNG5jZ2E4Qkw0LWw4WkdtdW1DMDJDRm5mbmxmS3F6UFEwUHAydlBaUy1rM1owV0tuOEYyWnRMWDB4OFE?oc=5",
-        "published_at": "2026-11-29T23:21:00+00:00",
-        "summary": "Los Angeles Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Big storm to hit Southern California Monday night into Tuesday. What you need to know；See more headlines & perspectives on Google News。",
+        "title": "Trump administration warns of new ‘significant’ risks to US businesses in China - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlZ1NVVRVUxYRWF0UURlaEdZTlVmZlh2WHRHS0hyOERfajd5a29hX2NjZmxRT09zQUZvOGk1TGtxeW8xa0ZDNEJrQ3g3R1pQcGkzdEg0VVFYekF4ck1XVWtreDA2bDRoN1NIOEZDTHI5X3d5VUJWY3M2cDZYTkdOcVVIOXN2T2tCTXfSAY8BQVVfeXFMTUhJYUZ4VXg1Y3QyWHJrZG9PNG1UQ3ZnaFVtcFp0RVYzTTVsTXZGRENBNVBldnYyV2g3Z3YwOFZVM3BBQ2Fjak4tR0RNbTAwQ28yQlNUUHJ0VnhJcmF4ejRSUks3MmlVV0I2NUFmU0h3dXN0dmNKRzdQa2ZxQm4tc2tpZ1hiam1lcXBiRlNTLU0?oc=5",
+        "published_at": "2026-11-30T23:56:00+00:00",
+        "summary": "The Hill 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump administration warns of new ‘significant’ risks to US businesses in China；Trump Administration Issues Blunt Warning About China Commercial Ties；Trump administration issues new warning to U.S. companies about risks in China。",
         "related_headlines": [
-          "Big storm to hit Southern California Monday night into Tuesday. What you need to know",
-          "See more headlines & perspectives on Google News"
+          "Trump administration warns of new ‘significant’ risks to US businesses in China",
+          "Trump Administration Issues Blunt Warning About China Commercial Ties",
+          "Trump administration issues new warning to U.S. companies about risks in China",
+          "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+          "US issues rare warning over risks of doing business in China"
         ],
-        "content_context": "Big storm to hit Southern California Monday night into Tuesday. What you need to know - Los Angeles Times\n\nLos Angeles Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Big storm to hit Southern California Monday night into Tuesday. What you need to know；See more headlines & perspectives on Google News。\n\nRelated coverage: Big storm to hit Southern California Monday night into Tuesday. What you need to know\n\nRelated coverage: See more headlines & perspectives on Google News",
-        "trend_score": 33.76,
+        "content_context": "Trump administration warns of new ‘significant’ risks to US businesses in China - The Hill\n\nThe Hill 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump administration warns of new ‘significant’ risks to US businesses in China；Trump Administration Issues Blunt Warning About China Commercial Ties；Trump administration issues new warning to U.S. companies about risks in China。\n\nRelated coverage: Trump administration warns of new ‘significant’ risks to US businesses in China\n\nRelated coverage: Trump Administration Issues Blunt Warning About China Commercial Ties\n\nRelated coverage: Trump administration issues new warning to U.S. companies about risks in China\n\nRelated coverage: U.S. warns new Chinese rules pose 'heightened risks' for businesses\n\nRelated coverage: US issues rare warning over risks of doing business in China",
+        "trend_score": 23.88,
         "trend_breakdown": {
-          "freshness": 0.843,
+          "freshness": 0.565,
           "engagement": 0.0,
-          "topic_overlap": 0.214,
+          "topic_overlap": 0.222,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
         "domains": []
       },
       {
-        "source": "BBC",
+        "source": "France 24",
         "category": "news",
-        "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uYklUb0JvOEhwQ2RaaGlhakdsYlR5cGVFUkxBVGRMeFRGOEpjX0pkc3AtdmlPcWVIUG1helEwNzFsdXN3QVZyYkJVa1EzV3dCUlJFQVpMSjQ3bGs?oc=5",
-        "published_at": "2026-11-30T00:01:40+00:00",
-        "summary": "BBC 头条聚焦该事件，Google News 同时聚合到这些相关表述：'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings；National priority takes over the narrative；Fourteen found dead on migrant boat off Spain's Canary Islands。",
+        "title": "Macron tells Trump 'not to interfere' in French presidential election - France 24",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXZXZ2VsUk4zNl9Id01tNTlOdEhpdGlLZVVfWVJzallsenpmT0NveDRCRFFGWEs3VHNwYU5ncVY4eU5oZXB0SHl1dmgzTldpSjVEYTVSdElsaS1xbnpNOVYwcGQydTFrRnpESFQxMFYzWVloNXBvVUhqT25RVFZYVWl2S0J4SEczWWRyYzZ3?oc=5",
+        "published_at": "2026-12-01T01:02:45+00:00",
+        "summary": "France 24 头条聚焦该事件，Google News 同时聚合到这些相关表述：Macron tells Trump 'not to interfere' in French presidential election；Macron to Trump: Don’t ‘interfere’ in French elections；Donald Trump Told To Stay Out of France’s Presidential Election。",
         "related_headlines": [
-          "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
-          "National priority takes over the narrative",
-          "Fourteen found dead on migrant boat off Spain's Canary Islands",
-          "Almost 2,000 migrants arrive on Spain’s Canary Islands in a single day, breaking a record",
-          "Migrants on board Spanish coast guard vessel arrive at the port of La Restinga"
+          "Macron tells Trump 'not to interfere' in French presidential election",
+          "Macron to Trump: Don’t ‘interfere’ in French elections",
+          "Donald Trump Told To Stay Out of France’s Presidential Election",
+          "Macron tells Trump 'not to interfere' in French elections",
+          "France's Macron warns US President Trump not to interfere in election"
         ],
-        "content_context": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings - BBC\n\nBBC 头条聚焦该事件，Google News 同时聚合到这些相关表述：'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings；National priority takes over the narrative；Fourteen found dead on migrant boat off Spain's Canary Islands。\n\nRelated coverage: 'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings\n\nRelated coverage: National priority takes over the narrative\n\nRelated coverage: Fourteen found dead on migrant boat off Spain's Canary Islands\n\nRelated coverage: Almost 2,000 migrants arrive on Spain’s Canary Islands in a single day, breaking a record\n\nRelated coverage: Migrants on board Spanish coast guard vessel arrive at the port of La Restinga",
-        "trend_score": 31.35,
+        "content_context": "Macron tells Trump 'not to interfere' in French presidential election - France 24\n\nFrance 24 头条聚焦该事件，Google News 同时聚合到这些相关表述：Macron tells Trump 'not to interfere' in French presidential election；Macron to Trump: Don’t ‘interfere’ in French elections；Donald Trump Told To Stay Out of France’s Presidential Election。\n\nRelated coverage: Macron tells Trump 'not to interfere' in French presidential election\n\nRelated coverage: Macron to Trump: Don’t ‘interfere’ in French elections\n\nRelated coverage: Donald Trump Told To Stay Out of France’s Presidential Election\n\nRelated coverage: Macron tells Trump 'not to interfere' in French elections\n\nRelated coverage: France's Macron warns US President Trump not to interfere in election",
+        "trend_score": 23.77,
         "trend_breakdown": {
-          "freshness": 0.871,
+          "freshness": 0.611,
+          "engagement": 0.0,
+          "topic_overlap": 0.111,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "CNN",
+        "category": "news",
+        "title": "Cause of FAA systems failure that grounded flights nationwide identified, contractor says - CNN",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkMlpPSE8zdGg5RFdGbjNyS1JLRUwtMjJMdmthUVVSN0VkNU52UTRKMENjTFp4cEVfdlo1S1hJTmtKT1JZMFEtV3NTOXNYazhpWU1OeEpuMFY5eFdjWFVSd1NPcHZvdWhhNjNJ?oc=5",
+        "published_at": "2026-12-01T01:44:00+00:00",
+        "summary": "CNN 头条聚焦该事件，Google News 同时聚合到这些相关表述：Cause of FAA systems failure that grounded flights nationwide identified, contractor says；Firm blamed for U.S. air-traffic stoppage last month points to router failure；L3Harris blames router incompatibility in US ground stop。",
+        "related_headlines": [
+          "Cause of FAA systems failure that grounded flights nationwide identified, contractor says",
+          "Firm blamed for U.S. air-traffic stoppage last month points to router failure",
+          "L3Harris blames router incompatibility in US ground stop",
+          "FAA head to testify before Congress for first time since nationwide ground stopv",
+          "FAA contractor says routers’ ‘incompatibility’ led to nationwide ground stop"
+        ],
+        "content_context": "Cause of FAA systems failure that grounded flights nationwide identified, contractor says - CNN\n\nCNN 头条聚焦该事件，Google News 同时聚合到这些相关表述：Cause of FAA systems failure that grounded flights nationwide identified, contractor says；Firm blamed for U.S. air-traffic stoppage last month points to router failure；L3Harris blames router incompatibility in US ground stop。\n\nRelated coverage: Cause of FAA systems failure that grounded flights nationwide identified, contractor says\n\nRelated coverage: Firm blamed for U.S. air-traffic stoppage last month points to router failure\n\nRelated coverage: L3Harris blames router incompatibility in US ground stop\n\nRelated coverage: FAA head to testify before Congress for first time since nationwide ground stopv\n\nRelated coverage: FAA contractor says routers’ ‘incompatibility’ led to nationwide ground stop",
+        "trend_score": 23.03,
+        "trend_breakdown": {
+          "freshness": 0.64,
           "engagement": 0.0,
           "topic_overlap": 0.0,
           "source_weight": 0.8,
@@ -750,123 +818,48 @@
       {
         "source": "CBS News",
         "category": "news",
-        "title": "GOP Rep. Fitzpatrick warns of a \"very, very dangerous place\" without international AI guardrails - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaWUtS1N5TzhUclJEOHo1STVYRjUybXFUVk14NHB2M0lPOUMwNEgxQnR0VXVObUpMTkVWZ3ZicXBoNmZVLTBsSzhpaWZ4Q3I0aU9NYjFQYXVaLVlFcEZxakw2Q2lkb05EanJkQnRJdXBSQTJrUUlZREZNRW1ZamFsZTdWR1poT2ZjNm9OSVJoSng?oc=5",
-        "published_at": "2026-11-29T19:58:43+00:00",
-        "summary": "CBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：GOP Rep. Fitzpatrick warns of a \"very, very dangerous place\" without international AI guardrails；Democrats must unite on AI regulation. Here’s our three-point plan | Nathan E Sanders and Bruce Schneier；Bipartisan Desire to Regulate A.I. Faces Obstacles in Congress。",
+        "title": "Senate Democrats set to select leaders as Van Hollen takes on Schumer - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZnNPelV3WlgxUDlKdTlLSG1EVk1GdHlKUExWZDVzdEhyTDRHUVZNc0gzdmM3WWx4dTRIc3VrXzBMR285dWVvODZHRWlaOTJYYUdtQ0lZMk15VDNVZGp2YjZ1bWYwbUZwcGNIU1FhZVpqTTN2QjZQVVl0THYwaURpNXZvXzVrX20xbmY0azVR?oc=5",
+        "published_at": "2026-11-30T19:56:00+00:00",
+        "summary": "CBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Senate Democrats set to select leaders as Van Hollen takes on Schumer；Schumer vs. ‘the underdog’: Senate Democrats brace for first contested leadership race in decades；Sen. Bernie Sanders' senior advisor on the upcoming Democratic Senate leadership vote。",
         "related_headlines": [
-          "GOP Rep. Fitzpatrick warns of a \"very, very dangerous place\" without international AI guardrails",
-          "Democrats must unite on AI regulation. Here’s our three-point plan | Nathan E Sanders and Bruce Schneier",
-          "Bipartisan Desire to Regulate A.I. Faces Obstacles in Congress",
-          "GOP rep calls for global AI guardrails",
-          "As US pushes to 'win' AI race, politicians and groups call for regulation"
+          "Senate Democrats set to select leaders as Van Hollen takes on Schumer",
+          "Schumer vs. ‘the underdog’: Senate Democrats brace for first contested leadership race in decades",
+          "Sen. Bernie Sanders' senior advisor on the upcoming Democratic Senate leadership vote",
+          "Van Hollen says there's not \"big disagreement on the first 100 days\" between him and Schumer",
+          "Van Hollen memo lays out reforms he would make as Senate majority leader"
         ],
-        "content_context": "GOP Rep. Fitzpatrick warns of a \"very, very dangerous place\" without international AI guardrails - CBS News\n\nCBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：GOP Rep. Fitzpatrick warns of a \"very, very dangerous place\" without international AI guardrails；Democrats must unite on AI regulation. Here’s our three-point plan | Nathan E Sanders and Bruce Schneier；Bipartisan Desire to Regulate A.I. Faces Obstacles in Congress。\n\nRelated coverage: GOP Rep. Fitzpatrick warns of a \"very, very dangerous place\" without international AI guardrails\n\nRelated coverage: Democrats must unite on AI regulation. Here’s our three-point plan | Nathan E Sanders and Bruce Schneier\n\nRelated coverage: Bipartisan Desire to Regulate A.I. Faces Obstacles in Congress\n\nRelated coverage: GOP rep calls for global AI guardrails\n\nRelated coverage: As US pushes to 'win' AI race, politicians and groups call for regulation",
-        "trend_score": 27.94,
+        "content_context": "Senate Democrats set to select leaders as Van Hollen takes on Schumer - CBS News\n\nCBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Senate Democrats set to select leaders as Van Hollen takes on Schumer；Schumer vs. ‘the underdog’: Senate Democrats brace for first contested leadership race in decades；Sen. Bernie Sanders' senior advisor on the upcoming Democratic Senate leadership vote。\n\nRelated coverage: Senate Democrats set to select leaders as Van Hollen takes on Schumer\n\nRelated coverage: Schumer vs. ‘the underdog’: Senate Democrats brace for first contested leadership race in decades\n\nRelated coverage: Sen. Bernie Sanders' senior advisor on the upcoming Democratic Senate leadership vote\n\nRelated coverage: Van Hollen says there's not \"big disagreement on the first 100 days\" between him and Schumer\n\nRelated coverage: Van Hollen memo lays out reforms he would make as Senate majority leader",
+        "trend_score": 17.23,
         "trend_breakdown": {
-          "freshness": 0.702,
-          "engagement": 0.0,
-          "topic_overlap": 0.167,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "AP News",
-        "category": "news",
-        "title": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement - AP News",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5",
-        "published_at": "2026-11-29T19:48:00+00:00",
-        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement；No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End；Bennett said to inform Eisenkot he won't sign coalition deal before reviewing Yashar-UTJ agreement。",
-        "related_headlines": [
-          "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement",
-          "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
-          "Bennett said to inform Eisenkot he won't sign coalition deal before reviewing Yashar-UTJ agreement",
-          "Eisenkot calls off talks to form Israeli government with Netanyahu after meeting",
-          "Israel's Eisenkot plays down unity government option after meeting Netanyahu"
-        ],
-        "content_context": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement；No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End；Bennett said to inform Eisenkot he won't sign coalition deal before reviewing Yashar-UTJ agreement。\n\nRelated coverage: Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement\n\nRelated coverage: No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End\n\nRelated coverage: Bennett said to inform Eisenkot he won't sign coalition deal before reviewing Yashar-UTJ agreement\n\nRelated coverage: Eisenkot calls off talks to form Israeli government with Netanyahu after meeting\n\nRelated coverage: Israel's Eisenkot plays down unity government option after meeting Netanyahu",
-        "trend_score": 27.68,
-        "trend_breakdown": {
-          "freshness": 0.695,
-          "engagement": 0.0,
-          "topic_overlap": 0.167,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "The Washington Post",
-        "category": "news",
-        "title": "How a six-pack of beer landed an Alaska bush pilot before the Supreme Court - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRDB4YzN1Nk1KTnd1cmNCanhKZnNFcnZaNXpPbzJ0alBsQlh6eWVKMnlpdGN5OXZ2SkZNeHRvVlc1SHNRTlAwUmZsZkhNbVFvVV8zZUxCNl9SYlA4cVlTMXI0ZTBkd05HWTc2YnlUM0tQOTFMeHk0RDBFdE1yWnNRR1pGaTkycExUZTFkVk1qZUthNVdkMG5pTjJkX2YxOHF4bkRCU3F6LUhqbGFYbW5YUVdqNA?oc=5",
-        "published_at": "2026-11-29T19:00:00+00:00",
-        "summary": "The Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：How a six-pack of beer landed an Alaska bush pilot before the Supreme Court；Alaska seized his seaplane over some beers. He is asking the US Supreme Court for help；Court to determine if Alaska’s seizure of pilot’s plane for carrying beer violates the Eighth Amendment。",
-        "related_headlines": [
-          "How a six-pack of beer landed an Alaska bush pilot before the Supreme Court",
-          "Alaska seized his seaplane over some beers. He is asking the US Supreme Court for help",
-          "Court to determine if Alaska’s seizure of pilot’s plane for carrying beer violates the Eighth Amendment",
-          "Trump Admin to Defend Plane Seizure Over Beer in Supreme Court Case",
-          "Opinion | Excessive Fines Return to the Supreme Court in Jouppi v. Alaska"
-        ],
-        "content_context": "How a six-pack of beer landed an Alaska bush pilot before the Supreme Court - The Washington Post\n\nThe Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：How a six-pack of beer landed an Alaska bush pilot before the Supreme Court；Alaska seized his seaplane over some beers. He is asking the US Supreme Court for help；Court to determine if Alaska’s seizure of pilot’s plane for carrying beer violates the Eighth Amendment。\n\nRelated coverage: How a six-pack of beer landed an Alaska bush pilot before the Supreme Court\n\nRelated coverage: Alaska seized his seaplane over some beers. He is asking the US Supreme Court for help\n\nRelated coverage: Court to determine if Alaska’s seizure of pilot’s plane for carrying beer violates the Eighth Amendment\n\nRelated coverage: Trump Admin to Defend Plane Seizure Over Beer in Supreme Court Case\n\nRelated coverage: Opinion | Excessive Fines Return to the Supreme Court in Jouppi v. Alaska",
-        "trend_score": 26.48,
-        "trend_breakdown": {
-          "freshness": 0.661,
-          "engagement": 0.0,
-          "topic_overlap": 0.167,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "The New York Times",
-        "category": "news",
-        "title": "After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWWRUc040Q1Nka2N2aVBwOWltRXEyUTdDNHYxd0FQZXhsM1hMRUNEZ19hVnhEaWhpZ2hKTUg1YUM0MDROSmJSQjJIZnZ2ckdyZ1QxaExTS1FTYmZaWm1CdWxRUVY0ZHk4SnlTWlN6M21NSWRXRFQtRDgyNkFZUnNOa20yRUc?oc=5",
-        "published_at": "2026-11-29T17:27:00+00:00",
-        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue；Macy’s Thanksgiving Day Parade Hits 100 (Give or Take a Couple of Days)；Watch the University of Illinois Marching Band Cover Sufjan Stevens’ “Chicago”。",
-        "related_headlines": [
-          "After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue",
-          "Macy’s Thanksgiving Day Parade Hits 100 (Give or Take a Couple of Days)",
-          "Watch the University of Illinois Marching Band Cover Sufjan Stevens’ “Chicago”",
-          "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
-          "Postponed Macy's 100th Thanksgiving Day parade gets a do-over"
-        ],
-        "content_context": "After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue；Macy’s Thanksgiving Day Parade Hits 100 (Give or Take a Couple of Days)；Watch the University of Illinois Marching Band Cover Sufjan Stevens’ “Chicago”。\n\nRelated coverage: After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue\n\nRelated coverage: Macy’s Thanksgiving Day Parade Hits 100 (Give or Take a Couple of Days)\n\nRelated coverage: Watch the University of Illinois Marching Band Cover Sufjan Stevens’ “Chicago”\n\nRelated coverage: After historic Macy's Parade postponement, marching bands fundraise to stay in New York\n\nRelated coverage: Postponed Macy's 100th Thanksgiving Day parade gets a do-over",
-        "trend_score": 26.41,
-        "trend_breakdown": {
-          "freshness": 0.597,
-          "engagement": 0.0,
-          "topic_overlap": 0.308,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "NPR",
-        "category": "news",
-        "title": "Storms expected to affect travel for some as millions head home after Thanksgiving - NPR",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSG9ZSEwtQWZwZnNOSnpRZ1JyWmUzVkJoYmVMV3kxS0J6XzRRdGxfWVo1N05NQlhPc21OWnFRZjU0LWpRbzk4aVdsNk5GdjQ4YlZzWURHRF9OVTlBUDRBNzBzaWpjUnBJazJ3U19VeEg4RFZWR09zNFlmMHQzMHh5RU9mTXJmQ2czejNoWm5rYkY2V1dWUDNZ?oc=5",
-        "published_at": "2026-11-29T18:18:29+00:00",
-        "summary": "NPR 头条聚焦该事件，Google News 同时聚合到这些相关表述：Storms expected to affect travel for some as millions head home after Thanksgiving；New storm targets millions during Thanksgiving return rush, threatening delays on roads and at airports；Post-holiday travelers could face rough ride home as stormy weather hits parts of US。",
-        "related_headlines": [
-          "Storms expected to affect travel for some as millions head home after Thanksgiving",
-          "New storm targets millions during Thanksgiving return rush, threatening delays on roads and at airports",
-          "Post-holiday travelers could face rough ride home as stormy weather hits parts of US",
-          "Thousands Remain Without Power After Thanksgiving Day Storm",
-          "Severe weather could snarl busiest day of Thanksgiving travel as wind alerts affect Midwest and South"
-        ],
-        "content_context": "Storms expected to affect travel for some as millions head home after Thanksgiving - NPR\n\nNPR 头条聚焦该事件，Google News 同时聚合到这些相关表述：Storms expected to affect travel for some as millions head home after Thanksgiving；New storm targets millions during Thanksgiving return rush, threatening delays on roads and at airports；Post-holiday travelers could face rough ride home as stormy weather hits parts of US。\n\nRelated coverage: Storms expected to affect travel for some as millions head home after Thanksgiving\n\nRelated coverage: New storm targets millions during Thanksgiving return rush, threatening delays on roads and at airports\n\nRelated coverage: Post-holiday travelers could face rough ride home as stormy weather hits parts of US\n\nRelated coverage: Thousands Remain Without Power After Thanksgiving Day Storm\n\nRelated coverage: Severe weather could snarl busiest day of Thanksgiving travel as wind alerts affect Midwest and South",
-        "trend_score": 25.68,
-        "trend_breakdown": {
-          "freshness": 0.633,
+          "freshness": 0.398,
           "engagement": 0.0,
           "topic_overlap": 0.182,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "Snopes",
+        "category": "news",
+        "title": "Did Hegseth reject Black scientist's 'no-blast solution' to remove lead azide in Iowa? - Snopes",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUNoNXdGbGktRmdKWC1vVF9fYVp6dGJjV25BSzdjbWJEQUtxY0xqRU5zbXA2MElpb1FwVEdKTVhUcUlkQ3BuWDhBYlVJWE4yYnNIZWMxaGhZT2hCUmNPdEpZM0pITVJMX3hCRDJtQzljSGhMMGNBSXNxYkhNOERWZkJKZEphWDhq?oc=5",
+        "published_at": "2026-11-30T21:40:08+00:00",
+        "summary": "Snopes 头条聚焦该事件，Google News 同时聚合到这些相关表述：Did Hegseth reject Black scientist's 'no-blast solution' to remove lead azide in Iowa?；The detonation of 10,000lbs of lead in Iowa reveals the rot in American politics | Francine Prose；EPA releases air sampling results after lead azide detonation。",
+        "related_headlines": [
+          "Did Hegseth reject Black scientist's 'no-blast solution' to remove lead azide in Iowa?",
+          "The detonation of 10,000lbs of lead in Iowa reveals the rot in American politics | Francine Prose",
+          "EPA releases air sampling results after lead azide detonation",
+          "First EPA soil update after Iowa Army detonation shows no elevated lead levels",
+          "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa"
+        ],
+        "content_context": "Did Hegseth reject Black scientist's 'no-blast solution' to remove lead azide in Iowa? - Snopes\n\nSnopes 头条聚焦该事件，Google News 同时聚合到这些相关表述：Did Hegseth reject Black scientist's 'no-blast solution' to remove lead azide in Iowa?；The detonation of 10,000lbs of lead in Iowa reveals the rot in American politics | Francine Prose；EPA releases air sampling results after lead azide detonation。\n\nRelated coverage: Did Hegseth reject Black scientist's 'no-blast solution' to remove lead azide in Iowa?\n\nRelated coverage: The detonation of 10,000lbs of lead in Iowa reveals the rot in American politics | Francine Prose\n\nRelated coverage: EPA releases air sampling results after lead azide detonation\n\nRelated coverage: First EPA soil update after Iowa Army detonation shows no elevated lead levels\n\nRelated coverage: EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
+        "trend_score": 16.93,
+        "trend_breakdown": {
+          "freshness": 0.47,
+          "engagement": 0.0,
+          "topic_overlap": 0.0,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
@@ -882,11 +875,11 @@
       "url": "https://github.com/obra/superpowers",
       "author": "obra",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "published_at": "2026-11-30T03:07:34.450522+00:00",
+      "published_at": "2026-12-01T10:22:53.837119+00:00",
       "language": "Shell",
-      "score": 826,
-      "comment_count": 29399,
-      "total_stars": 329970,
+      "score": 911,
+      "comment_count": 29540,
+      "total_stars": 331195,
       "built_by": [
         "obra",
         "arittr",
@@ -894,8 +887,8 @@
         "clkao",
         "arimu1"
       ],
-      "content_context": "An agentic skills framework & software development methodology that works.\n\nLanguage: Shell\n\nStars today: 826\n\nTotal stars: 329970\n\nBuilt by: obra, arittr, claude, clkao, arimu1",
-      "trend_score": 86.84,
+      "content_context": "An agentic skills framework & software development methodology that works.\n\nLanguage: Shell\n\nStars today: 911\n\nTotal stars: 331195\n\nBuilt by: obra, arittr, claude, clkao, arimu1",
+      "trend_score": 86.85,
       "trend_breakdown": {
         "freshness": 1.0,
         "engagement": 1.0,
@@ -913,12 +906,12 @@
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "author": "firecrawl",
-      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "published_at": "2026-11-30T03:07:34.450522+00:00",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "published_at": "2026-12-01T10:22:53.837119+00:00",
       "language": "TypeScript",
-      "score": 655,
-      "comment_count": 11320,
-      "total_stars": 213060,
+      "score": 794,
+      "comment_count": 11398,
+      "total_stars": 214067,
       "built_by": [
         "nickscamara",
         "mogery",
@@ -926,107 +919,11 @@
         "abimaelmartell",
         "claude"
       ],
-      "content_context": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.\n\nLanguage: TypeScript\n\nStars today: 655\n\nTotal stars: 213060\n\nBuilt by: nickscamara, mogery, rafaelsideguide, abimaelmartell, claude",
-      "trend_score": 84.32,
+      "content_context": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.\n\nLanguage: TypeScript\n\nStars today: 794\n\nTotal stars: 214067\n\nBuilt by: nickscamara, mogery, rafaelsideguide, abimaelmartell, claude",
+      "trend_score": 84.58,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.933,
-        "topic_overlap": 0.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "author": "elementalsouls",
-      "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "published_at": "2026-11-30T03:07:34.450522+00:00",
-      "language": "Python",
-      "score": 1221,
-      "comment_count": 2959,
-      "total_stars": 28750,
-      "built_by": [
-        "claude",
-        "injectifytest",
-        "elementalsouls",
-        "github-actions",
-        "rudycelekli"
-      ],
-      "content_context": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.\n\nLanguage: Python\n\nStars today: 1221\n\nTotal stars: 28750\n\nBuilt by: claude, injectifytest, elementalsouls, github-actions, rudycelekli",
-      "trend_score": 83.17,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.903,
-        "topic_overlap": 0.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "HKUDS/CLI-Anything",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "author": "HKUDS",
-      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "published_at": "2026-11-30T03:07:34.450522+00:00",
-      "language": "Python",
-      "score": 622,
-      "comment_count": 6342,
-      "total_stars": 68273,
-      "built_by": [
-        "yuh-yang",
-        "claude",
-        "AiMiDi",
-        "omerarslan0",
-        "hito0512"
-      ],
-      "content_context": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\n\nLanguage: Python\n\nStars today: 622\n\nTotal stars: 68273\n\nBuilt by: yuh-yang, claude, AiMiDi, omerarslan0, hito0512",
-      "trend_score": 83.01,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.899,
-        "topic_overlap": 0.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "author": "mvanhorn",
-      "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "published_at": "2026-11-30T03:07:34.450522+00:00",
-      "language": "Python",
-      "score": 552,
-      "comment_count": 6964,
-      "total_stars": 77577,
-      "built_by": [
-        "mvanhorn",
-        "claude",
-        "tmchow",
-        "iliaal",
-        "dependabot"
-      ],
-      "content_context": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary\n\nLanguage: Python\n\nStars today: 552\n\nTotal stars: 77577\n\nBuilt by: mvanhorn, claude, tmchow, iliaal, dependabot",
-      "trend_score": 82.89,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.896,
+        "engagement": 0.94,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1042,11 +939,11 @@
       "url": "https://github.com/jingyaogong/minimind",
       "author": "jingyaogong",
       "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "published_at": "2026-11-30T03:07:34.450522+00:00",
+      "published_at": "2026-12-01T10:22:53.837119+00:00",
       "language": "Python",
-      "score": 353,
-      "comment_count": 9649,
-      "total_stars": 73076,
+      "score": 681,
+      "comment_count": 9813,
+      "total_stars": 74033,
       "built_by": [
         "jingyaogong",
         "iomgaa-ycz",
@@ -1054,11 +951,107 @@
         "basil-k-aji-dev",
         "readlnh"
       ],
-      "content_context": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\nLanguage: Python\n\nStars today: 353\n\nTotal stars: 73076\n\nBuilt by: jingyaogong, iomgaa-ycz, Linxiushen, basil-k-aji-dev, readlnh",
-      "trend_score": 82.42,
+      "content_context": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\nLanguage: Python\n\nStars today: 681\n\nTotal stars: 74033\n\nBuilt by: jingyaogong, iomgaa-ycz, Linxiushen, basil-k-aji-dev, readlnh",
+      "trend_score": 83.89,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.884,
+        "engagement": 0.922,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "author": "elementalsouls",
+      "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "published_at": "2026-12-01T10:22:53.837119+00:00",
+      "language": "Python",
+      "score": 1516,
+      "comment_count": 3141,
+      "total_stars": 30805,
+      "built_by": [
+        "claude",
+        "elementalsouls",
+        "injectifytest",
+        "github-actions",
+        "rudycelekli"
+      ],
+      "content_context": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.\n\nLanguage: Python\n\nStars today: 1516\n\nTotal stars: 30805\n\nBuilt by: claude, elementalsouls, injectifytest, github-actions, rudycelekli",
+      "trend_score": 83.6,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.915,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "author": "mvanhorn",
+      "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "published_at": "2026-12-01T10:22:53.837119+00:00",
+      "language": "Python",
+      "score": 763,
+      "comment_count": 7094,
+      "total_stars": 78554,
+      "built_by": [
+        "mvanhorn",
+        "claude",
+        "tmchow",
+        "iliaal",
+        "dependabot"
+      ],
+      "content_context": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary\n\nLanguage: Python\n\nStars today: 763\n\nTotal stars: 78554\n\nBuilt by: mvanhorn, claude, tmchow, iliaal, dependabot",
+      "trend_score": 83.52,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.912,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "author": "HKUDS",
+      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "published_at": "2026-12-01T10:22:53.837119+00:00",
+      "language": "Python",
+      "score": 723,
+      "comment_count": 6469,
+      "total_stars": 69105,
+      "built_by": [
+        "yuh-yang",
+        "claude",
+        "AiMiDi",
+        "omerarslan0",
+        "hito0512"
+      ],
+      "content_context": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\n\nLanguage: Python\n\nStars today: 723\n\nTotal stars: 69105\n\nBuilt by: yuh-yang, claude, AiMiDi, omerarslan0, hito0512",
+      "trend_score": 83.2,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.904,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1074,11 +1067,11 @@
       "url": "https://github.com/cathrynlavery/diagram-design",
       "author": "cathrynlavery",
       "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "published_at": "2026-11-30T03:07:34.450522+00:00",
+      "published_at": "2026-12-01T10:22:53.837119+00:00",
       "language": "HTML",
-      "score": 530,
-      "comment_count": 5195,
-      "total_stars": 75566,
+      "score": 683,
+      "comment_count": 5340,
+      "total_stars": 76666,
       "built_by": [
         "cathrynlavery",
         "github-actions",
@@ -1086,11 +1079,11 @@
         "mvanhorn",
         "claude"
       ],
-      "content_context": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\n\nLanguage: HTML\n\nStars today: 530\n\nTotal stars: 75566\n\nBuilt by: cathrynlavery, github-actions, rudycelekli, mvanhorn, claude",
-      "trend_score": 82.19,
+      "content_context": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\n\nLanguage: HTML\n\nStars today: 683\n\nTotal stars: 76666\n\nBuilt by: cathrynlavery, github-actions, rudycelekli, mvanhorn, claude",
+      "trend_score": 82.66,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.878,
+        "engagement": 0.89,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1106,11 +1099,11 @@
       "url": "https://github.com/nginx/nginx",
       "author": "nginx",
       "summary": "The official NGINX Open Source repository.",
-      "published_at": "2026-11-30T03:07:34.450522+00:00",
+      "published_at": "2026-12-01T10:22:53.837119+00:00",
       "language": "C",
-      "score": 94,
-      "comment_count": 8592,
-      "total_stars": 33884,
+      "score": 143,
+      "comment_count": 8668,
+      "total_stars": 34078,
       "built_by": [
         "mdounin",
         "arut",
@@ -1118,11 +1111,11 @@
         "VBart",
         "pluknet"
       ],
-      "content_context": "The official NGINX Open Source repository.\n\nLanguage: C\n\nStars today: 94\n\nTotal stars: 33884\n\nBuilt by: mdounin, arut, vl-homutov, VBart, pluknet",
-      "trend_score": 78.84,
+      "content_context": "The official NGINX Open Source repository.\n\nLanguage: C\n\nStars today: 143\n\nTotal stars: 34078\n\nBuilt by: mdounin, arut, vl-homutov, VBart, pluknet",
+      "trend_score": 79.71,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.789,
+        "engagement": 0.812,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1138,11 +1131,11 @@
       "url": "https://github.com/cursor/plugins",
       "author": "cursor",
       "summary": "Cursor plugin specification and official plugins",
-      "published_at": "2026-11-30T03:07:34.450522+00:00",
+      "published_at": "2026-12-01T10:22:53.837119+00:00",
       "language": "TypeScript",
-      "score": 175,
-      "comment_count": 2383,
-      "total_stars": 20413,
+      "score": 247,
+      "comment_count": 2454,
+      "total_stars": 20718,
       "built_by": [
         "cursoragent",
         "poteto",
@@ -1150,11 +1143,11 @@
         "minupalaniappan",
         "ericzakariasson"
       ],
-      "content_context": "Cursor plugin specification and official plugins\n\nLanguage: TypeScript\n\nStars today: 175\n\nTotal stars: 20413\n\nBuilt by: cursoragent, poteto, djiang-jq, minupalaniappan, ericzakariasson",
-      "trend_score": 77.8,
+      "content_context": "Cursor plugin specification and official plugins\n\nLanguage: TypeScript\n\nStars today: 247\n\nTotal stars: 20718\n\nBuilt by: cursoragent, poteto, djiang-jq, minupalaniappan, ericzakariasson",
+      "trend_score": 78.53,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.762,
+        "engagement": 0.781,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1170,11 +1163,11 @@
       "url": "https://github.com/openvinotoolkit/openvino",
       "author": "openvinotoolkit",
       "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "published_at": "2026-11-30T03:07:34.450522+00:00",
+      "published_at": "2026-12-01T10:22:53.837119+00:00",
       "language": "C++",
-      "score": 101,
-      "comment_count": 3929,
-      "total_stars": 13179,
+      "score": 143,
+      "comment_count": 4004,
+      "total_stars": 13384,
       "built_by": [
         "ilya-lavrenov",
         "rkazants",
@@ -1182,11 +1175,11 @@
         "mvafin",
         "dependabot"
       ],
-      "content_context": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference\n\nLanguage: C++\n\nStars today: 101\n\nTotal stars: 13179\n\nBuilt by: ilya-lavrenov, rkazants, ilyachur, mvafin, dependabot",
-      "trend_score": 77.43,
+      "content_context": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference\n\nLanguage: C++\n\nStars today: 143\n\nTotal stars: 13384\n\nBuilt by: ilya-lavrenov, rkazants, ilyachur, mvafin, dependabot",
+      "trend_score": 78.15,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.752,
+        "engagement": 0.771,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1198,90 +1191,88 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "Small plugin for the PI agent – you might be able to say goodbye to your IDE",
-      "url": "https://github.com/examplecode/pi-coderef",
-      "author": "chengkaime",
-      "score": 5,
-      "comment_count": 0,
-      "published_at": "2026-11-30T02:48:11+00:00",
-      "summary": "Contribute to examplecode/pi-coderef development by creating an account on GitHub.",
-      "comment_highlights": [
-        "[dead]"
-      ],
-      "linked_context": {
-        "resolved_url": "https://github.com/examplecode/pi-coderef",
-        "page_title": "GitHub - examplecode/pi-coderef",
-        "page_description": "Contribute to examplecode/pi-coderef development by creating an account on GitHub.",
-        "page_excerpt": "Hand your pi agent a precise code reference instead of pasting code. Browse project files in the terminal, locate the exact lines visually, and insert an @file:line reference into your prompt — zero ambiguity about which code you mean.\n\nBuilt for the moments when you ask the agent to refactor a function, fix a bug in a specific block, or explain a few lines — just point at it.\n\nThe code view is read-only and syntax-highlighted with pi's own theme colors, so what you pick looks like what pi shows you. Navigation is Vim-flavored: j / k , Ctrl+D / Ctrl+U , Ctrl+F / Ctrl+B , g / G , / then n / N ."
-      },
-      "content_context": "Contribute to examplecode/pi-coderef development by creating an account on GitHub.\n\nHand your pi agent a precise code reference instead of pasting code. Browse project files in the terminal, locate the exact lines visually, and insert an @file:line reference into your prompt — zero ambiguity about which code you mean. Built for the moments when you ask the agent to refactor a function, fix a bug in a specific block, or explain a few lines — just point at it. The code view is read-only and syntax-highlighted with pi's own theme colors, so what you pick looks like what pi shows you. Navigation is Vim-flavored: j / k , Ctrl+D / Ctrl+U , Ctrl+F / Ctrl+B , g / G , / then n / N .\n\nHN comment: [dead]",
-      "trend_score": 57.97,
-      "trend_breakdown": {
-        "freshness": 0.986,
-        "engagement": 0.12,
-        "topic_overlap": 0.3,
-        "source_weight": 0.9,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "hacker-news",
-      "category": "hacker_news",
-      "title": "I worked with Gemini Neon to set a new prime number world record",
-      "url": "https://github.com/atonalfreerider/grh-prime-prover/releases/tag/v1.1.0",
-      "author": "atonalfreerider",
+      "title": "Show HN: Postcss-autofluid – fluid Tailwind styles via CSS function",
+      "url": "https://danieledep.github.io/autofluid-docs/",
+      "author": "dandep",
       "score": 1,
       "comment_count": 0,
-      "published_at": "2026-11-30T03:04:35+00:00",
-      "summary": "Verified Google Colab NVIDIA A100-SXM4-40GB world-record certification bundle using our Transposed Dynamic Shared-Memory CIOS CUDA prover (grh_cuda_prover.cu): NEW WORLD RECORD (1,500 digits / 4,9...",
-      "comment_highlights": [
-        "[dead]"
-      ],
-      "linked_context": {
-        "resolved_url": "https://github.com/atonalfreerider/grh-prime-prover/releases/tag/v1.1.0",
-        "page_title": "Release v1.1.0 — 1,500-Digit (4,980-Bit) Post-GRH World Record & A100 CUDA Prover · atonalfreerider/grh-prime-prover",
-        "page_description": "Verified Google Colab NVIDIA A100-SXM4-40GB world-record certification bundle using our Transposed Dynamic Shared-Memory CIOS CUDA prover (grh_cuda_prover.cu): NEW WORLD RECORD (1,500 digits / 4,9...",
-        "page_excerpt": "Verified Google Colab NVIDIA A100-SXM4-40GB world-record certification bundle using our Transposed Dynamic Shared-Memory CIOS CUDA prover ( grh_cuda_prover.cu ):"
-      },
-      "content_context": "Verified Google Colab NVIDIA A100-SXM4-40GB world-record certification bundle using our Transposed Dynamic Shared-Memory CIOS CUDA prover (grh_cuda_prover.cu): NEW WORLD RECORD (1,500 digits / 4,9...\n\nVerified Google Colab NVIDIA A100-SXM4-40GB world-record certification bundle using our Transposed Dynamic Shared-Memory CIOS CUDA prover ( grh_cuda_prover.cu ):\n\nHN comment: [dead]",
-      "trend_score": 54.13,
-      "trend_breakdown": {
-        "freshness": 0.998,
-        "engagement": 0.046,
-        "topic_overlap": 0.222,
-        "source_weight": 0.9,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "hacker-news",
-      "category": "hacker_news",
-      "title": "Out on Parole: Small open-world crime game (GTA clone) in C and raylib",
-      "url": "https://github.com/shaydex-codes/outonparole",
-      "author": "doppp",
-      "score": 1,
-      "comment_count": 0,
-      "published_at": "2026-11-30T02:57:46+00:00",
-      "summary": "Small open-world crime game in C and raylib. Contribute to shaydex-codes/outonparole development by creating an account on GitHub.",
+      "published_at": "2026-12-01T10:22:16+00:00",
+      "summary": "postcss-autofluid makes Tailwind and CSS responsive styles fluid between breakpoints, with no code changes.",
       "comment_highlights": [],
       "linked_context": {
-        "resolved_url": "https://github.com/shaydex-codes/outonparole",
-        "page_title": "GitHub - shaydex-codes/outonparole: Small open-world crime game in C and raylib",
-        "page_description": "Small open-world crime game in C and raylib. Contribute to shaydex-codes/outonparole development by creating an account on GitHub.",
-        "page_excerpt": "Needs clang, python3 + numpy, raylib source in raw/raylib and the model/sound packs below in raw/ .\n\nWASD move / drive, mouse aim, LMB shoot, F get in/out, shift sprint, space jump / handbrake, R reload, Q/E weapons, C crouch, H horn, M map, V camera, tab radio, esc pause. Gamepad works too."
+        "resolved_url": "https://danieledep.github.io/autofluid-docs/",
+        "page_title": "postcss-autofluid",
+        "page_description": "postcss-autofluid makes Tailwind and CSS responsive styles fluid between breakpoints, with no code changes.",
+        "page_excerpt": "Wood stove, a loft under the dormer windows and a deck that looks into the forest. Mornings are quiet enough to hear snow slide off the roof, and evenings end in the sauna, ten steps from the back door. Ski trails start at the gate; the village is a short walk. Two nights minimum.\n\nType and spacing in px , rem and em : margins, paddings, gaps and insets, font-size , line-height , letter-spacing , border radii, widths and heights. By default, only those in the utilities layer. The fluid styles add about 15% more CSS after compression.\n\nPercentages, viewport units, transforms, opacity. These are normally used as layout states, and smoothing them would break it. Each group can be opted in. To keep a single value stepped, mark it important, like md:mt-8! , or list the whole property in exclude ."
       },
-      "content_context": "Small open-world crime game in C and raylib. Contribute to shaydex-codes/outonparole development by creating an account on GitHub.\n\nNeeds clang, python3 + numpy, raylib source in raw/raylib and the model/sound packs below in raw/ . WASD move / drive, mouse aim, LMB shoot, F get in/out, shift sprint, space jump / handbrake, R reload, Q/E weapons, C crouch, H horn, M map, V camera, tab radio, esc pause. Gamepad works too.",
-      "trend_score": 53.43,
+      "content_context": "Experimental PostCSS plugin using native CSS custom functions (@function) to make any responsive style interpolate between breakpoints without any code changes.<p>CSS @function currently ships only in Chromium 139+, other browsers simply ignore the added CSS so nothing breaks.\n\npostcss-autofluid makes Tailwind and CSS responsive styles fluid between breakpoints, with no code changes.\n\nWood stove, a loft under the dormer windows and a deck that looks into the forest. Mornings are quiet enough to hear snow slide off the roof, and evenings end in the sauna, ten steps from the back door. Ski trails start at the gate; the village is a short walk. Two nights minimum. Type and spacing in px , rem and em : margins, paddings, gaps and insets, font-size , line-height , letter-spacing , border radii, widths and heights. By default, only those in the utilities layer. The fluid styles add about 15% more CSS after compression. Percentages, viewport units, transforms, opacity. These are normally used as layout states, and smoothing them would break it. Each group can be opted in. To keep a single value stepped, mark it important, like md:mt-8! , or list the whole property in exclude .",
+      "trend_score": 51.84,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.046,
+        "topic_overlap": 0.111,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "Playing Ranked Rocket League on Apple Silicon (Obelisk)",
+      "url": "https://github.com/Zagrios/Obelisk",
+      "author": "Zagrios",
+      "score": 1,
+      "comment_count": 1,
+      "published_at": "2026-12-01T10:18:00+00:00",
+      "summary": "Play every game you own in one place on your Mac, even some with anti-cheat. - Zagrios/Obelisk",
+      "comment_highlights": [
+        "I'm using Obelisk to do that, an open-source app I've made: <a href=\"https://github.com/Zagrios/Obelisk\" rel=\"nofollow\">https://github.com/Zagrios/Obelisk</a><p>EAC is not bypassed: Rocket League enables Easy Anti-Cheat for Linux (the Steam Deck / Proton support), and Obelisk runs the game throug..."
+      ],
+      "linked_context": {
+        "resolved_url": "https://github.com/Zagrios/Obelisk",
+        "page_title": "GitHub - Zagrios/Obelisk: Play every game you own in one place on your Mac, even some with anti-cheat.",
+        "page_description": "Play every game you own in one place on your Mac, even some with anti-cheat. - Zagrios/Obelisk",
+        "page_excerpt": "One launcher for every store. Download, update and play your games from one app.\n\nWebsite · Download · Discord · Report a bug · Request a feature\n\nObelisk is a free game launcher for Macs with Apple silicon. Sign in with your Steam, Epic Games and GOG accounts, and every game you own shows up in one library, ready to download and play."
+      },
+      "content_context": "Play every game you own in one place on your Mac, even some with anti-cheat. - Zagrios/Obelisk\n\nOne launcher for every store. Download, update and play your games from one app. Website · Download · Discord · Report a bug · Request a feature Obelisk is a free game launcher for Macs with Apple silicon. Sign in with your Steam, Epic Games and GOG accounts, and every game you own shows up in one library, ready to download and play.\n\nHN comment: I'm using Obelisk to do that, an open-source app I've made: <a href=\"https://github.com/Zagrios/Obelisk\" rel=\"nofollow\">https://github.com/Zagrios/Obelisk</a><p>EAC is not bypassed: Rocket League enables Easy Anti-Cheat for Linux (the Steam Deck / Proton support), and Obelisk runs the game throug...",
+      "trend_score": 50.71,
+      "trend_breakdown": {
+        "freshness": 0.997,
+        "engagement": 0.083,
+        "topic_overlap": 0.0,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "AWS Launches AI-Native Docs, Sheets & Slides to Challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "author": "daniel_iversen",
+      "score": 1,
+      "comment_count": 0,
+      "published_at": "2026-12-01T10:12:16+00:00",
+      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "comment_highlights": [],
+      "linked_context": {
+        "resolved_url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+        "page_title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google | TechCrunch",
+        "page_description": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+        "page_excerpt": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps.\n\nThe company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word documents, spreadsheets, and presentation tools. The apps are meant to let employees and AI agents work together on files in the cloud.\n\nAWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools. They can apparently update information, leave comments, respond to feedback, and make tracked changes directly inside files. The agents also have their own cursor, allowing employees to see exactly where an AI agent is working in a file."
+      },
+      "content_context": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.\n\nMicrosoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word documents, spreadsheets, and presentation tools. The apps are meant to let employees and AI agents work together on files in the cloud. AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools. They can apparently update information, leave comments, respond to feedback, and make tracked changes directly inside files. The agents also have their own cursor, allowing employees to see exactly where an AI agent is working in a file.",
+      "trend_score": 49.15,
       "trend_breakdown": {
         "freshness": 0.993,
         "engagement": 0.046,
-        "topic_overlap": 0.2,
+        "topic_overlap": 0.0,
         "source_weight": 0.9,
         "domain_weight": 1.18
       },
@@ -1292,26 +1283,28 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "A Gallery of World Models",
-      "url": "https://kleytoncosta.com/picks/wm-gallery",
-      "author": "kleytondacosta",
-      "score": 2,
-      "comment_count": 0,
-      "published_at": "2026-11-30T02:47:09+00:00",
-      "summary": "Research Scientist & Engineer",
-      "comment_highlights": [],
+      "title": "Show HN: Age of Empires II HD decompiled to C++, playable in the browser",
+      "url": "https://shellbear.me/aoe2/",
+      "author": "shellbear",
+      "score": 1,
+      "comment_count": 1,
+      "published_at": "2026-12-01T10:12:51+00:00",
+      "summary": "Random-map games against the computer on Yucatan, as the Aztecs or the Mayans, made in this browser from the free Age of Empires II: The Conquerors trial.\n\nHave Age of Empires II HD? Add your own game or drop its folder anywhere on this page to play every civilization and map. It stays in this browser; nothing is uploaded.\n\nAn unofficial fan project, not made, endorsed or supported by Microsoft. Age of Empires is a trademark of Microsoft. No game files are hosted here. Trial licence Buy the HD Edition",
+      "comment_highlights": [
+        "I decompiled the Age of Empires II HD engine back into C++ using claude code and many weeks... Then compiled it to WASM, so it can run in a browser.<p>Source decompiled code: <a href=\"https://github.com/shellbear/aoe2-web\" rel=\"nofollow\">https://github.com/shellbear/aoe2-web</a><p>You can provide..."
+      ],
       "linked_context": {
-        "resolved_url": "https://kleytoncosta.com/picks/wm-gallery",
-        "page_title": "Kleyton da Costa",
-        "page_description": "Research Scientist & Engineer",
-        "page_excerpt": null
+        "resolved_url": "https://shellbear.me/aoe2/",
+        "page_title": "Skirmish",
+        "page_description": null,
+        "page_excerpt": "Random-map games against the computer on Yucatan, as the Aztecs or the Mayans, made in this browser from the free Age of Empires II: The Conquerors trial.\n\nHave Age of Empires II HD? Add your own game or drop its folder anywhere on this page to play every civilization and map. It stays in this browser; nothing is uploaded.\n\nAn unofficial fan project, not made, endorsed or supported by Microsoft. Age of Empires is a trademark of Microsoft. No game files are hosted here. Trial licence Buy the HD Edition"
       },
-      "content_context": "Research Scientist & Engineer",
-      "trend_score": 48.24,
+      "content_context": "Random-map games against the computer on Yucatan, as the Aztecs or the Mayans, made in this browser from the free Age of Empires II: The Conquerors trial. Have Age of Empires II HD? Add your own game or drop its folder anywhere on this page to play every civilization and map. It stays in this browser; nothing is uploaded. An unofficial fan project, not made, endorsed or supported by Microsoft. Age of Empires is a trademark of Microsoft. No game files are hosted here. Trial licence Buy the HD Edition\n\nHN comment: I decompiled the Age of Empires II HD engine back into C++ using claude code and many weeks... Then compiled it to WASM, so it can run in a browser.<p>Source decompiled code: <a href=\"https://github.com/shellbear/aoe2-web\" rel=\"nofollow\">https://github.com/shellbear/aoe2-web</a><p>You can provide...",
+      "trend_score": 45.83,
       "trend_breakdown": {
-        "freshness": 0.986,
-        "engagement": 0.073,
-        "topic_overlap": 0.333,
+        "freshness": 0.993,
+        "engagement": 0.083,
+        "topic_overlap": 0.167,
         "source_weight": 0.9,
         "domain_weight": 1.0
       },
@@ -1320,26 +1313,26 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "Coveted Lego octopus found 29 years after cargo spill",
-      "url": "https://www.bbc.com/news/articles/cwkgr7k8e82mo",
-      "author": "wood_spirit",
-      "score": 1,
+      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+      "author": "zeristor",
+      "score": 3,
       "comment_count": 0,
-      "published_at": "2026-11-30T03:06:14+00:00",
-      "summary": "Adam Bailey finds a \"rare\" Lego octopus from a cargo spill that happened in 1997.",
+      "published_at": "2026-12-01T10:17:41+00:00",
+      "summary": "Within just 27 years of being formally described, humans had completely eradicated a marine mammal unlike anything seen today.",
       "comment_highlights": [],
       "linked_context": {
-        "resolved_url": "https://www.bbc.com/news/articles/cwkgr7k8e82mo",
-        "page_title": "'Holy grail' Lego octopus found up on Guernsey beach",
-        "page_description": "Adam Bailey finds a \"rare\" Lego octopus from a cargo spill that happened in 1997.",
-        "page_excerpt": "A Lego octopus, described as the \"holy grail\" of pieces from a cargo ship spill, has been found on a beach on Guernsey.\n\nAdam Bailey swims in the sea with his wife every day and came across the coveted object at Portinfer beach, a secluded cove on the west coast of the island.\n\nThe piece is likely to have come from a shipping container that fell off the Tokio Express cargo ship off Cornwall in 1997 , containing about five million bits of Lego."
+        "resolved_url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+        "page_title": "Steller’s sea cow: The first historical extinction of marine mammal at human hands | Natural History Museum",
+        "page_description": "Within just 27 years of being formally described, humans had completely eradicated a marine mammal unlike anything seen today.",
+        "page_excerpt": "Within just 27 years of being formally described, people had completely eradicated a marine mammal unlike anything seen today."
       },
-      "content_context": "Adam Bailey finds a \"rare\" Lego octopus from a cargo spill that happened in 1997.\n\nA Lego octopus, described as the \"holy grail\" of pieces from a cargo ship spill, has been found on a beach on Guernsey. Adam Bailey swims in the sea with his wife every day and came across the coveted object at Portinfer beach, a secluded cove on the west coast of the island. The piece is likely to have come from a shipping container that fell off the Tokio Express cargo ship off Cornwall in 1997 , containing about five million bits of Lego.",
-      "trend_score": 44.17,
+      "content_context": "Within just 27 years of being formally described, humans had completely eradicated a marine mammal unlike anything seen today.\n\nWithin just 27 years of being formally described, people had completely eradicated a marine mammal unlike anything seen today.",
+      "trend_score": 45.05,
       "trend_breakdown": {
-        "freshness": 0.999,
-        "engagement": 0.046,
-        "topic_overlap": 0.125,
+        "freshness": 0.996,
+        "engagement": 0.092,
+        "topic_overlap": 0.1,
         "source_weight": 0.9,
         "domain_weight": 1.0
       },
@@ -1350,162 +1343,162 @@
     "Reddit fetch failed: all subreddit fetches failed: r/technology: 403 Client Error: Blocked for url: https://api.reddit.com/r/technology/hot?limit=20&raw_json=1; r/worldnews: 403 Client Error: Blocked for url: https://api.reddit.com/r/worldnews/hot?limit=20&raw_json=1; r/artificial: 403 Client Error: Blocked for url: https://api.reddit.com/r/artificial/hot?limit=20&raw_json=1"
   ],
   "summary": {
-    "overview": "今日AI领域开源项目热度集中体现在智能体（Agent）开发框架与工具生态的快速演进。superpowers作为智能体技能框架，Firecrawl作为统一知识基础设施，以及CLI-Anything致力于实现软件智能体原生互操作，共同指向降低AI代理开发门槛、增强其与现实世界交互能力的趋势。同时，Claude-BugHunter展示了生成式AI在专业安全领域的深度工具化，last30days-skill强化了AI代理的自动化研究能力，而Minimind则试图大幅降低大语言模型的训练成本。这些项目的高星数与社区活跃度，反映了开发者对AI实用化、专业化及基础设施建设的强烈关注。",
+    "overview": "今日AI领域热点聚焦于开源项目与开发者工具的爆发式增长。GitHub趋势榜上，多个AI智能体（Agent）相关框架与技能包表现突出：'superpowers'作为智能体技能框架方法论获得极高关注；'Firecrawl'致力于构建AI知识基础设施；'minimind'宣称可快速训练小型大语言模型，降低入门门槛。同时，面向垂直应用的技能包如'Claude-BugHunter'（安全漏洞挖掘）和'last30days-skill'（多平台信息研究）也备受瞩目。基础设施层面，'CLI-Anything'旨在标准化智能体对软件的命令行操作，而'diagram-design'则为AI编程工具提供可视化支持。成熟项目如NGINX也持续受到关注，凸显了AI服务对高性能底层架构的依赖。整体来看，社区正从框架、基础设施到垂直技能，全方位推动AI智能体的实用化与工程化落地。",
     "named_hotspots": [
       {
         "name": "superpowers",
         "kind": "project",
         "source": "github-trending",
-        "what_happened": "GitHub项目superpowers今日获得826颗星，总星数达329970，成为趋势项目。",
-        "core_details": "该项目是一个“智能体技能框架与软件开发方法论”，由obra等人构建，主要使用Shell语言开发。",
-        "ai_take": "该项目定位为AI智能体（agentic）开发框架，旨在为AI驱动的软件开发提供方法论和技能集成方案，反映了当前AI与开发流程融合的趋势。",
-        "hype_check": "高星数和日增星数表明其在开发者社区中受到广泛关注，但需注意其方法论的实际普适性与成熟度可能仍在演进中。",
-        "value_check": "作为开源框架，它可能为AI辅助开发提供结构化工具，但具体实施效果取决于社区采纳和案例验证。",
-        "follow_up": "关注其版本更新、实际项目应用案例以及与其他AI开发工具的集成动态。",
-        "evidence": "项目描述为“智能体技能框架与软件开发方法论”，语言为Shell，总星数329970，今日新增826星，由obra等开发者维护。"
+        "what_happened": "GitHub项目'superpowers'登上趋势榜，这是一个面向智能体（agentic）的技能框架与软件开发方法论项目。",
+        "core_details": "该项目由用户'obra'创建，主要使用Shell语言开发。今日新增星标911个，总星标数已达331,195，显示出极高的社区关注度。项目描述强调其为一个'有效的'（that works）框架与方法论。",
+        "ai_take": "该项目定位为'agentic skills framework'，直接关联当前AI领域的热点——AI智能体（AI Agents）的开发。它提供了一套方法论和框架，旨在系统化地构建和赋能具备自主行动能力的AI智能体，可能涉及技能组合、任务规划与执行流程等核心环节，对推动AI应用从被动响应转向主动规划具有实践意义。",
+        "hype_check": "高。项目总星标数超过33万，且单日新增近千星，在GitHub趋势榜排名靠前（趋势得分86.85），表明其在开发者社区中获得了爆发性的关注和认可，是当前AI工程化领域的一个显著热点。",
+        "value_check": "潜在价值高。作为一个明确宣称'有效'的框架，如果其方法论能切实降低智能体开发的复杂性、提升构建效率与可靠性，将为AI应用落地提供重要工具。高星标数和社区参与度（评论数近3万）是其实际价值与影响力的初步佐证。",
+        "follow_up": "关注其框架的具体架构设计、核心组件（如技能定义、任务编排、记忆管理等）的文档与示例，以及社区基于此框架构建的实际案例与效果评估。",
+        "evidence": "项目GitHub页面描述、总星标数331,195、今日新增星标911、趋势得分86.85等数据。"
       },
       {
         "name": "Firecrawl",
         "kind": "project",
         "source": "GitHub Trending",
-        "what_happened": "Firecrawl 是一个知识基础设施项目，旨在通过统一的 API 帮助 AI 代理变得更智能，支持搜索、抓取并接入超过 550 个数据提供商。",
-        "core_details": "该项目使用 TypeScript 开发，今日新增 655 颗星，总星数已达 213,060，由 nickscamara、mogery、rafaelsideguide、abimaelmartell 和 claude 等开发者构建。",
-        "ai_take": "Firecrawl 通过整合多源数据访问能力，为 AI 代理提供了更丰富、实时的知识基础，可能提升其在复杂任务中的理解和响应质量。",
-        "hype_check": "项目在 GitHub 上趋势得分较高（84.32），且日增星数显著，表明其在开发者社区中受到广泛关注和认可。",
-        "value_check": "作为开源知识基础设施，它降低了构建智能代理时数据获取的技术门槛，具有实际应用价值，尤其适合需要多源数据支持的 AI 项目。",
-        "follow_up": "可关注其 API 的稳定性和数据提供商覆盖范围的扩展，以及社区如何利用它构建更复杂的 AI 代理应用。",
-        "evidence": "项目描述强调其作为知识基础设施的核心功能，GitHub 数据（如星数增长、趋势得分）支持其受欢迎程度。"
+        "what_happened": "Firecrawl项目在GitHub趋势榜上热度显著，单日新增794颗星，总星数已达214,067，表明其作为AI知识基础设施工具受到开发者广泛关注。",
+        "core_details": "Firecrawl是一个用TypeScript编写的开源项目，定位为“知识基础设施”，旨在通过连接网络和其自有知识库Alexandria来增强AI代理的智能。项目由nickscamara等多位贡献者共同构建。",
+        "ai_take": "该项目直接服务于AI代理领域，通过提供结构化的网络知识接入能力，可能降低开发智能代理时处理外部信息源的门槛，是AI应用层基础设施的重要补充。",
+        "hype_check": "高趋势分数（84.58）和庞大的总星数表明项目已积累长期关注，但单日新增星数相对总基数仍属正常增长，需观察其实际落地应用案例以判断是否形成爆发式热潮。",
+        "value_check": "作为连接AI代理与网络知识的中间件，Firecrawl解决了代理获取实时、结构化外部信息的需求，若其知识库Alexandria内容质量高，可能为开发者提供显著效率提升。",
+        "follow_up": "可关注其Alexandria知识库的具体内容覆盖范围、数据更新机制，以及是否已有主流AI框架或代理平台集成该工具。",
+        "evidence": "GitHub项目页显示：语言为TypeScript，总星数214,067，单日增星794，项目描述明确其“知识基础设施”定位及连接网络与Alexandria知识库的功能。"
+      },
+      {
+        "name": "minimind",
+        "kind": "project",
+        "source": "GitHub Trending",
+        "what_happened": "一个名为minimind的开源项目在GitHub上趋势飙升，该项目宣称能让用户在2小时内从零开始训练一个6400万参数的大语言模型。",
+        "core_details": "该项目由开发者jingyaogong等人创建，使用Python语言编写。它在GitHub上获得了极高的关注度，总星标数超过7.4万，并且在趋势榜上单日新增星标681个，显示出强大的社区吸引力。",
+        "ai_take": "该项目降低了训练小型大语言模型的门槛，使个人开发者和研究者能够快速实验和定制模型，这可能加速AI民主化和边缘化应用的发展。",
+        "hype_check": "热度极高，项目在GitHub趋势榜上排名靠前，总星标数和单日增长都表明其受到了广泛关注和讨论。",
+        "value_check": "如果其宣称的“2小时训练64M模型”属实，则具有很高的实用和教育价值，能显著降低模型训练的时间和资源成本。但实际效果需验证。",
+        "follow_up": "关注项目的实际训练效果、代码质量、社区反馈以及后续是否会有更大规模的模型版本发布。",
+        "evidence": "项目在GitHub上的描述、总星标数（74033）、单日星标增长（681）以及其明确的功能宣称（“两小时从0训出你的64M大模型”）构成了主要证据。"
       },
       {
         "name": "Claude-BugHunter",
         "kind": "project",
         "source": "GitHub Trending",
-        "what_happened": "一个名为Claude-BugHunter的GitHub项目在趋势榜上热度飙升，该项目是一个为Claude Code设计的技能包，专门用于漏洞挖掘和外部红队工作。",
-        "core_details": "该项目由elementalsouls等人开发，主要使用Python语言。它整合了85个技能、16个斜杠命令，并收录了681个已披露报告模式，这些模式覆盖了24个核心漏洞类别。此外，它还包含了针对企业身份和基础设施的攻击矩阵。项目单日获得1221颗星，总星数已达28750。",
-        "ai_take": "该项目展示了生成式AI（特别是Claude Code）在网络安全专业领域的工具化应用潜力。通过将大量漏洞模式、攻击矩阵和操作技能封装成AI可调用的“技能包”，它旨在将AI助手转变为强大的自动化安全审计与渗透测试协作者，可能显著提升安全研究人员的工作效率和覆盖面。",
-        "hype_check": "热度较高但聚焦专业领域。单日获星超1200，总星数近2.9万，表明其在开发者社区，尤其是安全研究圈子内受到了显著关注。这种热度源于它精准地满足了AI增强型安全测试的细分需求，而非泛泛的AI应用。",
-        "value_check": "对从事漏洞挖掘、红队演练和安全研究的人员具有明确的实用价值。它系统化地集成了大量实战模式与知识，能作为AI辅助的安全分析工具，可能降低入门门槛并提高复杂攻击面的分析效率。其价值高度依赖于所整合数据的质量、时效性以及与Claude Code模型的协同效果。",
-        "follow_up": "需要关注其漏洞模式的更新频率、在实际安全测试中的有效性验证，以及是否会产生误报或滥用风险。同时，观察类似项目（如针对其他AI模型的漏洞猎手工具）是否会出现，以及企业安全团队对此类AI驱动工具的采纳情况。",
-        "evidence": "项目描述明确指出其用途、包含的85项技能、16个命令、681个报告模式及24类漏洞。GitHub数据（单日星1221，总星28750，语言Python）和作者信息提供了流行度与技术栈依据。"
+        "what_happened": "一个名为Claude-BugHunter的GitHub项目在技术社区中迅速流行，单日获得1516颗星，总星数已达30805。该项目是一个为Claude Code设计的技能包，专注于漏洞挖掘和外部红队工作。",
+        "core_details": "该项目提供了85个技能、16个斜杠命令，并整理了681个已披露报告模式，覆盖24个核心漏洞类别。此外，它还包含了企业身份和基础设施攻击矩阵。项目主要使用Python语言开发，由elementalsouls等贡献者构建。",
+        "ai_take": "该项目展示了AI在网络安全领域的应用潜力，通过集成Claude Code的能力，自动化或辅助漏洞挖掘和红队测试流程，可能提升安全审计的效率和覆盖面。",
+        "hype_check": "项目的高星数和趋势分数表明其在开发者社区中受到关注，可能反映了市场对AI驱动安全工具的需求。但需注意，其实际效果和适用性可能因具体环境而异。",
+        "value_check": "对于安全研究人员和红队成员，该项目提供了结构化的漏洞模式和攻击矩阵，可能有助于标准化测试流程。然而，依赖AI生成的内容需谨慎验证，避免误报或遗漏。",
+        "follow_up": "关注项目的更新和社区反馈，评估其在真实场景中的表现。同时，注意相关法律和道德规范，确保在授权范围内使用。",
+        "evidence": "项目描述中明确提到其功能包括85个技能、16个斜杠命令、681个报告模式和24个漏洞类别，且GitHub数据支持其流行度（单日1516星，总星30805）。"
+      },
+      {
+        "name": "last30days-skill",
+        "kind": "project",
+        "source": "GitHub",
+        "what_happened": "一个名为'last30days-skill'的AI代理技能项目在GitHub上趋势飙升，单日获763星，总星数达78554。该项目由开发者mvanhorn主导，使用Python编写，旨在让AI代理跨多个平台（如Reddit、X、YouTube、HN、Polymarket及全网）研究任意主题，并生成基于事实的总结。",
+        "core_details": "该项目是一个开源AI代理技能，核心功能是自动化信息收集与摘要生成。它整合了Reddit、X（原Twitter）、YouTube、Hacker News、Polymarket及普通网页作为数据源，聚焦过去30天的内容，通过AI处理提炼出有依据的总结。项目语言为Python，当前总星数已超过7.8万，显示出较高的社区关注度。",
+        "ai_take": "这代表了AI代理在信息整合与知识管理方向上的实用化进展。通过连接多平台实时数据流，AI能主动执行研究任务，将碎片化信息转化为结构化洞察，有望降低人工调研成本，提升决策效率。其多源验证机制（如结合预测市场Polymarket）也可能增强结论的客观性。",
+        "hype_check": "趋势热度较高（趋势得分83.52），单日涨星显著，总星数庞大，反映开源社区对AI代理工具的热情。但需注意，高星数可能部分源于项目长期积累，而非仅近期爆发；实际应用效果取决于数据源可靠性、摘要质量及抗偏见能力。",
+        "value_check": "项目提供了可复用的代码框架，帮助开发者快速构建跨平台研究代理，具有工具价值。若摘要能有效过滤噪音、呈现多元观点，可辅助内容分析、市场调研或趋势追踪。但作为开源工具，其生产环境稳定性、数据合规性（如平台API限制）及总结深度仍需用户自行验证。",
+        "follow_up": "可关注：1）项目后续是否添加更多数据源（如学术论文、新闻数据库）；2）摘要算法是否公开评估指标；3）有无企业级应用案例。开发者mvanhorn的其他项目也可能提供相关生态线索。",
+        "evidence": "项目GitHub页面描述其为“AI代理技能，可研究任意主题并生成基于事实的总结”，使用Python开发，依赖包括claude等AI工具。趋势数据来自GitHub Trending，单日星数增长763，总星78554，语言为Python，作者为mvanhorn。"
       },
       {
         "name": "CLI-Anything",
         "kind": "project",
         "source": "github-trending",
-        "what_happened": "香港大学数据科学实验室（HKUDS）开源项目CLI-Anything在GitHub上趋势飙升，单日获622星，总星数达68273，旨在让所有软件具备智能体原生能力。",
-        "core_details": "CLI-Anything是一个Python项目，核心目标是“让所有软件都具备智能体原生特性”。它提供了一个CLI-Hub（https://clianything.cc/），作为统一接口，使各类软件能够被AI智能体直接理解和操作，无需为每个软件单独适配。项目由yuh-yang、claude、AiMiDi等多位贡献者开发，社区活跃，评论数达6342条。",
-        "ai_take": "该项目直击AI智能体落地的关键痛点——工具调用与系统互操作性。通过标准化命令行接口，它试图降低智能体与复杂软件生态的集成门槛，是推动通用智能体（尤其是自主Agent）从演示走向实际应用的重要基础设施层探索。",
-        "hype_check": "趋势分高达83.01，单日星数增长显著，总星数已近7万，表明其在开发者与AI社区中关注度极高。但“让所有软件Agent-Native”的愿景宏大，实际覆盖范围与生态采纳度仍需观察。",
-        "value_check": "高价值。若成功，可大幅减少智能体开发中针对特定软件的适配工作量，促进智能体在自动化运维、复杂工作流编排等场景的实用化。开源模式有助于形成标准与生态。",
-        "follow_up": "关注CLI-Hub的协议标准化进展、主流软件厂商的适配情况，以及基于该项目构建的实际智能体应用案例。",
-        "evidence": "项目GitHub仓库（https://github.com/HKUDS/CLI-Anything）显示其为Python项目，目标明确，拥有高星数与社区互动。趋势数据（单日622星，总星68273，评论6342）印证其当前热度。"
-      },
-      {
-        "name": "last30days-skill",
-        "kind": "project",
-        "source": "GitHub Trending",
-        "what_happened": "一个名为'last30days-skill'的AI代理技能项目在GitHub上趋势飙升，单日获星552个，总星数达77577。该项目旨在为AI代理提供跨平台研究能力。",
-        "core_details": "该项目是一个用Python编写的AI代理技能，能够自动研究任何指定主题，其数据源覆盖Reddit、X（原Twitter）、YouTube、Hacker News、Polymarket以及整个网络。核心功能是抓取并综合分析这些来源过去30天的信息，最终生成一份基于事实、有理有据的总结报告。",
-        "ai_take": "该项目代表了AI代理能力向'信息调研员'角色的演进。它通过整合多平台、多模态（文本、视频、预测市场）的实时数据，并执行信息抓取、筛选、交叉验证与综合摘要的完整流程，展示了AI在自动化深度网络研究方面的潜力，是构建更自主、更全面AI助手的关键组件。",
-        "hype_check": "趋势热度很高（趋势分82.89），单日获星数可观，总星数近7.8万表明其已获得开发者社区的长期广泛关注。热度源于其解决了AI代理获取实时、多源、可信信息的痛点，且代码开源，易于集成。",
-        "value_check": "实用价值明确。它为开发者提供了一个现成的工具，能快速赋予AI代理强大的背景调研能力，适用于市场分析、舆情监控、趋势追踪、内容创作辅助等多种场景，减少了手动收集和整合信息的工作量。",
-        "follow_up": "可关注其在实际AI代理框架（如LangChain、AutoGPT）中的集成案例与效果评估。同时，需观察其如何处理不同来源的信息可信度差异，以及摘要的客观性与准确性。项目的持续维护与数据源扩展也是关键。",
-        "evidence": "项目描述明确指出其功能为'researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary'。GitHub数据：语言为Python，单日星数552，总星数77577，讨论数6964，均支持其热度与社区参与度。"
-      },
-      {
-        "name": "Minimind",
-        "kind": "project",
-        "source": "GitHub Trending",
-        "what_happened": "GitHub 项目 minimind 登上趋势榜，该项目声称能在两小时内从零开始训练一个 6400 万参数的大语言模型。",
-        "core_details": "这是一个由 jingyaogong 等人开发的 Python 项目，旨在极大降低训练小型大语言模型的门槛和时间成本。项目在 GitHub 上获得了极高的关注度，总星标数超过 73,000。",
-        "ai_take": "该项目通过优化训练流程和资源利用，将训练一个 64M 参数模型的时间压缩到两小时，这为个人开发者、研究者和教育领域提供了低成本、快速实验和入门大模型训练的可能性，有助于推动 AI 技术的普及和教学。",
-        "hype_check": "项目热度很高，单日新增 353 星标，总星标数巨大，表明社区对简化大模型训练流程的工具抱有强烈兴趣和期待。",
-        "value_check": "核心价值在于其宣称的“两小时从零训练”，如果属实，将显著降低算力门槛和时间成本，对教学、原型验证和小规模研究具有实用价值。但其实际性能、模型质量及在不同硬件上的泛化能力需要进一步验证。",
-        "follow_up": "需要关注该项目的实际复现成功率、生成的 64M 模型的具体能力评测、代码的健壮性以及社区的持续反馈。",
-        "evidence": "项目描述明确写道“两小时从 0 训出你的 64M 大模型”，项目语言为 Python，由 jingyaogong 等人维护，在 GitHub 上拥有极高的星标数（73076）和单日增长（353），这些数据支持其受关注度和宣称的核心功能。"
+        "what_happened": "香港大学数据科学实验室（HKUDS）开源项目CLI-Anything登上GitHub趋势榜，单日获723星，总星数达69105。",
+        "core_details": "CLI-Anything是一个Python项目，旨在通过CLI-Hub（https://clianything.cc/）使所有软件具备智能体原生（Agent-Native）能力，即让软件能通过命令行接口被AI智能体直接操作。项目由yuh-yang、claude等多位贡献者构建。",
+        "ai_take": "该项目直击AI智能体落地的核心痛点——工具调用标准化，通过统一命令行接口降低智能体与复杂软件系统的集成门槛，是推进AI智能体实用化的重要基础设施层探索。",
+        "hype_check": "高星数反映开发者对智能体操作标准化工具的强烈需求，但需验证其协议普适性与生态采纳度。",
+        "value_check": "若成功建立跨平台CLI标准，可大幅降低智能体开发成本，但面临不同软件架构适配与安全权限等实际挑战。",
+        "follow_up": "关注CLI-Hub生态扩展进度、主流软件适配案例及企业级部署方案。",
+        "evidence": "项目单日获723星，总星69105，GitHub趋势分83.2；项目描述明确指向\"Making ALL Software Agent-Native\"；开发团队含HKUDS机构背书。"
       },
       {
         "name": "diagram-design",
         "kind": "project",
-        "source": "github-trending",
-        "what_happened": "GitHub 项目 'cathrynlavery/diagram-design' 今日获得 530 颗星，总星数达 75566，成为热门趋势。该项目专注于为多种 AI 编程工具（如 Claude Code、GitHub Copilot 等）提供编辑图表设计。",
-        "core_details": "该项目提供了 52 种图表类型，采用自包含的 HTML + SVG 实现，强调无阴影、不使用 Mermaid 图表库（作者称之为 'No Mermaid slop'）。项目语言为 HTML，由 cathrynlavery 等人构建。",
-        "ai_take": "该项目直接服务于 AI 辅助编程工具（Claude Code、Codex、Copilot 等）的文档或界面设计，反映了 AI 开发工具生态中对高质量、可定制可视化组件的需求。其拒绝主流方案（如 Mermaid）可能旨在追求更轻量、可控的渲染效果。",
-        "hype_check": "高星数和趋势热度表明开发者社区对专用、简洁的图表解决方案有强烈兴趣，尤其是与热门 AI 编码工具结合时。但 'No Mermaid slop' 的表述带有主观色彩，可能引发争议。",
-        "value_check": "为 AI 工具链提供即用型图表资产，能提升技术文档、博客或 UI 的视觉一致性。自包含的 HTML/SVG 使其易于集成和部署，具有实用价值。",
-        "follow_up": "关注该项目是否会扩展至更多 AI 工具或图表类型，以及社区是否采纳其作为 Mermaid 的替代方案。",
-        "evidence": "项目描述明确指出 'Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.'，且今日获星 530，总星 75566。"
+        "source": "GitHub Trending",
+        "what_happened": "一个名为 diagram-design 的 GitHub 项目今日获得大量关注，单日新增 683 颗星，总星数已达 76666。该项目专注于为多种 AI 编程工具（如 Claude Code、GitHub Copilot 等）提供编辑级图表设计。",
+        "core_details": "该项目由 cathrynlavery 等人构建，提供了 52 种图表类型。其核心特点是使用自包含的 HTML + SVG 实现，明确宣称“无阴影”且“不使用 Mermaid 图表库”，旨在提供一种简洁、独立的图表设计方案。",
+        "ai_take": "该项目直接服务于 Claude Code、GitHub Copilot、Cursor 等主流 AI 编程助手，表明在 AI 辅助开发工作流中，对高质量、可定制化视觉文档（如图表）的需求正在增长。这反映了 AI 工具生态正从纯代码生成向包含可视化设计与沟通的更完整工作流演进。",
+        "hype_check": "热度很高。单日近 700 星的增长和超过 7.6 万的总星数，表明其在开发者社区中获得了广泛认可。其针对热门 AI 工具的定位和“反 Mermaid”的鲜明主张，容易引发讨论和关注。",
+        "value_check": "价值明确。为开发者提供了一套轻量、可嵌入、且风格统一的图表资产库，能直接提升 AI 编程场景下的文档与演示质量。自包含的 HTML/SVG 形式使其易于集成和部署，实用性较强。",
+        "follow_up": "可关注该项目是否会集成到上述 AI 工具中作为官方图表组件，或催生出类似的、针对其他垂直领域（如数据科学、机器学习工作流）的专用图表库。",
+        "evidence": "项目描述明确列出服务对象（Claude Code, GitHub Copilot 等）、技术栈（HTML+SVG）、设计理念（无阴影、不用 Mermaid）以及具体的图表类型数量（52 种）。极高的星数（76666）和单日增长（683）数据证明了其受欢迎程度。"
       },
       {
         "name": "nginx/nginx",
         "kind": "project",
         "source": "github-trending",
-        "what_happened": "NGINX 开源项目在 GitHub 上成为趋势项目，今日新增 94 颗星，总星数达 33884。",
-        "core_details": "该项目是 NGINX 的官方开源仓库，主要编程语言为 C，由 mdounin、arut、vl-homutov、VBart、pluknet 等开发者构建。",
-        "ai_take": "NGINX 作为高性能 Web 服务器和反向代理，其开源项目在 GitHub 上的持续热度反映了其在现代网络架构中的核心地位，尤其是在 AI 和云原生应用中作为负载均衡和 API 网关的关键组件。",
-        "hype_check": "趋势合理，NGINX 是成熟且广泛使用的开源软件，其 GitHub 仓库的活跃度体现了社区对稳定、高性能网络基础设施的持续关注。",
-        "value_check": "高价值，NGINX 开源项目为全球开发者提供了可靠、可扩展的 Web 服务器解决方案，对互联网基础设施和 AI 服务部署具有重要实际意义。",
-        "follow_up": "关注 NGINX 在云原生和微服务架构中的演进，以及其与 AI 推理服务集成的案例。",
-        "evidence": "GitHub 趋势数据：今日新增 94 星，总星数 33884，项目语言为 C，由核心开发者维护。"
+        "what_happened": "NGINX开源项目在GitHub趋势榜上热度上升，今日新增143颗星，总星数达34078。",
+        "core_details": "NGINX是一个高性能的HTTP和反向代理服务器，以其高并发处理能力和低内存消耗著称。该项目由C语言编写，主要贡献者包括mdounin、arut等。",
+        "ai_take": "NGINX作为基础设施软件，其高性能和稳定性对AI服务的部署和扩展至关重要，尤其是在处理大规模请求时。",
+        "hype_check": "趋势热度主要源于其作为成熟开源项目的持续关注，而非近期重大更新或AI相关突破。",
+        "value_check": "NGINX在Web服务器和负载均衡领域具有长期价值，是许多AI应用后端架构的核心组件。",
+        "follow_up": "关注NGINX在云原生和微服务架构中的演进，以及其与AI服务部署的最佳实践结合。",
+        "evidence": "GitHub趋势数据显示今日新增143星，总星数34078，项目语言为C，由nginx官方维护。"
       }
     ],
     "source_briefs": [
       {
         "source_group": "github_trending",
         "item_name": "obra/superpowers",
-        "content_summary": "这是一个智能体技能框架和软件开发方法论项目，旨在提供一个有效的工作系统。项目使用Shell语言编写，今日获得826颗星，总星数已达329,970。",
-        "ai_comment": "该项目定位为智能体（agentic）开发的基础设施，可能旨在提升AI代理的编程与任务执行能力，反映了当前AI工程化与工具链构建的趋势。"
+        "content_summary": "这是一个智能体技能框架和软件开发方法论项目，旨在提供一套行之有效的工作体系。项目使用Shell语言编写，今日新增星标911个，总星标数已达331,195个。",
+        "ai_comment": "该项目定位为智能体（Agent）开发的基础设施，可能为构建和协调AI智能体提供了一套系统性的工具或规范，反映了当前AI工程化领域的热点。"
       },
       {
         "source_group": "github_trending",
         "item_name": "firecrawl/firecrawl",
-        "content_summary": "这是一个知识基础设施项目，旨在通过统一的API让智能体更智能。它支持搜索、抓取并接入超过550个数据提供商。项目使用TypeScript语言，今日获得655颗星，总星数为213,060。",
-        "ai_comment": "项目聚焦于为AI智能体提供丰富、结构化的外部数据源，是构建具备广泛知识检索能力AI应用的关键组件，符合当前AI对实时、多源信息整合的需求。"
+        "content_summary": "Firecrawl是一个旨在让智能体更聪明的知识基础设施。它将智能体连接到网络，并连接到其名为Alexandria的“万物图书馆”。项目使用TypeScript语言，今日新增星标794个，总星标数为214,067个。",
+        "ai_comment": "该项目专注于为AI智能体提供外部知识获取和整合能力，通过爬取网络和访问自有知识库来增强智能体的信息处理和理解能力，是AI应用落地的关键支撑技术之一。"
       },
       {
         "source_group": "github_trending",
-        "item_name": "elementalsouls/Claude-BugHunter",
-        "content_summary": "这是一个为Claude Code设计的技能包，专注于漏洞挖掘和外部红队工作。它包含85项技能、16个斜杠命令、涵盖24个核心漏洞类别的681个已披露报告模式，以及企业身份和基础设施攻击矩阵。项目使用Python语言，今日获得1221颗星，总星数为28,750。",
-        "ai_comment": "该项目将AI（特别是Claude）深度应用于网络安全领域，提供了系统化的漏洞发现工具集，展示了AI在自动化安全审计和渗透测试方面的巨大潜力。"
+        "item_name": "jingyaogong/minimind",
+        "content_summary": "这是一个名为Minimind的项目，宣称可以在两小时内从零开始训练出一个6400万参数的大语言模型。项目使用Python语言，今日新增星标681个，总星标数为74,033个。",
+        "ai_comment": "该项目降低了训练小型大语言模型的门槛和时间成本，突出了高效训练技术的进展，对于研究、教育或轻量级AI应用开发具有实用价值。"
       },
       {
         "source_group": "hacker_news",
-        "item_name": "Small plugin for the PI agent – you might be able to say goodbye to your IDE",
-        "content_summary": "这是一个为PI智能体设计的小型插件，允许用户在终端中浏览项目文件，通过可视化方式定位精确的代码行，并在提示中插入`@file:line`引用，从而避免复制粘贴代码带来的歧义。该工具支持Vim风格的导航和语法高亮，适用于代码重构、修复特定代码块等场景。",
-        "ai_comment": "该工具旨在提升开发者与AI编程助手（PI agent）的协作效率，通过精确的代码引用减少上下文误解，是AI辅助编程工作流中一个注重细节和实用性的改进。"
+        "item_name": "Postcss-autofluid – fluid Tailwind styles via CSS function",
+        "content_summary": "Postcss-autofluid是一个实验性的PostCSS插件，它利用原生的CSS自定义函数（@function），使任何响应式样式（如Tailwind中的样式）能在断点之间平滑过渡（流体化），而无需更改代码。目前该CSS函数仅在Chromium 139+中支持，其他浏览器会忽略相关CSS，因此不会造成破坏。该插件默认处理工具层中的边距、内边距、字体大小等属性，压缩后大约会增加15%的CSS体积。",
+        "ai_comment": "该工具通过创新的CSS技术提升了前端响应式设计的流畅性和开发效率，虽然浏览器支持尚不广泛，但代表了CSS功能演进和工具链整合的一个方向。"
       },
       {
         "source_group": "hacker_news",
-        "item_name": "I worked with Gemini Neon to set a new prime number world record",
-        "content_summary": "项目宣布使用其“转置动态共享内存CIOS CUDA证明器”（grh_cuda_prover.cu）在Google Colab的NVIDIA A100-SXM4-40GB上验证并创造了一个新的世界纪录：一个1500位数（4980比特）的素数。",
-        "ai_comment": "该项目展示了利用高性能计算（CUDA）和AI平台（Gemini Neon）在纯数学领域（大素数发现）取得突破，体现了AI与科学计算的交叉应用。"
+        "item_name": "Playing Ranked Rocket League on Apple Silicon (Obelisk)",
+        "content_summary": "Obelisk是一个为Apple Silicon Mac设计的免费开源游戏启动器。用户可以登录Steam、Epic Games和GOG账户，在一个统一的库中管理、下载和游玩所有游戏。开发者表示，通过Obelisk可以在Mac上运行支持Easy Anti-Cheat（EAC）的游戏，如《火箭联盟》，其原理是利用游戏对Linux（Steam Deck/Proton）的EAC支持，Obelisk通过类似方式在macOS上运行游戏。",
+        "ai_comment": "该项目解决了Apple Silicon Mac上游戏兼容性和多平台游戏库管理的问题，通过利用现有的Linux兼容层，为Mac游戏生态提供了实用的工具。"
       },
       {
         "source_group": "hacker_news",
-        "item_name": "Out on Parole: Small open-world crime game (GTA clone) in C and raylib",
-        "content_summary": "这是一个使用C语言和raylib库开发的小型开放世界犯罪游戏（类似GTA）。游戏支持键盘（WASD移动、鼠标瞄准、射击等）和手柄操作，需要clang、python3、numpy以及raylib源码等环境。",
-        "ai_comment": "该项目展示了使用相对轻量级的C语言和图形库开发复杂类型游戏的可能性，对于学习游戏开发和底层图形编程有参考价值。"
+        "item_name": "AWS Launches AI-Native Docs, Sheets & Slides to Challenge Microsoft and Google",
+        "content_summary": "亚马逊云科技（AWS）宣布推出其智能AI工作空间AWS Quick的更新，包括全新的AI原生生产力应用套件：Quick Docs、Quick Sheets和Quick Slides。这些应用旨在作为传统文档、电子表格和演示工具的人工智能原生替代品，允许员工和名为“Quick”的AI智能体在云端文件中协同工作。AI智能体可以在文件中主动更新信息、添加评论、回应反馈并直接进行修订追踪，甚至拥有自己的光标，让员工能清楚看到AI在文件中的操作位置。",
+        "ai_comment": "AWS此举正式进入AI驱动的生产力软件市场，直接挑战微软和谷歌。其核心是将AI智能体深度整合为协同工作伙伴，而不仅仅是辅助工具，这可能重塑未来办公软件的人机交互模式。"
       },
       {
         "source_group": "news",
-        "item_name": "Right-Wing Bloc Wins Spanish Election, Defeating Sánchez - The New York Times",
-        "content_summary": "西班牙大选中，右翼联盟获胜，击败了现任首相桑切斯。相关报道指出，这是西班牙保守党人民党的胜利，极右翼政党Vox成为造王者。这是自佛朗哥时代以来极右翼首次有望参与执政，移民问题是关键影响因素。特朗普和意大利总理梅洛尼对此结果表示欢迎。",
-        "ai_comment": "此次选举结果标志着西班牙政治格局的重大右转，可能对欧盟内部政治力量平衡产生影响，移民政策成为核心议题。"
+        "item_name": "A powerful storm is likely to bring life-threatening flooding across Los Angeles - AP News",
+        "content_summary": "一场强大的风暴很可能给整个洛杉矶地区带来危及生命的洪水。相关报道聚焦于这场南加州的超级风暴，已发布疏散令和安全警告，洛杉矶县数百居民被命令撤离，以应对山洪威胁。风暴还将导致道路危险、强风和大量降水。",
+        "ai_comment": "这是一起重大的自然灾害事件，对当地居民生命财产安全构成直接威胁，应急响应和公共信息发布是当前关注焦点。"
       },
       {
         "source_group": "news",
-        "item_name": "Aftershocks expected to continue following California's magnitude 5 earthquakes, authorities say - AP News",
-        "content_summary": "美国加州发生5.0级地震，当局预计余震将持续。美国地质调查局报告称，南加州受到5.0级地震及余震影响，洛杉矶海岸附近还发生了3.6级地震，已感受到超过100次余震。",
-        "ai_comment": "此次地震序列提醒了加州地区持续的地震风险，相关监测和预警系统的重要性再次凸显。"
+        "item_name": "What's at stake in the Supreme Court's review of AR-15 bans - Axios",
+        "content_summary": "美国最高法院正在审理关于AR-15等攻击性武器禁令的案件，其结果可能改变美国的枪支法律。此案备受关注，涉及各州攻击性武器禁令的合宪性，康涅狄格州等地的州领导人和倡导者已集会表示支持禁令。相关报道探讨了最高法院可能做出的裁决及其对国会立法的影响。",
+        "ai_comment": "这是美国枪支管控政策的一个关键法律节点，最高法院的裁决将对全国性的武器管制法律产生深远影响，是社会与法律争议的热点。"
       },
       {
         "source_group": "news",
-        "item_name": "Elon Musk must answer for Iran’s Starlink use, key House Democrat says - The Washington Post",
-        "content_summary": "美国国会关键民主党人要求埃隆·马斯克就伊朗可能使用星链（Starlink）服务对抗美军作出解释。 SpaceX对此予以坚决否认，称《华盛顿邮报》的相关报道“明显虚假”，并要求其撤回报道。",
-        "ai_comment": "此事将全球卫星互联网服务的地缘政治风险置于焦点，涉及私营高科技公司在国际冲突中的责任与监管问题。"
+        "item_name": "Sean Higgins case: NJ driver charged with killing Gaudreau brothers takes plea deal, avoiding January 2027 trial - 6abc Philadelphia",
+        "content_summary": "新泽西州司机肖恩·希金斯被指控在车祸中导致NHL球星约翰尼·高德罗及其兄弟马修·高德罗死亡，现已接受认罪协议，从而避免了原定于2027年1月的审判。报道称，该司机已同意认罪。",
+        "ai_comment": "这是一起备受关注的刑事案件，以认罪协议告终，避免了漫长的审判过程，反映了美国司法体系中辩诉交易的应用。"
       }
     ],
-    "closing_note": "整体来看，今日趋势凸显了AI开发正从模型能力探索转向构建可集成、可操作、面向特定领域的智能体系统。开源社区在框架、工具链和基础设施层面的创新，是推动AI技术落地和普及的关键驱动力。值得持续关注这些项目在实际场景中的采纳情况、生态整合进展以及其方法论的有效性验证。",
+    "closing_note": "今日趋势清晰地展示了AI开发社区的两大动向：一是智能体（Agent）生态的全面繁荣，从通用框架到专用技能，工具链日趋完善；二是对AI应用落地的基础设施（如知识接入、软件交互、可视化）投入持续加大。这些开源项目的热度不仅反映了技术前沿的探索，也预示着AI工程化正从概念加速走向实践。开发者可重点关注其中方法论清晰、社区活跃的项目，评估其与自身技术栈的整合潜力。明日简报将继续追踪这些项目的进展与生态影响。",
     "_errors": []
   }
 }
