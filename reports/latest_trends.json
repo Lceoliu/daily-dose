@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:14:30.674167+00:00",
+  "generated_at": "2026-12-03T21:19:34.438733+00:00",
   "counts": {
     "github_trending": 10,
     "reddit": 0,
@@ -15,11 +15,11 @@
         "url": "https://github.com/obra/superpowers",
         "author": "obra",
         "summary": "An agentic skills framework & software development methodology that works.",
-        "published_at": "2026-12-02T17:14:20.763583+00:00",
+        "published_at": "2026-12-03T21:19:28.804935+00:00",
         "language": "Shell",
-        "score": 975,
-        "comment_count": 29640,
-        "total_stars": 331210,
+        "score": 906,
+        "comment_count": 29719,
+        "total_stars": 332196,
         "built_by": [
           "obra",
           "arittr",
@@ -27,7 +27,7 @@
           "clkao",
           "arimu1"
         ],
-        "content_context": "An agentic skills framework & software development methodology that works.\n\nLanguage: Shell\n\nStars today: 975\n\nTotal stars: 331210\n\nBuilt by: obra, arittr, claude, clkao, arimu1",
+        "content_context": "An agentic skills framework & software development methodology that works.\n\nLanguage: Shell\n\nStars today: 906\n\nTotal stars: 332196\n\nBuilt by: obra, arittr, claude, clkao, arimu1",
         "trend_score": 86.84,
         "trend_breakdown": {
           "freshness": 1.0,
@@ -47,11 +47,11 @@
         "url": "https://github.com/firecrawl/firecrawl",
         "author": "firecrawl",
         "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "published_at": "2026-12-02T17:14:20.763583+00:00",
+        "published_at": "2026-12-03T21:19:28.804935+00:00",
         "language": "TypeScript",
-        "score": 842,
-        "comment_count": 11468,
-        "total_stars": 215102,
+        "score": 969,
+        "comment_count": 11530,
+        "total_stars": 216170,
         "built_by": [
           "nickscamara",
           "mogery",
@@ -59,11 +59,11 @@
           "abimaelmartell",
           "claude"
         ],
-        "content_context": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.\n\nLanguage: TypeScript\n\nStars today: 842\n\nTotal stars: 215102\n\nBuilt by: nickscamara, mogery, rafaelsideguide, abimaelmartell, claude",
-        "trend_score": 84.57,
+        "content_context": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.\n\nLanguage: TypeScript\n\nStars today: 969\n\nTotal stars: 216170\n\nBuilt by: nickscamara, mogery, rafaelsideguide, abimaelmartell, claude",
+        "trend_score": 85.1,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.94,
+          "engagement": 0.954,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -79,11 +79,11 @@
         "url": "https://github.com/elementalsouls/Claude-BugHunter",
         "author": "elementalsouls",
         "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "published_at": "2026-12-02T17:14:20.763583+00:00",
+        "published_at": "2026-12-03T21:19:28.804935+00:00",
         "language": "Python",
-        "score": 1593,
-        "comment_count": 3286,
-        "total_stars": 32808,
+        "score": 1418,
+        "comment_count": 3359,
+        "total_stars": 34331,
         "built_by": [
           "claude",
           "elementalsouls",
@@ -91,11 +91,43 @@
           "github-actions",
           "rudycelekli"
         ],
-        "content_context": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.\n\nLanguage: Python\n\nStars today: 1593\n\nTotal stars: 32808\n\nBuilt by: claude, elementalsouls, injectifytest, github-actions, rudycelekli",
-        "trend_score": 83.65,
+        "content_context": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.\n\nLanguage: Python\n\nStars today: 1418\n\nTotal stars: 34331\n\nBuilt by: claude, elementalsouls, injectifytest, github-actions, rudycelekli",
+        "trend_score": 83.57,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.916,
+          "engagement": 0.914,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "mvanhorn/last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "author": "mvanhorn",
+        "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "published_at": "2026-12-03T21:19:28.804935+00:00",
+        "language": "Python",
+        "score": 687,
+        "comment_count": 7379,
+        "total_stars": 80174,
+        "built_by": [
+          "mvanhorn",
+          "claude",
+          "tmchow",
+          "iliaal",
+          "dependabot"
+        ],
+        "content_context": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.\n\nLanguage: Python\n\nStars today: 687\n\nTotal stars: 80174\n\nBuilt by: mvanhorn, claude, tmchow, iliaal, dependabot",
+        "trend_score": 83.33,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.908,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -111,11 +143,11 @@
         "url": "https://github.com/jingyaogong/minimind",
         "author": "jingyaogong",
         "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-        "published_at": "2026-12-02T17:14:20.763583+00:00",
+        "published_at": "2026-12-03T21:19:28.804935+00:00",
         "language": "Python",
-        "score": 557,
-        "comment_count": 9910,
-        "total_stars": 74725,
+        "score": 512,
+        "comment_count": 9969,
+        "total_stars": 75255,
         "built_by": [
           "jingyaogong",
           "iomgaa-ycz",
@@ -123,43 +155,11 @@
           "basil-k-aji-dev",
           "readlnh"
         ],
-        "content_context": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\nLanguage: Python\n\nStars today: 557\n\nTotal stars: 74725\n\nBuilt by: jingyaogong, iomgaa-ycz, Linxiushen, basil-k-aji-dev, readlnh",
-        "trend_score": 83.24,
+        "content_context": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\nLanguage: Python\n\nStars today: 512\n\nTotal stars: 75255\n\nBuilt by: jingyaogong, iomgaa-ycz, Linxiushen, basil-k-aji-dev, readlnh",
+        "trend_score": 83.2,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.905,
-          "topic_overlap": 0.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "mvanhorn/last30days-skill",
-        "url": "https://github.com/mvanhorn/last30days-skill",
-        "author": "mvanhorn",
-        "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-        "published_at": "2026-12-02T17:14:20.763583+00:00",
-        "language": "Python",
-        "score": 691,
-        "comment_count": 7229,
-        "total_stars": 79407,
-        "built_by": [
-          "mvanhorn",
-          "claude",
-          "tmchow",
-          "iliaal",
-          "dependabot"
-        ],
-        "content_context": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary\n\nLanguage: Python\n\nStars today: 691\n\nTotal stars: 79407\n\nBuilt by: mvanhorn, claude, tmchow, iliaal, dependabot",
-        "trend_score": 83.14,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.903,
+          "engagement": 0.904,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -175,11 +175,11 @@
         "url": "https://github.com/cathrynlavery/diagram-design",
         "author": "cathrynlavery",
         "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-        "published_at": "2026-12-02T17:14:20.763583+00:00",
+        "published_at": "2026-12-03T21:19:28.804935+00:00",
         "language": "HTML",
-        "score": 807,
-        "comment_count": 5419,
-        "total_stars": 77705,
+        "score": 761,
+        "comment_count": 5460,
+        "total_stars": 78519,
         "built_by": [
           "cathrynlavery",
           "github-actions",
@@ -187,8 +187,8 @@
           "mvanhorn",
           "claude"
         ],
-        "content_context": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\n\nLanguage: HTML\n\nStars today: 807\n\nTotal stars: 77705\n\nBuilt by: cathrynlavery, github-actions, rudycelekli, mvanhorn, claude",
-        "trend_score": 82.95,
+        "content_context": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\n\nLanguage: HTML\n\nStars today: 761\n\nTotal stars: 78519\n\nBuilt by: cathrynlavery, github-actions, rudycelekli, mvanhorn, claude",
+        "trend_score": 82.98,
         "trend_breakdown": {
           "freshness": 1.0,
           "engagement": 0.898,
@@ -207,11 +207,11 @@
         "url": "https://github.com/HKUDS/CLI-Anything",
         "author": "HKUDS",
         "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-        "published_at": "2026-12-02T17:14:20.763583+00:00",
+        "published_at": "2026-12-03T21:19:28.804935+00:00",
         "language": "Python",
-        "score": 578,
-        "comment_count": 6555,
-        "total_stars": 69825,
+        "score": 588,
+        "comment_count": 6612,
+        "total_stars": 70473,
         "built_by": [
           "yuh-yang",
           "claude",
@@ -219,11 +219,11 @@
           "omerarslan0",
           "hito0512"
         ],
-        "content_context": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\n\nLanguage: Python\n\nStars today: 578\n\nTotal stars: 69825\n\nBuilt by: yuh-yang, claude, AiMiDi, omerarslan0, hito0512",
-        "trend_score": 82.5,
+        "content_context": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\n\nLanguage: Python\n\nStars today: 588\n\nTotal stars: 70473\n\nBuilt by: yuh-yang, claude, AiMiDi, omerarslan0, hito0512",
+        "trend_score": 82.72,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.886,
+          "engagement": 0.891,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -239,11 +239,11 @@
         "url": "https://github.com/nginx/nginx",
         "author": "nginx",
         "summary": "The official NGINX Open Source repository.",
-        "published_at": "2026-12-02T17:14:20.763583+00:00",
+        "published_at": "2026-12-03T21:19:28.804935+00:00",
         "language": "C",
-        "score": 130,
-        "comment_count": 8691,
-        "total_stars": 34232,
+        "score": 119,
+        "comment_count": 8695,
+        "total_stars": 34344,
         "built_by": [
           "mdounin",
           "arut",
@@ -251,11 +251,11 @@
           "VBart",
           "pluknet"
         ],
-        "content_context": "The official NGINX Open Source repository.\n\nLanguage: C\n\nStars today: 130\n\nTotal stars: 34232\n\nBuilt by: mdounin, arut, vl-homutov, VBart, pluknet",
-        "trend_score": 79.33,
+        "content_context": "The official NGINX Open Source repository.\n\nLanguage: C\n\nStars today: 119\n\nTotal stars: 34344\n\nBuilt by: mdounin, arut, vl-homutov, VBart, pluknet",
+        "trend_score": 79.26,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.802,
+          "engagement": 0.8,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -271,11 +271,11 @@
         "url": "https://github.com/cursor/plugins",
         "author": "cursor",
         "summary": "Cursor plugin specification and official plugins",
-        "published_at": "2026-12-02T17:14:20.763583+00:00",
+        "published_at": "2026-12-03T21:19:28.804935+00:00",
         "language": "TypeScript",
-        "score": 232,
-        "comment_count": 2500,
-        "total_stars": 21018,
+        "score": 287,
+        "comment_count": 2531,
+        "total_stars": 21348,
         "built_by": [
           "cursoragent",
           "poteto",
@@ -283,11 +283,11 @@
           "minupalaniappan",
           "ericzakariasson"
         ],
-        "content_context": "Cursor plugin specification and official plugins\n\nLanguage: TypeScript\n\nStars today: 232\n\nTotal stars: 21018\n\nBuilt by: cursoragent, poteto, djiang-jq, minupalaniappan, ericzakariasson",
-        "trend_score": 78.27,
+        "content_context": "Cursor plugin specification and official plugins\n\nLanguage: TypeScript\n\nStars today: 287\n\nTotal stars: 21348\n\nBuilt by: cursoragent, poteto, djiang-jq, minupalaniappan, ericzakariasson",
+        "trend_score": 78.97,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.774,
+          "engagement": 0.793,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -303,11 +303,11 @@
         "url": "https://github.com/openvinotoolkit/openvino",
         "author": "openvinotoolkit",
         "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-        "published_at": "2026-12-02T17:14:20.763583+00:00",
+        "published_at": "2026-12-03T21:19:28.804935+00:00",
         "language": "C++",
-        "score": 157,
-        "comment_count": 4036,
-        "total_stars": 13566,
+        "score": 128,
+        "comment_count": 4051,
+        "total_stars": 13730,
         "built_by": [
           "ilya-lavrenov",
           "rkazants",
@@ -315,11 +315,11 @@
           "mvafin",
           "dependabot"
         ],
-        "content_context": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference\n\nLanguage: C++\n\nStars today: 157\n\nTotal stars: 13566\n\nBuilt by: ilya-lavrenov, rkazants, ilyachur, mvafin, dependabot",
-        "trend_score": 78.26,
+        "content_context": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference\n\nLanguage: C++\n\nStars today: 128\n\nTotal stars: 13730\n\nBuilt by: ilya-lavrenov, rkazants, ilyachur, mvafin, dependabot",
+        "trend_score": 77.9,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.774,
+          "engagement": 0.764,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -334,26 +334,26 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Gemini 4 Live and Gemini 4 Live Translate",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-        "author": "meetpateltech",
+        "title": "Show HN: Say My Name – talk to your terminal, you still press Enter",
+        "url": "https://github.com/Capybara-Consulting/say-my-name",
+        "author": "CapybaraConsult",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-02T17:13:01+00:00",
-        "summary": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+        "published_at": "2026-12-03T21:08:35+00:00",
+        "summary": "Say it — the command appears at your prompt. Voice/typed natural language to one shell command, fully local. - Capybara-Consulting/say-my-name",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-          "page_title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-          "page_description": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
-          "page_excerpt": "Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices.\n\nMember of Technical Staff, On behalf of the Gemini Audio Team\n\nWe’re introducing Gemini 4 Live and Gemini 4 Live Translate to provide faster, more natural real-time voice interactions and speech translation. These models reduce latency and improve reasoning, helping you communicate and complete tasks more effectively across languages and devices. You can try these updates today in the Gemini app, Google Translate, and Google AI Studio, or look for them in..."
+          "resolved_url": "https://github.com/Capybara-Consulting/say-my-name",
+          "page_title": "GitHub - Capybara-Consulting/say-my-name: Say it — the command appears at your prompt. Voice/typed natural language to one shell command, fully local.",
+          "page_description": "Say it — the command appears at your prompt. Voice/typed natural language to one shell command, fully local. - Capybara-Consulting/say-my-name",
+          "page_excerpt": "Utterance in, one shell command out — fully local , riding a local LLM gate ( qwen2.5-coder-3b-instruct , 32K ctx). The core idea: a small local model can't match a frontier model's bash knowledge in weights, but on this narrow domain it doesn't have to — it gets the user's actual shell context injected (aliases, functions, ~400 personal scripts, real command history, cwd contents, git state) p...\n\nDesigned to match the push-to-talk discipline of a separate ops repo: zero network, nothing resident — the model loads on first request and idle-unloads after 15 min (pre-warmed while a terminal holds focus via a focus-watcher helper).\n\nMid-demo the engine mishears a mumble — # heard: Goof backup director. — and types mkdir -p ~/backups . It was never run: reviewed, rejected with Ctrl-C, next utterance proceeds. The review step is the safety model, and the GIF shows it working."
         },
-        "content_context": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.\n\nGemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices. Member of Technical Staff, On behalf of the Gemini Audio Team We’re introducing Gemini 4 Live and Gemini 4 Live Translate to provide faster, more natural real-time voice interactions and speech translation. These models reduce latency and improve reasoning, helping you communicate and complete tasks more effectively across languages and devices. You can try these updates today in the Gemini app, Google Translate, and Google AI Studio, or look for them in...",
-        "trend_score": 56.52,
+        "content_context": "Say it — the command appears at your prompt. Voice/typed natural language to one shell command, fully local. - Capybara-Consulting/say-my-name\n\nUtterance in, one shell command out — fully local , riding a local LLM gate ( qwen2.5-coder-3b-instruct , 32K ctx). The core idea: a small local model can't match a frontier model's bash knowledge in weights, but on this narrow domain it doesn't have to — it gets the user's actual shell context injected (aliases, functions, ~400 personal scripts, real command history, cwd contents, git state) p... Designed to match the push-to-talk discipline of a separate ops repo: zero network, nothing resident — the model loads on first request and idle-unloads after 15 min (pre-warmed while a terminal holds focus via a focus-watcher helper). Mid-demo the engine mishears a mumble — # heard: Goof backup director. — and types mkdir -p ~/backups . It was never run: reviewed, rejected with Ctrl-C, next utterance proceeds. The review step is the safety model, and the GIF shows it working.",
+        "trend_score": 53.39,
         "trend_breakdown": {
-          "freshness": 0.999,
+          "freshness": 0.992,
           "engagement": 0.046,
-          "topic_overlap": 0.333,
+          "topic_overlap": 0.2,
           "source_weight": 0.9,
           "domain_weight": 1.18
         },
@@ -364,26 +364,28 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Show HN: FOSS macOS Whispr Flow alternative using built-in Apple models",
-        "url": "https://github.com/antflydb/antfly/tree/main/examples/dictation",
-        "author": "kingcauchy",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-02T17:11:19+00:00",
-        "summary": "Contribute to antflydb/antfly development by creating an account on GitHub.",
-        "comment_highlights": [],
+        "title": "Chasing Creatures in the Embedding Space",
+        "url": "https://alpa84.github.io/chasing_creatures_in_the_embedding_space.html",
+        "author": "alePan",
+        "score": 2,
+        "comment_count": 1,
+        "published_at": "2026-12-03T21:05:57+00:00",
+        "summary": "Exploring the space between lion and snake embeddings, and avoiding meaning collapse by asking a model to describe a creature without naming it.",
+        "comment_highlights": [
+          "The takeaway is that in this case, the patchscopes technique seems to work only if you ask the model to avoid naming the concept you are exploring."
+        ],
         "linked_context": {
-          "resolved_url": "https://github.com/antflydb/antfly/tree/main/examples/dictation",
-          "page_title": "antfly/examples/dictation at main · antflydb/antfly",
-          "page_description": "Contribute to antflydb/antfly development by creating an account on GitHub.",
-          "page_excerpt": "A native macOS push-to-talk app demonstrating Antfly inference and application state: hold Fn / Globe , speak, release, and paste into the original text field. It includes Apple Speech and Whisper selection, cleanup presets, per-app preset selection, a dictionary, incremental Whisper cleanup, JSON import/export, Antfly settings snapshots, and optional searchable history.\n\nThe app uses SwiftUI, AVAudioEngine, Carbon global hotkeys, Accessibility, and Keychain. Sparkle is its pinned third-party update dependency. Apple Speech runs through Antfly's existing native provider; the app does not ship a second speech engine.\n\nOfficial releases are Apple Silicon ZIPs containing a signed, notarized app and its pinned Antfly runtime."
+          "resolved_url": "https://alpa84.github.io/chasing_creatures_in_the_embedding_space.html",
+          "page_title": "Chasing creatures in the embedding space | Ale Pan's Blog",
+          "page_description": "Exploring the space between lion and snake embeddings, and avoiding meaning collapse by asking a model to describe a creature without naming it.",
+          "page_excerpt": "Instead of passing tokens to LLMs, you can send them vectors directly. Talking to the model using vectors lets you explore the vast and continuous embedding space.\n\nIf you just ask what the creature looks like, you will get a description of either a snake or a lion. The trick is to require the model to omit the name of the creature in the description.\n\nIt turns out that when the model describes the creature, it will name it. The output vector for the name will be roughly halfway between snake and lion. When that vector gets projected to a token, the model will choose the closest token, either “lion” or “snake.” From that point on, the ambiguity between “lion” and “snake” will collapse to whatever token it chose, and you will get the descripti..."
         },
-        "content_context": "Contribute to antflydb/antfly development by creating an account on GitHub.\n\nA native macOS push-to-talk app demonstrating Antfly inference and application state: hold Fn / Globe , speak, release, and paste into the original text field. It includes Apple Speech and Whisper selection, cleanup presets, per-app preset selection, a dictionary, incremental Whisper cleanup, JSON import/export, Antfly settings snapshots, and optional searchable history. The app uses SwiftUI, AVAudioEngine, Carbon global hotkeys, Accessibility, and Keychain. Sparkle is its pinned third-party update dependency. Apple Speech runs through Antfly's existing native provider; the app does not ship a second speech engine. Official releases are Apple Silicon ZIPs containing a signed, notarized app and its pinned Antfly runtime.",
-        "trend_score": 51.51,
+        "content_context": "Exploring the space between lion and snake embeddings, and avoiding meaning collapse by asking a model to describe a creature without naming it.\n\nInstead of passing tokens to LLMs, you can send them vectors directly. Talking to the model using vectors lets you explore the vast and continuous embedding space. If you just ask what the creature looks like, you will get a description of either a snake or a lion. The trick is to require the model to omit the name of the creature in the description. It turns out that when the model describes the creature, it will name it. The output vector for the name will be roughly halfway between snake and lion. When that vector gets projected to a token, the model will choose the closest token, either “lion” or “snake.” From that point on, the ambiguity between “lion” and “snake” will collapse to whatever token it chose, and you will get the descripti...\n\nHN comment: The takeaway is that in this case, the patchscopes technique seems to work only if you ask the model to avoid naming the concept you are exploring.",
+        "trend_score": 51.42,
         "trend_breakdown": {
-          "freshness": 0.998,
-          "engagement": 0.046,
-          "topic_overlap": 0.1,
+          "freshness": 0.991,
+          "engagement": 0.11,
+          "topic_overlap": 0.0,
           "source_weight": 0.9,
           "domain_weight": 1.18
         },
@@ -394,24 +396,49 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "GLM-5.4 is now available on Mistral Cloud, on day zero",
-        "url": "https://mistral.ai/news/glm-5-4/",
-        "author": "leumon",
+        "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates over AI Concerns",
+        "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+        "author": "alwillis",
+        "score": 2,
+        "comment_count": 0,
+        "published_at": "2026-12-03T21:11:36+00:00",
+        "summary": null,
+        "comment_highlights": [],
+        "linked_context": {},
+        "content_context": null,
+        "trend_score": 50.24,
+        "trend_breakdown": {
+          "freshness": 0.994,
+          "engagement": 0.073,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Request for help: maintainer capacity and a path forward for go-witness #847",
+        "url": "https://github.com/in-toto/go-witness/issues/847",
+        "author": "colek42",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-02T17:09:46+00:00",
-        "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+        "published_at": "2026-12-03T21:07:53+00:00",
+        "summary": "TestifySec has been the main corporate contributor to go-witness. We're moving our engineering effort to cilock (cilock.dev), our fork of witness, and we will probably end corporate support for go-...",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://mistral.ai/news/glm-5-4/",
-          "page_title": "GLM 5.4 is now available on Mistral Cloud | Mistral",
-          "page_description": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
-          "page_excerpt": "Mistral Cloud now offers GLM-5.4, Z.ai’s latest flagship coding and agentic model, featuring advanced reasoning, image input support, and a 1M-token context window. Built on Z.ai’s Loop Transformer architecture, it enables deeper reasoning without added parameters, making it ideal for coding agents, multi-step tasks, and visual coding workflows. Available via Mistral’s European infrastructure,...\n\nMistral develops open-weight frontier AI models that enterprises and institutions around the world rely on for sovereign AI . They need control over how their AI is customized, deployed and operated, including the freedom to choose different models for different tasks. Mistral Cloud provides that with Mistral models and select 3rd party, open-weight models available through one API on European...\n\nGLM-5.4 is the first model built on Z.ai's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM-5.4 also takes image input, so your agents can work from UI scr..."
+          "resolved_url": "https://github.com/in-toto/go-witness/issues/847",
+          "page_title": "Request for help: maintainer capacity and a path forward for go-witness · Issue #847 · in-toto/go-witness",
+          "page_description": "TestifySec has been the main corporate contributor to go-witness. We're moving our engineering effort to cilock (cilock.dev), our fork of witness, and we will probably end corporate support for go-...",
+          "page_excerpt": "TestifySec has been the main corporate contributor to go-witness. We're moving our engineering effort to cilock (cilock.dev), our fork of witness, and we will probably end corporate support for go-witness. Keeping two codebases current is more than we can fund.\n\nWe've done most of this in our fork. Attached is a list of 35 changes from cilock that go-witness would need, each with a severity, the files it touches and the commits that made it. The code is Apache-2.0, so anyone can take it. A longer list, including security-relevant items, went privately to the maintainers and the in-toto Steering Committee on 2026-12-03. Those items will go through priva...\n\nIf you have ideas on a good way forward, please comment here."
         },
-        "content_context": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.\n\nMistral Cloud now offers GLM-5.4, Z.ai’s latest flagship coding and agentic model, featuring advanced reasoning, image input support, and a 1M-token context window. Built on Z.ai’s Loop Transformer architecture, it enables deeper reasoning without added parameters, making it ideal for coding agents, multi-step tasks, and visual coding workflows. Available via Mistral’s European infrastructure,... Mistral develops open-weight frontier AI models that enterprises and institutions around the world rely on for sovereign AI . They need control over how their AI is customized, deployed and operated, including the freedom to choose different models for different tasks. Mistral Cloud provides that with Mistral models and select 3rd party, open-weight models available through one API on European... GLM-5.4 is the first model built on Z.ai's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM-5.4 also takes image input, so your agents can work from UI scr...",
-        "trend_score": 49.34,
+        "content_context": "TestifySec has been the main corporate contributor to go-witness. We're moving our engineering effort to cilock (cilock.dev), our fork of witness, and we will probably end corporate support for go-...\n\nTestifySec has been the main corporate contributor to go-witness. We're moving our engineering effort to cilock (cilock.dev), our fork of witness, and we will probably end corporate support for go-witness. Keeping two codebases current is more than we can fund. We've done most of this in our fork. Attached is a list of 35 changes from cilock that go-witness would need, each with a severity, the files it touches and the commits that made it. The code is Apache-2.0, so anyone can take it. A longer list, including security-relevant items, went privately to the maintainers and the in-toto Steering Committee on 2026-12-03. Those items will go through priva... If you have ideas on a good way forward, please comment here.",
+        "trend_score": 49.11,
         "trend_breakdown": {
-          "freshness": 0.997,
+          "freshness": 0.992,
           "engagement": 0.046,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
@@ -424,24 +451,24 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "A Court Case Fits in a Context Window",
-        "url": "https://alec.is/posts/a-court-case-fits-in-a-context-window/",
-        "author": "arm32",
+        "title": "AI Doesn't Mean What You Think It Does",
+        "url": "https://cameronmpalmer.com/blog/ai-doesnt-mean-what-you-think-it-does/",
+        "author": "cameronmpalmer",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-02T17:10:55+00:00",
-        "summary": "Principal software engineer with deep experience in full-stack TypeScript, custom web browsers and real-time, media-focused systems.",
+        "published_at": "2026-12-03T21:04:49+00:00",
+        "summary": "How one narrow technology took over the name of an entire field, and why specificity is the best defense against AI hype.",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://alec.is/posts/a-court-case-fits-in-a-context-window/",
-          "page_title": "A Court Case Fits in a Context Window | Alec Armbruster",
-          "page_description": "Principal software engineer with deep experience in full-stack TypeScript, custom web browsers and real-time, media-focused systems.",
-          "page_excerpt": "I’m deep in a divorce right now, which means I’m deep in Craigslist room listings in Tucson.\n\nThe last one I went to see was $500. Not great. The homeowner has huge dogs she won’t breed but also won’t fix, and one of them is bleeding everywhereâshe’s constantly cleaning up after it. Every animal in the house is on a leash. Including the cat, a beautiful Russian Blue, who has apparently accepted this arrangement and hides in the cabinets with the leash hanging out the door. The place s...\n\nAt some point we ended up on a walk with one of her friends. Also newly divorced, happily so. Powerful looking. Mysterious, dark, maybe 50s but agelessâlooked great. A state attorney from California: moved to Tucson, bought a house, left Southern California in bad spirit over her divorce."
+          "resolved_url": "https://cameronmpalmer.com/blog/ai-doesnt-mean-what-you-think-it-does/",
+          "page_title": "AI Doesn’t Mean What You Think It Does | Cameron M. Palmer",
+          "page_description": "How one narrow technology took over the name of an entire field, and why specificity is the best defense against AI hype.",
+          "page_excerpt": "The term “artificial intelligence” has had its meaning changed significantly over the past three years. While, in colloquial use, AI used to refer to self-driving cars, recommendation systems, and data analytics models, it has increasingly narrowed to mean one small category of artificial intelligence: large language models (LLMs), specifically LLM-driven agents.\n\nArtificial intelligence (AI) is an umbrella term that can reference many different types of technology. The largest subset of modern AI is machine learning , which studies algorithms that learn from data. A subfield of machine learning, deep learning , uses neural networks to learn complex functions from large amounts of data. One type of deep learning architecture is the transformer , a neural...\n\nModern AI leaders have used glosslighting 2 — the use of a term ambiguously to support a narrative — to instill fear in the public, boost the perceived potential of their technology, and enrich themselves at the expense of other..."
         },
-        "content_context": "Principal software engineer with deep experience in full-stack TypeScript, custom web browsers and real-time, media-focused systems.\n\nI’m deep in a divorce right now, which means I’m deep in Craigslist room listings in Tucson. The last one I went to see was $500. Not great. The homeowner has huge dogs she won’t breed but also won’t fix, and one of them is bleeding everywhereâshe’s constantly cleaning up after it. Every animal in the house is on a leash. Including the cat, a beautiful Russian Blue, who has apparently accepted this arrangement and hides in the cabinets with the leash hanging out the door. The place s... At some point we ended up on a walk with one of her friends. Also newly divorced, happily so. Powerful looking. Mysterious, dark, maybe 50s but agelessâlooked great. A state attorney from California: moved to Tucson, bought a house, left Southern California in bad spirit over her divorce.",
-        "trend_score": 45.44,
+        "content_context": "How one narrow technology took over the name of an entire field, and why specificity is the best defense against AI hype.\n\nThe term “artificial intelligence” has had its meaning changed significantly over the past three years. While, in colloquial use, AI used to refer to self-driving cars, recommendation systems, and data analytics models, it has increasingly narrowed to mean one small category of artificial intelligence: large language models (LLMs), specifically LLM-driven agents. Artificial intelligence (AI) is an umbrella term that can reference many different types of technology. The largest subset of modern AI is machine learning , which studies algorithms that learn from data. A subfield of machine learning, deep learning , uses neural networks to learn complex functions from large amounts of data. One type of deep learning architecture is the transformer , a neural... Modern AI leaders have used glosslighting 2 — the use of a term ambiguously to support a narrative — to instill fear in the public, boost the perceived potential of their technology, and enrich themselves at the expense of other...",
+        "trend_score": 45.14,
         "trend_breakdown": {
-          "freshness": 0.998,
+          "freshness": 0.99,
           "engagement": 0.046,
           "topic_overlap": 0.2,
           "source_weight": 0.9,
@@ -452,138 +479,24 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "More precise map where cannabis consumption is legal in Germany",
-        "url": "https://bubatzblick.de/",
-        "author": "konstruction",
-        "score": 1,
-        "comment_count": 1,
-        "published_at": "2026-12-02T17:12:29+00:00",
-        "summary": "Karte der Cannabis-Verbotszonen: wo Kiffen in Sichtweite von Schulen, Spielplätzen und Sportstätten verboten ist – echte Sichtlinien statt 100-m-Kreise.",
-        "comment_highlights": [
-          "German law allows consumption of cannabis (e.g. smoking joints) in public outside \"forbidden zones\". Previous maps (Bubatzkarte) draw this at 100m around each building while this map computes actual sight lines. Open source, in Rust, somewhat efficient."
-        ],
-        "linked_context": {
-          "resolved_url": "https://bubatzblick.de/",
-          "page_title": "BubatzBlick – Bubatzkarte 2.0: wo Kiffen verboten ist",
-          "page_description": "Karte der Cannabis-Verbotszonen: wo Kiffen in Sichtweite von Schulen, Spielplätzen und Sportstätten verboten ist – echte Sichtlinien statt 100-m-Kreise.",
-          "page_excerpt": "BubatzBlick zeigt, wo der öffentliche Konsum von Cannabis nach § 5 KCanG verboten ist: in Sichtweite von Schulen, Kitas, Spielplätzen, Kinder- und Jugendeinrichtungen und öffentlich zugänglichen Sportstätten, höchstens 100 Meter vom Eingangsbereich, mit Gebäuden als Sichthindernis statt starrer Kreise. Dazu kommen Fußgängerzonen von 7 bis 20 Uhr und die örtlichen Verbote einzelner Städte. Die K...\n\nMehr: die 100-Meter-Regel erklärt , Kiffen in 42 Städten , Landesrecht der Bundesländer ."
-        },
-        "content_context": "Karte der Cannabis-Verbotszonen: wo Kiffen in Sichtweite von Schulen, Spielplätzen und Sportstätten verboten ist – echte Sichtlinien statt 100-m-Kreise.\n\nBubatzBlick zeigt, wo der öffentliche Konsum von Cannabis nach § 5 KCanG verboten ist: in Sichtweite von Schulen, Kitas, Spielplätzen, Kinder- und Jugendeinrichtungen und öffentlich zugänglichen Sportstätten, höchstens 100 Meter vom Eingangsbereich, mit Gebäuden als Sichthindernis statt starrer Kreise. Dazu kommen Fußgängerzonen von 7 bis 20 Uhr und die örtlichen Verbote einzelner Städte. Die K... Mehr: die 100-Meter-Regel erklärt , Kiffen in 42 Städten , Landesrecht der Bundesländer .\n\nHN comment: German law allows consumption of cannabis (e.g. smoking joints) in public outside \"forbidden zones\". Previous maps (Bubatzkarte) draw this at 100m around each building while this map computes actual sight lines. Open source, in Rust, somewhat efficient.",
-        "trend_score": 45.29,
-        "trend_breakdown": {
-          "freshness": 0.999,
-          "engagement": 0.083,
-          "topic_overlap": 0.125,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Nov. first month ever where average world temp. was 2C above preindustrial era",
-        "url": "https://www.theguardian.com/environment/2026/dec/02/average-world-temperature-hits-2c-above-preindustrial-era",
-        "author": "howard941",
+        "title": "One APE became 268M, and ApeChain is now switched off",
+        "url": "https://blog.everstrike.io/one-ape-became-268-million-and-apechain-is-now-switched-off-2/",
+        "author": "gertnygaard",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-02T17:13:30+00:00",
-        "summary": "Scientists say ‘deeply concerning’ figures may herald hotter planet unless fossil fuel emissions quickly phased out",
+        "published_at": "2026-12-03T21:19:03+00:00",
+        "summary": "What's been reported so far about the ApeChain exploit, in plain English.",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://www.theguardian.com/environment/2026/dec/02/average-world-temperature-hits-2c-above-preindustrial-era",
-          "page_title": "November first month ever where average world temperature was 2C above preindustrial era",
-          "page_description": "Scientists say ‘deeply concerning’ figures may herald hotter planet unless fossil fuel emissions quickly phased out",
-          "page_excerpt": "Scientists say ‘deeply concerning’ figures may herald hotter planet unless fossil fuel emissions quickly phased out\n\nThe world has experienced its first month with an average temperature of more than 2C (3.6F) above the preindustrial era.\n\nNovember had a daily average of 2.05C (3.7F) above the 1850-1900 baseline, according to preliminary data from the Copernicus Climate Change Service, the EU’s Earth observation programme."
+          "resolved_url": "https://blog.everstrike.io/one-ape-became-268-million-and-apechain-is-now-switched-off-2/",
+          "page_title": "One APE became 268 million, and ApeChain is now switched off",
+          "page_description": "What's been reported so far about the ApeChain exploit, in plain English.",
+          "page_excerpt": "What's been reported so far about the ApeChain exploit, in plain English.\n\nEarly days. This is built from public reports as of 3 December 2026. Yuga Labs says a full post-mortem is coming, and we'll update this post when it lands.\n\nOn 2 December, someone turned roughly one APE into about 268 million of them."
         },
-        "content_context": "Scientists say ‘deeply concerning’ figures may herald hotter planet unless fossil fuel emissions quickly phased out\n\nScientists say ‘deeply concerning’ figures may herald hotter planet unless fossil fuel emissions quickly phased out The world has experienced its first month with an average temperature of more than 2C (3.6F) above the preindustrial era. November had a daily average of 2.05C (3.7F) above the 1850-1900 baseline, according to preliminary data from the Copernicus Climate Change Service, the EU’s Earth observation programme.",
-        "trend_score": 45.19,
+        "content_context": "What's been reported so far about the ApeChain exploit, in plain English.\n\nWhat's been reported so far about the ApeChain exploit, in plain English. Early days. This is built from public reports as of 3 December 2026. Yuga Labs says a full post-mortem is coming, and we'll update this post when it lands. On 2 December, someone turned roughly one APE into about 268 million of them.",
+        "trend_score": 41.94,
         "trend_breakdown": {
-          "freshness": 0.999,
-          "engagement": 0.046,
-          "topic_overlap": 0.182,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "State of Open Source on Hugging Face: Fall 2026",
-        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-        "author": "theanonymousone",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-02T17:12:41+00:00",
-        "summary": "A Blog post by Hugging Face on Hugging Face",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-          "page_title": "State of Open Source on Hugging Face: Fall 2026",
-          "page_description": "A Blog post by Hugging Face on Hugging Face",
-          "page_excerpt": null
-        },
-        "content_context": "A Blog post by Hugging Face on Hugging Face",
-        "trend_score": 44.46,
-        "trend_breakdown": {
-          "freshness": 0.999,
-          "engagement": 0.046,
-          "topic_overlap": 0.143,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Show HN: A website that turns into a generative film if you leave it alone",
-        "url": "https://niceunderground.xyz/",
-        "author": "niceunderground",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-02T17:12:44+00:00",
-        "summary": "niceunderground is the practice of Antonio Pezzella, new media artist and creative technologist. Artworks that run on rules, data and people.",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://niceunderground.xyz/",
-          "page_title": "niceunderground · Antonio Pezzella, new media artist",
-          "page_description": "niceunderground is the practice of Antonio Pezzella, new media artist and creative technologist. Artworks that run on rules, data and people.",
-          "page_excerpt": "New media artist and creative technologist. Since 2013 I have been making interactive installations, web experiences and real-time visuals that start as experiments and are completed by the people who step in. This site needs JavaScript and WebGL to run."
-        },
-        "content_context": "niceunderground is the practice of Antonio Pezzella, new media artist and creative technologist. Artworks that run on rules, data and people.\n\nNew media artist and creative technologist. Since 2013 I have been making interactive installations, web experiences and real-time visuals that start as experiments and are completed by the people who step in. This site needs JavaScript and WebGL to run.",
-        "trend_score": 44.14,
-        "trend_breakdown": {
-          "freshness": 0.999,
-          "engagement": 0.046,
-          "topic_overlap": 0.125,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "The Unreasonable Effectiveness of Document.currentScript",
-        "url": "https://www.htmhell.dev/adventcalendar/2026/21/",
-        "author": "HotGarbage",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-02T17:07:27+00:00",
-        "summary": "A collection of bad practices in HTML, copied from real websites.",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://www.htmhell.dev/adventcalendar/2026/21/",
-          "page_title": "Conditionally loading images - HTMHell",
-          "page_description": "A collection of bad practices in HTML, copied from real websites.",
-          "page_excerpt": null
-        },
-        "content_context": "A collection of bad practices in HTML, copied from real websites.",
-        "trend_score": 41.75,
-        "trend_breakdown": {
-          "freshness": 0.995,
+          "freshness": 1.0,
           "engagement": 0.046,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
@@ -594,19 +507,110 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "The Game Theory of We're Doomed",
-        "url": "https://gavinq.substack.com/p/the-game-theory-of-were-doomed-holiday",
-        "author": "plutomeetsyou",
+        "title": "Autoresearch Is Goodhart on Autopilot",
+        "url": "https://chiefofautism.com/blog/autoresearch-loops/",
+        "author": "0x0ffh_local",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-02T17:06:01+00:00",
-        "summary": null,
-        "comment_highlights": [],
-        "linked_context": {},
-        "content_context": null,
-        "trend_score": 41.71,
+        "published_at": "2026-12-03T21:17:07+00:00",
+        "summary": "I helped Octra speed up decrypt from about 100 seconds to 6 with an autoresearch swarm. The lesson: autoresearch is Goodhart law, and the constraints are the real spec.",
+        "comment_highlights": [
+          "[dead]"
+        ],
+        "linked_context": {
+          "resolved_url": "https://chiefofautism.com/blog/autoresearch-loops/",
+          "page_title": "Autoresearch is Goodhart on autopilot",
+          "page_description": "I helped Octra speed up decrypt from about 100 seconds to 6 with an autoresearch swarm. The lesson: autoresearch is Goodhart law, and the constraints are the real spec.",
+          "page_excerpt": "This fall I set myself a goal: make decrypt in Octra faster. Decrypt moves money from a private balance to a public one, and it took about 100 seconds, because the wallet has to build a zero-knowledge proof first. I am not a cryptographer. The plan was to let an autoresearch swarm do the searching, and to keep the people who know the cryptography in the loop\n\nAn autoresearch loop is simple: an agent changes the code, a benchmark measures it, the change stays only if the number got better, and then it tries again, all night. The idea comes from autoresearch by Karpathy. I ran several agents at once, each on its own copy of the code, and the harness, never the agent, decided what to keep\n\nThe constraints for the first run were my own. With the same randomness, the new proofs had to be identical to the old ones byte for byte. The old verifier had to accept them. Checking a proof could get at most 10% slower. The benchmark and the test data were read-only. By the morning decrypt was man..."
+        },
+        "content_context": "I helped Octra speed up decrypt from about 100 seconds to 6 with an autoresearch swarm. The lesson: autoresearch is Goodhart law, and the constraints are the real spec.\n\nThis fall I set myself a goal: make decrypt in Octra faster. Decrypt moves money from a private balance to a public one, and it took about 100 seconds, because the wallet has to build a zero-knowledge proof first. I am not a cryptographer. The plan was to let an autoresearch swarm do the searching, and to keep the people who know the cryptography in the loop An autoresearch loop is simple: an agent changes the code, a benchmark measures it, the change stays only if the number got better, and then it tries again, all night. The idea comes from autoresearch by Karpathy. I ran several agents at once, each on its own copy of the code, and the harness, never the agent, decided what to keep The constraints for the first run were my own. With the same randomness, the new proofs had to be identical to the old ones byte for byte. The old verifier had to accept them. Checking a proof could get at most 10% slower. The benchmark and the test data were read-only. By the morning decrypt was man...\n\nHN comment: [dead]",
+        "trend_score": 41.88,
         "trend_breakdown": {
-          "freshness": 0.994,
+          "freshness": 0.998,
+          "engagement": 0.046,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark",
+        "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "author": "programLyrique",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-03T21:13:06+00:00",
+        "summary": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+          "page_title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding | Mistral",
+          "page_description": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+          "page_excerpt": "Keyrings introduces a distortion-free LLM watermarking method using Gumbel-max sampling with secret PRF keys, ensuring undistorted token distributions while maintaining diversity through multiple hidden keyrings and optional Gaussian-copula mixing. Its detector, TextOrca, provides exact conservative p-values via probability-binned weighting, outperforming existing detectors (including TextSeal’...\n\nKeyrings is a sampling-time watermark for LLM text, and TextOrca is its detector. Each token is drawn with the Gumbel-max trick , using Gumbel noise from a secret PRF keyed on the previous tokens, so every individual step is exactly distributed as the model's next-token law. There is no logit bias and no reweighting.\n\nKeyrings holds L keyrings of m keys and samples one hidden keyring per request, which restores diversity across repeated prompts. As an option, Keyrings can also mix the keyed Gaussian with private noise at correlation ρ (the Gaussian copula of AutoMark, Gloaguen, Staab and..."
+        },
+        "content_context": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.\n\nKeyrings introduces a distortion-free LLM watermarking method using Gumbel-max sampling with secret PRF keys, ensuring undistorted token distributions while maintaining diversity through multiple hidden keyrings and optional Gaussian-copula mixing. Its detector, TextOrca, provides exact conservative p-values via probability-binned weighting, outperforming existing detectors (including TextSeal’... Keyrings is a sampling-time watermark for LLM text, and TextOrca is its detector. Each token is drawn with the Gumbel-max trick , using Gumbel noise from a secret PRF keyed on the previous tokens, so every individual step is exactly distributed as the model's next-token law. There is no logit bias and no reweighting. Keyrings holds L keyrings of m keys and samples one hidden keyring per request, which restores diversity across repeated prompts. As an option, Keyrings can also mix the keyed Gaussian with private noise at correlation ρ (the Gaussian copula of AutoMark, Gloaguen, Staab and...",
+        "trend_score": 41.77,
+        "trend_breakdown": {
+          "freshness": 0.996,
+          "engagement": 0.046,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Looking Back on the 2026 Midterms",
+        "url": "https://www.anthropic.com/research/2026-midterms",
+        "author": "kagaherk",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-03T21:09:21+00:00",
+        "summary": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://www.anthropic.com/research/2026-midterms",
+          "page_title": "Looking back on the 2026 midterms",
+          "page_description": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+          "page_excerpt": "More people used Claude during the 2026 US midterms than during any previous US election. On Election Day, about 10% of US Claude.ai conversations touched on politics, broadly defined, and more than 5% were specifically about elections or voting. In this post, we look at what people asked and how that changed as Election Day approached.\n\nMost people came to Claude for information, such as how to register to vote or where candidates stood on an issue, rather than asking it to make a choice for them. But in lower-profile contests, such as judicial races and ballot measures, people were much more likely to ask Claude to help them weigh their options or decide whom or what to vote for. Looking at these patterns can help Anthropic a...\n\nEarlier this year, we wrote about our election safeguards and how we were preparing for the 2026 midterms . During the midterms, we also found that our safeguards pointed people to reliable sources of voting information, and that election-related misuse w..."
+        },
+        "content_context": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.\n\nMore people used Claude during the 2026 US midterms than during any previous US election. On Election Day, about 10% of US Claude.ai conversations touched on politics, broadly defined, and more than 5% were specifically about elections or voting. In this post, we look at what people asked and how that changed as Election Day approached. Most people came to Claude for information, such as how to register to vote or where candidates stood on an issue, rather than asking it to make a choice for them. But in lower-profile contests, such as judicial races and ballot measures, people were much more likely to ask Claude to help them weigh their options or decide whom or what to vote for. Looking at these patterns can help Anthropic a... Earlier this year, we wrote about our election safeguards and how we were preparing for the 2026 midterms . During the midterms, we also found that our safeguards pointed people to reliable sources of voting information, and that election-related misuse w...",
+        "trend_score": 41.66,
+        "trend_breakdown": {
+          "freshness": 0.993,
+          "engagement": 0.046,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Be brief. Be brilliant. Be gone. – by Yue Zhao",
+        "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+        "author": "yuezhao",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-03T21:08:14+00:00",
+        "summary": "How to communicate effectively to executives in high-stakes situations",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+          "page_title": "Be brief. Be brilliant. Be gone.",
+          "page_description": "How to communicate effectively to executives in high-stakes situations",
+          "page_excerpt": "👋 Hey there, I’m Lenny. Each week, I share deeply researched product, growth, and career advice. For more: Lenny’s Jobs | Lenny’s Podcast | Lennybot | How I AI | Become an AI-Native Builder and my other favorite AI/PM courses .\n\nP.S. Get a full free year of Notion, Lovable, Wispr Flow, Cursor, Linear, ElevenLabs, Higgsfield, OpenRouter, PostHog, Granola, Brain.fm, Waking Up, and more, by becoming an Insider subscriber (while supplies last). Learn more .\n\nCommunicating confidently with execs, especially on the spot, is one of the hardest skills to learn and often one of the biggest career unlocks. I was always really bad at it, particularly when I didn’t have time to prepare. Below, Yue Zhao shares a framework that you can use in meetings, email updates, or any situation when you need to give answers to or get them from senior leaders. She’s als..."
+        },
+        "content_context": "How to communicate effectively to executives in high-stakes situations\n\n👋 Hey there, I’m Lenny. Each week, I share deeply researched product, growth, and career advice. For more: Lenny’s Jobs | Lenny’s Podcast | Lennybot | How I AI | Become an AI-Native Builder and my other favorite AI/PM courses . P.S. Get a full free year of Notion, Lovable, Wispr Flow, Cursor, Linear, ElevenLabs, Higgsfield, OpenRouter, PostHog, Granola, Brain.fm, Waking Up, and more, by becoming an Insider subscriber (while supplies last). Learn more . Communicating confidently with execs, especially on the spot, is one of the hardest skills to learn and often one of the biggest career unlocks. I was always really bad at it, particularly when I didn’t have time to prepare. Below, Yue Zhao shares a framework that you can use in meetings, email updates, or any situation when you need to give answers to or get them from senior leaders. She’s als...",
+        "trend_score": 41.63,
+        "trend_breakdown": {
+          "freshness": 0.992,
           "engagement": 0.046,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
@@ -617,123 +621,23 @@
     ],
     "news": [
       {
-        "source": "AP News",
-        "category": "news",
-        "title": "Supreme Court weighs assault weapons bans in a major Second Amendment showdown - AP News",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjdTTkJCN2txanVXb0hjWEFmZ1ZmSGRFQWlVdVg2RmZLV3U4TEJjbENGZmsyajQydFRoZVVfS3c0MVpUSnhpQ1NNRVItdGFwV3lmUFJNeEVMRWtIdFpXb0xYa0FLUUVTSHNJT3ZpdkUxVDhCVUtaa2pMeU81RVNVTHRKMzEwZ0p2bWNsT1lOeVVoeHlFcnBBUUVsM1FueDBlQUVXaWhocWJjc3gxU29tU0ZJMm50dw?oc=5",
-        "published_at": "2026-12-02T17:01:00+00:00",
-        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Supreme Court weighs assault weapons bans in a major Second Amendment showdown；See more headlines & perspectives on Google News。",
-        "related_headlines": [
-          "Supreme Court weighs assault weapons bans in a major Second Amendment showdown",
-          "See more headlines & perspectives on Google News"
-        ],
-        "content_context": "Supreme Court weighs assault weapons bans in a major Second Amendment showdown - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Supreme Court weighs assault weapons bans in a major Second Amendment showdown；See more headlines & perspectives on Google News。\n\nRelated coverage: Supreme Court weighs assault weapons bans in a major Second Amendment showdown\n\nRelated coverage: See more headlines & perspectives on Google News",
-        "trend_score": 42.93,
-        "trend_breakdown": {
-          "freshness": 0.991,
-          "engagement": 0.0,
-          "topic_overlap": 0.455,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "WSJ",
-        "category": "news",
-        "title": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony — Live Updates - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUUt2SkIteVZOZmtkUk00d2JsaWp5M1J2NEZhaXBLZnRyTU1tbHphSUdIWG1jT0N1NzZ5VU1WSTEybHM0c2pEbEVOMVBhLVZzYTU1U1RrSUJGMXZfaS0zeXhoemJqaGRrQW5qQnRVYkRfNjhqRmo1UGJWcnNrdlZhSUd1d2czdUk?oc=5",
-        "published_at": "2026-12-02T14:39:00+00:00",
-        "summary": "WSJ 头条聚焦该事件，Google News 同时聚合到这些相关表述：Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony — Live Updates；Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’；Nvidia's Huang meets with top Democrat on House Intelligence Committee, drawing GOP chair's ire。",
-        "related_headlines": [
-          "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony — Live Updates",
-          "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-          "Nvidia's Huang meets with top Democrat on House Intelligence Committee, drawing GOP chair's ire",
-          "'I had a hard time believing what he was saying': Lawmakers are dissatisfied with Huang's testimony",
-          "Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors"
-        ],
-        "content_context": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony — Live Updates - WSJ\n\nWSJ 头条聚焦该事件，Google News 同时聚合到这些相关表述：Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony — Live Updates；Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’；Nvidia's Huang meets with top Democrat on House Intelligence Committee, drawing GOP chair's ire。\n\nRelated coverage: Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony — Live Updates\n\nRelated coverage: Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’\n\nRelated coverage: Nvidia's Huang meets with top Democrat on House Intelligence Committee, drawing GOP chair's ire\n\nRelated coverage: 'I had a hard time believing what he was saying': Lawmakers are dissatisfied with Huang's testimony\n\nRelated coverage: Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors",
-        "trend_score": 40.8,
-        "trend_breakdown": {
-          "freshness": 0.892,
-          "engagement": 0.0,
-          "topic_overlap": 0.154,
-          "source_weight": 0.8,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "finance",
-          "technology"
-        ]
-      },
-      {
-        "source": "The Washington Post",
-        "category": "news",
-        "title": "World’s largest wildlife crossing aims to ‘improve the dating lives’ of cougars - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY21oYlA5Nzh1VUpOcTRnbi1lSXV6TTFEVUo5Xy1JNFhyaE5tYzJwcEpmcFloa0w2dGJiRlZVSUtfTnpNNlFwbTlDTXQyQ0NuWDk1REtNWUMzVzVNWllBdml0b3p3c3dmM01VckkwTlNudHI5LXd4R3R5YVJST2tGWmFpU0V5QW9vZzN1eTl4ZVBra2dpdWRObzEtTW9neWg2VlQyX1lzTDZLLU9SVjg3Z09uUnJBMkE?oc=5",
-        "published_at": "2026-12-02T17:01:35+00:00",
-        "summary": "The Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：World’s largest wildlife crossing aims to ‘improve the dating lives’ of cougars；The World’s Largest Wildlife Crossing Is Opening Near Los Angeles；Wallis Annenberg Wildlife Crossing to open in Agoura Hills on Wednesday。",
-        "related_headlines": [
-          "World’s largest wildlife crossing aims to ‘improve the dating lives’ of cougars",
-          "The World’s Largest Wildlife Crossing Is Opening Near Los Angeles",
-          "Wallis Annenberg Wildlife Crossing to open in Agoura Hills on Wednesday",
-          "Opening day is here for the 101 Freeway wildlife crossing",
-          "World's Largest Wildlife Crossing Opens in Los Angeles"
-        ],
-        "content_context": "World’s largest wildlife crossing aims to ‘improve the dating lives’ of cougars - The Washington Post\n\nThe Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：World’s largest wildlife crossing aims to ‘improve the dating lives’ of cougars；The World’s Largest Wildlife Crossing Is Opening Near Los Angeles；Wallis Annenberg Wildlife Crossing to open in Agoura Hills on Wednesday。\n\nRelated coverage: World’s largest wildlife crossing aims to ‘improve the dating lives’ of cougars\n\nRelated coverage: The World’s Largest Wildlife Crossing Is Opening Near Los Angeles\n\nRelated coverage: Wallis Annenberg Wildlife Crossing to open in Agoura Hills on Wednesday\n\nRelated coverage: Opening day is here for the 101 Freeway wildlife crossing\n\nRelated coverage: World's Largest Wildlife Crossing Opens in Los Angeles",
-        "trend_score": 40.04,
-        "trend_breakdown": {
-          "freshness": 0.991,
-          "engagement": 0.0,
-          "topic_overlap": 0.273,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "The Washington Post",
-        "category": "news",
-        "title": "Rep. Ayanna Pressley released from hospital after ‘debilitating head pain’ - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWc5bkVxZmh2aE1xMkU1NzFwUTl3Q2R1ZHZ6anEzZmFIWDdyMjB3X01sY3pYTXQzWkw4TTYxUzJOdXUyOFppY1BnMU5zNXhmUXpfcnYtX2d1RHRLVFdteWxPUF9pbnhaY21NMFVORHhTUGJwRkRNbU1HZ3VEekp0M1lXWXI5bHhSN3k1RFNVRGdjbld4VHRIQlJPS3JWWE42dEJEdG9XT25OTG9VYnc?oc=5",
-        "published_at": "2026-12-02T15:44:01+00:00",
-        "summary": "The Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：Rep. Ayanna Pressley released from hospital after ‘debilitating head pain’；Ayanna Pressley hospitalized for ‘debilitating head pain’；Ayanna Pressley released from hospital after hypertension scare。",
-        "related_headlines": [
-          "Rep. Ayanna Pressley released from hospital after ‘debilitating head pain’",
-          "Ayanna Pressley hospitalized for ‘debilitating head pain’",
-          "Ayanna Pressley released from hospital after hypertension scare",
-          "Representative Pressley released from hospital in D.C. after being treated for ‘severe hypertension,’ spokesperson says",
-          "Massachusetts Rep. Ayanna Pressley is hospitalized after debilitating head pain during House votes"
-        ],
-        "content_context": "Rep. Ayanna Pressley released from hospital after ‘debilitating head pain’ - The Washington Post\n\nThe Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：Rep. Ayanna Pressley released from hospital after ‘debilitating head pain’；Ayanna Pressley hospitalized for ‘debilitating head pain’；Ayanna Pressley released from hospital after hypertension scare。\n\nRelated coverage: Rep. Ayanna Pressley released from hospital after ‘debilitating head pain’\n\nRelated coverage: Ayanna Pressley hospitalized for ‘debilitating head pain’\n\nRelated coverage: Ayanna Pressley released from hospital after hypertension scare\n\nRelated coverage: Representative Pressley released from hospital in D.C. after being treated for ‘severe hypertension,’ spokesperson says\n\nRelated coverage: Massachusetts Rep. Ayanna Pressley is hospitalized after debilitating head pain during House votes",
-        "trend_score": 38.1,
-        "trend_breakdown": {
-          "freshness": 0.937,
-          "engagement": 0.0,
-          "topic_overlap": 0.273,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
         "source": "NBC News",
         "category": "news",
-        "title": "Ohio county finds hundreds of missing ballots that appear to change an election result - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQjkxTnpUR181bDNCSG5ONGRXTnRia1hXVFBTandjTjdwSDdJS2N4VVRtenRGUEo4TWdsUldFQjkzVmE0cnpXaEdNOXJIeGRjMnVUSDN6alBReWpYd21Jb1FXellkTXJoTTJ1M3NLLWcteDJKMFBGdGdhUlkxTWZ4V043c05GOGJhWDUzY09lVnRpb19zc3FEM3Btc3lxNVprYmt2c3dXcm0zV2tKM1F6bnptT19hc05KeEsyLS10S3JibE0?oc=5",
-        "published_at": "2026-12-02T15:27:00+00:00",
-        "summary": "NBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Ohio county finds hundreds of missing ballots that appear to change an election result；State team coming to Lucas County, firings expected after elections board error flips race；Lucas County certified incomplete election results, declaring wrong winner in House race。",
+        "title": "Fort Hood gunman appeals to Supreme Court to delay his Saturday execution - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYlhWcEJDZFVfQ2RaTm1Kc2ZNdkR6ekZaMjR2akJEdnpCakRfdEpVc2hEU2NKNFpyR1g4b3lTLTE0Q1Jwck9lTnM0NS01WTY3VDZ6MmJER0ZrakxCU1NfRUY5bmp2eDF6MGZWVVJCMTFjUGtBRk5UMkdFM29zR1BPTGdwU1Z2eC1NT200TlhSa2I3WU1KOE1INkRBNjBrZnVmRlhQdHZHMXNFdTBSTlhySF9NZEJqdkc0Mmc0OXZkRDFRUm1ZRVo5eg?oc=5",
+        "published_at": "2026-12-03T20:05:00+00:00",
+        "summary": "NBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Fort Hood gunman appeals to Supreme Court to delay his Saturday execution；Fort Hood shooter Nidal Hasan files emergency Supreme Court appeal seeking to pause his firing squad execution；Public firing squad execution scheduled for Fort Hood shooter Nidal Hasan。",
         "related_headlines": [
-          "Ohio county finds hundreds of missing ballots that appear to change an election result",
-          "State team coming to Lucas County, firings expected after elections board error flips race",
-          "Lucas County certified incomplete election results, declaring wrong winner in House race",
-          "Lucas County Board of Elections apologizes after 2,567 early-voting ballots omitted, and then amended",
-          "Ohio secretary of state calls for new leadership at Lucas County Board of Elections following counting issue that flipped lead in Ohio House race"
+          "Fort Hood gunman appeals to Supreme Court to delay his Saturday execution",
+          "Fort Hood shooter Nidal Hasan files emergency Supreme Court appeal seeking to pause his firing squad execution",
+          "Public firing squad execution scheduled for Fort Hood shooter Nidal Hasan",
+          "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal",
+          "Fort Hood Shooter Set to Be Executed on Saturday by Firing Squad"
         ],
-        "content_context": "Ohio county finds hundreds of missing ballots that appear to change an election result - NBC News\n\nNBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Ohio county finds hundreds of missing ballots that appear to change an election result；State team coming to Lucas County, firings expected after elections board error flips race；Lucas County certified incomplete election results, declaring wrong winner in House race。\n\nRelated coverage: Ohio county finds hundreds of missing ballots that appear to change an election result\n\nRelated coverage: State team coming to Lucas County, firings expected after elections board error flips race\n\nRelated coverage: Lucas County certified incomplete election results, declaring wrong winner in House race\n\nRelated coverage: Lucas County Board of Elections apologizes after 2,567 early-voting ballots omitted, and then amended\n\nRelated coverage: Ohio secretary of state calls for new leadership at Lucas County Board of Elections following counting issue that flipped lead in Ohio House race",
-        "trend_score": 35.98,
+        "content_context": "Fort Hood gunman appeals to Supreme Court to delay his Saturday execution - NBC News\n\nNBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Fort Hood gunman appeals to Supreme Court to delay his Saturday execution；Fort Hood shooter Nidal Hasan files emergency Supreme Court appeal seeking to pause his firing squad execution；Public firing squad execution scheduled for Fort Hood shooter Nidal Hasan。\n\nRelated coverage: Fort Hood gunman appeals to Supreme Court to delay his Saturday execution\n\nRelated coverage: Fort Hood shooter Nidal Hasan files emergency Supreme Court appeal seeking to pause his firing squad execution\n\nRelated coverage: Public firing squad execution scheduled for Fort Hood shooter Nidal Hasan\n\nRelated coverage: Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal\n\nRelated coverage: Fort Hood Shooter Set to Be Executed on Saturday by Firing Squad",
+        "trend_score": 36.8,
         "trend_breakdown": {
-          "freshness": 0.925,
+          "freshness": 0.948,
           "engagement": 0.0,
           "topic_overlap": 0.167,
           "source_weight": 0.8,
@@ -742,50 +646,25 @@
         "domains": []
       },
       {
-        "source": "NBC News",
+        "source": "AP News",
         "category": "news",
-        "title": "Massive Southern California storm unleashed mudslides and widespread flooding - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVGwtT0x3ZzR5cWc2THNPSGZKT19ZWUljbFlGa2JqWnU0OGpVMXEzSmthTGZ0YndkeENfS3Z5dU1iOWpZQXlHaHZpaHRCZ21JeWtLLU1sQk1qdEhENXAtelo3Qmc5LXRUMnBHMG5ZVS04VDhqM2tGdEl5OWlQbXdIdy1KSU9IMnMxUG1LRkR1VHFmLUtPTnhBb2d0WFkxOWJ1UU9rcDRHR1lld0g5Tng0?oc=5",
-        "published_at": "2026-12-02T14:33:43+00:00",
-        "summary": "NBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Massive Southern California storm unleashed mudslides and widespread flooding；SoCal reels from widespread flooding, mudflows, rescues in Ventura County；California Storm’s Rain Totals Set Records in Los Angeles and Beyond。",
+        "title": "Judge will consider halting Washington's voter-approved ban on transgender athletes in girls sports - AP News",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGdaOElpWHZHbWdfcDhTeEU4cFllTUl6ZHdBTWJUNzdIZVJ5MVhnVDZ2M1ZNTGJqOWp4Snk3ZF9sNXdqRFpKT0d6YmNoVFF1TXJDQUpwV0lqanphU1E2Zlh4OU9xc0hIRjdsOS1ydmZ6Y2M1S3dnQ1hpLVFWRUhnZnV0NVJ1VTVPYkZhWEI5R3NjUktnMTJRQmtPQU5BQ3Nqa1J1ejM0UGE0enZQSnc?oc=5",
+        "published_at": "2026-12-03T20:51:00+00:00",
+        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Judge will consider halting Washington's voter-approved ban on transgender athletes in girls sports；Pressure builds before crucial court hearing on Initiative 638；Ruling on Washington's transgender athletes case expected Thursday。",
         "related_headlines": [
-          "Massive Southern California storm unleashed mudslides and widespread flooding",
-          "SoCal reels from widespread flooding, mudflows, rescues in Ventura County",
-          "California Storm’s Rain Totals Set Records in Los Angeles and Beyond",
-          "After a day of flooding and debris flows in SoCal, the rain is moving out. Here's where things stand",
-          "Dramatic video shows floodwaters in Ventura County woman's condo, garage"
+          "Judge will consider halting Washington's voter-approved ban on transgender athletes in girls sports",
+          "Pressure builds before crucial court hearing on Initiative 638",
+          "Ruling on Washington's transgender athletes case expected Thursday",
+          "King County judge could put Washington's voter-approved girls sports law on hold",
+          "Washington's ban on trans girls in girls' sports faces key court ruling"
         ],
-        "content_context": "Massive Southern California storm unleashed mudslides and widespread flooding - NBC News\n\nNBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Massive Southern California storm unleashed mudslides and widespread flooding；SoCal reels from widespread flooding, mudflows, rescues in Ventura County；California Storm’s Rain Totals Set Records in Los Angeles and Beyond。\n\nRelated coverage: Massive Southern California storm unleashed mudslides and widespread flooding\n\nRelated coverage: SoCal reels from widespread flooding, mudflows, rescues in Ventura County\n\nRelated coverage: California Storm’s Rain Totals Set Records in Los Angeles and Beyond\n\nRelated coverage: After a day of flooding and debris flows in SoCal, the rain is moving out. Here's where things stand\n\nRelated coverage: Dramatic video shows floodwaters in Ventura County woman's condo, garage",
-        "trend_score": 35.18,
+        "content_context": "Judge will consider halting Washington's voter-approved ban on transgender athletes in girls sports - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Judge will consider halting Washington's voter-approved ban on transgender athletes in girls sports；Pressure builds before crucial court hearing on Initiative 638；Ruling on Washington's transgender athletes case expected Thursday。\n\nRelated coverage: Judge will consider halting Washington's voter-approved ban on transgender athletes in girls sports\n\nRelated coverage: Pressure builds before crucial court hearing on Initiative 638\n\nRelated coverage: Ruling on Washington's transgender athletes case expected Thursday\n\nRelated coverage: King County judge could put Washington's voter-approved girls sports law on hold\n\nRelated coverage: Washington's ban on trans girls in girls' sports faces key court ruling",
+        "trend_score": 36.52,
         "trend_breakdown": {
-          "freshness": 0.888,
+          "freshness": 0.98,
           "engagement": 0.0,
-          "topic_overlap": 0.2,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "The Guardian",
-        "category": "news",
-        "title": "Russia’s war against Ukraine could spread across the globe, US warns - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHBZdVlsWV9DMTZELWZvakdENVZURldDRnh6eUYzaWV3N0M4MG1qMHZDWHRNS1FRSXI2MUtPazJ5RmZxX3JUUTdiS2ZRZEI3MndicmNWRnVSZjVXdkxzbWlYSjRaV2M0WEwzV0QwLU5XMzNoM0FSelh5QWlMc2hxVHRKM0toYjY2dG0xSkRGSzZUQQ?oc=5",
-        "published_at": "2026-12-02T15:01:00+00:00",
-        "summary": "The Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：Russia’s war against Ukraine could spread across the globe, US warns；Rubio warns of ‘unimaginable’ dangers of Ukraine war spreading；Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers。",
-        "related_headlines": [
-          "Russia’s war against Ukraine could spread across the globe, US warns",
-          "Rubio warns of ‘unimaginable’ dangers of Ukraine war spreading",
-          "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers",
-          "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-          "Rubio warns of a growing risk of Ukraine war spreading to other countries"
-        ],
-        "content_context": "Russia’s war against Ukraine could spread across the globe, US warns - The Guardian\n\nThe Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：Russia’s war against Ukraine could spread across the globe, US warns；Rubio warns of ‘unimaginable’ dangers of Ukraine war spreading；Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers。\n\nRelated coverage: Russia’s war against Ukraine could spread across the globe, US warns\n\nRelated coverage: Rubio warns of ‘unimaginable’ dangers of Ukraine war spreading\n\nRelated coverage: Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers\n\nRelated coverage: Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders\n\nRelated coverage: Rubio warns of a growing risk of Ukraine war spreading to other countries",
-        "trend_score": 32.66,
-        "trend_breakdown": {
-          "freshness": 0.907,
-          "engagement": 0.0,
-          "topic_overlap": 0.0,
+          "topic_overlap": 0.077,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
@@ -794,23 +673,70 @@
       {
         "source": "CBS News",
         "category": "news",
-        "title": "Supreme Court weighs seizure of Alaska pilot's plane over beer on board: \"Most dangerous six-pack in history\" - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYW00cUpjVVZzSlpFaXVGZzNfeEFvVEFZdzctQVFFdEdKYWhkZnVVcnUwci00eksxUUtaV3lQVTJZNzY5M0tBRzBKaGV0bUg4dHFyRzNqdkNVY3oxV2NWSEluOUVBeFpqcmF0aHhGU19fWDVWaFpoTk9JdFJ4eTNGOWxvTlR2Yy14ajk4VjlIN1pLT2U1cWI2bEktdHNzWnlOTnJDRU9JUXVvWUVub3c?oc=5",
-        "published_at": "2026-12-02T11:41:56+00:00",
-        "summary": "CBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Supreme Court weighs seizure of Alaska pilot's plane over beer on board: \"Most dangerous six-pack in history\"；Supreme Court may allow Alaskan bush pilot whose plane was confiscated over a six-pack to continue his fight；Opinion | The Supreme Court weighs ‘the most dangerous six-pack in history’。",
+        "title": "Trump expected to issue more than 60 pardons and commutations, sources say - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VZ2daOWJzRDNYVFRwYWhUS0V4UUxfeFR3TmMxYllyQ0p5NXpuXzQyejlCazNqam8zTl9xVWpMdTI2OUhyX1phZXVKMktEaHNhaV9LNEJqUGpJSXFQNE45dmw1azZsSVZjRjlj?oc=5",
+        "published_at": "2026-12-03T18:42:00+00:00",
+        "summary": "CBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump expected to issue more than 60 pardons and commutations, sources say；See more headlines & perspectives on Google News。",
         "related_headlines": [
-          "Supreme Court weighs seizure of Alaska pilot's plane over beer on board: \"Most dangerous six-pack in history\"",
-          "Supreme Court may allow Alaskan bush pilot whose plane was confiscated over a six-pack to continue his fight",
-          "Opinion | The Supreme Court weighs ‘the most dangerous six-pack in history’",
-          "Supreme Court split over Alaska’s seizure of man’s plane for smuggled beers",
-          "Why Clarence Thomas asked about seizing cars for weed brownies, and why it might not matter"
+          "Trump expected to issue more than 60 pardons and commutations, sources say",
+          "See more headlines & perspectives on Google News"
         ],
-        "content_context": "Supreme Court weighs seizure of Alaska pilot's plane over beer on board: \"Most dangerous six-pack in history\" - CBS News\n\nCBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Supreme Court weighs seizure of Alaska pilot's plane over beer on board: \"Most dangerous six-pack in history\"；Supreme Court may allow Alaskan bush pilot whose plane was confiscated over a six-pack to continue his fight；Opinion | The Supreme Court weighs ‘the most dangerous six-pack in history’。\n\nRelated coverage: Supreme Court weighs seizure of Alaska pilot's plane over beer on board: \"Most dangerous six-pack in history\"\n\nRelated coverage: Supreme Court may allow Alaskan bush pilot whose plane was confiscated over a six-pack to continue his fight\n\nRelated coverage: Opinion | The Supreme Court weighs ‘the most dangerous six-pack in history’\n\nRelated coverage: Supreme Court split over Alaska’s seizure of man’s plane for smuggled beers\n\nRelated coverage: Why Clarence Thomas asked about seizing cars for weed brownies, and why it might not matter",
-        "trend_score": 32.39,
+        "content_context": "Trump expected to issue more than 60 pardons and commutations, sources say - CBS News\n\nCBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump expected to issue more than 60 pardons and commutations, sources say；See more headlines & perspectives on Google News。\n\nRelated coverage: Trump expected to issue more than 60 pardons and commutations, sources say\n\nRelated coverage: See more headlines & perspectives on Google News",
+        "trend_score": 34.97,
         "trend_breakdown": {
-          "freshness": 0.769,
+          "freshness": 0.891,
           "engagement": 0.0,
-          "topic_overlap": 0.294,
+          "topic_overlap": 0.182,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "Politico",
+        "category": "news",
+        "title": "Thune: Funding deal needs to be finalized this weekend - Politico",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWduMTFvOS1vOE9veE50QjBFLW9oVVcwTXVjVnNyOFFTWXBDTkg1N29VU2hVM1pxeXN5WTBjM0xNaUdxMDBxRDhYNHhTUF9VWGxjWjVhMlFiVkg3VHFNRGIwVHBfQm9VSXVvaldNVW9GVEI1c2Vhc2RwZnVNQUhWR3hxTDBQT1BtQ1hXQzZPODlzRElEWHZRaw?oc=5",
+        "published_at": "2026-12-03T19:10:06+00:00",
+        "summary": "Politico 头条聚焦该事件，Google News 同时聚合到这些相关表述：Thune: Funding deal needs to be finalized this weekend；Democrats Cool to Shutdown Fight Over Defunding the Iran War；How Congress Can Use the Funding Deadline to Constrain the Iran War。",
+        "related_headlines": [
+          "Thune: Funding deal needs to be finalized this weekend",
+          "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
+          "How Congress Can Use the Funding Deadline to Constrain the Iran War",
+          "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+          "Senate Democrats propose adding Iran War funding restrictions to CR"
+        ],
+        "content_context": "Thune: Funding deal needs to be finalized this weekend - Politico\n\nPolitico 头条聚焦该事件，Google News 同时聚合到这些相关表述：Thune: Funding deal needs to be finalized this weekend；Democrats Cool to Shutdown Fight Over Defunding the Iran War；How Congress Can Use the Funding Deadline to Constrain the Iran War。\n\nRelated coverage: Thune: Funding deal needs to be finalized this weekend\n\nRelated coverage: Democrats Cool to Shutdown Fight Over Defunding the Iran War\n\nRelated coverage: How Congress Can Use the Funding Deadline to Constrain the Iran War\n\nRelated coverage: Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade\n\nRelated coverage: Senate Democrats propose adding Iran War funding restrictions to CR",
+        "trend_score": 32.76,
+        "trend_breakdown": {
+          "freshness": 0.91,
+          "engagement": 0.0,
+          "topic_overlap": 0.0,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "Forbes",
+        "category": "news",
+        "title": "Senate Banking Committee OKs Lutnick Subpoena - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTctd0RUb2VERU80dTBtYmtmVE9vYU1fT1B4OGNlSUlMeGFkTWtuY21zQlJPUVZWeEFHR1F0WXhKa1BrQ19WWlNicFdJcW9ia0Fkd2RISUdGaUZBa0RUclVFUS0zLWJucmlaaW1pdXdYcDR3YU1GM0JrVjdSOWN3SzJnd0l5b18zbU0xcUFVbnpwQW9HMFE?oc=5",
+        "published_at": "2026-12-03T18:59:00+00:00",
+        "summary": "Forbes 头条聚焦该事件，Google News 同时聚合到这些相关表述：Senate Banking Committee OKs Lutnick Subpoena；Senate GOP tempers boil over Lutnick’s role in Nvidia chips scandal；How Lutnick went from \"no\" to \"LFG\" on Jensen Huang testimony。",
+        "related_headlines": [
+          "Senate Banking Committee OKs Lutnick Subpoena",
+          "Senate GOP tempers boil over Lutnick’s role in Nvidia chips scandal",
+          "How Lutnick went from \"no\" to \"LFG\" on Jensen Huang testimony",
+          "Senate panel votes to authorize subpoena for Howard Lutnick",
+          "Lutnick, deputies impeded probes into Nvidia chip smuggling, insiders say: \"Cases died inside Commerce\""
+        ],
+        "content_context": "Senate Banking Committee OKs Lutnick Subpoena - Forbes\n\nForbes 头条聚焦该事件，Google News 同时聚合到这些相关表述：Senate Banking Committee OKs Lutnick Subpoena；Senate GOP tempers boil over Lutnick’s role in Nvidia chips scandal；How Lutnick went from \"no\" to \"LFG\" on Jensen Huang testimony。\n\nRelated coverage: Senate Banking Committee OKs Lutnick Subpoena\n\nRelated coverage: Senate GOP tempers boil over Lutnick’s role in Nvidia chips scandal\n\nRelated coverage: How Lutnick went from \"no\" to \"LFG\" on Jensen Huang testimony\n\nRelated coverage: Senate panel votes to authorize subpoena for Howard Lutnick\n\nRelated coverage: Lutnick, deputies impeded probes into Nvidia chip smuggling, insiders say: \"Cases died inside Commerce\"",
+        "trend_score": 32.49,
+        "trend_breakdown": {
+          "freshness": 0.902,
+          "engagement": 0.0,
+          "topic_overlap": 0.0,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
@@ -819,48 +745,123 @@
       {
         "source": "The New York Times",
         "category": "news",
-        "title": "Jimmy Kimmel Is Floored Over a Rug with Trump’s Face on It - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa0Iwc0ZHZHFDSVg5cndGVVFEME5wMF93WHRRTHo2YTVFMFh2bDR5dk9DaEhlVWptMmZJSUFkbl93WWtZaUxKWldncGRWTG13STZ2aWY0ZmF2T1JTR0pLeTBpRmF6RVdTdXpFblJ5VE12MGRFUFJoVklZUG5UaXl1T3dzbzZWR2dsd0Rz?oc=5",
-        "published_at": "2026-12-02T06:34:58+00:00",
-        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Jimmy Kimmel Is Floored Over a Rug with Trump’s Face on It；Azerbaijan Is America’s Gateway To The Heart Of Eurasia；Trump was gifted a large rug with his face on it, calling it a ‘magnificent masterpiece’。",
+        "title": "In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb09xNVUwZGJka0UzbHhEUzNmYkNfU2YzQTVySEdhQWNwUDA4NnlrOFh4cFRvaWVVd1ZPb1M5eDdHMGxvV1RBdjVmOFdtcWE4WTZGZ0t0YUw4a1RqUDZ6VG1wT0hoeE1uTllnZVhONTVmNGd3SVFFenlCdFUtQlMzWA?oc=5",
+        "published_at": "2026-12-03T17:01:53+00:00",
+        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure；Brett Kavanaugh’s pro-Second Amendment history comes to the fore in AR-15 case；US Supreme Court divided over bans on assault-style rifles used in many mass shootings。",
         "related_headlines": [
-          "Jimmy Kimmel Is Floored Over a Rug with Trump’s Face on It",
-          "Azerbaijan Is America’s Gateway To The Heart Of Eurasia",
-          "Trump was gifted a large rug with his face on it, calling it a ‘magnificent masterpiece’",
-          "WATCH: Trump signs notice to Congress in move to end restrictions on Azerbaijan",
-          "Trump grumbles about Nobel Prize in meeting with Azerbaijani president"
+          "In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure",
+          "Brett Kavanaugh’s pro-Second Amendment history comes to the fore in AR-15 case",
+          "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+          "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+          "School shootings hang over a solemn argument"
         ],
-        "content_context": "Jimmy Kimmel Is Floored Over a Rug with Trump’s Face on It - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Jimmy Kimmel Is Floored Over a Rug with Trump’s Face on It；Azerbaijan Is America’s Gateway To The Heart Of Eurasia；Trump was gifted a large rug with his face on it, calling it a ‘magnificent masterpiece’。\n\nRelated coverage: Jimmy Kimmel Is Floored Over a Rug with Trump’s Face on It\n\nRelated coverage: Azerbaijan Is America’s Gateway To The Heart Of Eurasia\n\nRelated coverage: Trump was gifted a large rug with his face on it, calling it a ‘magnificent masterpiece’\n\nRelated coverage: WATCH: Trump signs notice to Congress in move to end restrictions on Azerbaijan\n\nRelated coverage: Trump grumbles about Nobel Prize in meeting with Azerbaijani president",
-        "trend_score": 24.81,
+        "content_context": "In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure；Brett Kavanaugh’s pro-Second Amendment history comes to the fore in AR-15 case；US Supreme Court divided over bans on assault-style rifles used in many mass shootings。\n\nRelated coverage: In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure\n\nRelated coverage: Brett Kavanaugh’s pro-Second Amendment history comes to the fore in AR-15 case\n\nRelated coverage: US Supreme Court divided over bans on assault-style rifles used in many mass shootings\n\nRelated coverage: SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers\n\nRelated coverage: School shootings hang over a solemn argument",
+        "trend_score": 29.56,
         "trend_breakdown": {
-          "freshness": 0.556,
+          "freshness": 0.821,
           "engagement": 0.0,
-          "topic_overlap": 0.3,
+          "topic_overlap": 0.0,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
         "domains": []
       },
       {
-        "source": "Chicago Sun-Times",
+        "source": "NBC News",
         "category": "news",
-        "title": "‘Broadview 6’ judge threatens feds with sanctions ahead of high-stakes showdown with Boutros - Chicago Sun-Times",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWEJDVTctVnZkTUV4Q0ppdlg3SFM5ODZ3RGdKSWI1VkNtX01ZNUlmZFo0VG5PMVNVSFlhNWRpbS1rSUw1OHBHQ1dyVWtFS3BXVHhPNWlmZmtBMkhrSkdxYndTN0F0QnhEdElBVjBkMGt0NnBqQTNURmNSeWxaRFNEM2hn?oc=5",
-        "published_at": "2026-12-02T02:01:00+00:00",
-        "summary": "Chicago Sun-Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：‘Broadview 6’ judge threatens feds with sanctions ahead of high-stakes showdown with Boutros；U.S. Attorney Andrew Boutros to Face Misconduct Claims Over Failed ‘Broadview Six’ Case；A failed case against ICE protesters puts Trump’s top Chicago prosecutor under scrutiny。",
+        "title": "California storms may be just the start of this El Niño winter — here’s what to expect - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNakcwM3E0MEZ3Y0dzUHBMaEh1NzhvSUp3ZVZodURMWlI0SVh1NlFWaGg0UXRTd0JGaFVLejJQTmJ6MkZ5U1M5b0dzeUFsRzVDQktCTGwydXg4SFBkNXBDYzY1ZWJScVRIZVotaHNGV2V5ZmhEYUY0amNwdFBjTkhzSGRQNjlsUVNpUHlxMUlHMWJTVERkLUFoVF9CeWd4a2I4?oc=5",
+        "published_at": "2026-12-03T14:37:59+00:00",
+        "summary": "NBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：California storms may be just the start of this El Niño winter — here’s what to expect；Effects of the Strongest El Niño on Record Will Last Well Into 2027；Record-breaking El Niño pushes global temperatures to new heights。",
         "related_headlines": [
-          "‘Broadview 6’ judge threatens feds with sanctions ahead of high-stakes showdown with Boutros",
-          "U.S. Attorney Andrew Boutros to Face Misconduct Claims Over Failed ‘Broadview Six’ Case",
-          "A failed case against ICE protesters puts Trump’s top Chicago prosecutor under scrutiny",
-          "Chicago’s top federal prosecutor set to explain his conduct in a case that fell apart",
-          "‘Broadview Six’ Judge Calls DOJ Bid to Block Testimony in High-Stakes Hearing ‘Overbroad,’ Warns of Sanctions"
+          "California storms may be just the start of this El Niño winter — here’s what to expect",
+          "Effects of the Strongest El Niño on Record Will Last Well Into 2027",
+          "Record-breaking El Niño pushes global temperatures to new heights",
+          "Why This Year’s El Niño Is So Terrifying",
+          "Record El Nino Fuels Extremes As Global Heat Rises"
         ],
-        "content_context": "‘Broadview 6’ judge threatens feds with sanctions ahead of high-stakes showdown with Boutros - Chicago Sun-Times\n\nChicago Sun-Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：‘Broadview 6’ judge threatens feds with sanctions ahead of high-stakes showdown with Boutros；U.S. Attorney Andrew Boutros to Face Misconduct Claims Over Failed ‘Broadview Six’ Case；A failed case against ICE protesters puts Trump’s top Chicago prosecutor under scrutiny。\n\nRelated coverage: ‘Broadview 6’ judge threatens feds with sanctions ahead of high-stakes showdown with Boutros\n\nRelated coverage: U.S. Attorney Andrew Boutros to Face Misconduct Claims Over Failed ‘Broadview Six’ Case\n\nRelated coverage: A failed case against ICE protesters puts Trump’s top Chicago prosecutor under scrutiny\n\nRelated coverage: Chicago’s top federal prosecutor set to explain his conduct in a case that fell apart\n\nRelated coverage: ‘Broadview Six’ Judge Calls DOJ Bid to Block Testimony in High-Stakes Hearing ‘Overbroad,’ Warns of Sanctions",
-        "trend_score": 15.62,
+        "content_context": "California storms may be just the start of this El Niño winter — here’s what to expect - NBC News\n\nNBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：California storms may be just the start of this El Niño winter — here’s what to expect；Effects of the Strongest El Niño on Record Will Last Well Into 2027；Record-breaking El Niño pushes global temperatures to new heights。\n\nRelated coverage: California storms may be just the start of this El Niño winter — here’s what to expect\n\nRelated coverage: Effects of the Strongest El Niño on Record Will Last Well Into 2027\n\nRelated coverage: Record-breaking El Niño pushes global temperatures to new heights\n\nRelated coverage: Why This Year’s El Niño Is So Terrifying\n\nRelated coverage: Record El Nino Fuels Extremes As Global Heat Rises",
+        "trend_score": 29.16,
         "trend_breakdown": {
-          "freshness": 0.366,
+          "freshness": 0.721,
+          "engagement": 0.0,
+          "topic_overlap": 0.2,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "Newser",
+        "category": "news",
+        "title": "Duffy: L3Harris Won't Give Up Logs From FAA Ground Stop - Newser",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMUV0R2E2eVJzQjk4LS1fdExiRjd3LWpCbGxac2VpOG4zWXptbWhTdEo1Um1ZZk1feVZKeFoya2IycDRvbF9rV3VlWDNhRkpJdHEwcjJfT1N6ZXBxaW1UdTRNb09ub0JGcFhZQlRmM045SGJKaHFiOGRUZWtlSl84NGZyMW1TQldNUG9Zc0p6OEY1WVJIWDR1bC1n?oc=5",
+        "published_at": "2026-12-03T14:01:00+00:00",
+        "summary": "Newser 头条聚焦该事件，Google News 同时聚合到这些相关表述：Duffy: L3Harris Won't Give Up Logs From FAA Ground Stop；L3Harris refuses to turn over logs from November ground stop issue, US says；Transportation Secretary Duffy blames L3Harris for issue that led to nationwide ground stop。",
+        "related_headlines": [
+          "Duffy: L3Harris Won't Give Up Logs From FAA Ground Stop",
+          "L3Harris refuses to turn over logs from November ground stop issue, US says",
+          "Transportation Secretary Duffy blames L3Harris for issue that led to nationwide ground stop",
+          "Trump Administration Calls for Probe of Contractor Behind Air-Traffic Outage | The 10-Point for Dec. 3",
+          "Duffy admits FAA lacked oversight in tussle with Duckworth"
+        ],
+        "content_context": "Duffy: L3Harris Won't Give Up Logs From FAA Ground Stop - Newser\n\nNewser 头条聚焦该事件，Google News 同时聚合到这些相关表述：Duffy: L3Harris Won't Give Up Logs From FAA Ground Stop；L3Harris refuses to turn over logs from November ground stop issue, US says；Transportation Secretary Duffy blames L3Harris for issue that led to nationwide ground stop。\n\nRelated coverage: Duffy: L3Harris Won't Give Up Logs From FAA Ground Stop\n\nRelated coverage: L3Harris refuses to turn over logs from November ground stop issue, US says\n\nRelated coverage: Transportation Secretary Duffy blames L3Harris for issue that led to nationwide ground stop\n\nRelated coverage: Trump Administration Calls for Probe of Contractor Behind Air-Traffic Outage | The 10-Point for Dec. 3\n\nRelated coverage: Duffy admits FAA lacked oversight in tussle with Duckworth",
+        "trend_score": 26.81,
+        "trend_breakdown": {
+          "freshness": 0.695,
+          "engagement": 0.0,
+          "topic_overlap": 0.111,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "AP News",
+        "category": "news",
+        "title": "Energy developers, lawmakers find common ground on permitting changes after years of failed efforts - AP News",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNFA3SVBlRVdpUVRRSXEwNGxXbW5hR293NExxc1JCSnFHVG9yNGIzMlp3UFdiWEdzeU9WOFRMbWNUVkZ6NDkxOUUwNzh3cC1iRktaRUFqUHdCd1pxbHBHSWFZMnVGeUtsTVUzYU54dEpqTnFtQWExNDFjX3ZwSklqQ1hVRXVnRVd2R2FHV0VucTZfV0R5WTdtcXdHT1Z2cUdfYjQ1eUhMaVZkUQ?oc=5",
+        "published_at": "2026-12-03T12:37:00+00:00",
+        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Energy developers, lawmakers find common ground on permitting changes after years of failed efforts；Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews；Trump signs Baaja energy permitting bill into law despite environmental concerns。",
+        "related_headlines": [
+          "Energy developers, lawmakers find common ground on permitting changes after years of failed efforts",
+          "Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews",
+          "Trump signs Baaja energy permitting bill into law despite environmental concerns",
+          "‘We Feel Betrayed’: Native Americans See Permitting Bill as an Affront",
+          "Trump will sign a bill to speed up permitting for energy projects, promising $1.5 trillion in investment"
+        ],
+        "content_context": "Energy developers, lawmakers find common ground on permitting changes after years of failed efforts - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Energy developers, lawmakers find common ground on permitting changes after years of failed efforts；Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews；Trump signs Baaja energy permitting bill into law despite environmental concerns。\n\nRelated coverage: Energy developers, lawmakers find common ground on permitting changes after years of failed efforts\n\nRelated coverage: Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews\n\nRelated coverage: Trump signs Baaja energy permitting bill into law despite environmental concerns\n\nRelated coverage: ‘We Feel Betrayed’: Native Americans See Permitting Bill as an Affront\n\nRelated coverage: Trump will sign a bill to speed up permitting for energy projects, promising $1.5 trillion in investment",
+        "trend_score": 25.4,
+        "trend_breakdown": {
+          "freshness": 0.637,
           "engagement": 0.0,
           "topic_overlap": 0.154,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "The Guardian",
+        "category": "news",
+        "title": "‘We were told it was impossible’: world’s largest wildlife bridge opens in Los Angeles - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLS1FdXg0UE5yNVg1VWM4QTRhWFRtMWJ4LTNTa1ZfbFVIaU4yb0lrQ1lNQWZoS2hqVkp5YTNlUUdmbGJnTUtPUndlTjhpUG9aOEpyUWlPRkk4UDB5dnlxcWN4aXhIRkRFall5Mk1yd0xEblh3eG8wMlQyTlJsNzBJX3RKc1FKRmJhN1hGMA?oc=5",
+        "published_at": "2026-12-03T01:31:00+00:00",
+        "summary": "The Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：‘We were told it was impossible’: world’s largest wildlife bridge opens in Los Angeles；Wildlife traffic is free to move above the 101 Freeway. A look at the largest crossing of its kind；World's largest wildlife bridge opens over busy California freeway。",
+        "related_headlines": [
+          "‘We were told it was impossible’: world’s largest wildlife bridge opens in Los Angeles",
+          "Wildlife traffic is free to move above the 101 Freeway. A look at the largest crossing of its kind",
+          "World's largest wildlife bridge opens over busy California freeway",
+          "After 4 years of construction, world’s largest wildlife crossing is open for ‘business",
+          "The World’s Largest Wildlife Crossing Opens Near Los Angeles"
+        ],
+        "content_context": "‘We were told it was impossible’: world’s largest wildlife bridge opens in Los Angeles - The Guardian\n\nThe Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：‘We were told it was impossible’: world’s largest wildlife bridge opens in Los Angeles；Wildlife traffic is free to move above the 101 Freeway. A look at the largest crossing of its kind；World's largest wildlife bridge opens over busy California freeway。\n\nRelated coverage: ‘We were told it was impossible’: world’s largest wildlife bridge opens in Los Angeles\n\nRelated coverage: Wildlife traffic is free to move above the 101 Freeway. A look at the largest crossing of its kind\n\nRelated coverage: World's largest wildlife bridge opens over busy California freeway\n\nRelated coverage: After 4 years of construction, world’s largest wildlife crossing is open for ‘business\n\nRelated coverage: The World’s Largest Wildlife Crossing Opens Near Los Angeles",
+        "trend_score": 6.29,
+        "trend_breakdown": {
+          "freshness": 0.175,
+          "engagement": 0.0,
+          "topic_overlap": 0.0,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
@@ -876,11 +877,11 @@
       "url": "https://github.com/obra/superpowers",
       "author": "obra",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "published_at": "2026-12-02T17:14:20.763583+00:00",
+      "published_at": "2026-12-03T21:19:28.804935+00:00",
       "language": "Shell",
-      "score": 975,
-      "comment_count": 29640,
-      "total_stars": 331210,
+      "score": 906,
+      "comment_count": 29719,
+      "total_stars": 332196,
       "built_by": [
         "obra",
         "arittr",
@@ -888,7 +889,7 @@
         "clkao",
         "arimu1"
       ],
-      "content_context": "An agentic skills framework & software development methodology that works.\n\nLanguage: Shell\n\nStars today: 975\n\nTotal stars: 331210\n\nBuilt by: obra, arittr, claude, clkao, arimu1",
+      "content_context": "An agentic skills framework & software development methodology that works.\n\nLanguage: Shell\n\nStars today: 906\n\nTotal stars: 332196\n\nBuilt by: obra, arittr, claude, clkao, arimu1",
       "trend_score": 86.84,
       "trend_breakdown": {
         "freshness": 1.0,
@@ -908,11 +909,11 @@
       "url": "https://github.com/firecrawl/firecrawl",
       "author": "firecrawl",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "published_at": "2026-12-02T17:14:20.763583+00:00",
+      "published_at": "2026-12-03T21:19:28.804935+00:00",
       "language": "TypeScript",
-      "score": 842,
-      "comment_count": 11468,
-      "total_stars": 215102,
+      "score": 969,
+      "comment_count": 11530,
+      "total_stars": 216170,
       "built_by": [
         "nickscamara",
         "mogery",
@@ -920,11 +921,11 @@
         "abimaelmartell",
         "claude"
       ],
-      "content_context": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.\n\nLanguage: TypeScript\n\nStars today: 842\n\nTotal stars: 215102\n\nBuilt by: nickscamara, mogery, rafaelsideguide, abimaelmartell, claude",
-      "trend_score": 84.57,
+      "content_context": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.\n\nLanguage: TypeScript\n\nStars today: 969\n\nTotal stars: 216170\n\nBuilt by: nickscamara, mogery, rafaelsideguide, abimaelmartell, claude",
+      "trend_score": 85.1,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.94,
+        "engagement": 0.954,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -940,11 +941,11 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "author": "elementalsouls",
       "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "published_at": "2026-12-02T17:14:20.763583+00:00",
+      "published_at": "2026-12-03T21:19:28.804935+00:00",
       "language": "Python",
-      "score": 1593,
-      "comment_count": 3286,
-      "total_stars": 32808,
+      "score": 1418,
+      "comment_count": 3359,
+      "total_stars": 34331,
       "built_by": [
         "claude",
         "elementalsouls",
@@ -952,11 +953,43 @@
         "github-actions",
         "rudycelekli"
       ],
-      "content_context": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.\n\nLanguage: Python\n\nStars today: 1593\n\nTotal stars: 32808\n\nBuilt by: claude, elementalsouls, injectifytest, github-actions, rudycelekli",
-      "trend_score": 83.65,
+      "content_context": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.\n\nLanguage: Python\n\nStars today: 1418\n\nTotal stars: 34331\n\nBuilt by: claude, elementalsouls, injectifytest, github-actions, rudycelekli",
+      "trend_score": 83.57,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.916,
+        "engagement": 0.914,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "author": "mvanhorn",
+      "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "published_at": "2026-12-03T21:19:28.804935+00:00",
+      "language": "Python",
+      "score": 687,
+      "comment_count": 7379,
+      "total_stars": 80174,
+      "built_by": [
+        "mvanhorn",
+        "claude",
+        "tmchow",
+        "iliaal",
+        "dependabot"
+      ],
+      "content_context": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.\n\nLanguage: Python\n\nStars today: 687\n\nTotal stars: 80174\n\nBuilt by: mvanhorn, claude, tmchow, iliaal, dependabot",
+      "trend_score": 83.33,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.908,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -972,11 +1005,11 @@
       "url": "https://github.com/jingyaogong/minimind",
       "author": "jingyaogong",
       "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "published_at": "2026-12-02T17:14:20.763583+00:00",
+      "published_at": "2026-12-03T21:19:28.804935+00:00",
       "language": "Python",
-      "score": 557,
-      "comment_count": 9910,
-      "total_stars": 74725,
+      "score": 512,
+      "comment_count": 9969,
+      "total_stars": 75255,
       "built_by": [
         "jingyaogong",
         "iomgaa-ycz",
@@ -984,43 +1017,11 @@
         "basil-k-aji-dev",
         "readlnh"
       ],
-      "content_context": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\nLanguage: Python\n\nStars today: 557\n\nTotal stars: 74725\n\nBuilt by: jingyaogong, iomgaa-ycz, Linxiushen, basil-k-aji-dev, readlnh",
-      "trend_score": 83.24,
+      "content_context": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\nLanguage: Python\n\nStars today: 512\n\nTotal stars: 75255\n\nBuilt by: jingyaogong, iomgaa-ycz, Linxiushen, basil-k-aji-dev, readlnh",
+      "trend_score": 83.2,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.905,
-        "topic_overlap": 0.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "author": "mvanhorn",
-      "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "published_at": "2026-12-02T17:14:20.763583+00:00",
-      "language": "Python",
-      "score": 691,
-      "comment_count": 7229,
-      "total_stars": 79407,
-      "built_by": [
-        "mvanhorn",
-        "claude",
-        "tmchow",
-        "iliaal",
-        "dependabot"
-      ],
-      "content_context": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary\n\nLanguage: Python\n\nStars today: 691\n\nTotal stars: 79407\n\nBuilt by: mvanhorn, claude, tmchow, iliaal, dependabot",
-      "trend_score": 83.14,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.903,
+        "engagement": 0.904,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1036,11 +1037,11 @@
       "url": "https://github.com/cathrynlavery/diagram-design",
       "author": "cathrynlavery",
       "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "published_at": "2026-12-02T17:14:20.763583+00:00",
+      "published_at": "2026-12-03T21:19:28.804935+00:00",
       "language": "HTML",
-      "score": 807,
-      "comment_count": 5419,
-      "total_stars": 77705,
+      "score": 761,
+      "comment_count": 5460,
+      "total_stars": 78519,
       "built_by": [
         "cathrynlavery",
         "github-actions",
@@ -1048,8 +1049,8 @@
         "mvanhorn",
         "claude"
       ],
-      "content_context": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\n\nLanguage: HTML\n\nStars today: 807\n\nTotal stars: 77705\n\nBuilt by: cathrynlavery, github-actions, rudycelekli, mvanhorn, claude",
-      "trend_score": 82.95,
+      "content_context": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\n\nLanguage: HTML\n\nStars today: 761\n\nTotal stars: 78519\n\nBuilt by: cathrynlavery, github-actions, rudycelekli, mvanhorn, claude",
+      "trend_score": 82.98,
       "trend_breakdown": {
         "freshness": 1.0,
         "engagement": 0.898,
@@ -1068,11 +1069,11 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "author": "HKUDS",
       "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "published_at": "2026-12-02T17:14:20.763583+00:00",
+      "published_at": "2026-12-03T21:19:28.804935+00:00",
       "language": "Python",
-      "score": 578,
-      "comment_count": 6555,
-      "total_stars": 69825,
+      "score": 588,
+      "comment_count": 6612,
+      "total_stars": 70473,
       "built_by": [
         "yuh-yang",
         "claude",
@@ -1080,11 +1081,11 @@
         "omerarslan0",
         "hito0512"
       ],
-      "content_context": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\n\nLanguage: Python\n\nStars today: 578\n\nTotal stars: 69825\n\nBuilt by: yuh-yang, claude, AiMiDi, omerarslan0, hito0512",
-      "trend_score": 82.5,
+      "content_context": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\n\nLanguage: Python\n\nStars today: 588\n\nTotal stars: 70473\n\nBuilt by: yuh-yang, claude, AiMiDi, omerarslan0, hito0512",
+      "trend_score": 82.72,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.886,
+        "engagement": 0.891,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1100,11 +1101,11 @@
       "url": "https://github.com/nginx/nginx",
       "author": "nginx",
       "summary": "The official NGINX Open Source repository.",
-      "published_at": "2026-12-02T17:14:20.763583+00:00",
+      "published_at": "2026-12-03T21:19:28.804935+00:00",
       "language": "C",
-      "score": 130,
-      "comment_count": 8691,
-      "total_stars": 34232,
+      "score": 119,
+      "comment_count": 8695,
+      "total_stars": 34344,
       "built_by": [
         "mdounin",
         "arut",
@@ -1112,11 +1113,11 @@
         "VBart",
         "pluknet"
       ],
-      "content_context": "The official NGINX Open Source repository.\n\nLanguage: C\n\nStars today: 130\n\nTotal stars: 34232\n\nBuilt by: mdounin, arut, vl-homutov, VBart, pluknet",
-      "trend_score": 79.33,
+      "content_context": "The official NGINX Open Source repository.\n\nLanguage: C\n\nStars today: 119\n\nTotal stars: 34344\n\nBuilt by: mdounin, arut, vl-homutov, VBart, pluknet",
+      "trend_score": 79.26,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.802,
+        "engagement": 0.8,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1132,11 +1133,11 @@
       "url": "https://github.com/cursor/plugins",
       "author": "cursor",
       "summary": "Cursor plugin specification and official plugins",
-      "published_at": "2026-12-02T17:14:20.763583+00:00",
+      "published_at": "2026-12-03T21:19:28.804935+00:00",
       "language": "TypeScript",
-      "score": 232,
-      "comment_count": 2500,
-      "total_stars": 21018,
+      "score": 287,
+      "comment_count": 2531,
+      "total_stars": 21348,
       "built_by": [
         "cursoragent",
         "poteto",
@@ -1144,11 +1145,11 @@
         "minupalaniappan",
         "ericzakariasson"
       ],
-      "content_context": "Cursor plugin specification and official plugins\n\nLanguage: TypeScript\n\nStars today: 232\n\nTotal stars: 21018\n\nBuilt by: cursoragent, poteto, djiang-jq, minupalaniappan, ericzakariasson",
-      "trend_score": 78.27,
+      "content_context": "Cursor plugin specification and official plugins\n\nLanguage: TypeScript\n\nStars today: 287\n\nTotal stars: 21348\n\nBuilt by: cursoragent, poteto, djiang-jq, minupalaniappan, ericzakariasson",
+      "trend_score": 78.97,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.774,
+        "engagement": 0.793,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1164,11 +1165,11 @@
       "url": "https://github.com/openvinotoolkit/openvino",
       "author": "openvinotoolkit",
       "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "published_at": "2026-12-02T17:14:20.763583+00:00",
+      "published_at": "2026-12-03T21:19:28.804935+00:00",
       "language": "C++",
-      "score": 157,
-      "comment_count": 4036,
-      "total_stars": 13566,
+      "score": 128,
+      "comment_count": 4051,
+      "total_stars": 13730,
       "built_by": [
         "ilya-lavrenov",
         "rkazants",
@@ -1176,11 +1177,11 @@
         "mvafin",
         "dependabot"
       ],
-      "content_context": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference\n\nLanguage: C++\n\nStars today: 157\n\nTotal stars: 13566\n\nBuilt by: ilya-lavrenov, rkazants, ilyachur, mvafin, dependabot",
-      "trend_score": 78.26,
+      "content_context": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference\n\nLanguage: C++\n\nStars today: 128\n\nTotal stars: 13730\n\nBuilt by: ilya-lavrenov, rkazants, ilyachur, mvafin, dependabot",
+      "trend_score": 77.9,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.774,
+        "engagement": 0.764,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1192,26 +1193,26 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "Gemini 4 Live and Gemini 4 Live Translate",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "author": "meetpateltech",
+      "title": "Show HN: Say My Name – talk to your terminal, you still press Enter",
+      "url": "https://github.com/Capybara-Consulting/say-my-name",
+      "author": "CapybaraConsult",
       "score": 1,
       "comment_count": 0,
-      "published_at": "2026-12-02T17:13:01+00:00",
-      "summary": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+      "published_at": "2026-12-03T21:08:35+00:00",
+      "summary": "Say it — the command appears at your prompt. Voice/typed natural language to one shell command, fully local. - Capybara-Consulting/say-my-name",
       "comment_highlights": [],
       "linked_context": {
-        "resolved_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-        "page_title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-        "page_description": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
-        "page_excerpt": "Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices.\n\nMember of Technical Staff, On behalf of the Gemini Audio Team\n\nWe’re introducing Gemini 4 Live and Gemini 4 Live Translate to provide faster, more natural real-time voice interactions and speech translation. These models reduce latency and improve reasoning, helping you communicate and complete tasks more effectively across languages and devices. You can try these updates today in the Gemini app, Google Translate, and Google AI Studio, or look for them in..."
+        "resolved_url": "https://github.com/Capybara-Consulting/say-my-name",
+        "page_title": "GitHub - Capybara-Consulting/say-my-name: Say it — the command appears at your prompt. Voice/typed natural language to one shell command, fully local.",
+        "page_description": "Say it — the command appears at your prompt. Voice/typed natural language to one shell command, fully local. - Capybara-Consulting/say-my-name",
+        "page_excerpt": "Utterance in, one shell command out — fully local , riding a local LLM gate ( qwen2.5-coder-3b-instruct , 32K ctx). The core idea: a small local model can't match a frontier model's bash knowledge in weights, but on this narrow domain it doesn't have to — it gets the user's actual shell context injected (aliases, functions, ~400 personal scripts, real command history, cwd contents, git state) p...\n\nDesigned to match the push-to-talk discipline of a separate ops repo: zero network, nothing resident — the model loads on first request and idle-unloads after 15 min (pre-warmed while a terminal holds focus via a focus-watcher helper).\n\nMid-demo the engine mishears a mumble — # heard: Goof backup director. — and types mkdir -p ~/backups . It was never run: reviewed, rejected with Ctrl-C, next utterance proceeds. The review step is the safety model, and the GIF shows it working."
       },
-      "content_context": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.\n\nGemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices. Member of Technical Staff, On behalf of the Gemini Audio Team We’re introducing Gemini 4 Live and Gemini 4 Live Translate to provide faster, more natural real-time voice interactions and speech translation. These models reduce latency and improve reasoning, helping you communicate and complete tasks more effectively across languages and devices. You can try these updates today in the Gemini app, Google Translate, and Google AI Studio, or look for them in...",
-      "trend_score": 56.52,
+      "content_context": "Say it — the command appears at your prompt. Voice/typed natural language to one shell command, fully local. - Capybara-Consulting/say-my-name\n\nUtterance in, one shell command out — fully local , riding a local LLM gate ( qwen2.5-coder-3b-instruct , 32K ctx). The core idea: a small local model can't match a frontier model's bash knowledge in weights, but on this narrow domain it doesn't have to — it gets the user's actual shell context injected (aliases, functions, ~400 personal scripts, real command history, cwd contents, git state) p... Designed to match the push-to-talk discipline of a separate ops repo: zero network, nothing resident — the model loads on first request and idle-unloads after 15 min (pre-warmed while a terminal holds focus via a focus-watcher helper). Mid-demo the engine mishears a mumble — # heard: Goof backup director. — and types mkdir -p ~/backups . It was never run: reviewed, rejected with Ctrl-C, next utterance proceeds. The review step is the safety model, and the GIF shows it working.",
+      "trend_score": 53.39,
       "trend_breakdown": {
-        "freshness": 0.999,
+        "freshness": 0.992,
         "engagement": 0.046,
-        "topic_overlap": 0.333,
+        "topic_overlap": 0.2,
         "source_weight": 0.9,
         "domain_weight": 1.18
       },
@@ -1222,26 +1223,28 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "Show HN: FOSS macOS Whispr Flow alternative using built-in Apple models",
-      "url": "https://github.com/antflydb/antfly/tree/main/examples/dictation",
-      "author": "kingcauchy",
-      "score": 1,
-      "comment_count": 0,
-      "published_at": "2026-12-02T17:11:19+00:00",
-      "summary": "Contribute to antflydb/antfly development by creating an account on GitHub.",
-      "comment_highlights": [],
+      "title": "Chasing Creatures in the Embedding Space",
+      "url": "https://alpa84.github.io/chasing_creatures_in_the_embedding_space.html",
+      "author": "alePan",
+      "score": 2,
+      "comment_count": 1,
+      "published_at": "2026-12-03T21:05:57+00:00",
+      "summary": "Exploring the space between lion and snake embeddings, and avoiding meaning collapse by asking a model to describe a creature without naming it.",
+      "comment_highlights": [
+        "The takeaway is that in this case, the patchscopes technique seems to work only if you ask the model to avoid naming the concept you are exploring."
+      ],
       "linked_context": {
-        "resolved_url": "https://github.com/antflydb/antfly/tree/main/examples/dictation",
-        "page_title": "antfly/examples/dictation at main · antflydb/antfly",
-        "page_description": "Contribute to antflydb/antfly development by creating an account on GitHub.",
-        "page_excerpt": "A native macOS push-to-talk app demonstrating Antfly inference and application state: hold Fn / Globe , speak, release, and paste into the original text field. It includes Apple Speech and Whisper selection, cleanup presets, per-app preset selection, a dictionary, incremental Whisper cleanup, JSON import/export, Antfly settings snapshots, and optional searchable history.\n\nThe app uses SwiftUI, AVAudioEngine, Carbon global hotkeys, Accessibility, and Keychain. Sparkle is its pinned third-party update dependency. Apple Speech runs through Antfly's existing native provider; the app does not ship a second speech engine.\n\nOfficial releases are Apple Silicon ZIPs containing a signed, notarized app and its pinned Antfly runtime."
+        "resolved_url": "https://alpa84.github.io/chasing_creatures_in_the_embedding_space.html",
+        "page_title": "Chasing creatures in the embedding space | Ale Pan's Blog",
+        "page_description": "Exploring the space between lion and snake embeddings, and avoiding meaning collapse by asking a model to describe a creature without naming it.",
+        "page_excerpt": "Instead of passing tokens to LLMs, you can send them vectors directly. Talking to the model using vectors lets you explore the vast and continuous embedding space.\n\nIf you just ask what the creature looks like, you will get a description of either a snake or a lion. The trick is to require the model to omit the name of the creature in the description.\n\nIt turns out that when the model describes the creature, it will name it. The output vector for the name will be roughly halfway between snake and lion. When that vector gets projected to a token, the model will choose the closest token, either “lion” or “snake.” From that point on, the ambiguity between “lion” and “snake” will collapse to whatever token it chose, and you will get the descripti..."
       },
-      "content_context": "Contribute to antflydb/antfly development by creating an account on GitHub.\n\nA native macOS push-to-talk app demonstrating Antfly inference and application state: hold Fn / Globe , speak, release, and paste into the original text field. It includes Apple Speech and Whisper selection, cleanup presets, per-app preset selection, a dictionary, incremental Whisper cleanup, JSON import/export, Antfly settings snapshots, and optional searchable history. The app uses SwiftUI, AVAudioEngine, Carbon global hotkeys, Accessibility, and Keychain. Sparkle is its pinned third-party update dependency. Apple Speech runs through Antfly's existing native provider; the app does not ship a second speech engine. Official releases are Apple Silicon ZIPs containing a signed, notarized app and its pinned Antfly runtime.",
-      "trend_score": 51.51,
+      "content_context": "Exploring the space between lion and snake embeddings, and avoiding meaning collapse by asking a model to describe a creature without naming it.\n\nInstead of passing tokens to LLMs, you can send them vectors directly. Talking to the model using vectors lets you explore the vast and continuous embedding space. If you just ask what the creature looks like, you will get a description of either a snake or a lion. The trick is to require the model to omit the name of the creature in the description. It turns out that when the model describes the creature, it will name it. The output vector for the name will be roughly halfway between snake and lion. When that vector gets projected to a token, the model will choose the closest token, either “lion” or “snake.” From that point on, the ambiguity between “lion” and “snake” will collapse to whatever token it chose, and you will get the descripti...\n\nHN comment: The takeaway is that in this case, the patchscopes technique seems to work only if you ask the model to avoid naming the concept you are exploring.",
+      "trend_score": 51.42,
       "trend_breakdown": {
-        "freshness": 0.998,
-        "engagement": 0.046,
-        "topic_overlap": 0.1,
+        "freshness": 0.991,
+        "engagement": 0.11,
+        "topic_overlap": 0.0,
         "source_weight": 0.9,
         "domain_weight": 1.18
       },
@@ -1252,24 +1255,49 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero",
-      "url": "https://mistral.ai/news/glm-5-4/",
-      "author": "leumon",
+      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates over AI Concerns",
+      "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+      "author": "alwillis",
+      "score": 2,
+      "comment_count": 0,
+      "published_at": "2026-12-03T21:11:36+00:00",
+      "summary": null,
+      "comment_highlights": [],
+      "linked_context": {},
+      "content_context": null,
+      "trend_score": 50.24,
+      "trend_breakdown": {
+        "freshness": 0.994,
+        "engagement": 0.073,
+        "topic_overlap": 0.0,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "Request for help: maintainer capacity and a path forward for go-witness #847",
+      "url": "https://github.com/in-toto/go-witness/issues/847",
+      "author": "colek42",
       "score": 1,
       "comment_count": 0,
-      "published_at": "2026-12-02T17:09:46+00:00",
-      "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+      "published_at": "2026-12-03T21:07:53+00:00",
+      "summary": "TestifySec has been the main corporate contributor to go-witness. We're moving our engineering effort to cilock (cilock.dev), our fork of witness, and we will probably end corporate support for go-...",
       "comment_highlights": [],
       "linked_context": {
-        "resolved_url": "https://mistral.ai/news/glm-5-4/",
-        "page_title": "GLM 5.4 is now available on Mistral Cloud | Mistral",
-        "page_description": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
-        "page_excerpt": "Mistral Cloud now offers GLM-5.4, Z.ai’s latest flagship coding and agentic model, featuring advanced reasoning, image input support, and a 1M-token context window. Built on Z.ai’s Loop Transformer architecture, it enables deeper reasoning without added parameters, making it ideal for coding agents, multi-step tasks, and visual coding workflows. Available via Mistral’s European infrastructure,...\n\nMistral develops open-weight frontier AI models that enterprises and institutions around the world rely on for sovereign AI . They need control over how their AI is customized, deployed and operated, including the freedom to choose different models for different tasks. Mistral Cloud provides that with Mistral models and select 3rd party, open-weight models available through one API on European...\n\nGLM-5.4 is the first model built on Z.ai's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM-5.4 also takes image input, so your agents can work from UI scr..."
+        "resolved_url": "https://github.com/in-toto/go-witness/issues/847",
+        "page_title": "Request for help: maintainer capacity and a path forward for go-witness · Issue #847 · in-toto/go-witness",
+        "page_description": "TestifySec has been the main corporate contributor to go-witness. We're moving our engineering effort to cilock (cilock.dev), our fork of witness, and we will probably end corporate support for go-...",
+        "page_excerpt": "TestifySec has been the main corporate contributor to go-witness. We're moving our engineering effort to cilock (cilock.dev), our fork of witness, and we will probably end corporate support for go-witness. Keeping two codebases current is more than we can fund.\n\nWe've done most of this in our fork. Attached is a list of 35 changes from cilock that go-witness would need, each with a severity, the files it touches and the commits that made it. The code is Apache-2.0, so anyone can take it. A longer list, including security-relevant items, went privately to the maintainers and the in-toto Steering Committee on 2026-12-03. Those items will go through priva...\n\nIf you have ideas on a good way forward, please comment here."
       },
-      "content_context": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.\n\nMistral Cloud now offers GLM-5.4, Z.ai’s latest flagship coding and agentic model, featuring advanced reasoning, image input support, and a 1M-token context window. Built on Z.ai’s Loop Transformer architecture, it enables deeper reasoning without added parameters, making it ideal for coding agents, multi-step tasks, and visual coding workflows. Available via Mistral’s European infrastructure,... Mistral develops open-weight frontier AI models that enterprises and institutions around the world rely on for sovereign AI . They need control over how their AI is customized, deployed and operated, including the freedom to choose different models for different tasks. Mistral Cloud provides that with Mistral models and select 3rd party, open-weight models available through one API on European... GLM-5.4 is the first model built on Z.ai's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM-5.4 also takes image input, so your agents can work from UI scr...",
-      "trend_score": 49.34,
+      "content_context": "TestifySec has been the main corporate contributor to go-witness. We're moving our engineering effort to cilock (cilock.dev), our fork of witness, and we will probably end corporate support for go-...\n\nTestifySec has been the main corporate contributor to go-witness. We're moving our engineering effort to cilock (cilock.dev), our fork of witness, and we will probably end corporate support for go-witness. Keeping two codebases current is more than we can fund. We've done most of this in our fork. Attached is a list of 35 changes from cilock that go-witness would need, each with a severity, the files it touches and the commits that made it. The code is Apache-2.0, so anyone can take it. A longer list, including security-relevant items, went privately to the maintainers and the in-toto Steering Committee on 2026-12-03. Those items will go through priva... If you have ideas on a good way forward, please comment here.",
+      "trend_score": 49.11,
       "trend_breakdown": {
-        "freshness": 0.997,
+        "freshness": 0.992,
         "engagement": 0.046,
         "topic_overlap": 0.0,
         "source_weight": 0.9,
@@ -1282,56 +1310,26 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "A Court Case Fits in a Context Window",
-      "url": "https://alec.is/posts/a-court-case-fits-in-a-context-window/",
-      "author": "arm32",
+      "title": "AI Doesn't Mean What You Think It Does",
+      "url": "https://cameronmpalmer.com/blog/ai-doesnt-mean-what-you-think-it-does/",
+      "author": "cameronmpalmer",
       "score": 1,
       "comment_count": 0,
-      "published_at": "2026-12-02T17:10:55+00:00",
-      "summary": "Principal software engineer with deep experience in full-stack TypeScript, custom web browsers and real-time, media-focused systems.",
+      "published_at": "2026-12-03T21:04:49+00:00",
+      "summary": "How one narrow technology took over the name of an entire field, and why specificity is the best defense against AI hype.",
       "comment_highlights": [],
       "linked_context": {
-        "resolved_url": "https://alec.is/posts/a-court-case-fits-in-a-context-window/",
-        "page_title": "A Court Case Fits in a Context Window | Alec Armbruster",
-        "page_description": "Principal software engineer with deep experience in full-stack TypeScript, custom web browsers and real-time, media-focused systems.",
-        "page_excerpt": "I’m deep in a divorce right now, which means I’m deep in Craigslist room listings in Tucson.\n\nThe last one I went to see was $500. Not great. The homeowner has huge dogs she won’t breed but also won’t fix, and one of them is bleeding everywhereâshe’s constantly cleaning up after it. Every animal in the house is on a leash. Including the cat, a beautiful Russian Blue, who has apparently accepted this arrangement and hides in the cabinets with the leash hanging out the door. The place s...\n\nAt some point we ended up on a walk with one of her friends. Also newly divorced, happily so. Powerful looking. Mysterious, dark, maybe 50s but agelessâlooked great. A state attorney from California: moved to Tucson, bought a house, left Southern California in bad spirit over her divorce."
+        "resolved_url": "https://cameronmpalmer.com/blog/ai-doesnt-mean-what-you-think-it-does/",
+        "page_title": "AI Doesn’t Mean What You Think It Does | Cameron M. Palmer",
+        "page_description": "How one narrow technology took over the name of an entire field, and why specificity is the best defense against AI hype.",
+        "page_excerpt": "The term “artificial intelligence” has had its meaning changed significantly over the past three years. While, in colloquial use, AI used to refer to self-driving cars, recommendation systems, and data analytics models, it has increasingly narrowed to mean one small category of artificial intelligence: large language models (LLMs), specifically LLM-driven agents.\n\nArtificial intelligence (AI) is an umbrella term that can reference many different types of technology. The largest subset of modern AI is machine learning , which studies algorithms that learn from data. A subfield of machine learning, deep learning , uses neural networks to learn complex functions from large amounts of data. One type of deep learning architecture is the transformer , a neural...\n\nModern AI leaders have used glosslighting 2 — the use of a term ambiguously to support a narrative — to instill fear in the public, boost the perceived potential of their technology, and enrich themselves at the expense of other..."
       },
-      "content_context": "Principal software engineer with deep experience in full-stack TypeScript, custom web browsers and real-time, media-focused systems.\n\nI’m deep in a divorce right now, which means I’m deep in Craigslist room listings in Tucson. The last one I went to see was $500. Not great. The homeowner has huge dogs she won’t breed but also won’t fix, and one of them is bleeding everywhereâshe’s constantly cleaning up after it. Every animal in the house is on a leash. Including the cat, a beautiful Russian Blue, who has apparently accepted this arrangement and hides in the cabinets with the leash hanging out the door. The place s... At some point we ended up on a walk with one of her friends. Also newly divorced, happily so. Powerful looking. Mysterious, dark, maybe 50s but agelessâlooked great. A state attorney from California: moved to Tucson, bought a house, left Southern California in bad spirit over her divorce.",
-      "trend_score": 45.44,
+      "content_context": "How one narrow technology took over the name of an entire field, and why specificity is the best defense against AI hype.\n\nThe term “artificial intelligence” has had its meaning changed significantly over the past three years. While, in colloquial use, AI used to refer to self-driving cars, recommendation systems, and data analytics models, it has increasingly narrowed to mean one small category of artificial intelligence: large language models (LLMs), specifically LLM-driven agents. Artificial intelligence (AI) is an umbrella term that can reference many different types of technology. The largest subset of modern AI is machine learning , which studies algorithms that learn from data. A subfield of machine learning, deep learning , uses neural networks to learn complex functions from large amounts of data. One type of deep learning architecture is the transformer , a neural... Modern AI leaders have used glosslighting 2 — the use of a term ambiguously to support a narrative — to instill fear in the public, boost the perceived potential of their technology, and enrich themselves at the expense of other...",
+      "trend_score": 45.14,
       "trend_breakdown": {
-        "freshness": 0.998,
+        "freshness": 0.99,
         "engagement": 0.046,
         "topic_overlap": 0.2,
-        "source_weight": 0.9,
-        "domain_weight": 1.0
-      },
-      "domains": []
-    },
-    {
-      "source": "hacker-news",
-      "category": "hacker_news",
-      "title": "More precise map where cannabis consumption is legal in Germany",
-      "url": "https://bubatzblick.de/",
-      "author": "konstruction",
-      "score": 1,
-      "comment_count": 1,
-      "published_at": "2026-12-02T17:12:29+00:00",
-      "summary": "Karte der Cannabis-Verbotszonen: wo Kiffen in Sichtweite von Schulen, Spielplätzen und Sportstätten verboten ist – echte Sichtlinien statt 100-m-Kreise.",
-      "comment_highlights": [
-        "German law allows consumption of cannabis (e.g. smoking joints) in public outside \"forbidden zones\". Previous maps (Bubatzkarte) draw this at 100m around each building while this map computes actual sight lines. Open source, in Rust, somewhat efficient."
-      ],
-      "linked_context": {
-        "resolved_url": "https://bubatzblick.de/",
-        "page_title": "BubatzBlick – Bubatzkarte 2.0: wo Kiffen verboten ist",
-        "page_description": "Karte der Cannabis-Verbotszonen: wo Kiffen in Sichtweite von Schulen, Spielplätzen und Sportstätten verboten ist – echte Sichtlinien statt 100-m-Kreise.",
-        "page_excerpt": "BubatzBlick zeigt, wo der öffentliche Konsum von Cannabis nach § 5 KCanG verboten ist: in Sichtweite von Schulen, Kitas, Spielplätzen, Kinder- und Jugendeinrichtungen und öffentlich zugänglichen Sportstätten, höchstens 100 Meter vom Eingangsbereich, mit Gebäuden als Sichthindernis statt starrer Kreise. Dazu kommen Fußgängerzonen von 7 bis 20 Uhr und die örtlichen Verbote einzelner Städte. Die K...\n\nMehr: die 100-Meter-Regel erklärt , Kiffen in 42 Städten , Landesrecht der Bundesländer ."
-      },
-      "content_context": "Karte der Cannabis-Verbotszonen: wo Kiffen in Sichtweite von Schulen, Spielplätzen und Sportstätten verboten ist – echte Sichtlinien statt 100-m-Kreise.\n\nBubatzBlick zeigt, wo der öffentliche Konsum von Cannabis nach § 5 KCanG verboten ist: in Sichtweite von Schulen, Kitas, Spielplätzen, Kinder- und Jugendeinrichtungen und öffentlich zugänglichen Sportstätten, höchstens 100 Meter vom Eingangsbereich, mit Gebäuden als Sichthindernis statt starrer Kreise. Dazu kommen Fußgängerzonen von 7 bis 20 Uhr und die örtlichen Verbote einzelner Städte. Die K... Mehr: die 100-Meter-Regel erklärt , Kiffen in 42 Städten , Landesrecht der Bundesländer .\n\nHN comment: German law allows consumption of cannabis (e.g. smoking joints) in public outside \"forbidden zones\". Previous maps (Bubatzkarte) draw this at 100m around each building while this map computes actual sight lines. Open source, in Rust, somewhat efficient.",
-      "trend_score": 45.29,
-      "trend_breakdown": {
-        "freshness": 0.999,
-        "engagement": 0.083,
-        "topic_overlap": 0.125,
         "source_weight": 0.9,
         "domain_weight": 1.0
       },
@@ -1342,162 +1340,162 @@
     "Reddit fetch failed: all subreddit fetches failed: r/technology: 403 Client Error: Blocked for url: https://api.reddit.com/r/technology/hot?limit=20&raw_json=1; r/worldnews: 403 Client Error: Blocked for url: https://api.reddit.com/r/worldnews/hot?limit=20&raw_json=1; r/artificial: 403 Client Error: Blocked for url: https://api.reddit.com/r/artificial/hot?limit=20&raw_json=1"
   ],
   "summary": {
-    "overview": "今日AI领域开源项目呈现多元化热点。智能体开发框架与工具链备受瞩目，如'superpowers'提供结构化技能框架，'Firecrawl'构建知识基础设施，'CLI-Anything'致力于标准化工具调用，共同推动AI代理工程化进程。同时，AI在垂直领域的应用持续深化，'Claude-BugHunter'将大模型能力引入网络安全测试，'last30days-skill'专注于多源信息研究摘要，'minimind'则大幅降低小型语言模型训练门槛。此外，'diagram-design'为AI编程工具提供可视化支持，而成熟基础设施项目'nginx/nginx'的持续关注也印证了AI应用对高性能后端的依赖。整体来看，社区正从模型创新转向工具、生态与具体场景落地的务实探索。",
+    "overview": "今日AI领域在GitHub上呈现多元化热点。开源项目'superpowers'作为智能体技能框架与方法论，单日新增近千星，总星数突破33万，凸显社区对工程化AI Agent开发范式的迫切需求。同时，'Firecrawl'、'Claude-BugHunter'和'last30days-skill'等项目分别聚焦于AI知识基础设施、AI辅助安全测试以及多平台社交信息检索，均获得高星数增长，反映出AI工具链正朝着专业化、垂直化方向快速演进。此外，'minimind'宣称能快速训练轻量级模型，'diagram-design'为AI编程助手提供图表库，'CLI-Anything'旨在让所有软件'智能体原生'化，这些项目共同描绘出当前开发者社区在AI应用层、基础设施及开发体验上的核心关注点。",
     "named_hotspots": [
       {
         "name": "superpowers",
         "kind": "project",
         "source": "GitHub Trending",
-        "what_happened": "GitHub项目'superpowers'在技术社区中迅速流行，单日获得975颗星，总星数已达331,210，显示出开发者对其实用性的高度认可。",
-        "core_details": "该项目由obra等人开发，是一个智能体技能框架与软件开发方法论，旨在提供一种有效的开发实践。项目使用Shell语言编写，当前在GitHub趋势榜上排名靠前，表明其在开源社区中受到广泛关注。",
-        "ai_take": "该项目作为智能体技能框架，可能通过结构化方法提升AI代理的开发效率与协作能力，反映了AI工程化趋势中工具链的演进。",
-        "hype_check": "高星数与趋势排名显示短期关注度显著，但需观察其长期采用率与生态建设，以判断是否形成持久影响力。",
-        "value_check": "框架若能简化复杂AI代理的开发流程，可能为团队提供实际生产力增益，但具体效果取决于文档质量、社区支持与案例验证。",
-        "follow_up": "关注项目后续版本更新、企业采用案例以及与其他AI开发工具的集成动态，以评估其行业渗透力。",
-        "evidence": "项目在GitHub趋势榜单日获975星，总星数331,210，作者为obra，语言为Shell，内容描述强调其作为'有效的智能体技能框架与开发方法论'。"
+        "what_happened": "GitHub项目'superpowers'登上趋势榜，这是一个面向智能体的技能框架与软件开发方法论。",
+        "core_details": "该项目由用户'obra'主导开发，使用Shell语言编写。今日新增906颗星，总星数已达332,196，显示出极高的社区关注度。项目描述强调其为一个'有效的'（that works）框架与方法论。",
+        "ai_take": "该项目定位为'agentic skills framework'，直接切入当前AI Agent开发的核心痛点——如何系统化地构建、管理和组合智能体的能力。其高关注度反映了开发者社区对实用化、工程化的AI Agent开发工具和范式的迫切需求。",
+        "hype_check": "热度极高。总星数超过33万且单日新增近千星，在GitHub Trending上榜，表明其在开发者社区中引发了广泛且持续的关注。",
+        "value_check": "潜在价值高。如果其宣称的'有效的方法论'能切实简化或规范AI Agent的开发流程，将可能成为该领域的重要基础设施或参考标准。高星数和社区参与是其实用性的初步佐证。",
+        "follow_up": "需深入其GitHub仓库，查看具体代码结构、文档、示例以及Issue讨论，以评估其框架设计、易用性、可扩展性以及在实际项目中的应用案例。",
+        "evidence": "项目在GitHub趋势榜排名靠前（趋势得分86.84），拥有332,196总星数和906单日增星，项目描述明确指向'agentic skills framework & software development methodology'。"
       },
       {
         "name": "Firecrawl",
         "kind": "project",
         "source": "GitHub Trending",
-        "what_happened": "Firecrawl 项目在 GitHub 趋势榜上热度显著，今日新增 842 颗星，总星数已达 215,102，显示出开发者社区对其持续且强烈的关注。",
-        "core_details": "Firecrawl 被定位为“知识基础设施”，旨在让 AI 智能体变得更智能。其核心功能是连接智能体到网络，并接入其自有知识库“Alexandria”。项目采用 TypeScript 语言开发，由多位贡献者共同构建。",
-        "ai_take": "该项目直接服务于 AI 智能体领域，通过提供结构化的网络知识接入和自有知识库，旨在解决智能体在获取和利用外部信息时面临的挑战，是增强智能体认知和决策能力的关键工具层。",
-        "hype_check": "热度很高。极高的总星数和今日新增星数表明其在开源社区已建立广泛认可和持续吸引力，作为趋势项目，正处于活跃的关注和讨论期。",
-        "value_check": "价值明确。它瞄准了 AI 应用开发中“智能体如何有效利用外部知识”这一实际痛点，提供了基础设施级别的解决方案，对于构建更强大、知识丰富的 AI 应用具有实用价值。",
-        "follow_up": "关注其后续版本更新、与不同 AI 框架/智能体平台的集成进展，以及“Alexandria”知识库的具体内容、规模和使用方式，这些将决定其实际影响力和应用广度。",
-        "evidence": "证据来源于 GitHub 项目页面描述、项目语言、星数统计数据及贡献者信息。项目明确阐述了其作为“知识基础设施”的定位和连接网络与自有知识库的核心功能。"
+        "what_happened": "Firecrawl项目在GitHub趋势榜上热度显著，单日新增969颗星，总星数已达216,170，表明其作为AI知识基础设施工具受到开发者社区的高度关注。",
+        "core_details": "Firecrawl是一个用TypeScript编写的开源项目，定位为“知识基础设施”，旨在通过连接网络及自有知识库Alexandria来增强AI代理的智能。项目由nickscamara、mogery等多位开发者共同构建。",
+        "ai_take": "该项目直接服务于AI代理领域，通过提供结构化的网络知识接入能力，可能降低开发智能代理时处理外部信息源的门槛，是AI应用层工具链的重要补充。",
+        "hype_check": "高星数增长和总星数反映其工具价值已获验证，但需注意趋势热度可能部分源于当前AI代理生态的普遍关注，而非技术突破。",
+        "value_check": "作为基础设施类工具，其核心价值在于实际集成体验与稳定性；开源模式利于生态扩展，但长期需观察其与类似爬虫/知识库工具的差异化优势。",
+        "follow_up": "可关注其Alexandria知识库的更新策略、与主流AI框架的集成案例，以及社区是否围绕其形成插件或扩展生态。",
+        "evidence": "GitHub趋势数据：单日星增969，总星216,170；项目描述明确其为“知识基础设施”，语言为TypeScript；开发者列表公开。"
       },
       {
         "name": "Claude-BugHunter",
         "kind": "project",
-        "source": "github-trending",
-        "what_happened": "一个名为Claude-BugHunter的GitHub项目在技术社区中迅速流行，单日获得1593颗星，总星数已达32808，显示出开发者对AI辅助安全测试工具的高度关注。",
-        "core_details": "该项目是一个专为Claude Code设计的技能包，专注于漏洞挖掘和外部红队工作。它集成了85个技能、16个斜杠命令，并整理了681个已披露报告模式，覆盖24个核心漏洞类别，同时包含企业身份和基础设施攻击矩阵。项目主要使用Python语言开发。",
-        "ai_take": "该项目展示了大型语言模型（如Claude）在网络安全领域的专业化应用潜力，通过结构化技能和模式库，将AI转化为高效的漏洞发现助手，可能提升安全审计的自动化水平和覆盖面。",
-        "hype_check": "高星数增长和社区关注度表明，AI驱动的安全工具正成为热点，但需注意此类工具的实际效果高度依赖模型能力、数据质量和使用场景，可能无法完全替代专业安全分析师的深度经验。",
-        "value_check": "对于安全研究人员和红队成员，该项目提供了集中的漏洞模式库和攻击矩阵，有望加速漏洞识别过程；对于企业，需谨慎评估其在真实环境中的适用性和合规风险，避免误用或依赖过度。",
-        "follow_up": "关注项目后续更新是否纳入更多漏洞类别或集成其他AI模型；观察社区反馈和实际应用案例，以验证其在实际红队作业中的有效性；注意相关企业安全产品是否会借鉴类似思路。",
-        "evidence": "项目描述明确指出其功能范围（85技能、16命令、681模式、24漏洞类），GitHub趋势数据（日增1593星，总32808星）和开发语言（Python）提供了流行度和技术基础佐证。"
-      },
-      {
-        "name": "minimind",
-        "kind": "project",
         "source": "GitHub Trending",
-        "what_happened": "GitHub 项目 minimind 登上趋势榜，该项目声称能在两小时内从零开始训练一个 6400 万参数的大语言模型。",
-        "core_details": "该项目由 jingyaogong 等人开发，使用 Python 语言。项目今日获得 557 颗星，总星数已达 74725，显示出极高的社区关注度。",
-        "ai_take": "该项目降低了训练小型语言模型的门槛，使个人开发者和研究者能够快速实验和验证想法，可能推动轻量级模型和定制化AI应用的发展。",
-        "hype_check": "热度很高，短时间内获得大量关注，但需注意其宣称的“两小时训练”可能依赖于特定硬件配置和优化技巧，实际体验可能因环境而异。",
-        "value_check": "对于教育和研究场景价值显著，提供了从零开始理解模型训练的实践机会。但其产出的 64M 模型性能有限，更适合学习而非直接部署。",
-        "follow_up": "关注项目后续的更新、社区反馈以及是否有基于此项目的实际应用案例出现。",
-        "evidence": "项目描述明确提到“两小时从 0 训出你的 64M 大模型”，GitHub 趋势数据（今日 557 星，总星 74725）支持其高关注度。"
+        "what_happened": "一个名为Claude-BugHunter的GitHub项目在技术社区（特别是AI与安全领域）获得高度关注，单日新增超过1400星标，总星标数超过3.4万。该项目是一个为Claude Code设计的技能包，专门用于漏洞挖掘和外部红队工作。",
+        "core_details": "该项目是一个功能集成的技能包，包含85个技能、16个斜杠命令，并整合了681个已披露报告的模式，覆盖24个核心漏洞类别。此外，它还提供了针对企业身份和基础设施的攻击矩阵。项目主要使用Python语言开发，由elementalsouls等贡献者维护。其高星标增长和社区讨论量（超过3300条评论）表明其在AI辅助安全测试领域引起了强烈兴趣。",
+        "ai_take": "该项目展示了大型语言模型（特别是Claude）在专业安全领域的工具化应用潜力。它将AI的代码理解和生成能力与结构化的安全知识（漏洞模式、攻击矩阵）相结合，旨在提升安全研究人员和红队成员的效率。这代表了AI从通用编程助手向垂直领域专家系统演进的一个具体案例，特别是在需要大量模式识别和知识集成的网络安全领域。",
+        "hype_check": "热度较高且合理。项目在GitHub趋势榜上排名靠前（趋势得分83.57），单日星标增长显著，表明其精准击中了AI+安全这一交叉领域的当前需求。高关注度源于其将前沿的Claude模型能力与实用的、体系化的红队知识库相结合，提供了即用的工具化解决方案，而非单纯的概念演示。",
+        "value_check": "对目标用户（安全研究员、红队成员、渗透测试者）具有明确的实用价值。它通过整合大量已知漏洞模式和攻击框架，可能降低安全审计的学习曲线和重复劳动，并利用AI加速漏洞模式的识别与报告生成。其价值在于将分散的安全知识系统化并通过AI接口提供操作界面。潜在风险包括对AI生成内容准确性的依赖，以及可能被滥用于恶意目的。",
+        "follow_up": "关注项目后续的版本更新、实际采用案例以及社区反馈。可观察是否有企业或安全团队将其集成到工作流中。同时，需留意Anthropic（Claude开发商）对此类第三方工具集的官方态度，以及可能出现的类似工具（如针对其他大模型的漏洞挖掘包）。项目的长期维护和知识库的更新将是其持续价值的关键。",
+        "evidence": "项目在GitHub趋势榜上获得高排名（趋势得分83.57），单日新增星标1418，总星标34331，评论数3359，表明社区参与度高。项目描述明确其功能范围：85个技能、16个命令、681个漏洞报告模式、24个漏洞类别及企业攻击矩阵。主要开发语言为Python。数据来源于GitHub Trending条目。"
       },
       {
         "name": "last30days-skill",
         "kind": "project",
         "source": "GitHub Trending",
-        "what_happened": "一个名为 'last30days-skill' 的AI代理技能项目在GitHub上趋势飙升，单日获星691颗，总星数已超79,000。该项目旨在为AI代理提供跨平台信息研究与摘要合成的能力。",
-        "core_details": "该项目是一个Python编写的AI代理技能，能够自动研究任何指定主题，覆盖Reddit、X（原Twitter）、YouTube、Hacker News、Polymarket及整个网络，并综合生成一份基于事实的摘要。项目由mvanhorn主导，并得到claude、tmchow等多位贡献者的支持。",
-        "ai_take": "该项目代表了AI代理工具化的一个具体方向，即赋予AI自主进行多源信息检索与综合摘要的能力。这降低了构建具备实时、广谱信息处理能力AI应用的门槛，可能推动更多面向垂直领域或个性化需求的AI助手/研究工具的出现。",
-        "hype_check": "高。项目在GitHub趋势榜上排名靠前（趋势分83.14），单日获星量高且总星数庞大，表明其在开发者社区中获得了极高的关注度和认可。",
-        "value_check": "高。该项目提供了一个可直接集成使用的功能模块，解决了AI代理获取并消化跨平台、多格式信息的实际问题，具有明确的工具价值和实用性。",
-        "follow_up": "关注该项目后续的版本更新、实际集成案例，以及是否会有商业应用或衍生工具出现。同时，可观察类似的多源信息聚合与摘要AI技能是否成为AI代理生态中的标准配置。",
-        "evidence": "项目描述明确指出其功能为“跨Reddit, X, YouTube, HN, Polymarket及网络进行研究并生成接地气的摘要”。GitHub数据：单日星数691，总星数79407，语言为Python，趋势分83.14。"
+        "what_happened": "一个名为 'last30days-skill' 的AI代理技能项目在GitHub上成为热门趋势，今日获得687颗星，总星数已达80174。该项目被描述为排名第一的代理式社交搜索引擎。",
+        "core_details": "该项目是一个用Python编写的AI代理技能，能够跨多个平台（包括Reddit、X、YouTube、TikTok、Hacker News、Polymarket等超过15个来源）对任何主题进行研究。它本质上是一个为AI代理设计的工具，用于执行社交搜索和信息聚合任务。",
+        "ai_take": "该项目代表了AI代理能力向实时、多源社交信息检索的扩展。它通过赋予AI代理直接从流行社交和内容平台获取并综合信息的能力，增强了AI在研究和内容分析方面的实用性，是AI工具链中一个具体的能力模块。",
+        "hype_check": "趋势热度较高（趋势得分83.33），且拥有庞大的总星数（超过8万），表明其在开发者社区中长期受到关注。今日星数增长显著，可能与其“排名第一的代理式社交搜索引擎”的宣传定位及满足AI代理对实时社交数据的需求有关。",
+        "value_check": "作为开源工具，它为开发者构建需要接入多平台数据的AI代理提供了现成的技能模块，具有明确的实用价值。其价值在于整合了分散的社交数据源，简化了信息收集流程。",
+        "follow_up": "关注其后续版本更新、集成的数据源是否持续增加，以及是否有基于此技能构建的更复杂的AI代理应用案例出现。",
+        "evidence": "项目描述明确指出其为“#1 agentic social search engine”和“AI agent skill”，支持超过15个数据源，使用Python语言，由mvanhorn等人构建。GitHub趋势数据（今日星数687，总星数80174，趋势得分83.33）支持其当前热度。"
+      },
+      {
+        "name": "minimind",
+        "kind": "project",
+        "source": "GitHub Trending",
+        "what_happened": "GitHub 项目 minimind 登上趋势榜，该项目宣称能在两小时内从零开始训练一个 6400 万参数的大语言模型。",
+        "core_details": "该项目由 jingyaogong 等人开发，使用 Python 语言。今日获得 512 颗星，总星数高达 75255，显示出极高的社区关注度。",
+        "ai_take": "该项目降低了训练小型语言模型的门槛，使开发者和研究者能够快速实验和验证想法，可能推动轻量级模型和定制化AI应用的发展。",
+        "hype_check": "热度极高，总星数超7.5万且登上趋势榜，表明社区对其宣称的“两小时训练”能力抱有极大兴趣和期待。",
+        "value_check": "潜在价值在于其教育意义和快速原型验证能力，但实际模型性能、泛化能力及与更大模型的对比仍需验证。",
+        "follow_up": "关注其后续更新、用户实际训练案例反馈，以及是否在学术或工业场景中得到应用验证。",
+        "evidence": "项目描述明确宣称“两小时从 0 训出你的 64M 大模型”，GitHub 趋势数据（今日星数512，总星数75255）支持其高关注度。"
       },
       {
         "name": "diagram-design",
         "kind": "project",
-        "source": "GitHub Trending",
-        "what_happened": "一个名为 diagram-design 的 GitHub 项目在趋势榜上受到关注，该项目专注于为多种 AI 编程工具（如 Claude Code、GitHub Copilot 等）提供编辑图表设计。",
-        "core_details": "该项目提供了 54 种图表类型，采用自包含的 HTML + SVG 格式，强调无阴影、不使用 Mermaid 图表库。项目语言为 HTML，今日新增星标 807，总星标数达 77705，由 cathrynlavery 等人构建。",
-        "ai_take": "该项目通过提供专门针对 AI 编程工具的图表设计，反映了开发者社区在可视化 AI 代码生成和工作流程方面的需求，有助于提升文档和演示的清晰度。",
-        "hype_check": "趋势得分 82.95 和高星标数表明该项目在开发者中具有较高关注度，但需注意其实际应用范围和社区反馈以评估长期影响力。",
-        "value_check": "自包含的 HTML + SVG 设计确保了跨平台兼容性和易用性，避免了外部依赖，对于需要快速集成图表到文档或工具中的开发者具有实用价值。",
-        "follow_up": "关注项目后续更新是否扩展图表类型或支持更多 AI 工具，以及社区如何使用这些图表来增强 AI 编程体验。",
-        "evidence": "项目描述明确指出“Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.”，结合 GitHub 趋势数据（今日星标 807，总星标 77705）支持其流行度。"
+        "source": "github-trending",
+        "what_happened": "GitHub 项目 'cathrynlavery/diagram-design' 今日获得 761 颗星，总星数达 78519，成为热门趋势项目。",
+        "core_details": "该项目是一个用于 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的社论图表设计库，包含 54 种图表类型。采用自包含的 HTML + SVG 实现，无阴影，并明确表示不使用 Mermaid 图表库。",
+        "ai_take": "该项目直接服务于多个主流AI编程助手（如Claude Code、GitHub Copilot）和开发工具（如Cursor）的图表生成需求，表明在AI驱动的开发工作流中，对高质量、可定制、轻量化的可视化组件存在明确需求。",
+        "hype_check": "趋势分高达82.98，日增星数显著，总星数已超7.8万，表明其在开发者社区中持续受到高度关注和认可，并非短期炒作。",
+        "value_check": "提供了无需依赖复杂图表库（如Mermaid）的纯前端解决方案，强调简洁性和自包含性，对于需要嵌入简洁、高性能图表的文档、工具或AI应用界面具有直接实用价值。",
+        "follow_up": "可关注其如何被集成到上述AI编程助手或开发工具中，以及社区是否会基于此创建更多图表类型或衍生工具。",
+        "evidence": "项目描述明确指出其用途、技术栈（HTML/SVG）和设计原则（无阴影、非Mermaid）。GitHub趋势数据（日增星761，总星78519，趋势分82.98）提供了流行度证据。"
       },
       {
         "name": "CLI-Anything",
         "kind": "project",
-        "source": "github-trending",
-        "what_happened": "香港大学数据科学实验室（HKUDS）开源项目CLI-Anything登上GitHub趋势榜，单日获578星，总星数达69825，引发社区关注。",
-        "core_details": "该项目旨在“让所有软件都具备Agent原生能力”，通过CLI-Hub（https://clianything.cc/）提供统一接口，将各类软件工具转化为智能体可直接调用的标准化命令行模块。项目基于Python开发，由团队协作构建。",
-        "ai_take": "该项目直击AI智能体落地的关键痛点——工具调用标准化，通过抽象命令行接口降低智能体集成第三方软件的复杂度，有望加速多模态智能体在真实场景的部署效率。",
-        "hype_check": "高星数反映开发者对工具层基础设施的强烈需求，但需验证其协议通用性与生态扩展速度，避免成为又一个“万能适配器”理想型项目。",
-        "value_check": "若成功建立CLI工具标准库，可大幅降低智能体开发门槛，尤其利好企业级自动化流程改造，但实际价值取决于主流软件厂商的接入意愿。",
-        "follow_up": "关注CLI-Hub平台工具增长曲线、是否出现同类竞品标准、以及实际智能体项目引用案例。",
-        "evidence": "GitHub趋势榜数据（单日578星，总星69825）、项目标语“Making ALL Software Agent-Native”、及公开的CLI-Hub门户链接。"
+        "source": "GitHub Trending",
+        "what_happened": "香港大学数据科学实验室（HKUDS）在GitHub上开源了CLI-Anything项目，旨在将所有软件转化为“智能体原生”（Agent-Native）的形态。该项目今日获得588颗星，总星数已达70473，在Python语言项目中趋势显著。",
+        "core_details": "CLI-Anything的核心目标是构建一个名为CLI-Hub（https://clianything.cc/）的平台或工具集，通过命令行接口（CLI）的形式，使各类软件能够被AI智能体（如Claude等）直接、自然地调用和操作，从而提升软件在AI驱动工作流中的兼容性和自动化能力。项目由多位贡献者共同开发。",
+        "ai_take": "该项目直击当前AI智能体生态的关键瓶颈之一：如何让现有软件无缝接入智能体工作流。通过标准化或封装CLI，它可能降低智能体与复杂软件交互的门槛，是推动“智能体即操作系统”或“一切皆可代理”愿景的重要基础设施尝试。",
+        "hype_check": "趋势分高达82.72，总星数超7万且今日增长迅速，显示开发者社区高度关注。但需注意，高星数可能部分源于项目名称的普适吸引力，实际技术深度和落地效果需进一步检验。",
+        "value_check": "若成功，其价值在于成为连接传统软件与AI智能体的通用适配层，可能显著提升自动化任务的覆盖范围和可靠性。风险在于不同软件CLI的复杂性和异构性可能使统一封装面临挑战，且需生态广泛采纳才能发挥最大效用。",
+        "follow_up": "关注CLI-Hub网站的具体功能展示、已支持的软件列表、以及是否有大型AI平台或框架开始集成此方案。同时可观察是否有类似项目（如OpenAI的Function Calling生态）形成竞争或互补。",
+        "evidence": "项目描述明确以“Making ALL Software Agent-Native”为目标，提供CLI-Hub链接。GitHub数据（语言Python、今日星588、总星70473、趋势分82.72）佐证其当前热度。"
       },
       {
         "name": "nginx/nginx",
         "kind": "project",
         "source": "github-trending",
-        "what_happened": "NGINX开源项目的官方GitHub仓库今日获得显著关注，新增130颗星，总星数达34232，在技术趋势榜上排名靠前。",
-        "core_details": "该项目是NGINX开源Web服务器、反向代理和负载均衡器的官方代码仓库，主要使用C语言开发，由mdounin、arut等核心贡献者维护。",
-        "ai_take": "NGINX作为高性能基础设施软件，其开源项目持续受到开发者社区关注，反映了对稳定、高效后端技术的需求，这与AI应用对高并发、低延迟基础设施的依赖趋势一致。",
-        "hype_check": "趋势热度较高（趋势分数79.33），但属于成熟项目的常规波动，并非突发性炒作。",
-        "value_check": "高价值。NGINX是互联网基础设施的关键组件，其开源生态对全球Web服务、云原生和边缘计算有长期实质性贡献。",
-        "follow_up": "关注NGINX在云原生、微服务及AI服务部署中的持续演进，以及与其他开源项目（如Kubernetes、Envoy）的集成动态。",
-        "evidence": "GitHub趋势数据：今日新增星数130，总星数34232，项目语言为C，由官方团队维护。"
+        "what_happened": "NGINX开源项目官方仓库在GitHub趋势榜上热度上升，今日新增119颗星，总星数达34344。",
+        "core_details": "NGINX是一个高性能的HTTP和反向代理服务器，采用C语言编写，由mdounin、arut等核心开发者维护。",
+        "ai_take": "NGINX作为基础设施软件，其开源项目持续受到开发者关注，反映了在云计算和微服务架构中对高性能网络组件的稳定需求。",
+        "hype_check": "趋势热度基于GitHub数据，属于技术社区的正常关注波动，未出现异常炒作。",
+        "value_check": "NGINX是业界广泛使用的成熟项目，其开源仓库活跃度体现了实际开发和应用价值。",
+        "follow_up": "可关注NGINX官方发布或社区贡献，以了解性能优化或新功能更新。",
+        "evidence": "GitHub趋势数据：今日星增119，总星34344，语言为C，开发者列表可见。"
       }
     ],
     "source_briefs": [
       {
         "source_group": "github_trending",
         "item_name": "obra/superpowers",
-        "content_summary": "这是一个智能体技能框架和软件开发方法论项目，旨在提供一套行之有效的工作体系。项目使用Shell语言编写，今日获得975颗星，总星数已达331,210。",
-        "ai_comment": "该项目定位为智能体（agentic）开发的基础设施，可能旨在系统化地提升AI代理的能力构建和软件开发流程。"
+        "content_summary": "这是一个智能体技能框架与软件开发方法论项目，旨在提供一套行之有效的工作体系。项目使用Shell语言编写，今日新增906颗星，总星数已达332,196。",
+        "ai_comment": "该项目定位为智能体（agentic）开发的基础设施，关注度很高，可能为构建和协调AI智能体提供了一套新的实践标准。"
       },
       {
         "source_group": "github_trending",
         "item_name": "firecrawl/firecrawl",
-        "content_summary": "Firecrawl是一个知识基础设施项目，旨在让智能体更智能。它能够将智能体连接到网络，并连接到其自有的“Alexandria”知识库。项目使用TypeScript编写，今日获得842颗星，总星数为215,102。",
-        "ai_comment": "该项目专注于为AI代理提供外部知识获取和整合能力，是增强智能体信息处理和理解范围的关键工具。"
+        "content_summary": "Firecrawl是一个知识基础设施项目，旨在通过连接网络及其自有知识库“Alexandria”来增强智能体的能力。项目使用TypeScript编写，今日新增969颗星，总星数为216,170。",
+        "ai_comment": "该项目专注于为AI智能体提供外部知识接入能力，是当前让智能体更“智能”、获取实时信息的关键工具之一。"
       },
       {
         "source_group": "github_trending",
         "item_name": "elementalsouls/Claude-BugHunter",
-        "content_summary": "这是一个为Claude Code设计的技能包，专注于漏洞挖掘和外部红队工作。它包含85个技能、16个斜杠命令、涵盖24个核心漏洞类别的681个已披露报告模式，以及企业身份和基础设施攻击矩阵。项目使用Python编写，今日获得1593颗星，总星数为32,808。",
-        "ai_comment": "该项目将AI能力专门应用于网络安全领域，特别是漏洞发现和红队测试，展示了AI在专业化安全任务中的实用化工具集。"
+        "content_summary": "这是一个为Claude Code设计的技能包，专注于漏洞挖掘和外部红队测试工作。它包含85项技能、16个斜杠命令、涵盖24个核心漏洞类别的681个已披露报告模式，以及企业身份和基础设施攻击矩阵。项目使用Python编写，今日新增1418颗星，总星数为34,331。",
+        "ai_comment": "该项目将AI能力深度应用于网络安全领域，特别是漏洞挖掘，展示了大型语言模型在专业安全任务中的工具化潜力。"
       },
       {
         "source_group": "hacker_news",
-        "item_name": "Gemini 4 Live and Gemini 4 Live Translate",
-        "content_summary": "谷歌发布了Gemini 4 Live和Gemini 4 Live Translate模型。它们带来了更快的音频处理和实时翻译能力，支持70多种语言和超过2000种富有表现力的语音，并具备主动视频分析和智能眼镜功能。更新旨在降低延迟、改进推理，帮助用户更有效地跨语言和设备进行交流和完成任务。用户现可在Gemini应用、Google翻译和Google AI Studio中体验。",
-        "ai_comment": "这是谷歌在多模态、低延迟实时交互模型上的重要更新，显著提升了语音交互和跨语言沟通的流畅性与实用性，是AI在实时人机交互领域的前沿进展。"
+        "item_name": "Show HN: Say My Name – talk to your terminal, you still press Enter",
+        "content_summary": "这是一个完全本地的工具，允许用户通过语音或自然语言输入，将其转换为一条Shell命令并显示在终端提示符中，用户仍需按Enter键确认执行。其核心是利用本地小型模型（qwen2.5-coder-3b-instruct），并注入用户的真实Shell上下文（如别名、函数、脚本、命令历史、当前目录内容、git状态）来提升准确性。工具采用按需加载模型、空闲卸载的设计，并强调安全审查机制：生成的命令在运行前会显示给用户，用户可以取消。",
+        "ai_comment": "该项目巧妙地将本地LLM与具体的开发者工作流（Shell操作）结合，在保证隐私和低延迟的同时，通过上下文注入弥补了小模型的知识不足，其“审查后执行”的设计是实用的安全范式。"
       },
       {
         "source_group": "hacker_news",
-        "item_name": "Show HN: FOSS macOS Whispr Flow alternative using built-in Apple models",
-        "content_summary": "这是一个开源的macOS应用，作为Whispr Flow的替代品，利用苹果内置模型实现语音听写。功能包括按住Fn/Globe键说话、松开后转录并粘贴到原文本字段，支持选择Apple Speech或Whisper引擎、清理预设、按应用选择预设、词典、增量Whisper清理、JSON导入/导出等。该应用使用SwiftUI等原生框架，并通过Sparkle进行更新。",
-        "ai_comment": "该项目展示了在macOS平台上利用本地AI模型实现高效、隐私友好的语音输入方案，是开源社区对商业化语音工具的有力替代。"
+        "item_name": "Chasing Creatures in the Embedding Space",
+        "content_summary": "文章探讨了直接向大语言模型输入向量（而非词元）来探索连续嵌入空间的方法。实验以“狮子”和“蛇”的嵌入向量之间的空间为例，发现如果直接让模型描述该空间中的生物，模型会输出“狮子”或“蛇”的描述，导致语义坍缩。关键在于要求模型在描述中避免提及生物的名称，这样才能成功探索并描述出介于两者之间的、未命名的混合概念。Hacker News评论指出，这种“patchscopes”技术似乎仅在要求模型避免命名所探索概念时才有效。",
+        "ai_comment": "这项研究揭示了大语言模型内部表示的一个有趣特性：直接的语言输出会强制模型进行离散的词汇选择，从而破坏对连续、模糊概念的探索。这对理解模型内部工作机制和提示工程有启发意义。"
       },
       {
         "source_group": "hacker_news",
-        "item_name": "GLM-5.4 is now available on Mistral Cloud, on day zero",
-        "content_summary": "智谱AI的最新旗舰模型GLM-5.4已在Mistral Cloud上架。该模型具备高级推理能力、支持图像输入，并拥有100万token的上下文窗口。它基于Z.ai的Loop Transformer架构构建，能在不增加参数的情况下实现更深层次的推理，适用于编码智能体、多步骤任务和视觉编码工作流。该模型通过Mistral的欧洲基础设施提供。",
-        "ai_comment": "GLM-5.4的快速上架体现了模型部署的敏捷性，其架构创新和强大的多模态能力使其在编码和智能体任务中具有显著竞争力，并强化了欧洲在主权AI基础设施方面的选择。"
+        "item_name": "Amazon, Anthropic, Google and Others Urge Encryption Updates over AI Concerns",
+        "content_summary": "亚马逊、Anthropic、谷歌等多家科技公司因对人工智能（AI）发展的担忧，共同敦促更新加密技术。具体内容未在提供的信息中展开。",
+        "ai_comment": "这反映了业界领先的AI公司已开始正视AI能力进步可能对现有加密体系构成的潜在威胁，并主动推动加密标准的演进，是AI安全与治理领域的重要动向。"
       },
       {
         "source_group": "news",
-        "item_name": "Supreme Court weighs assault weapons bans in a major Second Amendment showdown - AP News",
-        "content_summary": "美国最高法院正在审理一起关于攻击性武器禁令的重大案件，这被视为第二修正案（持枪权）的一次重要对决。相关报道聚焦于此次法律交锋。",
-        "ai_comment": "此新闻事件涉及美国宪法核心争议，其司法裁决可能对全国枪支管制政策产生深远影响，是当前重要的社会与法律议题。"
+        "item_name": "Fort Hood gunman appeals to Supreme Court to delay his Saturday execution - NBC News",
+        "content_summary": "胡德堡枪击案凶手尼达尔·哈桑向美国最高法院提起紧急上诉，试图推迟其定于周六执行的枪决。相关报道显示，军方已准备对其执行枪决，而这是他向最高法院提出的最终上诉。",
+        "ai_comment": "此事件是美国司法体系中对重大案件死刑执行程序的一个焦点，涉及最终司法救济途径，受到媒体高度关注。"
       },
       {
         "source_group": "news",
-        "item_name": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony — Live Updates - WSJ",
-        "content_summary": "英伟达CEO黄仁勋在国会作证后，科技股的反弹势头出现停滞。相关报道涵盖其证词内容、他在GTC DC舞台上关于曾被公司“开除”两周的玩笑，以及他与众议院情报委员会高级民主党成员的会面引发了共和党主席的不满。有议员对其证词表示难以信服。此外，英伟达首席律师也将闭门向国会作证。",
-        "ai_comment": "黄仁勋的国会证词及其引发的政治反应，凸显了AI芯片巨头在技术影响力之外所面临日益增长的政策审查和地缘政治压力。"
+        "item_name": "Judge will consider halting Washington's voter-approved ban on transgender athletes in girls sports - AP News",
+        "content_summary": "华盛顿州一名法官将考虑暂停该州选民通过的、禁止跨性别运动员参加女子体育运动的法案（第638号倡议）。关键法庭听证会前压力增大，预计周四将对此案作出裁决。相关报道指出，金县法官可能暂缓执行该法律。",
+        "ai_comment": "这是美国社会关于跨性别者权利与体育公平性争议的最新法律交锋，法官的裁决将对类似法案的司法审查产生重要影响。"
       },
       {
         "source_group": "news",
-        "item_name": "World’s largest wildlife crossing aims to ‘improve the dating lives’ of cougars - The Washington Post",
-        "content_summary": "世界上最大的野生动物通道将于洛杉矶附近开放，旨在帮助美洲狮等动物安全穿越高速公路，改善其“约会生活”（即基因交流）。该通道名为Wallis Annenberg Wildlife Crossing，位于阿古拉山。",
-        "ai_comment": "该项目是生态保护工程的一个标志性案例，通过基础设施创新解决野生动物栖息地碎片化问题，促进种群健康和生物多样性。"
+        "item_name": "Trump expected to issue more than 60 pardons and commutations, sources say - CBS News",
+        "content_summary": "据消息人士称，美国前总统特朗普预计将签署超过60项赦免和减刑令。",
+        "ai_comment": "这属于美国政治新闻中关于总统行政权力（赦免权）的例行报道，但因其涉及人数较多而受到关注。"
       }
     ],
-    "closing_note": "今日趋势显示，AI开源社区正从追求模型规模转向构建实用工具链与解决具体问题。无论是提升智能体能力的框架、降低模型训练门槛的方案，还是面向安全、研究等垂直领域的技能包，都指向一个更工程化、场景化的AI发展新阶段。开发者需关注这些工具的实际集成效果与生态建设，而非仅仅追逐星标数量。明日，我们将继续追踪这些项目的实际应用案例与行业影响。",
+    "closing_note": "今日趋势显示，AI开源生态正从基础模型向应用层工具和开发范式深度拓展。高星项目普遍具备明确的实用定位，或解决特定痛点（如安全测试、数据检索），或降低开发门槛（如快速训练、可视化）。这些项目的高关注度既是需求的印证，也预示着AI工程化落地将更加依赖模块化、专业化的开源组件。建议开发者持续关注这些项目的实际应用案例与生态整合进展，以把握工具演进的真实脉络。",
     "_errors": []
   }
 }
