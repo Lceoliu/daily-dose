@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:20:02.131392+00:00",
+  "generated_at": "2026-12-06T02:58:20.579299+00:00",
   "counts": {
     "github_trending": 10,
     "reddit": 0,
@@ -15,19 +15,19 @@
         "url": "https://github.com/mattpocock/skills",
         "author": "mattpocock",
         "summary": "Skills for Real Engineers. Straight from my .agents directory.",
-        "published_at": "2026-12-05T03:19:56.925512+00:00",
+        "published_at": "2026-12-06T02:57:57.375899+00:00",
         "language": "Shell",
-        "score": 694,
-        "comment_count": 28716,
-        "total_stars": 339633,
+        "score": 1125,
+        "comment_count": 28899,
+        "total_stars": 340566,
         "built_by": [
           "mattpocock",
           "claude",
           "github-actions",
           "gabimoncha"
         ],
-        "content_context": "Skills for Real Engineers. Straight from my .agents directory.\n\nLanguage: Shell\n\nStars today: 694\n\nTotal stars: 339633\n\nBuilt by: mattpocock, claude, github-actions, gabimoncha",
-        "trend_score": 86.85,
+        "content_context": "Skills for Real Engineers. Straight from my .agents directory.\n\nLanguage: Shell\n\nStars today: 1125\n\nTotal stars: 340566\n\nBuilt by: mattpocock, claude, github-actions, gabimoncha",
+        "trend_score": 86.83,
         "trend_breakdown": {
           "freshness": 1.0,
           "engagement": 1.0,
@@ -42,47 +42,15 @@
       {
         "source": "github-trending",
         "category": "github_trending",
-        "title": "ChromeDevTools/chrome-devtools-mcp",
-        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-        "author": "ChromeDevTools",
-        "summary": "Chrome DevTools for coding agents",
-        "published_at": "2026-12-05T03:19:56.925512+00:00",
-        "language": "TypeScript",
-        "score": 158,
-        "comment_count": 4917,
-        "total_stars": 60646,
-        "built_by": [
-          "OrKoN",
-          "dependabot",
-          "Lightning00Blade",
-          "yulunz",
-          "browser-automation-bot"
-        ],
-        "content_context": "Chrome DevTools for coding agents\n\nLanguage: TypeScript\n\nStars today: 158\n\nTotal stars: 60646\n\nBuilt by: OrKoN, dependabot, Lightning00Blade, yulunz, browser-automation-bot",
-        "trend_score": 84.84,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.804,
-          "topic_overlap": 0.25,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
         "title": "bitcoin/bitcoin",
         "url": "https://github.com/bitcoin/bitcoin",
         "author": "bitcoin",
         "summary": "Bitcoin Core integration/staging tree",
-        "published_at": "2026-12-05T03:19:56.925512+00:00",
+        "published_at": "2026-12-06T02:57:57.375899+00:00",
         "language": "C++",
-        "score": 49,
-        "comment_count": 39541,
-        "total_stars": 91067,
+        "score": 307,
+        "comment_count": 39662,
+        "total_stars": 91330,
         "built_by": [
           "laanwj",
           "fanquake",
@@ -90,11 +58,11 @@
           "sipa",
           "hebasto"
         ],
-        "content_context": "Bitcoin Core integration/staging tree\n\nLanguage: C++\n\nStars today: 49\n\nTotal stars: 91067\n\nBuilt by: laanwj, fanquake, achow101, sipa, hebasto",
-        "trend_score": 80.73,
+        "content_context": "Bitcoin Core integration/staging tree\n\nLanguage: C++\n\nStars today: 307\n\nTotal stars: 91330\n\nBuilt by: laanwj, fanquake, achow101, sipa, hebasto",
+        "trend_score": 84.23,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.839,
+          "engagement": 0.932,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -106,27 +74,59 @@
       {
         "source": "github-trending",
         "category": "github_trending",
-        "title": "andrewyng/openworker",
-        "url": "https://github.com/andrewyng/openworker",
-        "author": "andrewyng",
-        "summary": null,
-        "published_at": "2026-12-05T03:19:56.925512+00:00",
+        "title": "Niko1221/Strata",
+        "url": "https://github.com/Niko1221/Strata",
+        "author": "Niko1221",
+        "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "published_at": "2026-12-06T02:57:57.375899+00:00",
+        "language": "C++",
+        "score": 804,
+        "comment_count": 6035,
+        "total_stars": 52092,
+        "built_by": [
+          "Niko1221",
+          "LaurentZuijdwijk",
+          "havok2-htwo",
+          "Vop3p",
+          "j-luwierski"
+        ],
+        "content_context": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.\n\nLanguage: C++\n\nStars today: 804\n\nTotal stars: 52092\n\nBuilt by: Niko1221, LaurentZuijdwijk, havok2-htwo, Vop3p, j-luwierski",
+        "trend_score": 82.88,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.896,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "Alishahryar1/free-claude-code",
+        "url": "https://github.com/Alishahryar1/free-claude-code",
+        "author": "Alishahryar1",
+        "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "published_at": "2026-12-06T02:57:57.375899+00:00",
         "language": "Python",
-        "score": 297,
-        "comment_count": 2961,
-        "total_stars": 20464,
+        "score": 397,
+        "comment_count": 12101,
+        "total_stars": 77355,
         "built_by": [
-          "rohitprasad15",
-          "devikaverma",
+          "Alishahryar1",
           "claude",
-          "rkfshakti",
-          "Ayushdevo"
+          "cursoragent",
+          "dependabot",
+          "Tanishq-1"
         ],
-        "content_context": "Language: Python\n\nStars today: 297\n\nTotal stars: 20464\n\nBuilt by: rohitprasad15, devikaverma, claude, rkfshakti, Ayushdevo",
-        "trend_score": 79.99,
+        "content_context": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)\n\nLanguage: Python\n\nStars today: 397\n\nTotal stars: 77355\n\nBuilt by: Alishahryar1, claude, cursoragent, dependabot, Tanishq-1",
+        "trend_score": 82.51,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.819,
+          "engagement": 0.886,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -138,27 +138,27 @@
       {
         "source": "github-trending",
         "category": "github_trending",
-        "title": "cursor/plugins",
-        "url": "https://github.com/cursor/plugins",
-        "author": "cursor",
-        "summary": "Cursor plugin specification and official plugins",
-        "published_at": "2026-12-05T03:19:56.925512+00:00",
-        "language": "TypeScript",
-        "score": 279,
-        "comment_count": 2639,
-        "total_stars": 21687,
+        "title": "ggml-org/llama.cpp",
+        "url": "https://github.com/ggml-org/llama.cpp",
+        "author": "ggml-org",
+        "summary": "LLM inference in C/C++",
+        "published_at": "2026-12-06T02:57:57.375899+00:00",
+        "language": "C++",
+        "score": 173,
+        "comment_count": 26683,
+        "total_stars": 137674,
         "built_by": [
-          "cursoragent",
-          "poteto",
-          "djiang-jq",
-          "minupalaniappan",
-          "ericzakariasson"
+          "ggerganov",
+          "ngxson",
+          "CISC",
+          "JohannesGaessler",
+          "slaren"
         ],
-        "content_context": "Cursor plugin specification and official plugins\n\nLanguage: TypeScript\n\nStars today: 279\n\nTotal stars: 21687\n\nBuilt by: cursoragent, poteto, djiang-jq, minupalaniappan, ericzakariasson",
-        "trend_score": 79.59,
+        "content_context": "LLM inference in C/C++\n\nLanguage: C++\n\nStars today: 173\n\nTotal stars: 137674\n\nBuilt by: ggerganov, ngxson, CISC, JohannesGaessler, slaren",
+        "trend_score": 82.02,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.809,
+          "engagement": 0.873,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -174,11 +174,11 @@
         "url": "https://github.com/thesysdev/openui",
         "author": "thesysdev",
         "summary": "The Open Standard for Generative UI",
-        "published_at": "2026-12-05T03:19:56.925512+00:00",
+        "published_at": "2026-12-06T02:57:57.375899+00:00",
         "language": "TypeScript",
-        "score": 231,
-        "comment_count": 1208,
-        "total_stars": 17293,
+        "score": 964,
+        "comment_count": 1343,
+        "total_stars": 18312,
         "built_by": [
           "i-subham23",
           "AbhinRustagi",
@@ -186,11 +186,11 @@
           "ankit-thesys",
           "zahlekhan"
         ],
-        "content_context": "The Open Standard for Generative UI\n\nLanguage: TypeScript\n\nStars today: 231\n\nTotal stars: 17293\n\nBuilt by: i-subham23, AbhinRustagi, claude, ankit-thesys, zahlekhan",
-        "trend_score": 77.49,
+        "content_context": "The Open Standard for Generative UI\n\nLanguage: TypeScript\n\nStars today: 964\n\nTotal stars: 18312\n\nBuilt by: i-subham23, AbhinRustagi, claude, ankit-thesys, zahlekhan",
+        "trend_score": 80.33,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.754,
+          "engagement": 0.829,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -206,11 +206,11 @@
         "url": "https://github.com/Infisical/infisical",
         "author": "Infisical",
         "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "published_at": "2026-12-05T03:19:56.925512+00:00",
+        "published_at": "2026-12-06T02:57:57.375899+00:00",
         "language": "TypeScript",
-        "score": 66,
-        "comment_count": 2579,
-        "total_stars": 31421,
+        "score": 499,
+        "comment_count": 2726,
+        "total_stars": 32020,
         "built_by": [
           "varonix0",
           "maidul98",
@@ -218,11 +218,11 @@
           "scott-ray-wilson",
           "sheensantoscapadngan"
         ],
-        "content_context": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\n\nLanguage: TypeScript\n\nStars today: 66\n\nTotal stars: 31421\n\nBuilt by: varonix0, maidul98, akhilmhdh, scott-ray-wilson, sheensantoscapadngan",
-        "trend_score": 75.86,
+        "content_context": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\n\nLanguage: TypeScript\n\nStars today: 499\n\nTotal stars: 32020\n\nBuilt by: varonix0, maidul98, akhilmhdh, scott-ray-wilson, sheensantoscapadngan",
+        "trend_score": 80.1,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.711,
+          "engagement": 0.823,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -234,91 +234,91 @@
       {
         "source": "github-trending",
         "category": "github_trending",
-        "title": "Universidade-Livre/ciencia-da-computacao",
-        "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-        "author": "Universidade-Livre",
-        "summary": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-        "published_at": "2026-12-05T03:19:56.925512+00:00",
-        "language": null,
-        "score": 59,
-        "comment_count": 1746,
-        "total_stars": 21334,
-        "built_by": [
-          "Camilotk",
-          "mateusrovedaa",
-          "matheusfelipeog",
-          "jeffque",
-          "alissongdev"
-        ],
-        "content_context": "🎓 Um caminho para a educação autodidata em Ciência da Computação!\n\nLanguage: unknown\n\nStars today: 59\n\nTotal stars: 21334\n\nBuilt by: Camilotk, mateusrovedaa, matheusfelipeog, jeffque, alissongdev",
-        "trend_score": 74.77,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.682,
-          "topic_overlap": 0.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "ravindu644/Droidspaces-OSS",
-        "url": "https://github.com/ravindu644/Droidspaces-OSS",
-        "author": "ravindu644",
-        "summary": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-        "published_at": "2026-12-05T03:19:56.925512+00:00",
-        "language": "Kotlin",
-        "score": 135,
-        "comment_count": 368,
-        "total_stars": 3115,
-        "built_by": [
-          "ravindu644",
-          "weblate",
-          "yoshi3jp",
-          "snowwolf725",
-          "seriaTvT"
-        ],
-        "content_context": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty\n\nLanguage: Kotlin\n\nStars today: 135\n\nTotal stars: 3115\n\nBuilt by: ravindu644, weblate, yoshi3jp, snowwolf725, seriaTvT",
-        "trend_score": 73.67,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.653,
-          "topic_overlap": 0.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "BitterSecurity/Decepticon",
-        "url": "https://github.com/BitterSecurity/Decepticon",
-        "author": "BitterSecurity",
-        "summary": "Autonomous Hacking Agent for Red Team",
-        "published_at": "2026-12-05T03:19:56.925512+00:00",
+        "title": "unslothai/unsloth",
+        "url": "https://github.com/unslothai/unsloth",
+        "author": "unslothai",
+        "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "published_at": "2026-12-06T02:57:57.375899+00:00",
         "language": "Python",
-        "score": 28,
-        "comment_count": 1463,
-        "total_stars": 7238,
+        "score": 181,
+        "comment_count": 7679,
+        "total_stars": 81259,
         "built_by": [
-          "PurpleCHOIms",
-          "NetVar1337",
-          "claude",
-          "ChazyTheBest",
-          "dependabot"
+          "danielhanchen",
+          "pre-commit-ci",
+          "shimmyshimmer",
+          "NilayYadav",
+          "rolandtannous"
         ],
-        "content_context": "Autonomous Hacking Agent for Red Team\n\nLanguage: Python\n\nStars today: 28\n\nTotal stars: 7238\n\nBuilt by: PurpleCHOIms, NetVar1337, claude, ChazyTheBest, dependabot",
-        "trend_score": 72.53,
+        "content_context": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.\n\nLanguage: Python\n\nStars today: 181\n\nTotal stars: 81259\n\nBuilt by: danielhanchen, pre-commit-ci, shimmyshimmer, NilayYadav, rolandtannous",
+        "trend_score": 79.65,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.623,
+          "engagement": 0.811,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "cursor/plugins",
+        "url": "https://github.com/cursor/plugins",
+        "author": "cursor",
+        "summary": "Cursor plugin specification and official plugins",
+        "published_at": "2026-12-06T02:57:57.375899+00:00",
+        "language": "TypeScript",
+        "score": 274,
+        "comment_count": 2762,
+        "total_stars": 21924,
+        "built_by": [
+          "cursoragent",
+          "poteto",
+          "djiang-jq",
+          "minupalaniappan",
+          "ericzakariasson"
+        ],
+        "content_context": "Cursor plugin specification and official plugins\n\nLanguage: TypeScript\n\nStars today: 274\n\nTotal stars: 21924\n\nBuilt by: cursoragent, poteto, djiang-jq, minupalaniappan, ericzakariasson",
+        "trend_score": 78.64,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.784,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "jundot/omlx",
+        "url": "https://github.com/jundot/omlx",
+        "author": "jundot",
+        "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+        "published_at": "2026-12-06T02:57:57.375899+00:00",
+        "language": "Python",
+        "score": 81,
+        "comment_count": 2358,
+        "total_stars": 24510,
+        "built_by": [
+          "jundot",
+          "claude",
+          "cfbraun",
+          "LXD-8",
+          "github-actions"
+        ],
+        "content_context": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar\n\nLanguage: Python\n\nStars today: 81\n\nTotal stars: 24510\n\nBuilt by: jundot, claude, cfbraun, LXD-8, github-actions",
+        "trend_score": 75.31,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.697,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -333,135 +333,25 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "John Bolton Is Sentenced to 6 Months in Prison for Mishandling Classified Info",
-        "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
-        "author": "consumer451",
-        "score": 4,
-        "comment_count": 2,
-        "published_at": "2026-12-05T03:03:43+00:00",
-        "summary": "I have personally disagreed with many of Bolton's positions, but he stood his ground, and got my respect.<p>I hope everyone involved is proud of the Russification of the USA. At least he didn't fall out of a window.",
-        "comment_highlights": [
-          "I have personally disagreed with many of Bolton's positions, but he stood his ground, and got my respect.<p>I hope everyone involved is proud of the Russification of the USA. At least he didn't fall out of a window."
-        ],
-        "linked_context": {},
-        "content_context": "HN comment: I have personally disagreed with many of Bolton's positions, but he stood his ground, and got my respect.<p>I hope everyone involved is proud of the Russification of the USA. At least he didn't fall out of a window.",
-        "trend_score": 58.85,
-        "trend_breakdown": {
-          "freshness": 0.989,
-          "engagement": 0.169,
-          "topic_overlap": 0.75,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Show HN: KiwiBasil – MangoMint Data Export",
-        "url": "https://chromewebstore.google.com/detail/kiwibasil-mangomint-data/kikibklpcknkalleefmpbonbiibbghfa",
-        "author": "rrr_oh_man",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-05T03:13:21+00:00",
-        "summary": "Download your complete Mangomint history (appointments, sales, payments and tips) as one clean Excel workbook.",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://chromewebstore.google.com/detail/kiwibasil-mangomint-data/kikibklpcknkalleefmpbonbiibbghfa",
-          "page_title": "KiwiBasil: Mangomint Data Export - Chrome Web Store",
-          "page_description": "Download your complete Mangomint history (appointments, sales, payments and tips) as one clean Excel workbook.",
-          "page_excerpt": "Download your complete Mangomint history (appointments, sales, payments and tips) as one clean Excel workbook.\n\nKiwiBasil downloads your business history from Mangomint and saves it as one Excel workbook on your computer. KiwiBasil uses the Mangomint login you already have in Chrome. You do not need a password or an API key. You choose which reports go into the workbook: - Sales Report: appointments and sales with their status, revenue, tips, refunds and payments - Clients: contact details, visits, cance...\n\nKiwiBasil: Mangomint Data Export has disclosed the following information regarding the collection and usage of your data. More detailed information can be found in the developer's privacy policy ."
-        },
-        "content_context": "MangoMint is a booking/scheduling SaaS for salons and spas. It's got a great customer-facing UX but the internal reporting is... lacking. Data exports are limited, cumbersome, highly opinionated, gappy, and sometimes flat-out wrong. Ironically, the easiest way to receive a full data export from Mangomint has been to cancel the subscription. (Until now!)<p>KiwiBasil is a Chrome extension that lets you download your MangoMint history into one Excel file. Appointments, sales, payments, tips, clients, gift cards, all that jazz. It calls the same API that the Mangomint web app uses and downloads & syncs the data inside Chrome. It uses the MangoMint login in the browser. The Excel file is built in the browser as well and saved into the /Downloads folder. No data is being shared with anyone, there's no tracking or any other enshittifying BS.<p>It’s also free.<p>You obviously need a working MangoMint account to try it, which I realise most of HN doesn’t have.<p>The code is on GitHub for everyone else: <a href=\"https://github.com/rrmn/kiwibasil\" rel=\"nofollow\">https://github.com/rrmn/kiwibasil</a>\n\nDownload your complete Mangomint history (appointments, sales, payments and tips) as one clean Excel workbook.\n\nDownload your complete Mangomint history (appointments, sales, payments and tips) as one clean Excel workbook. KiwiBasil downloads your business history from Mangomint and saves it as one Excel workbook on your computer. KiwiBasil uses the Mangomint login you already have in Chrome. You do not need a password or an API key. You choose which reports go into the workbook: - Sal...",
-        "trend_score": 57.81,
-        "trend_breakdown": {
-          "freshness": 0.995,
-          "engagement": 0.047,
-          "topic_overlap": 0.4,
-          "source_weight": 0.9,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Cannabis smoking probably causes cancer, WHO research agency says",
-        "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/who-research-agency-says-cannabis-smoking-probably-causes-cancer-2026-12-04/",
-        "author": "geox",
-        "score": 3,
-        "comment_count": 0,
-        "published_at": "2026-12-05T03:03:37+00:00",
-        "summary": null,
-        "comment_highlights": [],
-        "linked_context": {},
-        "content_context": null,
-        "trend_score": 54.15,
-        "trend_breakdown": {
-          "freshness": 0.989,
-          "engagement": 0.094,
-          "topic_overlap": 0.25,
-          "source_weight": 0.9,
-          "domain_weight": 1.14
-        },
-        "domains": [
-          "finance"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Chamberlain is giving itself a permanent license to your data",
-        "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-        "author": "divbzero",
+        "title": "TerraLean: Declare Software in Lean",
+        "url": "https://twitter.com/PrudhviDpp/status/2129069043915346019",
+        "author": "prudhvid",
         "score": 2,
         "comment_count": 0,
-        "published_at": "2026-12-05T03:06:02+00:00",
-        "summary": "It may even train AI on your video.",
+        "published_at": "2026-12-06T02:41:32+00:00",
+        "summary": "TerraLean: Declare Software in Lean",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-          "page_title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-          "page_description": "It may even train AI on your video.",
-          "page_excerpt": "Posts from this topic will be added to your daily email digest and your homepage feed.\n\nA ‘perpetual, irrevocable, freely sublicensable’ right to your data — and that’s just the start.\n\nPosts from this author will be added to your daily email digest and your homepage feed."
+          "resolved_url": "https://x.com/PrudhviDpp/status/2129069043915346019",
+          "page_title": "Prudhvi Dharmana on X: \"TerraLean: Declare Software in Lean\" / X",
+          "page_description": "TerraLean: Declare Software in Lean",
+          "page_excerpt": "TLDR; We rebuilt our Linear clone on a new platform in under an hour, for less than $20 in tokens. The first build took a month and $1,525+.\n\nIn our last post I described how we use Curvier, our Linear clone, every day. That experience was addictive because I customized it completely to my style of working with agents. I wanted a lot more software like it than I could release and maintain reliably. So here we go, a little deeper into my explorations of how to create software we shouldn't have to manage.\n\nWe had a lot of cloud credits, and I didn't want to pay another provider to host our CI. A hosted runner service like WarpBuild does this well, but it is still expensive (around $1,200/month on top of existing cloud costs), and we want our own policies and customization. For example, when ten PRs are waiting, I want the one I've marked urgent to go first. When a release starts, I want those CI..."
         },
-        "content_context": "It may even train AI on your video.\n\nPosts from this topic will be added to your daily email digest and your homepage feed. A ‘perpetual, irrevocable, freely sublicensable’ right to your data — and that’s just the start. Posts from this author will be added to your daily email digest and your homepage feed.",
-        "trend_score": 53.13,
+        "content_context": "TerraLean: Declare Software in Lean\n\nTLDR; We rebuilt our Linear clone on a new platform in under an hour, for less than $20 in tokens. The first build took a month and $1,525+. In our last post I described how we use Curvier, our Linear clone, every day. That experience was addictive because I customized it completely to my style of working with agents. I wanted a lot more software like it than I could release and maintain reliably. So here we go, a little deeper into my explorations of how to create software we shouldn't have to manage. We had a lot of cloud credits, and I didn't want to pay another provider to host our CI. A hosted runner service like WarpBuild does this well, but it is still expensive (around $1,200/month on top of existing cloud costs), and we want our own policies and customization. For example, when ten PRs are waiting, I want the one I've marked urgent to go first. When a release starts, I want those CI...",
+        "trend_score": 49.91,
         "trend_breakdown": {
-          "freshness": 0.99,
-          "engagement": 0.074,
-          "topic_overlap": 0.143,
-          "source_weight": 0.9,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "No One Should Trust AI to Write Their Code",
-        "url": "https://www.adacore.com/blog/no-one-should-trust-ai-to-write-their-code",
-        "author": "RossBencina",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-05T03:12:30+00:00",
-        "summary": "AI code generation for safety-critical software, made verifiable. GNAT Foundry pairs AI synthesis with SPARK formal proof and full requirementsâ¦",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://www.adacore.com/blog/no-one-should-trust-ai-to-write-their-code",
-          "page_title": "AI Code Generation for Safety-Critical Software | GNAT Foundry",
-          "page_description": "AI code generation for safety-critical software, made verifiable. GNAT Foundry pairs AI synthesis with SPARK formal proof and full requirementsâ¦",
-          "page_excerpt": "In the 1950s, loading a cargo ship was slow, manual work. Longshoremen moved loose cargo by hand, piece by piece, into the hold. It cost about $5.86 per ton, and a work gang moved fewer than 2 tons per hour. Ships spent half their working lives idle in port, waiting on crews of 20 or more per hold.\n\nThen Malcolm McLean and Keith Tantlinger rewrote the economics of global shipping.\n\nThey did not invent a new ship or a new engine. They paired two ordinary things, a steel box and a crane, and standardized them so every piece of the system fit every other piece. Loading cost fell from $5.86 per ton to roughly $0.16 per ton, a drop of more than 95%. Productivity rose to about 30 tons per hour. Ships turned around in hours instead of days, and a single crane operator replaced d..."
-        },
-        "content_context": "AI code generation for safety-critical software, made verifiable. GNAT Foundry pairs AI synthesis with SPARK formal proof and full requirementsâ¦\n\nIn the 1950s, loading a cargo ship was slow, manual work. Longshoremen moved loose cargo by hand, piece by piece, into the hold. It cost about $5.86 per ton, and a work gang moved fewer than 2 tons per hour. Ships spent half their working lives idle in port, waiting on crews of 20 or more per hold. Then Malcolm McLean and Keith Tantlinger rewrote the economics of global shipping. They did not invent a new ship or a new engine. They paired two ordinary things, a steel box and a crane, and standardized them so every piece of the system fit every other piece. Loading cost fell from $5.86 per ton to roughly $0.16 per ton, a drop of more than 95%. Productivity rose to about 30 tons per hour. Ships turned around in hours instead of days, and a single crane operator replaced d...",
-        "trend_score": 49.29,
-        "trend_breakdown": {
-          "freshness": 0.995,
-          "engagement": 0.047,
+          "freshness": 0.988,
+          "engagement": 0.072,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
           "domain_weight": 1.18
@@ -473,136 +363,259 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "AI leaders clash over surrendering human free will",
-        "url": "https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will",
-        "author": "mgh2",
-        "score": 3,
-        "comment_count": 1,
-        "published_at": "2026-12-05T03:02:47+00:00",
-        "summary": "It’s a cult.",
-        "comment_highlights": [
-          "It’s a cult."
-        ],
-        "linked_context": {},
-        "content_context": "HN comment: It’s a cult.",
-        "trend_score": 46.73,
-        "trend_breakdown": {
-          "freshness": 0.988,
-          "engagement": 0.132,
-          "topic_overlap": 0.143,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Show HN: Singapore ACRA (2.13M entities) and GST API, MCP server, CSV checker",
-        "url": "https://oxaide.com/developers",
-        "author": "leewenjie",
-        "score": 1,
+        "title": "Show HN: Photonic Reservoir Compressor – Hybrid Sin Optical and RANS Compression",
+        "url": "https://github.com/synthesis496/photonic-reservoir-compressor/",
+        "author": "synthesis496",
+        "score": 2,
         "comment_count": 0,
-        "published_at": "2026-12-05T03:16:48+00:00",
-        "summary": "REST lookups, name search, and batch checks on the Singapore public-register snapshot. 50 calls per month free, no card.",
+        "published_at": "2026-12-06T02:34:41+00:00",
+        "summary": "Architectural blueprint & Python CMT simulation prototype for an ultrafast hybrid optical-electronic data compression system (SiN photonic reservoir + rANS) - synthesis496/photonic-reservoir-co...",
         "comment_highlights": [
           "[dead]"
         ],
         "linked_context": {
-          "resolved_url": "https://oxaide.com/developers",
-          "page_title": "SG Entity and GST API for Developers",
-          "page_description": "REST lookups, name search, and batch checks on the Singapore public-register snapshot. 50 calls per month free, no card.",
-          "page_excerpt": "Entity and GST reads from the same public-register snapshot behind the free tools: 2.1M ACRA entities, IRAS GST verdict cache, versioned monthly. Key auth, per-key monthly quotas, self-serve billing. No card for the sandbox.\n\nPublic register snapshot. Confirm live on BizFile for statutory filings.\n\nPass your key as a Bearer token. Raw keys are shown once at issuance and never stored: we store only a SHA-256 hash of your key. Every response carries your quota state, so metering is visible, never a surprise."
+          "resolved_url": "https://github.com/synthesis496/photonic-reservoir-compressor/",
+          "page_title": "GitHub - synthesis496/photonic-reservoir-compressor: Architectural blueprint & Python CMT simulation prototype for an ultrafast hybrid optical-electronic data compression system (SiN photonic reservoir + rANS)",
+          "page_description": "Architectural blueprint & Python CMT simulation prototype for an ultrafast hybrid optical-electronic data compression system (SiN photonic reservoir + rANS) - synthesis496/photonic-reservoir-co...",
+          "page_excerpt": "Hybrid silicon-nitride photonic reservoir computing and 12-bit rANS entropy coding for ultrafast, lossless sensor-data compression.\n\nHigh-speed GHz sensor and telemetry streams produce data faster than electronic acquisition, memory, and compression stages can economically process it. Conventional digital predictors introduce computational and data-movement bottlenecks before entropy coding.\n\nThis repository presents a hybrid compression pipeline that:"
         },
-        "content_context": "REST lookups, name search, and batch checks on the Singapore public-register snapshot. 50 calls per month free, no card.\n\nEntity and GST reads from the same public-register snapshot behind the free tools: 2.1M ACRA entities, IRAS GST verdict cache, versioned monthly. Key auth, per-key monthly quotas, self-serve billing. No card for the sandbox. Public register snapshot. Confirm live on BizFile for statutory filings. Pass your key as a Bearer token. Raw keys are shown once at issuance and never stored: we store only a SHA-256 hash of your key. Every response carries your quota state, so metering is visible, never a surprise.\n\nHN comment: [dead]",
-        "trend_score": 45.16,
+        "content_context": "Architectural blueprint & Python CMT simulation prototype for an ultrafast hybrid optical-electronic data compression system (SiN photonic reservoir + rANS) - synthesis496/photonic-reservoir-co...\n\nHybrid silicon-nitride photonic reservoir computing and 12-bit rANS entropy coding for ultrafast, lossless sensor-data compression. High-speed GHz sensor and telemetry streams produce data faster than electronic acquisition, memory, and compression stages can economically process it. Conventional digital predictors introduce computational and data-movement bottlenecks before entropy coding. This repository presents a hybrid compression pipeline that:\n\nHN comment: [dead]",
+        "trend_score": 49.68,
         "trend_breakdown": {
-          "freshness": 0.998,
-          "engagement": 0.047,
-          "topic_overlap": 0.182,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "GameStop is selling Game Informer's vault and its former editor is angry",
-        "url": "https://www.videogameschronicle.com/news/gamestop-is-selling-game-informers-entire-vault-of-nearly-15000-items-and-its-former-editor-is-angry/",
-        "author": "rdmuser",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-05T03:16:45+00:00",
-        "summary": "Bidding is currently at $100 million for the trove of games, hardware and promotional itemsâ¦",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://www.videogameschronicle.com/news/gamestop-is-selling-game-informers-entire-vault-of-nearly-15000-items-and-its-former-editor-is-angry/",
-          "page_title": "GameStop is selling Game Informerâs entire vault of nearly 15,000 items and its former editor is angry | VGC",
-          "page_description": "Bidding is currently at $100 million for the trove of games, hardware and promotional itemsâ¦",
-          "page_excerpt": "Bidding is currently at $100 million for the trove of games, hardware and promotional items\n\nUS retailer GameStop is auctioning off the entire archives of Game Informer magazine, much to the anger of the former editor who worked there for nearly three decades.\n\nGame Informer launched in August 1991, and ran for 33 years, with a total of 368 issues published. It started off as the creation of video game retailer FuncoLand, but when GameStop acquired FuncoLand in 2000 it also acquired Game Informer as a result."
-        },
-        "content_context": "Bidding is currently at $100 million for the trove of games, hardware and promotional itemsâ¦\n\nBidding is currently at $100 million for the trove of games, hardware and promotional items US retailer GameStop is auctioning off the entire archives of Game Informer magazine, much to the anger of the former editor who worked there for nearly three decades. Game Informer launched in August 1991, and ran for 33 years, with a total of 368 issues published. It started off as the creation of video game retailer FuncoLand, but when GameStop acquired FuncoLand in 2000 it also acquired Game Informer as a result.",
-        "trend_score": 44.14,
-        "trend_breakdown": {
-          "freshness": 0.998,
-          "engagement": 0.047,
-          "topic_overlap": 0.125,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "eBay bans sale of AI toys",
-        "url": "https://www.nbcnews.com/tech/tech-news/ebay-bans-sale-ai-toys-nbc-news-investigation-rcna612886",
-        "author": "cdrnsf",
-        "score": 2,
-        "comment_count": 0,
-        "published_at": "2026-12-05T03:03:06+00:00",
-        "summary": "The e-commerce giant announced it would ban the sale of toys powered by AI chatbots days after Amazon announced that it would restrict the products.",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://www.nbcnews.com/tech/tech-news/ebay-bans-sale-ai-toys-nbc-news-investigation-rcna612886",
-          "page_title": "eBay bans sale of AI toys following NBC News investigation",
-          "page_description": "The e-commerce giant announced it would ban the sale of toys powered by AI chatbots days after Amazon announced that it would restrict the products.",
-          "page_excerpt": "The e-commerce giant eBay announced Friday that it would ban the sale of children’s toys powered by AI chatbots following increased scrutiny of the products, which NBC News investigations and independent testing found sometimes provide inappropriate or violent responses."
-        },
-        "content_context": "The e-commerce giant announced it would ban the sale of toys powered by AI chatbots days after Amazon announced that it would restrict the products.\n\nThe e-commerce giant eBay announced Friday that it would ban the sale of children’s toys powered by AI chatbots following increased scrutiny of the products, which NBC News investigations and independent testing found sometimes provide inappropriate or violent responses.",
-        "trend_score": 42.37,
-        "trend_breakdown": {
-          "freshness": 0.988,
-          "engagement": 0.074,
+          "freshness": 0.984,
+          "engagement": 0.072,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
-          "domain_weight": 1.0
+          "domain_weight": 1.18
         },
-        "domains": []
+        "domains": [
+          "technology"
+        ]
       },
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Accelerated Bachelor's to PhD (AccelPhD)",
-        "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
-        "author": "United857",
-        "score": 1,
+        "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+        "author": "tomrod",
+        "score": 2,
         "comment_count": 0,
-        "published_at": "2026-12-05T03:11:49+00:00",
-        "summary": "The Nation is entering a new Golden Age of Science , marked by unprecedented opportunities to address the complex scientific and technological challenges of our time. To cultivate the next generation of scientific leaders and innovators with the skills and ingenuity to meet those challenges, we need to rethink how we develop the STEM research workforce. The traditional pathway to the PhD is oft...\n\nProvide direct support to students enrolled in accelerated Bachelor's to PhD programs in STEM fields that underpin American leadership in strategic technologies; and\n\nStreamline training for talented undergraduates to attain PhDs and enter the STEM workforce at an accelerated pace.",
+        "published_at": "2026-12-06T02:30:00+00:00",
+        "summary": "A rotation and one global scale, fit in closed form, let one LLM use another’s representations. We test the Platonic Representation Hypothesis on factual recall across 12 LLMs.",
         "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "page_title": "Plato’s Key",
+          "page_description": "A rotation and one global scale, fit in closed form, let one LLM use another’s representations. We test the Platonic Representation Hypothesis on factual recall across 12 LLMs.",
+          "page_excerpt": "The Platonic Representation Hypothesis (PRH) posits that neural networks converge toward a shared representation of reality. Prior work shows that separately trained models learn geometrically similar representations, but similar does not mean interchangeable . Can one LLM use another’s representations in place of its own, without gradient descent?\n\nYes, and the map is surprisingly simple. A rotation and one global scale , fit in closed form, let one LLM use another’s representations. We demonstrate this on factual recall across 12 base LLMs from eight families ( 1.5B–27B parameters).\n\nFor example, a recipient LLM prompted with “The capital of Germany is” answers “Berlin”. We take a donor LLM’s hidden state at “France”, rotate and scale it, and swap it in for the recipient’s state at “Germany”. The recipient’s answer flips to “Paris” ( Fig. 1 )."
+        },
+        "content_context": "A rotation and one global scale, fit in closed form, let one LLM use another’s representations. We test the Platonic Representation Hypothesis on factual recall across 12 LLMs.\n\nThe Platonic Representation Hypothesis (PRH) posits that neural networks converge toward a shared representation of reality. Prior work shows that separately trained models learn geometrically similar representations, but similar does not mean interchangeable . Can one LLM use another’s representations in place of its own, without gradient descent? Yes, and the map is surprisingly simple. A rotation and one global scale , fit in closed form, let one LLM use another’s representations. We demonstrate this on factual recall across 12 base LLMs from eight families ( 1.5B–27B parameters). For example, a recipient LLM prompted with “The capital of Germany is” answers “Berlin”. We take a donor LLM’s hidden state at “France”, rotate and scale it, and swap it in for the recipient’s state at “Germany”. The recipient’s answer flips to “Paris” ( Fig. 1 ).",
+        "trend_score": 49.53,
+        "trend_breakdown": {
+          "freshness": 0.98,
+          "engagement": 0.072,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+        "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+        "author": "aanet",
+        "score": 5,
+        "comment_count": 3,
+        "published_at": "2026-12-06T02:29:31+00:00",
+        "summary": "The Nation is entering a new Golden Age of Science , marked by unprecedented opportunities to address the complex scientific and technological challenges of our time. To cultivate the next generation of scientific leaders and innovators with the skills and ingenuity to meet those challenges, we need to rethink how we develop the STEM research workforce. The traditional pathway to the PhD is oft...\n\nProvide direct support to students enrolled in accelerated Bachelor's to PhD programs in STEM fields that underpin American leadership in strategic technologies; and\n\nStreamline training for talented undergraduates to attain PhDs and enter the STEM workforce at an accelerated pace.",
+        "comment_highlights": [
+          "Note that Brits/Europeans often complete a PhD within 7 years of starting undergrad, so this isn't <i>that</i> accelerated. Makes a lot of sense for smart people who know they want to do a career in research.",
+          "NSF now promoting accelerated PhD: Bachelor's + PhD in one 6-year program.<p>> The Nation is entering a new Golden Age of Science, marked by unprecedented opportunities to address the complex scientific and technological challenges of our time. To cultivate the next generation of scientific leade...",
+          "More info: <a href=\"https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation\" rel=\"nofollow\">https://www.nsf.gov/funding/opportunities/accelphd-accelerat...</a>"
+        ],
         "linked_context": {
           "resolved_url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
           "page_title": "Accelerated Bachelor's to PhD (AccelPhD)",
           "page_description": null,
           "page_excerpt": "The Nation is entering a new Golden Age of Science , marked by unprecedented opportunities to address the complex scientific and technological challenges of our time. To cultivate the next generation of scientific leaders and innovators with the skills and ingenuity to meet those challenges, we need to rethink how we develop the STEM research workforce. The traditional pathway to the PhD is oft...\n\nProvide direct support to students enrolled in accelerated Bachelor's to PhD programs in STEM fields that underpin American leadership in strategic technologies; and\n\nStreamline training for talented undergraduates to attain PhDs and enter the STEM workforce at an accelerated pace."
         },
-        "content_context": "The Nation is entering a new Golden Age of Science , marked by unprecedented opportunities to address the complex scientific and technological challenges of our time. To cultivate the next generation of scientific leaders and innovators with the skills and ingenuity to meet those challenges, we need to rethink how we develop the STEM research workforce. The traditional pathway to the PhD is oft... Provide direct support to students enrolled in accelerated Bachelor's to PhD programs in STEM fields that underpin American leadership in strategic technologies; and Streamline training for talented undergraduates to attain PhDs and enter the STEM workforce at an accelerated pace.",
-        "trend_score": 41.75,
+        "content_context": "The Nation is entering a new Golden Age of Science , marked by unprecedented opportunities to address the complex scientific and technological challenges of our time. To cultivate the next generation of scientific leaders and innovators with the skills and ingenuity to meet those challenges, we need to rethink how we develop the STEM research workforce. The traditional pathway to the PhD is oft... Provide direct support to students enrolled in accelerated Bachelor's to PhD programs in STEM fields that underpin American leadership in strategic technologies; and Streamline training for talented undergraduates to attain PhDs and enter the STEM workforce at an accelerated pace.\n\nHN comment: Note that Brits/Europeans often complete a PhD within 7 years of starting undergrad, so this isn't <i>that</i> accelerated. Makes a lot of sense for smart people who know they want to do a career in research.\n\nHN comment: NSF now promoting accelerated PhD: Bachelor's + PhD in one 6-year program.<p>> The Nation is entering a new Golden Age of Science, marked by unprecedented opportunities to address the complex scientific and technological challenges of our time. To cultivate the next generation of scientific leade...\n\nHN comment: More info: <a href=\"https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation\" rel=\"nofollow\">https://www.nsf.gov/funding/opportunities/accelphd-accelerat...</a>",
+        "trend_score": 45.68,
         "trend_breakdown": {
-          "freshness": 0.994,
-          "engagement": 0.047,
+          "freshness": 0.98,
+          "engagement": 0.19,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "PqSniff – Evaluated Post Quantum connection share across my home network",
+        "url": "https://www.xydac.com/projects/pqsniff/",
+        "author": "xydac",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-06T02:56:18+00:00",
+        "summary": "A tiny Rust binary for Linux and OpenWrt routers that shows which TLS and QUIC connections on your network actually use post-quantum key exchange, device by device.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://www.xydac.com/projects/pqsniff/",
+          "page_title": "pqsniff · xydac",
+          "page_description": "A tiny Rust binary for Linux and OpenWrt routers that shows which TLS and QUIC connections on your network actually use post-quantum key exchange, device by device.",
+          "page_excerpt": "A tiny Rust binary for Linux and OpenWrt routers that shows which TLS and QUIC connections on your network actually use post-quantum key exchange, device by device.\n\nA small static binary that sits on your router, reads the parts of every TLS and QUIC handshake that are still sent in the clear, and writes one JSON line per connection: which key-exchange groups the device offered, which one the server picked, and whether that connection is protected by a post-quantum hybrid like X25519MLKEM768 .\n\nWhen I put a DPI agent on my home router to see what TLS my house speaks, the one question the post couldn’t answer was the one the news was about: how many of these connections are already post-quantum? The agent saw the handshakes but never reported the negotiated group, and half the traffic was QUIC, which it couldn’t read at all."
+        },
+        "content_context": "A tiny Rust binary for Linux and OpenWrt routers that shows which TLS and QUIC connections on your network actually use post-quantum key exchange, device by device.\n\nA tiny Rust binary for Linux and OpenWrt routers that shows which TLS and QUIC connections on your network actually use post-quantum key exchange, device by device. A small static binary that sits on your router, reads the parts of every TLS and QUIC handshake that are still sent in the clear, and writes one JSON line per connection: which key-exchange groups the device offered, which one the server picked, and whether that connection is protected by a post-quantum hybrid like X25519MLKEM768 . When I put a DPI agent on my home router to see what TLS my house speaks, the one question the post couldn’t answer was the one the news was about: how many of these connections are already post-quantum? The agent saw the handshakes but never reported the negotiated group, and half the traffic was QUIC, which it couldn’t read at all.",
+        "trend_score": 43.87,
+        "trend_breakdown": {
+          "freshness": 0.999,
+          "engagement": 0.045,
+          "topic_overlap": 0.111,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Official YouTube app begins rolling out on Android Auto",
+        "url": "https://www.androidauthority.com/android-auto-youtube-app-3743098/",
+        "author": "teleforce",
+        "score": 3,
+        "comment_count": 0,
+        "published_at": "2026-12-06T02:43:13+00:00",
+        "summary": "The official YouTube for Android Auto app has started showing up, though the background audio feature is missing.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://www.androidauthority.com/android-auto-youtube-app-3743098/",
+          "page_title": "Official YouTube app begins rolling out on Android Auto",
+          "page_description": "The official YouTube for Android Auto app has started showing up, though the background audio feature is missing.",
+          "page_excerpt": "Affiliate links on Android Authority may earn us a commission. Learn more.\n\nIt’s been a long time coming, but YouTube for Android Auto is finally arriving, with the first reports from users getting access beginning to roll in.\n\nWhile there have been plenty of third-party solutions , it took a while for Android Auto to even show any signs that such a thing might be available natively on the platform. But back in May at Google I/O, Google announced that Android Auto would support the ability to show 60fps 1080p videos on YouTube. For safety reasons, videos are viewable only when a car is stopped, though Google said audi..."
+        },
+        "content_context": "The official YouTube for Android Auto app has started showing up, though the background audio feature is missing.\n\nAffiliate links on Android Authority may earn us a commission. Learn more. It’s been a long time coming, but YouTube for Android Auto is finally arriving, with the first reports from users getting access beginning to roll in. While there have been plenty of third-party solutions , it took a while for Android Auto to even show any signs that such a thing might be available natively on the platform. But back in May at Google I/O, Google announced that Android Auto would support the ability to show 60fps 1080p videos on YouTube. For safety reasons, videos are viewable only when a car is stopped, though Google said audi...",
+        "trend_score": 42.94,
+        "trend_breakdown": {
+          "freshness": 0.989,
+          "engagement": 0.091,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Bonsai Kittens (2002)",
+        "url": "https://web.archive.org/web/20020204080653/http://www.bonsaikitten.com/",
+        "author": "helterskelter2",
+        "score": 2,
+        "comment_count": 0,
+        "published_at": "2026-12-06T02:47:01+00:00",
+        "summary": "Dedicated to preserving the long lost art of body modification in housepets.\n\nFor centuries, people in the West have marveled at the delicate beauty produced by Oriental artists and sculptors. From gardening to tattooing to dance and martial arts, these craftsmen have enthralled us with complex forms and simplistic perfection. One of the most fascinating of the visual techniques to emerge from this highly cultured region is the Oriental art of miniature sculpture. Who ha...\n\nA bonsai plant, along with its more widely encountered counterpart the topiary garden, achieves its miniature yet mature form through a long and delicate process of trimming during the formative years of the tree. It is not possible to trim a kitten! However, fortunately the Oriental artists of yore were also expert in the modification of animal forms. Both foot-binding and head-binding were pr...",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://web.archive.org/web/20020126210541/http://bonsaikitten.com/",
+          "page_title": "Bonsai Kitten",
+          "page_description": null,
+          "page_excerpt": "Dedicated to preserving the long lost art of body modification in housepets.\n\nFor centuries, people in the West have marveled at the delicate beauty produced by Oriental artists and sculptors. From gardening to tattooing to dance and martial arts, these craftsmen have enthralled us with complex forms and simplistic perfection. One of the most fascinating of the visual techniques to emerge from this highly cultured region is the Oriental art of miniature sculpture. Who ha...\n\nA bonsai plant, along with its more widely encountered counterpart the topiary garden, achieves its miniature yet mature form through a long and delicate process of trimming during the formative years of the tree. It is not possible to trim a kitten! However, fortunately the Oriental artists of yore were also expert in the modification of animal forms. Both foot-binding and head-binding were pr..."
+        },
+        "content_context": "Dedicated to preserving the long lost art of body modification in housepets. For centuries, people in the West have marveled at the delicate beauty produced by Oriental artists and sculptors. From gardening to tattooing to dance and martial arts, these craftsmen have enthralled us with complex forms and simplistic perfection. One of the most fascinating of the visual techniques to emerge from this highly cultured region is the Oriental art of miniature sculpture. Who ha... A bonsai plant, along with its more widely encountered counterpart the topiary garden, achieves its miniature yet mature form through a long and delicate process of trimming during the formative years of the tree. It is not possible to trim a kitten! However, fortunately the Oriental artists of yore were also expert in the modification of animal forms. Both foot-binding and head-binding were pr...",
+        "trend_score": 42.45,
+        "trend_breakdown": {
+          "freshness": 0.992,
+          "engagement": 0.072,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Running Inkling-2-Mini with 500k context on a 16 GB GPU",
+        "url": "https://blog.jetbrains.com/junie/2026/12/inkling-2-mini-junie-local/",
+        "author": "yogthos",
+        "score": 2,
+        "comment_count": 0,
+        "published_at": "2026-12-06T02:44:31+00:00",
+        "summary": "Junie Local just squeezed a 500K-token context window onto a single 16GB GPU. No quality or performance loss — just a clever two-tier trick for offloading the KV cache to RAM. Here's how they pulled it off, and how to try it today.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://blog.jetbrains.com/junie/2026/12/inkling-2-mini-junie-local/",
+          "page_title": "16GB GPU, 500K Context: The Surprising Secret Behind Junie Local",
+          "page_description": "Junie Local just squeezed a 500K-token context window onto a single 16GB GPU. No quality or performance loss — just a clever two-tier trick for offloading the KV cache to RAM. Here's how they pulled it off, and how to try it today.",
+          "page_excerpt": "Recently, Thinking Machines released a new model: Inkling-2-Mini . This is a Mixture-of-Experts model with 26.4B total parameters and 3.4B active parameters—and, surprisingly, it performs somewhere between Qwen3.6-27B and Qwen3.8-27B. We found a way to run it with a 500K-token context window on a discrete GPU with 16GB of VRAM and a system with 16 GB of RAM, without a significant quality or per...\n\nEverything we describe here is already available to try in Junie Local today as an early preview. It is not yet a finished release, but we’re sharing it now so you can test it on your own hardware and send us feedback. In this blog post, we will walk you through how we achieved this and how you can try it . To put this into perspective, the following graph shows how much VRAM is required for di...\n\nLet’s first enumerate everything we need to support a 500k context."
+        },
+        "content_context": "Junie Local just squeezed a 500K-token context window onto a single 16GB GPU. No quality or performance loss — just a clever two-tier trick for offloading the KV cache to RAM. Here's how they pulled it off, and how to try it today.\n\nRecently, Thinking Machines released a new model: Inkling-2-Mini . This is a Mixture-of-Experts model with 26.4B total parameters and 3.4B active parameters—and, surprisingly, it performs somewhere between Qwen3.6-27B and Qwen3.8-27B. We found a way to run it with a 500K-token context window on a discrete GPU with 16GB of VRAM and a system with 16 GB of RAM, without a significant quality or per... Everything we describe here is already available to try in Junie Local today as an early preview. It is not yet a finished release, but we’re sharing it now so you can test it on your own hardware and send us feedback. In this blog post, we will walk you through how we achieved this and how you can try it . To put this into perspective, the following graph shows how much VRAM is required for di... Let’s first enumerate everything we need to support a 500k context.",
+        "trend_score": 42.38,
+        "trend_breakdown": {
+          "freshness": 0.99,
+          "engagement": 0.072,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "How AI Innovation Becomes Geopolitical Power",
+        "url": "https://www.foreignaffairs.com/united-states/how-ai-innovation-becomes-geopolitical-power",
+        "author": "jonbaer",
+        "score": 2,
+        "comment_count": 0,
+        "published_at": "2026-12-06T02:37:07+00:00",
+        "summary": "America’s struggle to convert tech breakthroughs into a real lead.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://www.foreignaffairs.com/united-states/how-ai-innovation-becomes-geopolitical-power",
+          "page_title": "How AI Innovation Becomes Geopolitical Power",
+          "page_description": "America’s struggle to convert tech breakthroughs into a real lead.",
+          "page_excerpt": "JIM MITRE is Senior Vice President and Chief Research Officer at RAND.\n\nAmerica’s Struggle to Convert Tech Breakthroughs Into a Real Lead\n\nResearch powered by artificial intelligence is producing astounding breakthroughs. A mathematician used AI to solve the Riemann hypothesis—a problem that had confounded the world’s best mathematicians since 1859. Researchers at Stanford and the Arc Institute used AI to generate novel viruses that can infect and kill bacteria. OpenAI claimed new discoveries in harmonic analysis, quantum field th..."
+        },
+        "content_context": "America’s struggle to convert tech breakthroughs into a real lead.\n\nJIM MITRE is Senior Vice President and Chief Research Officer at RAND. America’s Struggle to Convert Tech Breakthroughs Into a Real Lead Research powered by artificial intelligence is producing astounding breakthroughs. A mathematician used AI to solve the Riemann hypothesis—a problem that had confounded the world’s best mathematicians since 1859. Researchers at Stanford and the Arc Institute used AI to generate novel viruses that can infect and kill bacteria. OpenAI claimed new discoveries in harmonic analysis, quantum field th...",
+        "trend_score": 42.17,
+        "trend_breakdown": {
+          "freshness": 0.985,
+          "engagement": 0.072,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Arc Prize 2026 Results and Analysis",
+        "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+        "author": "trott",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-06T02:55:38+00:00",
+        "summary": "Year of Symbolic Modeling and the ARC Prize 2026 winners.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+          "page_title": "ARC Prize 2026 Results and Analysis | ARC Prize",
+          "page_description": "Year of Symbolic Modeling and the ARC Prize 2026 winners.",
+          "page_excerpt": "The world has changed dramatically since we launched ARC Prize with ARC-AGI-1 in 2024. At the time:\n\nThis year ARC-AGI crossed a cumulative 100 million views on X (Twitter) , ranking first among popular AI benchmarks we’ve been tracking since ARC Prize’s inception.\n\nWe're inspired by everyone with new ideas in AI and we'll continue to steward this attention. We have two goals as a Foundation. First, give everyone a way to measure AGI progress. Second, inspire open, reproducible research towards AGI capable of invention and discovery."
+        },
+        "content_context": "Year of Symbolic Modeling and the ARC Prize 2026 winners.\n\nThe world has changed dramatically since we launched ARC Prize with ARC-AGI-1 in 2024. At the time: This year ARC-AGI crossed a cumulative 100 million views on X (Twitter) , ranking first among popular AI benchmarks we’ve been tracking since ARC Prize’s inception. We're inspired by everyone with new ideas in AI and we'll continue to steward this attention. We have two goals as a Foundation. First, give everyone a way to measure AGI progress. Second, inspire open, reproducible research towards AGI capable of invention and discovery.",
+        "trend_score": 41.86,
+        "trend_breakdown": {
+          "freshness": 0.998,
+          "engagement": 0.045,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
           "domain_weight": 1.0
@@ -612,130 +625,98 @@
     ],
     "news": [
       {
-        "source": "The New York Times",
+        "source": "NPR",
         "category": "news",
-        "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNXFBdUYzRXBnZ2VKOHJvSFcxdlBDN1FVWFFDX2c2M3lyRkNIV1dwNmNvblQ3Xy1NXzFpOEJmNFdEODA5bHdNRmVMeVVXQmJrczdSaldHLW52QzV6U3VrbHptd1E1N09JVlpBMjJ0ZDF2Sy1TVy0zZDZBVnBiNnY3b08yUXVPTkNKUzNmNTMzNEpwdw?oc=5",
-        "published_at": "2026-12-05T00:39:35+00:00",
-        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：John Bolton Is Sentenced to 6 Months for Mishandling Classified Information；Former Trump adviser John Bolton sentenced to six months in prison in classified documents case；Opinion | Judge Chuang’s Misguided Sentence for John Bolton。",
+        "title": "What you need to know about new White House press secretary Mike Waltz - NPR",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSU41aXF5MDVqb1F2bUp6dDFjdWZYQXU4cVRvRjFZa0RfUF83M1RBbFBDUS1CcnJuSnZGNFBHc25jMkdBRUJlRnBWVktQandsa0xpdV85WEpxSTJ5Q19XNkJHTkVBT1NlYmhlTUZaWVY2cFA4a29COEt6dWJUZHQ2VDFJSnhQUTBQVUZz?oc=5",
+        "published_at": "2026-12-06T02:25:06+00:00",
+        "summary": "NPR 头条聚焦该事件，Google News 同时聚合到这些相关表述：What you need to know about new White House press secretary Mike Waltz；Trump picks UN Ambassador Mike Waltz as press secretary；Who is Mike Waltz, Donald Trump’s new White House press secretary?。",
         "related_headlines": [
-          "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
-          "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
-          "Opinion | Judge Chuang’s Misguided Sentence for John Bolton",
-          "Ex-Trump adviser John Bolton sentenced to 6 months in prison",
-          "John Bolton, Trump's ex-national security adviser, is sentenced in classified docs case"
+          "What you need to know about new White House press secretary Mike Waltz",
+          "Trump picks UN Ambassador Mike Waltz as press secretary",
+          "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+          "Trump’s New Press Secretary Once Leaked Yemen Airstrikes to a Journalist By Accident",
+          "Trump names Mike Waltz as White House press secretary"
         ],
-        "content_context": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：John Bolton Is Sentenced to 6 Months for Mishandling Classified Information；Former Trump adviser John Bolton sentenced to six months in prison in classified documents case；Opinion | Judge Chuang’s Misguided Sentence for John Bolton。\n\nRelated coverage: John Bolton Is Sentenced to 6 Months for Mishandling Classified Information\n\nRelated coverage: Former Trump adviser John Bolton sentenced to six months in prison in classified documents case\n\nRelated coverage: Opinion | Judge Chuang’s Misguided Sentence for John Bolton\n\nRelated coverage: Ex-Trump adviser John Bolton sentenced to 6 months in prison\n\nRelated coverage: John Bolton, Trump's ex-national security adviser, is sentenced in classified docs case",
-        "trend_score": 44.79,
+        "content_context": "What you need to know about new White House press secretary Mike Waltz - NPR\n\nNPR 头条聚焦该事件，Google News 同时聚合到这些相关表述：What you need to know about new White House press secretary Mike Waltz；Trump picks UN Ambassador Mike Waltz as press secretary；Who is Mike Waltz, Donald Trump’s new White House press secretary?。\n\nRelated coverage: What you need to know about new White House press secretary Mike Waltz\n\nRelated coverage: Trump picks UN Ambassador Mike Waltz as press secretary\n\nRelated coverage: Who is Mike Waltz, Donald Trump’s new White House press secretary?\n\nRelated coverage: Trump’s New Press Secretary Once Leaked Yemen Airstrikes to a Journalist By Accident\n\nRelated coverage: Trump names Mike Waltz as White House press secretary",
+        "trend_score": 39.17,
         "trend_breakdown": {
-          "freshness": 0.889,
+          "freshness": 0.977,
           "engagement": 0.0,
-          "topic_overlap": 0.8,
+          "topic_overlap": 0.25,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
         "domains": []
       },
       {
-        "source": "Reuters",
+        "source": "AP News",
         "category": "news",
-        "title": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
-        "published_at": "2026-12-05T02:24:36+00:00",
-        "summary": "Reuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape'；Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat；Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz。",
+        "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway - AP News",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzR2Q09Qdmk4RFhDdjlaZGsxTlR3U0p5YU5za2cwa2JZQWczN0VZbUFpNUNTSTI3QjhPa1YtekgwX3hzeFpnQTlaWDNBUlRCLXlPX2xKSllmT2hfQlpPZDZtT09rdFdPSWVSMENFVDN3VHFGMUdkZ2VONGpEQ1ZIYWM2dXI0ckxuX1ljVUJaS1ZXZnJzcllFUQ?oc=5",
+        "published_at": "2026-12-05T22:27:00+00:00",
+        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway；See more headlines & perspectives on Google News。",
         "related_headlines": [
-          "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape'",
-          "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
-          "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
-          "Pilot rescued after US fighter jet went down near Strait of Hormuz, sources say",
-          "Iran war live: US Air Force F-16 crashes near Strait of Hormuz"
+          "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
+          "See more headlines & perspectives on Google News"
         ],
-        "content_context": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters\n\nReuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape'；Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat；Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz。\n\nRelated coverage: US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape'\n\nRelated coverage: Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat\n\nRelated coverage: Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz\n\nRelated coverage: Pilot rescued after US fighter jet went down near Strait of Hormuz, sources say\n\nRelated coverage: Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-        "trend_score": 42.5,
+        "content_context": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway；See more headlines & perspectives on Google News。\n\nRelated coverage: New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway\n\nRelated coverage: See more headlines & perspectives on Google News",
+        "trend_score": 33.22,
         "trend_breakdown": {
-          "freshness": 0.962,
+          "freshness": 0.812,
           "engagement": 0.0,
-          "topic_overlap": 0.167,
+          "topic_overlap": 0.25,
           "source_weight": 0.8,
-          "domain_weight": 1.14
+          "domain_weight": 1.0
         },
-        "domains": [
-          "finance"
-        ]
+        "domains": []
       },
       {
-        "source": "MPR News",
+        "source": "AP News",
         "category": "news",
-        "title": "Elko New Market police chief fatally shot in south Minneapolis, 2 people in custody - MPR News",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV21mM09CbjBmNV95MExBT0pkUEtDU2NENWxwa2xYd0dXRXFRRENDNkc3MUVabkhZSTJDaFRabloyRUhFUWRWOW42N2p5YVRWYWpiM1JqanQ1dExpelRBWGJrT0pBQVNrelNlR1hSMGRhZ05YTUZlVkxfc0tqMG44elJYcS1UZVZ4S2RRSG9RejBFN3RVY21yUTBlOA?oc=5",
-        "published_at": "2026-12-05T02:00:00+00:00",
-        "summary": "MPR News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Elko New Market police chief fatally shot in south Minneapolis, 2 people in custody；Off-duty Elko New Market police chief dead after Minneapolis shooting; shelter-in-place lifted；2 arrested after Elko New Market police chief Craig Bell killed confronting \"prowler\" in Minneapolis, sources say。",
+        "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says - AP News",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUx0ZUtMZnQ1Q1ZlZkE1ZGZnckJwSXVaMUtra3Voclc3RUs0d0xtbTI5S2J6RkdKWHJDMVpDdDBWUVhvMjFSZjRjUUdJbmMyLXFubTVUdW0xbEZzaUJVdE5jLU5hdy01Y0QwVUk2SVQ2enZFODJCQ2tiakNFci1MUE00Z2dlTDJrdmpvOQ?oc=5",
+        "published_at": "2026-12-05T23:42:00+00:00",
+        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says；ICE officer shoots man at San Antonio shopping center, police say；Man shot by ICE officer in San Antonio in critical condition, lawyer says。",
         "related_headlines": [
-          "Elko New Market police chief fatally shot in south Minneapolis, 2 people in custody",
-          "Off-duty Elko New Market police chief dead after Minneapolis shooting; shelter-in-place lifted",
-          "2 arrested after Elko New Market police chief Craig Bell killed confronting \"prowler\" in Minneapolis, sources say",
-          "Elko New Market police chief shooting suspects in custody, authorities say",
-          "Major police response, shelter-in-place issued amid ‘imminent threat’ in south Minneapolis"
+          "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+          "ICE officer shoots man at San Antonio shopping center, police say",
+          "Man shot by ICE officer in San Antonio in critical condition, lawyer says",
+          "Protesters Call for Change After Latest ICE Shooting in Texas",
+          "Man shot by ICE officers in San Antonio in critical condition"
         ],
-        "content_context": "Elko New Market police chief fatally shot in south Minneapolis, 2 people in custody - MPR News\n\nMPR News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Elko New Market police chief fatally shot in south Minneapolis, 2 people in custody；Off-duty Elko New Market police chief dead after Minneapolis shooting; shelter-in-place lifted；2 arrested after Elko New Market police chief Craig Bell killed confronting \"prowler\" in Minneapolis, sources say。\n\nRelated coverage: Elko New Market police chief fatally shot in south Minneapolis, 2 people in custody\n\nRelated coverage: Off-duty Elko New Market police chief dead after Minneapolis shooting; shelter-in-place lifted\n\nRelated coverage: 2 arrested after Elko New Market police chief Craig Bell killed confronting \"prowler\" in Minneapolis, sources say\n\nRelated coverage: Elko New Market police chief shooting suspects in custody, authorities say\n\nRelated coverage: Major police response, shelter-in-place issued amid ‘imminent threat’ in south Minneapolis",
-        "trend_score": 41.57,
+        "content_context": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says；ICE officer shoots man at San Antonio shopping center, police say；Man shot by ICE officer in San Antonio in critical condition, lawyer says。\n\nRelated coverage: Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says\n\nRelated coverage: ICE officer shoots man at San Antonio shopping center, police say\n\nRelated coverage: Man shot by ICE officer in San Antonio in critical condition, lawyer says\n\nRelated coverage: Protesters Call for Change After Latest ICE Shooting in Texas\n\nRelated coverage: Man shot by ICE officers in San Antonio in critical condition",
+        "trend_score": 32.16,
         "trend_breakdown": {
-          "freshness": 0.944,
+          "freshness": 0.864,
+          "engagement": 0.0,
+          "topic_overlap": 0.067,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "Dallas News",
+        "category": "news",
+        "title": "Live radar: National Weather Service issues tornado watch for parts of North Texas - Dallas News",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDhvMEhPMk9QNkp1NDlxTlRWNzdwMlM5bnctbGoxMFh5cXNTVjNjdkh1MlNsQTFfZ3QzWFZyaVdHNDNEWmNNTkVXRnZWOGZFbXNiQjY0dk1yVmdvWWdPT3JxbzhwT1BRWjNUbnBNbjZDRFdFVGVmOHJoRF9iZnczREhMWnlvcGx5ZlVfN2VIVk4xNjk4QTVxU01LdVg0azN3ZGRNeTdxUzU?oc=5",
+        "published_at": "2026-12-05T20:46:21+00:00",
+        "summary": "Dallas News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Live radar: National Weather Service issues tornado watch for parts of North Texas；LIVE Dallas weather: Tornado watch issued for parts of North Texas as severe storms develop；Hail and tornadoes could hit Texas, and heavy snow is expected in Colorado as storms march east。",
+        "related_headlines": [
+          "Live radar: National Weather Service issues tornado watch for parts of North Texas",
+          "LIVE Dallas weather: Tornado watch issued for parts of North Texas as severe storms develop",
+          "Hail and tornadoes could hit Texas, and heavy snow is expected in Colorado as storms march east",
+          "Cross-country storm fuels tornado outbreak, leaving destruction in the South as 20+ million face threats",
+          "Tornadoes, damaging winds, hail in South this weekend"
+        ],
+        "content_context": "Live radar: National Weather Service issues tornado watch for parts of North Texas - Dallas News\n\nDallas News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Live radar: National Weather Service issues tornado watch for parts of North Texas；LIVE Dallas weather: Tornado watch issued for parts of North Texas as severe storms develop；Hail and tornadoes could hit Texas, and heavy snow is expected in Colorado as storms march east。\n\nRelated coverage: Live radar: National Weather Service issues tornado watch for parts of North Texas\n\nRelated coverage: LIVE Dallas weather: Tornado watch issued for parts of North Texas as severe storms develop\n\nRelated coverage: Hail and tornadoes could hit Texas, and heavy snow is expected in Colorado as storms march east\n\nRelated coverage: Cross-country storm fuels tornado outbreak, leaving destruction in the South as 20+ million face threats\n\nRelated coverage: Tornadoes, damaging winds, hail in South this weekend",
+        "trend_score": 29.16,
+        "trend_breakdown": {
+          "freshness": 0.742,
           "engagement": 0.0,
           "topic_overlap": 0.154,
           "source_weight": 0.8,
-          "domain_weight": 1.14
-        },
-        "domains": [
-          "finance"
-        ]
-      },
-      {
-        "source": "The Guardian",
-        "category": "news",
-        "title": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51QThXN1QtUzB2LVpyakI3SDVmWG1lTzF3SEtSeE5UVU9pREpyYktoZXk4Uk4wNmIyN2dvRGU1bXdMcHB1YldYa25ZT1V4WG5Pb0doX1pTdG1qNmg0T3ZiM0U0Tmh1c0MwRGdzRmN3c1AxMGJE?oc=5",
-        "published_at": "2026-12-05T01:37:00+00:00",
-        "summary": "The Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：Person shot by ICE officer in Texas amid scrutiny of immigration enforcement；ICE Agent Shoots a Man in San Antonio, the Police Say；Mayor Jones says she felt anxious for months about the possibility of an ICE shooting in San Antonio。",
-        "related_headlines": [
-          "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement",
-          "ICE Agent Shoots a Man in San Antonio, the Police Say",
-          "Mayor Jones says she felt anxious for months about the possibility of an ICE shooting in San Antonio",
-          "Shooting involving ICE officers leaves one hospitalized in San Antonio",
-          "ICE officer shoots man at San Antonio shopping center, police say"
-        ],
-        "content_context": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement - The Guardian\n\nThe Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：Person shot by ICE officer in Texas amid scrutiny of immigration enforcement；ICE Agent Shoots a Man in San Antonio, the Police Say；Mayor Jones says she felt anxious for months about the possibility of an ICE shooting in San Antonio。\n\nRelated coverage: Person shot by ICE officer in Texas amid scrutiny of immigration enforcement\n\nRelated coverage: ICE Agent Shoots a Man in San Antonio, the Police Say\n\nRelated coverage: Mayor Jones says she felt anxious for months about the possibility of an ICE shooting in San Antonio\n\nRelated coverage: Shooting involving ICE officers leaves one hospitalized in San Antonio\n\nRelated coverage: ICE officer shoots man at San Antonio shopping center, police say",
-        "trend_score": 35.02,
-        "trend_breakdown": {
-          "freshness": 0.928,
-          "engagement": 0.0,
-          "topic_overlap": 0.1,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "ABC7 New York",
-        "category": "news",
-        "title": "Brooklyn chef Jacky Jie Cai Liang dies after vicious subway attack, DA's office says - ABC7 New York",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWlNUSVd1Y25uSF9RTzQ2OXFIQWtDMzlxWnRlNEpaM2ZTOWhmbWc5di1TdnIzWGdldUMtTVVaTkJ3X2VCaHBZR2t0S1hlSmZLdG9ocTJrajBwa3M1ejBlN2VJWXlNTERyalJ4bHJoeFFNTm8zU3JtSW9STkdIUUNEM3o0NGh0SmN6bzREY2ViY2YtV3pnNEU5ZURiSXdXZGNhdVVzWGZB?oc=5",
-        "published_at": "2026-12-04T22:18:03+00:00",
-        "summary": "ABC7 New York 头条聚焦该事件，Google News 同时聚合到这些相关表述：Brooklyn chef Jacky Jie Cai Liang dies after vicious subway attack, DA's office says；Man Dies A Week After Subway Attack, Family Says；Subway rider dies week after brutal Brooklyn subway attack allegedly by 3 youths: Sources。",
-        "related_headlines": [
-          "Brooklyn chef Jacky Jie Cai Liang dies after vicious subway attack, DA's office says",
-          "Man Dies A Week After Subway Attack, Family Says",
-          "Subway rider dies week after brutal Brooklyn subway attack allegedly by 3 youths: Sources",
-          "Exclusive | Stomach-churning video shows moment 12-year-old NYC boy stomps chef, leaving him clinging to life",
-          "Fatal New York City subway platform attack on Chinese man highlights surge in NYC felony assaults"
-        ],
-        "content_context": "Brooklyn chef Jacky Jie Cai Liang dies after vicious subway attack, DA's office says - ABC7 New York\n\nABC7 New York 头条聚焦该事件，Google News 同时聚合到这些相关表述：Brooklyn chef Jacky Jie Cai Liang dies after vicious subway attack, DA's office says；Man Dies A Week After Subway Attack, Family Says；Subway rider dies week after brutal Brooklyn subway attack allegedly by 3 youths: Sources。\n\nRelated coverage: Brooklyn chef Jacky Jie Cai Liang dies after vicious subway attack, DA's office says\n\nRelated coverage: Man Dies A Week After Subway Attack, Family Says\n\nRelated coverage: Subway rider dies week after brutal Brooklyn subway attack allegedly by 3 youths: Sources\n\nRelated coverage: Exclusive | Stomach-churning video shows moment 12-year-old NYC boy stomps chef, leaving him clinging to life\n\nRelated coverage: Fatal New York City subway platform attack on Chinese man highlights surge in NYC felony assaults",
-        "trend_score": 31.45,
-        "trend_breakdown": {
-          "freshness": 0.79,
-          "engagement": 0.0,
-          "topic_overlap": 0.188,
-          "source_weight": 0.8,
           "domain_weight": 1.0
         },
         "domains": []
@@ -743,98 +724,23 @@
       {
         "source": "Axios",
         "category": "news",
-        "title": "Trump can proceed with Kennedy Center closure — but not its renaming - Axios",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xcTV1cTFwbHJxWlUyYU50UWNSUEI1RHdaQkU3bWU3UWttUGI3T194b1pHUXlZam5jdHd2NldiTHFrelhuWXk5TWxVX3pCbmtVQmpwbnhXSUd0Y2hqbXdqUFRveFFHQnpmWTV3Rk5nZk5ENnZXT1RyRFB3?oc=5",
-        "published_at": "2026-12-04T22:03:03+00:00",
-        "summary": "Axios 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump can proceed with Kennedy Center closure — but not its renaming；Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan；Judge allows Kennedy Center to close, but Trump seeks 'recognition' before renovations。",
+        "title": "U.S. military executes Fort Hood shooter by firing squad - Axios",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWmRGa05pNHloZTM5YVRLSGhody0wMmhUblhQTkw2UnV6OWpYalJRYUcxQy0xSl9rN1R0M0dmUk01bHI0UkJYYmFtR1RfdUo2c3lUQXBMdDk4STFMcDAwa3RTOE54YUlEeTlqazdpaFJzRVNKNkl5cmRMR1VheHYzdVJmWQ?oc=5",
+        "published_at": "2026-12-05T20:55:47+00:00",
+        "summary": "Axios 头条聚焦该事件，Google News 同时聚合到这些相关表述：U.S. military executes Fort Hood shooter by firing squad；'Just surreal': Media witnesses describe execution of Nidal Hasan by firing squad at Fort Hood；Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood。",
         "related_headlines": [
-          "Trump can proceed with Kennedy Center closure — but not its renaming",
-          "Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan",
-          "Judge allows Kennedy Center to close, but Trump seeks 'recognition' before renovations",
-          "Judge allows Trump administration to close Kennedy Center for repairs",
-          "Judge allows Trump to close — but not immediately demolish — Kennedy Center"
+          "U.S. military executes Fort Hood shooter by firing squad",
+          "'Just surreal': Media witnesses describe execution of Nidal Hasan by firing squad at Fort Hood",
+          "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
+          "‘I want to stare him down’: Survivors of Fort Hood shooting prepare to face gunman at his firing squad execution",
+          "For Fort Hood shooter's execution, soldiers were instructed to film multiple angles, sources say"
         ],
-        "content_context": "Trump can proceed with Kennedy Center closure — but not its renaming - Axios\n\nAxios 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump can proceed with Kennedy Center closure — but not its renaming；Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan；Judge allows Kennedy Center to close, but Trump seeks 'recognition' before renovations。\n\nRelated coverage: Trump can proceed with Kennedy Center closure — but not its renaming\n\nRelated coverage: Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan\n\nRelated coverage: Judge allows Kennedy Center to close, but Trump seeks 'recognition' before renovations\n\nRelated coverage: Judge allows Trump administration to close Kennedy Center for repairs\n\nRelated coverage: Judge allows Trump to close — but not immediately demolish — Kennedy Center",
-        "trend_score": 31.28,
-        "trend_breakdown": {
-          "freshness": 0.78,
-          "engagement": 0.0,
-          "topic_overlap": 0.2,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "France 24",
-        "category": "news",
-        "title": "Plane drops mashed potatoes and 'independence' leaflets over Havana - France 24",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTR2dUxQMUxmTndCQkE2dVhQSUZ3LUY4cGM1dTQzdmNXNnFpY2tEbFNaOW5UWmVXOWo4LWVVSDkwcHQ2TWtRMGxHLVh3bDFmVWNiN0VuU1ZoanhJYjdtbjdqQVZpX1duWUdJck1RWjBxWllOa1FlZUxIWk1GcXlGeFJzRnNTYlVyRW4xQXhYOVdoMDBwUFdjNVk5eGRZOXYzX0tFUDNSaGU2ek83Q3U5Yg?oc=5",
-        "published_at": "2026-12-04T21:16:54+00:00",
-        "summary": "France 24 头条聚焦该事件，Google News 同时聚合到这些相关表述：Plane drops mashed potatoes and 'independence' leaflets over Havana；‘Operation Meat Stick’: Antigovernment Leaflets Fall From the Sky in Havana；Canadian man flies plane over Cuba, drops pamphlets, crash-lands in Florida。",
-        "related_headlines": [
-          "Plane drops mashed potatoes and 'independence' leaflets over Havana",
-          "‘Operation Meat Stick’: Antigovernment Leaflets Fall From the Sky in Havana",
-          "Canadian man flies plane over Cuba, drops pamphlets, crash-lands in Florida",
-          "Cuba scrambles fighter jet after mystery plane drops leaflets demanding freedom over Havana",
-          "Planes drop leaflets over Havana calling for free Cuban elections"
-        ],
-        "content_context": "Plane drops mashed potatoes and 'independence' leaflets over Havana - France 24\n\nFrance 24 头条聚焦该事件，Google News 同时聚合到这些相关表述：Plane drops mashed potatoes and 'independence' leaflets over Havana；‘Operation Meat Stick’: Antigovernment Leaflets Fall From the Sky in Havana；Canadian man flies plane over Cuba, drops pamphlets, crash-lands in Florida。\n\nRelated coverage: Plane drops mashed potatoes and 'independence' leaflets over Havana\n\nRelated coverage: ‘Operation Meat Stick’: Antigovernment Leaflets Fall From the Sky in Havana\n\nRelated coverage: Canadian man flies plane over Cuba, drops pamphlets, crash-lands in Florida\n\nRelated coverage: Cuba scrambles fighter jet after mystery plane drops leaflets demanding freedom over Havana\n\nRelated coverage: Planes drop leaflets over Havana calling for free Cuban elections",
-        "trend_score": 28.7,
+        "content_context": "U.S. military executes Fort Hood shooter by firing squad - Axios\n\nAxios 头条聚焦该事件，Google News 同时聚合到这些相关表述：U.S. military executes Fort Hood shooter by firing squad；'Just surreal': Media witnesses describe execution of Nidal Hasan by firing squad at Fort Hood；Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood。\n\nRelated coverage: U.S. military executes Fort Hood shooter by firing squad\n\nRelated coverage: 'Just surreal': Media witnesses describe execution of Nidal Hasan by firing squad at Fort Hood\n\nRelated coverage: Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood\n\nRelated coverage: ‘I want to stare him down’: Survivors of Fort Hood shooting prepare to face gunman at his firing squad execution\n\nRelated coverage: For Fort Hood shooter's execution, soldiers were instructed to film multiple angles, sources say",
+        "trend_score": 26.94,
         "trend_breakdown": {
           "freshness": 0.748,
           "engagement": 0.0,
-          "topic_overlap": 0.111,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "Axios",
-        "category": "news",
-        "title": "Supreme Court clears way for first U.S. military execution in 65 years - Axios",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDAydWFxSWdmVEpTcldoZURwLUVLUVlMNi1lTnYtcklDQm92d015YkI0aWdLMUhvOTdTaDNFemNrVVJvek40RW8zRkFyU20yaVlrSFprSGpkWUdfN01iMl9oV29uOVhUUE9CQ2ZSZnBId0pWZXpneVFsSGJRVDRweFJ2QVU?oc=5",
-        "published_at": "2026-12-04T19:50:28+00:00",
-        "summary": "Axios 头条聚焦该事件，Google News 同时聚合到这些相关表述：Supreme Court clears way for first U.S. military execution in 65 years；‘I want to stare him down’: Survivors of Fort Hood shooting prepare to face gunman at his firing squad execution；Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood。",
-        "related_headlines": [
-          "Supreme Court clears way for first U.S. military execution in 65 years",
-          "‘I want to stare him down’: Survivors of Fort Hood shooting prepare to face gunman at his firing squad execution",
-          "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
-          "The Army's plans for Fort Hood shooter Nidal Hasan's firing squad execution remain shrouded",
-          "What we know about Fort Hood shooter's scheduled execution on Saturday"
-        ],
-        "content_context": "Supreme Court clears way for first U.S. military execution in 65 years - Axios\n\nAxios 头条聚焦该事件，Google News 同时聚合到这些相关表述：Supreme Court clears way for first U.S. military execution in 65 years；‘I want to stare him down’: Survivors of Fort Hood shooting prepare to face gunman at his firing squad execution；Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood。\n\nRelated coverage: Supreme Court clears way for first U.S. military execution in 65 years\n\nRelated coverage: ‘I want to stare him down’: Survivors of Fort Hood shooting prepare to face gunman at his firing squad execution\n\nRelated coverage: Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood\n\nRelated coverage: The Army's plans for Fort Hood shooter Nidal Hasan's firing squad execution remain shrouded\n\nRelated coverage: What we know about Fort Hood shooter's scheduled execution on Saturday",
-        "trend_score": 26.54,
-        "trend_breakdown": {
-          "freshness": 0.688,
-          "engagement": 0.0,
-          "topic_overlap": 0.111,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "The Hill",
-        "category": "news",
-        "title": "Duffy to keep John Wayne Airport’s name in FAA’s system despite removal vote - The Hill",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMXI2WXJPcEI0djB0R3Foc2JMVkdEZldEblJuZlRGX1hvUlNJbzdVTDNSTjJlZVB5em9VTElDZ09VNmZuRmV3aVdaQWVqQU90Ym53ZWg5aEQxcjZNVHl6bVZtQzhUQUs1ZURjNjVPNVE3N3piS2VOaUNVamRVSFR2akdhV3MyVEXSAYwBQVVfeXFMUFhUNU1NenVOTEtrUHp5NGFoQWlLa1VvSm5GRUYyTWVtUnJib0tsbVB3TExMMGszbzlHVUpkZEJYYkcyazVZbHk1bGQ3cENpTDBXMU11Z1pYbzRBVkRERHpuSkY5WXdmRUZjVGRvZThqeGFXcDZWRHY1NlJmVkp6WXRtVVJRcGY5ZF9kN3k?oc=5",
-        "published_at": "2026-12-04T20:00:00+00:00",
-        "summary": "The Hill 头条聚焦该事件，Google News 同时聚合到这些相关表述：Duffy to keep John Wayne Airport’s name in FAA’s system despite removal vote；Trump renames San Bernardino National Forest for John Wayne days after Orange County votes to drop actor's name from airport；President Donald Trump signs executive order to rename San Bernardino National Forest, Santiago Peak after John Wayne。",
-        "related_headlines": [
-          "Duffy to keep John Wayne Airport’s name in FAA’s system despite removal vote",
-          "Trump renames San Bernardino National Forest for John Wayne days after Orange County votes to drop actor's name from airport",
-          "President Donald Trump signs executive order to rename San Bernardino National Forest, Santiago Peak after John Wayne",
-          "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff",
-          "Federal Dept. of Transportation Balks at John Wayne Airport Name Change"
-        ],
-        "content_context": "Duffy to keep John Wayne Airport’s name in FAA’s system despite removal vote - The Hill\n\nThe Hill 头条聚焦该事件，Google News 同时聚合到这些相关表述：Duffy to keep John Wayne Airport’s name in FAA’s system despite removal vote；Trump renames San Bernardino National Forest for John Wayne days after Orange County votes to drop actor's name from airport；President Donald Trump signs executive order to rename San Bernardino National Forest, Santiago Peak after John Wayne。\n\nRelated coverage: Duffy to keep John Wayne Airport’s name in FAA’s system despite removal vote\n\nRelated coverage: Trump renames San Bernardino National Forest for John Wayne days after Orange County votes to drop actor's name from airport\n\nRelated coverage: President Donald Trump signs executive order to rename San Bernardino National Forest, Santiago Peak after John Wayne\n\nRelated coverage: Trump Administration Vows to Save John Wayne’s Name in Airport Standoff\n\nRelated coverage: Federal Dept. of Transportation Balks at John Wayne Airport Name Change",
-        "trend_score": 26.33,
-        "trend_breakdown": {
-          "freshness": 0.694,
-          "engagement": 0.0,
-          "topic_overlap": 0.083,
+          "topic_overlap": 0.0,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
@@ -843,23 +749,123 @@
       {
         "source": "NPR",
         "category": "news",
-        "title": "FBI interviews former USAID officials about documents newly posted on agency website - NPR",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU2V0MXVnZFI4R1JTNTRYM2VYYmJzVzBWdVo3cEphMGZrU2I4TmJ1ZlE5MXdLQ2trYm0wcS1US0tDd2MwWTBkN1Boc0QwUkNUTTluVGlYaFMyWldfcHVQZmY0T1JxZEktZTRPT01HX296Q29OOVRlclp2bEVLXzNOSUVMNWphU1k?oc=5",
-        "published_at": "2026-12-04T17:42:40+00:00",
-        "summary": "NPR 头条聚焦该事件，Google News 同时聚合到这些相关表述：FBI interviews former USAID officials about documents newly posted on agency website；How the Trump Administration Turned USAID Over to a Far-Right Crank；USAID documents reveal agency's push to control \"disinformation\"。",
+        "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing - NPR",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83WFdRZ2N6bTBHc0ZZRXBtcDI2NF82MFFaMnBNYnFRcDVWUmpCMEJGN0VNMHBUR052NklMbEgxUzlyYnh5QmJBa2RQQ3dYN1FoUW9sMnV4dmlzVU4yWWR3QWl6NEtBdU9oRW1WOGVSVk9mYlB1YXpKU3VrTnhEZVU?oc=5",
+        "published_at": "2026-12-05T19:27:13+00:00",
+        "summary": "NPR 头条聚焦该事件，Google News 同时聚合到这些相关表述：'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing；Luigi Mangione Says He’s ‘Truly Sorry’ and ‘Not a Hero’ for Insurance CEO Killing；Luigi Mangione Petitions Court for 25-Year Sentence, Apologizes to Victim’s Family: ‘I Am Certainly Not a Hero’。",
         "related_headlines": [
-          "FBI interviews former USAID officials about documents newly posted on agency website",
-          "How the Trump Administration Turned USAID Over to a Far-Right Crank",
-          "USAID documents reveal agency's push to control \"disinformation\"",
-          "Opinion | Trump and Musk’s ‘USAID Files’ are another failed attempt to prove a conspiracy theory",
-          "Matt Taibbi on the USAID Files. Ross Douthat on Why No One Watches New TV Shows. Plus. . ."
+          "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+          "Luigi Mangione Says He’s ‘Truly Sorry’ and ‘Not a Hero’ for Insurance CEO Killing",
+          "Luigi Mangione Petitions Court for 25-Year Sentence, Apologizes to Victim’s Family: ‘I Am Certainly Not a Hero’",
+          "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO",
+          "Luigi Mangione Asks for 25-Year Sentence, Says He Is ‘Not a Hero’ for CEO Killing"
         ],
-        "content_context": "FBI interviews former USAID officials about documents newly posted on agency website - NPR\n\nNPR 头条聚焦该事件，Google News 同时聚合到这些相关表述：FBI interviews former USAID officials about documents newly posted on agency website；How the Trump Administration Turned USAID Over to a Far-Right Crank；USAID documents reveal agency's push to control \"disinformation\"。\n\nRelated coverage: FBI interviews former USAID officials about documents newly posted on agency website\n\nRelated coverage: How the Trump Administration Turned USAID Over to a Far-Right Crank\n\nRelated coverage: USAID documents reveal agency's push to control \"disinformation\"\n\nRelated coverage: Opinion | Trump and Musk’s ‘USAID Files’ are another failed attempt to prove a conspiracy theory\n\nRelated coverage: Matt Taibbi on the USAID Files. Ross Douthat on Why No One Watches New TV Shows. Plus. . .",
-        "trend_score": 24.23,
+        "content_context": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing - NPR\n\nNPR 头条聚焦该事件，Google News 同时聚合到这些相关表述：'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing；Luigi Mangione Says He’s ‘Truly Sorry’ and ‘Not a Hero’ for Insurance CEO Killing；Luigi Mangione Petitions Court for 25-Year Sentence, Apologizes to Victim’s Family: ‘I Am Certainly Not a Hero’。\n\nRelated coverage: 'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing\n\nRelated coverage: Luigi Mangione Says He’s ‘Truly Sorry’ and ‘Not a Hero’ for Insurance CEO Killing\n\nRelated coverage: Luigi Mangione Petitions Court for 25-Year Sentence, Apologizes to Victim’s Family: ‘I Am Certainly Not a Hero’\n\nRelated coverage: Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO\n\nRelated coverage: Luigi Mangione Asks for 25-Year Sentence, Says He Is ‘Not a Hero’ for CEO Killing",
+        "trend_score": 26.18,
         "trend_breakdown": {
-          "freshness": 0.599,
+          "freshness": 0.687,
           "engagement": 0.0,
-          "topic_overlap": 0.167,
+          "topic_overlap": 0.091,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "FOX 9 Minneapolis-St. Paul",
+        "category": "news",
+        "title": "Police chief killing: MPD investigates stolen vehicle crash possibly connected to fatal shooting - FOX 9 Minneapolis-St. Paul",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ2tiOTJMTG1ZdnpMbXFzT2pGaWRWbnUtLWtjT2FsbFJrZVhzRmNNa3h6ZW5VN09vWnJJanJ3QUxENHF5WllUMGNMUVQwT1dQUXpLejhPWVpsMW9Qd0tmSy1KTGtUMXByTnZYRkMxejdWU2RWcFJCZkdJMjZySXVTcld1V0dYNGd5OVlJTjhJQzNnQ1dSRW1XdWtSUk5LeUtFSzhfYW9YU2Rock92ci1VUG43LUdSV3hmbTNpc19SMi1TRUNfZGE0MQ?oc=5",
+        "published_at": "2026-12-05T19:28:08+00:00",
+        "summary": "FOX 9 Minneapolis-St. Paul 头条聚焦该事件，Google News 同时聚合到这些相关表述：Police chief killing: MPD investigates stolen vehicle crash possibly connected to fatal shooting；Stolen vehicle possibly linked to Elko New Market police chief fatal shooting crashes; driver escapes；Elko New Market police chief shooting suspects in custody, authorities say。",
+        "related_headlines": [
+          "Police chief killing: MPD investigates stolen vehicle crash possibly connected to fatal shooting",
+          "Stolen vehicle possibly linked to Elko New Market police chief fatal shooting crashes; driver escapes",
+          "Elko New Market police chief shooting suspects in custody, authorities say",
+          "Off-duty Minnesota police chief killed in community still reeling from last year’s school shooting",
+          "Slaying of small-town police chief outside his Minneapolis home rattles the state"
+        ],
+        "content_context": "Police chief killing: MPD investigates stolen vehicle crash possibly connected to fatal shooting - FOX 9 Minneapolis-St. Paul\n\nFOX 9 Minneapolis-St. Paul 头条聚焦该事件，Google News 同时聚合到这些相关表述：Police chief killing: MPD investigates stolen vehicle crash possibly connected to fatal shooting；Stolen vehicle possibly linked to Elko New Market police chief fatal shooting crashes; driver escapes；Elko New Market police chief shooting suspects in custody, authorities say。\n\nRelated coverage: Police chief killing: MPD investigates stolen vehicle crash possibly connected to fatal shooting\n\nRelated coverage: Stolen vehicle possibly linked to Elko New Market police chief fatal shooting crashes; driver escapes\n\nRelated coverage: Elko New Market police chief shooting suspects in custody, authorities say\n\nRelated coverage: Off-duty Minnesota police chief killed in community still reeling from last year’s school shooting\n\nRelated coverage: Slaying of small-town police chief outside his Minneapolis home rattles the state",
+        "trend_score": 24.74,
+        "trend_breakdown": {
+          "freshness": 0.687,
+          "engagement": 0.0,
+          "topic_overlap": 0.0,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "PBS",
+        "category": "news",
+        "title": "Trump renames California national forest after John Wayne days after airport removal - PBS",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT1B5RDJrMGpsdWdNRnFnZGFyRnhRWHM5ZkJkRkZ1ekhUM3A5VVE5cHpVX1EyNENUZ2Y2aEQwWEV3TWRSLUUtVnotVjRvNHNNTWdlN2FDZFFWd0lwak9id0EzODQ0ODh0VWF4c1c4YzdfNGhWVnZweTFzTktMd0FPWXRGa01CcW9RWHBITnVpOHQydlN2bzVXSngwWElEWlVWRUxoa2dvTlJiMFh5c0VldUt6bWNPLU84ZjgtcQ?oc=5",
+        "published_at": "2026-12-05T17:13:08+00:00",
+        "summary": "PBS 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump renames California national forest after John Wayne days after airport removal；Trump renames California forest for John Wayne days after airport name change；Trump renames 2 California landmarks in honor of John Wayne after airport name change。",
+        "related_headlines": [
+          "Trump renames California national forest after John Wayne days after airport removal",
+          "Trump renames California forest for John Wayne days after airport name change",
+          "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+          "Trump's rare visit to SoCal for Ronald Reagan Presidential Library speech draws crowd of supporters and protesters in Simi Valley",
+          "What John Wayne’s biographer says about the latest debate over the Duke"
+        ],
+        "content_context": "Trump renames California national forest after John Wayne days after airport removal - PBS\n\nPBS 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump renames California national forest after John Wayne days after airport removal；Trump renames California forest for John Wayne days after airport name change；Trump renames 2 California landmarks in honor of John Wayne after airport name change。\n\nRelated coverage: Trump renames California national forest after John Wayne days after airport removal\n\nRelated coverage: Trump renames California forest for John Wayne days after airport name change\n\nRelated coverage: Trump renames 2 California landmarks in honor of John Wayne after airport name change\n\nRelated coverage: Trump's rare visit to SoCal for Ronald Reagan Presidential Library speech draws crowd of supporters and protesters in Simi Valley\n\nRelated coverage: What John Wayne’s biographer says about the latest debate over the Duke",
+        "trend_score": 22.7,
+        "trend_breakdown": {
+          "freshness": 0.594,
+          "engagement": 0.0,
+          "topic_overlap": 0.083,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "NBC News",
+        "category": "news",
+        "title": "Blast at Russian nuclear site raises an old question: When can you trust the Kremlin? - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTkyRkJXUU5kUm5tMVBSV000M1BMdXV5WEdfSlJmcTA2UVVjZGp6V3hLYWNCMWlOZm1odmhUbWV2aVFmbXI4Ny04Z2l6VGFiUnBWSERRaFE4eFoxMHp0Ty1PcGV4bnhaVWJxSU1SMXNyU2txTEh4QUVNdGFXOTEtbV9HNURuMzFJS205T2JCUURFRHZxekNFVVR1NUhrWnFQZllPSjBIdkVUcDQ?oc=5",
+        "published_at": "2026-12-05T15:27:59+00:00",
+        "summary": "NBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Blast at Russian nuclear site raises an old question: When can you trust the Kremlin?；Explosion at Russian Nuclear-Research Facility Kills Five；Russia: At least 5 killed in nuclear research center blast. What really happened?。",
+        "related_headlines": [
+          "Blast at Russian nuclear site raises an old question: When can you trust the Kremlin?",
+          "Explosion at Russian Nuclear-Research Facility Kills Five",
+          "Russia: At least 5 killed in nuclear research center blast. What really happened?",
+          "What is Russia's Sarov nuclear arms research centre, where five staff were killed?",
+          "Russian officials say fire at nuclear research facility kills 5, media blame accidental gunpowder detonation"
+        ],
+        "content_context": "Blast at Russian nuclear site raises an old question: When can you trust the Kremlin? - NBC News\n\nNBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Blast at Russian nuclear site raises an old question: When can you trust the Kremlin?；Explosion at Russian Nuclear-Research Facility Kills Five；Russia: At least 5 killed in nuclear research center blast. What really happened?。\n\nRelated coverage: Blast at Russian nuclear site raises an old question: When can you trust the Kremlin?\n\nRelated coverage: Explosion at Russian Nuclear-Research Facility Kills Five\n\nRelated coverage: Russia: At least 5 killed in nuclear research center blast. What really happened?\n\nRelated coverage: What is Russia's Sarov nuclear arms research centre, where five staff were killed?\n\nRelated coverage: Russian officials say fire at nuclear research facility kills 5, media blame accidental gunpowder detonation",
+        "trend_score": 21.2,
+        "trend_breakdown": {
+          "freshness": 0.521,
+          "engagement": 0.0,
+          "topic_overlap": 0.154,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "Al Jazeera",
+        "category": "news",
+        "title": "US F-16 aircraft downed near Hormuz: What happened and how? - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2tjRVdTOE5hbjdhMU9zUk9Ca0RmS1VoZEFuOGZ4Wks1N2NBMnRodGd4Y2pqa1V1Z1E1ZWZrYXdwRDhydXl1NU1XZWhsWFpLWm9helFDMDFlWS14VlpsY3pmcDZBSE9fSmVxSGxjbWZyWWdZNXhQaUVPVHJlVG5sM056RXJUdFdxV00yMmFGUldnSmx5WHZzTEdPUUw4TXfSAaQBQVVfeXFMUEJRa0V2aWlDTVdxUGJWZ1pnLVJtWlJPdjc3cjZMbzA0SVFuZUVJc216ZjBlLVRqam81NndtRFptSTNYdlV2WEtoTXZSVEJ5SE5MQzM2d0Q2RnMtRkVwUE9DQjdOR2xjS1I4dExvczdKQno4NW5tN2UzSVdFcHdINHZ3X1JrMkpUNm9WNXFIcDVzUUJfTzdON3d1MEE3OWwwbWJSQXg?oc=5",
+        "published_at": "2026-12-05T14:46:57+00:00",
+        "summary": "Al Jazeera 头条聚焦该事件，Google News 同时聚合到这些相关表述：US F-16 aircraft downed near Hormuz: What happened and how?；Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat；US military investigating if friendly fire downed F-16 near Iran。",
+        "related_headlines": [
+          "US F-16 aircraft downed near Hormuz: What happened and how?",
+          "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+          "US military investigating if friendly fire downed F-16 near Iran",
+          "US investigating downed fighter jet near Strait of Hormuz as potential friendly fire incident",
+          "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?"
+        ],
+        "content_context": "US F-16 aircraft downed near Hormuz: What happened and how? - Al Jazeera\n\nAl Jazeera 头条聚焦该事件，Google News 同时聚合到这些相关表述：US F-16 aircraft downed near Hormuz: What happened and how?；Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat；US military investigating if friendly fire downed F-16 near Iran。\n\nRelated coverage: US F-16 aircraft downed near Hormuz: What happened and how?\n\nRelated coverage: Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat\n\nRelated coverage: US military investigating if friendly fire downed F-16 near Iran\n\nRelated coverage: US investigating downed fighter jet near Strait of Hormuz as potential friendly fire incident\n\nRelated coverage: As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+        "trend_score": 17.72,
+        "trend_breakdown": {
+          "freshness": 0.492,
+          "engagement": 0.0,
+          "topic_overlap": 0.0,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
@@ -875,19 +881,19 @@
       "url": "https://github.com/mattpocock/skills",
       "author": "mattpocock",
       "summary": "Skills for Real Engineers. Straight from my .agents directory.",
-      "published_at": "2026-12-05T03:19:56.925512+00:00",
+      "published_at": "2026-12-06T02:57:57.375899+00:00",
       "language": "Shell",
-      "score": 694,
-      "comment_count": 28716,
-      "total_stars": 339633,
+      "score": 1125,
+      "comment_count": 28899,
+      "total_stars": 340566,
       "built_by": [
         "mattpocock",
         "claude",
         "github-actions",
         "gabimoncha"
       ],
-      "content_context": "Skills for Real Engineers. Straight from my .agents directory.\n\nLanguage: Shell\n\nStars today: 694\n\nTotal stars: 339633\n\nBuilt by: mattpocock, claude, github-actions, gabimoncha",
-      "trend_score": 86.85,
+      "content_context": "Skills for Real Engineers. Straight from my .agents directory.\n\nLanguage: Shell\n\nStars today: 1125\n\nTotal stars: 340566\n\nBuilt by: mattpocock, claude, github-actions, gabimoncha",
+      "trend_score": 86.83,
       "trend_breakdown": {
         "freshness": 1.0,
         "engagement": 1.0,
@@ -902,47 +908,15 @@
     {
       "source": "github-trending",
       "category": "github_trending",
-      "title": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "author": "ChromeDevTools",
-      "summary": "Chrome DevTools for coding agents",
-      "published_at": "2026-12-05T03:19:56.925512+00:00",
-      "language": "TypeScript",
-      "score": 158,
-      "comment_count": 4917,
-      "total_stars": 60646,
-      "built_by": [
-        "OrKoN",
-        "dependabot",
-        "Lightning00Blade",
-        "yulunz",
-        "browser-automation-bot"
-      ],
-      "content_context": "Chrome DevTools for coding agents\n\nLanguage: TypeScript\n\nStars today: 158\n\nTotal stars: 60646\n\nBuilt by: OrKoN, dependabot, Lightning00Blade, yulunz, browser-automation-bot",
-      "trend_score": 84.84,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.804,
-        "topic_overlap": 0.25,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
       "title": "bitcoin/bitcoin",
       "url": "https://github.com/bitcoin/bitcoin",
       "author": "bitcoin",
       "summary": "Bitcoin Core integration/staging tree",
-      "published_at": "2026-12-05T03:19:56.925512+00:00",
+      "published_at": "2026-12-06T02:57:57.375899+00:00",
       "language": "C++",
-      "score": 49,
-      "comment_count": 39541,
-      "total_stars": 91067,
+      "score": 307,
+      "comment_count": 39662,
+      "total_stars": 91330,
       "built_by": [
         "laanwj",
         "fanquake",
@@ -950,11 +924,11 @@
         "sipa",
         "hebasto"
       ],
-      "content_context": "Bitcoin Core integration/staging tree\n\nLanguage: C++\n\nStars today: 49\n\nTotal stars: 91067\n\nBuilt by: laanwj, fanquake, achow101, sipa, hebasto",
-      "trend_score": 80.73,
+      "content_context": "Bitcoin Core integration/staging tree\n\nLanguage: C++\n\nStars today: 307\n\nTotal stars: 91330\n\nBuilt by: laanwj, fanquake, achow101, sipa, hebasto",
+      "trend_score": 84.23,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.839,
+        "engagement": 0.932,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -966,27 +940,59 @@
     {
       "source": "github-trending",
       "category": "github_trending",
-      "title": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "author": "andrewyng",
-      "summary": null,
-      "published_at": "2026-12-05T03:19:56.925512+00:00",
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "author": "Niko1221",
+      "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "published_at": "2026-12-06T02:57:57.375899+00:00",
+      "language": "C++",
+      "score": 804,
+      "comment_count": 6035,
+      "total_stars": 52092,
+      "built_by": [
+        "Niko1221",
+        "LaurentZuijdwijk",
+        "havok2-htwo",
+        "Vop3p",
+        "j-luwierski"
+      ],
+      "content_context": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.\n\nLanguage: C++\n\nStars today: 804\n\nTotal stars: 52092\n\nBuilt by: Niko1221, LaurentZuijdwijk, havok2-htwo, Vop3p, j-luwierski",
+      "trend_score": 82.88,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.896,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "author": "Alishahryar1",
+      "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "published_at": "2026-12-06T02:57:57.375899+00:00",
       "language": "Python",
-      "score": 297,
-      "comment_count": 2961,
-      "total_stars": 20464,
+      "score": 397,
+      "comment_count": 12101,
+      "total_stars": 77355,
       "built_by": [
-        "rohitprasad15",
-        "devikaverma",
+        "Alishahryar1",
         "claude",
-        "rkfshakti",
-        "Ayushdevo"
+        "cursoragent",
+        "dependabot",
+        "Tanishq-1"
       ],
-      "content_context": "Language: Python\n\nStars today: 297\n\nTotal stars: 20464\n\nBuilt by: rohitprasad15, devikaverma, claude, rkfshakti, Ayushdevo",
-      "trend_score": 79.99,
+      "content_context": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)\n\nLanguage: Python\n\nStars today: 397\n\nTotal stars: 77355\n\nBuilt by: Alishahryar1, claude, cursoragent, dependabot, Tanishq-1",
+      "trend_score": 82.51,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.819,
+        "engagement": 0.886,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -998,27 +1004,27 @@
     {
       "source": "github-trending",
       "category": "github_trending",
-      "title": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "author": "cursor",
-      "summary": "Cursor plugin specification and official plugins",
-      "published_at": "2026-12-05T03:19:56.925512+00:00",
-      "language": "TypeScript",
-      "score": 279,
-      "comment_count": 2639,
-      "total_stars": 21687,
+      "title": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "author": "ggml-org",
+      "summary": "LLM inference in C/C++",
+      "published_at": "2026-12-06T02:57:57.375899+00:00",
+      "language": "C++",
+      "score": 173,
+      "comment_count": 26683,
+      "total_stars": 137674,
       "built_by": [
-        "cursoragent",
-        "poteto",
-        "djiang-jq",
-        "minupalaniappan",
-        "ericzakariasson"
+        "ggerganov",
+        "ngxson",
+        "CISC",
+        "JohannesGaessler",
+        "slaren"
       ],
-      "content_context": "Cursor plugin specification and official plugins\n\nLanguage: TypeScript\n\nStars today: 279\n\nTotal stars: 21687\n\nBuilt by: cursoragent, poteto, djiang-jq, minupalaniappan, ericzakariasson",
-      "trend_score": 79.59,
+      "content_context": "LLM inference in C/C++\n\nLanguage: C++\n\nStars today: 173\n\nTotal stars: 137674\n\nBuilt by: ggerganov, ngxson, CISC, JohannesGaessler, slaren",
+      "trend_score": 82.02,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.809,
+        "engagement": 0.873,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1034,11 +1040,11 @@
       "url": "https://github.com/thesysdev/openui",
       "author": "thesysdev",
       "summary": "The Open Standard for Generative UI",
-      "published_at": "2026-12-05T03:19:56.925512+00:00",
+      "published_at": "2026-12-06T02:57:57.375899+00:00",
       "language": "TypeScript",
-      "score": 231,
-      "comment_count": 1208,
-      "total_stars": 17293,
+      "score": 964,
+      "comment_count": 1343,
+      "total_stars": 18312,
       "built_by": [
         "i-subham23",
         "AbhinRustagi",
@@ -1046,11 +1052,11 @@
         "ankit-thesys",
         "zahlekhan"
       ],
-      "content_context": "The Open Standard for Generative UI\n\nLanguage: TypeScript\n\nStars today: 231\n\nTotal stars: 17293\n\nBuilt by: i-subham23, AbhinRustagi, claude, ankit-thesys, zahlekhan",
-      "trend_score": 77.49,
+      "content_context": "The Open Standard for Generative UI\n\nLanguage: TypeScript\n\nStars today: 964\n\nTotal stars: 18312\n\nBuilt by: i-subham23, AbhinRustagi, claude, ankit-thesys, zahlekhan",
+      "trend_score": 80.33,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.754,
+        "engagement": 0.829,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1066,11 +1072,11 @@
       "url": "https://github.com/Infisical/infisical",
       "author": "Infisical",
       "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "published_at": "2026-12-05T03:19:56.925512+00:00",
+      "published_at": "2026-12-06T02:57:57.375899+00:00",
       "language": "TypeScript",
-      "score": 66,
-      "comment_count": 2579,
-      "total_stars": 31421,
+      "score": 499,
+      "comment_count": 2726,
+      "total_stars": 32020,
       "built_by": [
         "varonix0",
         "maidul98",
@@ -1078,11 +1084,11 @@
         "scott-ray-wilson",
         "sheensantoscapadngan"
       ],
-      "content_context": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\n\nLanguage: TypeScript\n\nStars today: 66\n\nTotal stars: 31421\n\nBuilt by: varonix0, maidul98, akhilmhdh, scott-ray-wilson, sheensantoscapadngan",
-      "trend_score": 75.86,
+      "content_context": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\n\nLanguage: TypeScript\n\nStars today: 499\n\nTotal stars: 32020\n\nBuilt by: varonix0, maidul98, akhilmhdh, scott-ray-wilson, sheensantoscapadngan",
+      "trend_score": 80.1,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.711,
+        "engagement": 0.823,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1094,91 +1100,91 @@
     {
       "source": "github-trending",
       "category": "github_trending",
-      "title": "Universidade-Livre/ciencia-da-computacao",
-      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "author": "Universidade-Livre",
-      "summary": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-      "published_at": "2026-12-05T03:19:56.925512+00:00",
-      "language": null,
-      "score": 59,
-      "comment_count": 1746,
-      "total_stars": 21334,
-      "built_by": [
-        "Camilotk",
-        "mateusrovedaa",
-        "matheusfelipeog",
-        "jeffque",
-        "alissongdev"
-      ],
-      "content_context": "🎓 Um caminho para a educação autodidata em Ciência da Computação!\n\nLanguage: unknown\n\nStars today: 59\n\nTotal stars: 21334\n\nBuilt by: Camilotk, mateusrovedaa, matheusfelipeog, jeffque, alissongdev",
-      "trend_score": 74.77,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.682,
-        "topic_overlap": 0.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "ravindu644/Droidspaces-OSS",
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
-      "author": "ravindu644",
-      "summary": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-      "published_at": "2026-12-05T03:19:56.925512+00:00",
-      "language": "Kotlin",
-      "score": 135,
-      "comment_count": 368,
-      "total_stars": 3115,
-      "built_by": [
-        "ravindu644",
-        "weblate",
-        "yoshi3jp",
-        "snowwolf725",
-        "seriaTvT"
-      ],
-      "content_context": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty\n\nLanguage: Kotlin\n\nStars today: 135\n\nTotal stars: 3115\n\nBuilt by: ravindu644, weblate, yoshi3jp, snowwolf725, seriaTvT",
-      "trend_score": 73.67,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.653,
-        "topic_overlap": 0.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "author": "BitterSecurity",
-      "summary": "Autonomous Hacking Agent for Red Team",
-      "published_at": "2026-12-05T03:19:56.925512+00:00",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "author": "unslothai",
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "published_at": "2026-12-06T02:57:57.375899+00:00",
       "language": "Python",
-      "score": 28,
-      "comment_count": 1463,
-      "total_stars": 7238,
+      "score": 181,
+      "comment_count": 7679,
+      "total_stars": 81259,
       "built_by": [
-        "PurpleCHOIms",
-        "NetVar1337",
-        "claude",
-        "ChazyTheBest",
-        "dependabot"
+        "danielhanchen",
+        "pre-commit-ci",
+        "shimmyshimmer",
+        "NilayYadav",
+        "rolandtannous"
       ],
-      "content_context": "Autonomous Hacking Agent for Red Team\n\nLanguage: Python\n\nStars today: 28\n\nTotal stars: 7238\n\nBuilt by: PurpleCHOIms, NetVar1337, claude, ChazyTheBest, dependabot",
-      "trend_score": 72.53,
+      "content_context": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.\n\nLanguage: Python\n\nStars today: 181\n\nTotal stars: 81259\n\nBuilt by: danielhanchen, pre-commit-ci, shimmyshimmer, NilayYadav, rolandtannous",
+      "trend_score": 79.65,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.623,
+        "engagement": 0.811,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "author": "cursor",
+      "summary": "Cursor plugin specification and official plugins",
+      "published_at": "2026-12-06T02:57:57.375899+00:00",
+      "language": "TypeScript",
+      "score": 274,
+      "comment_count": 2762,
+      "total_stars": 21924,
+      "built_by": [
+        "cursoragent",
+        "poteto",
+        "djiang-jq",
+        "minupalaniappan",
+        "ericzakariasson"
+      ],
+      "content_context": "Cursor plugin specification and official plugins\n\nLanguage: TypeScript\n\nStars today: 274\n\nTotal stars: 21924\n\nBuilt by: cursoragent, poteto, djiang-jq, minupalaniappan, ericzakariasson",
+      "trend_score": 78.64,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.784,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "author": "jundot",
+      "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "published_at": "2026-12-06T02:57:57.375899+00:00",
+      "language": "Python",
+      "score": 81,
+      "comment_count": 2358,
+      "total_stars": 24510,
+      "built_by": [
+        "jundot",
+        "claude",
+        "cfbraun",
+        "LXD-8",
+        "github-actions"
+      ],
+      "content_context": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar\n\nLanguage: Python\n\nStars today: 81\n\nTotal stars: 24510\n\nBuilt by: jundot, claude, cfbraun, LXD-8, github-actions",
+      "trend_score": 75.31,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.697,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1190,23 +1196,122 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "John Bolton Is Sentenced to 6 Months in Prison for Mishandling Classified Info",
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
-      "author": "consumer451",
-      "score": 4,
-      "comment_count": 2,
-      "published_at": "2026-12-05T03:03:43+00:00",
-      "summary": "I have personally disagreed with many of Bolton's positions, but he stood his ground, and got my respect.<p>I hope everyone involved is proud of the Russification of the USA. At least he didn't fall out of a window.",
-      "comment_highlights": [
-        "I have personally disagreed with many of Bolton's positions, but he stood his ground, and got my respect.<p>I hope everyone involved is proud of the Russification of the USA. At least he didn't fall out of a window."
-      ],
-      "linked_context": {},
-      "content_context": "HN comment: I have personally disagreed with many of Bolton's positions, but he stood his ground, and got my respect.<p>I hope everyone involved is proud of the Russification of the USA. At least he didn't fall out of a window.",
-      "trend_score": 58.85,
+      "title": "TerraLean: Declare Software in Lean",
+      "url": "https://twitter.com/PrudhviDpp/status/2129069043915346019",
+      "author": "prudhvid",
+      "score": 2,
+      "comment_count": 0,
+      "published_at": "2026-12-06T02:41:32+00:00",
+      "summary": "TerraLean: Declare Software in Lean",
+      "comment_highlights": [],
+      "linked_context": {
+        "resolved_url": "https://x.com/PrudhviDpp/status/2129069043915346019",
+        "page_title": "Prudhvi Dharmana on X: \"TerraLean: Declare Software in Lean\" / X",
+        "page_description": "TerraLean: Declare Software in Lean",
+        "page_excerpt": "TLDR; We rebuilt our Linear clone on a new platform in under an hour, for less than $20 in tokens. The first build took a month and $1,525+.\n\nIn our last post I described how we use Curvier, our Linear clone, every day. That experience was addictive because I customized it completely to my style of working with agents. I wanted a lot more software like it than I could release and maintain reliably. So here we go, a little deeper into my explorations of how to create software we shouldn't have to manage.\n\nWe had a lot of cloud credits, and I didn't want to pay another provider to host our CI. A hosted runner service like WarpBuild does this well, but it is still expensive (around $1,200/month on top of existing cloud costs), and we want our own policies and customization. For example, when ten PRs are waiting, I want the one I've marked urgent to go first. When a release starts, I want those CI..."
+      },
+      "content_context": "TerraLean: Declare Software in Lean\n\nTLDR; We rebuilt our Linear clone on a new platform in under an hour, for less than $20 in tokens. The first build took a month and $1,525+. In our last post I described how we use Curvier, our Linear clone, every day. That experience was addictive because I customized it completely to my style of working with agents. I wanted a lot more software like it than I could release and maintain reliably. So here we go, a little deeper into my explorations of how to create software we shouldn't have to manage. We had a lot of cloud credits, and I didn't want to pay another provider to host our CI. A hosted runner service like WarpBuild does this well, but it is still expensive (around $1,200/month on top of existing cloud costs), and we want our own policies and customization. For example, when ten PRs are waiting, I want the one I've marked urgent to go first. When a release starts, I want those CI...",
+      "trend_score": 49.91,
       "trend_breakdown": {
-        "freshness": 0.989,
-        "engagement": 0.169,
-        "topic_overlap": 0.75,
+        "freshness": 0.988,
+        "engagement": 0.072,
+        "topic_overlap": 0.0,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "Show HN: Photonic Reservoir Compressor – Hybrid Sin Optical and RANS Compression",
+      "url": "https://github.com/synthesis496/photonic-reservoir-compressor/",
+      "author": "synthesis496",
+      "score": 2,
+      "comment_count": 0,
+      "published_at": "2026-12-06T02:34:41+00:00",
+      "summary": "Architectural blueprint & Python CMT simulation prototype for an ultrafast hybrid optical-electronic data compression system (SiN photonic reservoir + rANS) - synthesis496/photonic-reservoir-co...",
+      "comment_highlights": [
+        "[dead]"
+      ],
+      "linked_context": {
+        "resolved_url": "https://github.com/synthesis496/photonic-reservoir-compressor/",
+        "page_title": "GitHub - synthesis496/photonic-reservoir-compressor: Architectural blueprint & Python CMT simulation prototype for an ultrafast hybrid optical-electronic data compression system (SiN photonic reservoir + rANS)",
+        "page_description": "Architectural blueprint & Python CMT simulation prototype for an ultrafast hybrid optical-electronic data compression system (SiN photonic reservoir + rANS) - synthesis496/photonic-reservoir-co...",
+        "page_excerpt": "Hybrid silicon-nitride photonic reservoir computing and 12-bit rANS entropy coding for ultrafast, lossless sensor-data compression.\n\nHigh-speed GHz sensor and telemetry streams produce data faster than electronic acquisition, memory, and compression stages can economically process it. Conventional digital predictors introduce computational and data-movement bottlenecks before entropy coding.\n\nThis repository presents a hybrid compression pipeline that:"
+      },
+      "content_context": "Architectural blueprint & Python CMT simulation prototype for an ultrafast hybrid optical-electronic data compression system (SiN photonic reservoir + rANS) - synthesis496/photonic-reservoir-co...\n\nHybrid silicon-nitride photonic reservoir computing and 12-bit rANS entropy coding for ultrafast, lossless sensor-data compression. High-speed GHz sensor and telemetry streams produce data faster than electronic acquisition, memory, and compression stages can economically process it. Conventional digital predictors introduce computational and data-movement bottlenecks before entropy coding. This repository presents a hybrid compression pipeline that:\n\nHN comment: [dead]",
+      "trend_score": 49.68,
+      "trend_breakdown": {
+        "freshness": 0.984,
+        "engagement": 0.072,
+        "topic_overlap": 0.0,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "author": "tomrod",
+      "score": 2,
+      "comment_count": 0,
+      "published_at": "2026-12-06T02:30:00+00:00",
+      "summary": "A rotation and one global scale, fit in closed form, let one LLM use another’s representations. We test the Platonic Representation Hypothesis on factual recall across 12 LLMs.",
+      "comment_highlights": [],
+      "linked_context": {
+        "resolved_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+        "page_title": "Plato’s Key",
+        "page_description": "A rotation and one global scale, fit in closed form, let one LLM use another’s representations. We test the Platonic Representation Hypothesis on factual recall across 12 LLMs.",
+        "page_excerpt": "The Platonic Representation Hypothesis (PRH) posits that neural networks converge toward a shared representation of reality. Prior work shows that separately trained models learn geometrically similar representations, but similar does not mean interchangeable . Can one LLM use another’s representations in place of its own, without gradient descent?\n\nYes, and the map is surprisingly simple. A rotation and one global scale , fit in closed form, let one LLM use another’s representations. We demonstrate this on factual recall across 12 base LLMs from eight families ( 1.5B–27B parameters).\n\nFor example, a recipient LLM prompted with “The capital of Germany is” answers “Berlin”. We take a donor LLM’s hidden state at “France”, rotate and scale it, and swap it in for the recipient’s state at “Germany”. The recipient’s answer flips to “Paris” ( Fig. 1 )."
+      },
+      "content_context": "A rotation and one global scale, fit in closed form, let one LLM use another’s representations. We test the Platonic Representation Hypothesis on factual recall across 12 LLMs.\n\nThe Platonic Representation Hypothesis (PRH) posits that neural networks converge toward a shared representation of reality. Prior work shows that separately trained models learn geometrically similar representations, but similar does not mean interchangeable . Can one LLM use another’s representations in place of its own, without gradient descent? Yes, and the map is surprisingly simple. A rotation and one global scale , fit in closed form, let one LLM use another’s representations. We demonstrate this on factual recall across 12 base LLMs from eight families ( 1.5B–27B parameters). For example, a recipient LLM prompted with “The capital of Germany is” answers “Berlin”. We take a donor LLM’s hidden state at “France”, rotate and scale it, and swap it in for the recipient’s state at “Germany”. The recipient’s answer flips to “Paris” ( Fig. 1 ).",
+      "trend_score": 49.53,
+      "trend_breakdown": {
+        "freshness": 0.98,
+        "engagement": 0.072,
+        "topic_overlap": 0.0,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+      "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+      "author": "aanet",
+      "score": 5,
+      "comment_count": 3,
+      "published_at": "2026-12-06T02:29:31+00:00",
+      "summary": "The Nation is entering a new Golden Age of Science , marked by unprecedented opportunities to address the complex scientific and technological challenges of our time. To cultivate the next generation of scientific leaders and innovators with the skills and ingenuity to meet those challenges, we need to rethink how we develop the STEM research workforce. The traditional pathway to the PhD is oft...\n\nProvide direct support to students enrolled in accelerated Bachelor's to PhD programs in STEM fields that underpin American leadership in strategic technologies; and\n\nStreamline training for talented undergraduates to attain PhDs and enter the STEM workforce at an accelerated pace.",
+      "comment_highlights": [
+        "Note that Brits/Europeans often complete a PhD within 7 years of starting undergrad, so this isn't <i>that</i> accelerated. Makes a lot of sense for smart people who know they want to do a career in research.",
+        "NSF now promoting accelerated PhD: Bachelor's + PhD in one 6-year program.<p>> The Nation is entering a new Golden Age of Science, marked by unprecedented opportunities to address the complex scientific and technological challenges of our time. To cultivate the next generation of scientific leade...",
+        "More info: <a href=\"https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation\" rel=\"nofollow\">https://www.nsf.gov/funding/opportunities/accelphd-accelerat...</a>"
+      ],
+      "linked_context": {
+        "resolved_url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+        "page_title": "Accelerated Bachelor's to PhD (AccelPhD)",
+        "page_description": null,
+        "page_excerpt": "The Nation is entering a new Golden Age of Science , marked by unprecedented opportunities to address the complex scientific and technological challenges of our time. To cultivate the next generation of scientific leaders and innovators with the skills and ingenuity to meet those challenges, we need to rethink how we develop the STEM research workforce. The traditional pathway to the PhD is oft...\n\nProvide direct support to students enrolled in accelerated Bachelor's to PhD programs in STEM fields that underpin American leadership in strategic technologies; and\n\nStreamline training for talented undergraduates to attain PhDs and enter the STEM workforce at an accelerated pace."
+      },
+      "content_context": "The Nation is entering a new Golden Age of Science , marked by unprecedented opportunities to address the complex scientific and technological challenges of our time. To cultivate the next generation of scientific leaders and innovators with the skills and ingenuity to meet those challenges, we need to rethink how we develop the STEM research workforce. The traditional pathway to the PhD is oft... Provide direct support to students enrolled in accelerated Bachelor's to PhD programs in STEM fields that underpin American leadership in strategic technologies; and Streamline training for talented undergraduates to attain PhDs and enter the STEM workforce at an accelerated pace.\n\nHN comment: Note that Brits/Europeans often complete a PhD within 7 years of starting undergrad, so this isn't <i>that</i> accelerated. Makes a lot of sense for smart people who know they want to do a career in research.\n\nHN comment: NSF now promoting accelerated PhD: Bachelor's + PhD in one 6-year program.<p>> The Nation is entering a new Golden Age of Science, marked by unprecedented opportunities to address the complex scientific and technological challenges of our time. To cultivate the next generation of scientific leade...\n\nHN comment: More info: <a href=\"https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation\" rel=\"nofollow\">https://www.nsf.gov/funding/opportunities/accelphd-accelerat...</a>",
+      "trend_score": 45.68,
+      "trend_breakdown": {
+        "freshness": 0.98,
+        "engagement": 0.19,
+        "topic_overlap": 0.0,
         "source_weight": 0.9,
         "domain_weight": 1.0
       },
@@ -1215,279 +1320,192 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "Show HN: KiwiBasil – MangoMint Data Export",
-      "url": "https://chromewebstore.google.com/detail/kiwibasil-mangomint-data/kikibklpcknkalleefmpbonbiibbghfa",
-      "author": "rrr_oh_man",
+      "title": "PqSniff – Evaluated Post Quantum connection share across my home network",
+      "url": "https://www.xydac.com/projects/pqsniff/",
+      "author": "xydac",
       "score": 1,
       "comment_count": 0,
-      "published_at": "2026-12-05T03:13:21+00:00",
-      "summary": "Download your complete Mangomint history (appointments, sales, payments and tips) as one clean Excel workbook.",
+      "published_at": "2026-12-06T02:56:18+00:00",
+      "summary": "A tiny Rust binary for Linux and OpenWrt routers that shows which TLS and QUIC connections on your network actually use post-quantum key exchange, device by device.",
       "comment_highlights": [],
       "linked_context": {
-        "resolved_url": "https://chromewebstore.google.com/detail/kiwibasil-mangomint-data/kikibklpcknkalleefmpbonbiibbghfa",
-        "page_title": "KiwiBasil: Mangomint Data Export - Chrome Web Store",
-        "page_description": "Download your complete Mangomint history (appointments, sales, payments and tips) as one clean Excel workbook.",
-        "page_excerpt": "Download your complete Mangomint history (appointments, sales, payments and tips) as one clean Excel workbook.\n\nKiwiBasil downloads your business history from Mangomint and saves it as one Excel workbook on your computer. KiwiBasil uses the Mangomint login you already have in Chrome. You do not need a password or an API key. You choose which reports go into the workbook: - Sales Report: appointments and sales with their status, revenue, tips, refunds and payments - Clients: contact details, visits, cance...\n\nKiwiBasil: Mangomint Data Export has disclosed the following information regarding the collection and usage of your data. More detailed information can be found in the developer's privacy policy ."
+        "resolved_url": "https://www.xydac.com/projects/pqsniff/",
+        "page_title": "pqsniff · xydac",
+        "page_description": "A tiny Rust binary for Linux and OpenWrt routers that shows which TLS and QUIC connections on your network actually use post-quantum key exchange, device by device.",
+        "page_excerpt": "A tiny Rust binary for Linux and OpenWrt routers that shows which TLS and QUIC connections on your network actually use post-quantum key exchange, device by device.\n\nA small static binary that sits on your router, reads the parts of every TLS and QUIC handshake that are still sent in the clear, and writes one JSON line per connection: which key-exchange groups the device offered, which one the server picked, and whether that connection is protected by a post-quantum hybrid like X25519MLKEM768 .\n\nWhen I put a DPI agent on my home router to see what TLS my house speaks, the one question the post couldn’t answer was the one the news was about: how many of these connections are already post-quantum? The agent saw the handshakes but never reported the negotiated group, and half the traffic was QUIC, which it couldn’t read at all."
       },
-      "content_context": "MangoMint is a booking/scheduling SaaS for salons and spas. It's got a great customer-facing UX but the internal reporting is... lacking. Data exports are limited, cumbersome, highly opinionated, gappy, and sometimes flat-out wrong. Ironically, the easiest way to receive a full data export from Mangomint has been to cancel the subscription. (Until now!)<p>KiwiBasil is a Chrome extension that lets you download your MangoMint history into one Excel file. Appointments, sales, payments, tips, clients, gift cards, all that jazz. It calls the same API that the Mangomint web app uses and downloads & syncs the data inside Chrome. It uses the MangoMint login in the browser. The Excel file is built in the browser as well and saved into the /Downloads folder. No data is being shared with anyone, there's no tracking or any other enshittifying BS.<p>It’s also free.<p>You obviously need a working MangoMint account to try it, which I realise most of HN doesn’t have.<p>The code is on GitHub for everyone else: <a href=\"https://github.com/rrmn/kiwibasil\" rel=\"nofollow\">https://github.com/rrmn/kiwibasil</a>\n\nDownload your complete Mangomint history (appointments, sales, payments and tips) as one clean Excel workbook.\n\nDownload your complete Mangomint history (appointments, sales, payments and tips) as one clean Excel workbook. KiwiBasil downloads your business history from Mangomint and saves it as one Excel workbook on your computer. KiwiBasil uses the Mangomint login you already have in Chrome. You do not need a password or an API key. You choose which reports go into the workbook: - Sal...",
-      "trend_score": 57.81,
+      "content_context": "A tiny Rust binary for Linux and OpenWrt routers that shows which TLS and QUIC connections on your network actually use post-quantum key exchange, device by device.\n\nA tiny Rust binary for Linux and OpenWrt routers that shows which TLS and QUIC connections on your network actually use post-quantum key exchange, device by device. A small static binary that sits on your router, reads the parts of every TLS and QUIC handshake that are still sent in the clear, and writes one JSON line per connection: which key-exchange groups the device offered, which one the server picked, and whether that connection is protected by a post-quantum hybrid like X25519MLKEM768 . When I put a DPI agent on my home router to see what TLS my house speaks, the one question the post couldn’t answer was the one the news was about: how many of these connections are already post-quantum? The agent saw the handshakes but never reported the negotiated group, and half the traffic was QUIC, which it couldn’t read at all.",
+      "trend_score": 43.87,
       "trend_breakdown": {
-        "freshness": 0.995,
-        "engagement": 0.047,
-        "topic_overlap": 0.4,
+        "freshness": 0.999,
+        "engagement": 0.045,
+        "topic_overlap": 0.111,
         "source_weight": 0.9,
-        "domain_weight": 1.18
+        "domain_weight": 1.0
       },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "hacker-news",
-      "category": "hacker_news",
-      "title": "Cannabis smoking probably causes cancer, WHO research agency says",
-      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/who-research-agency-says-cannabis-smoking-probably-causes-cancer-2026-12-04/",
-      "author": "geox",
-      "score": 3,
-      "comment_count": 0,
-      "published_at": "2026-12-05T03:03:37+00:00",
-      "summary": null,
-      "comment_highlights": [],
-      "linked_context": {},
-      "content_context": null,
-      "trend_score": 54.15,
-      "trend_breakdown": {
-        "freshness": 0.989,
-        "engagement": 0.094,
-        "topic_overlap": 0.25,
-        "source_weight": 0.9,
-        "domain_weight": 1.14
-      },
-      "domains": [
-        "finance"
-      ]
-    },
-    {
-      "source": "hacker-news",
-      "category": "hacker_news",
-      "title": "Chamberlain is giving itself a permanent license to your data",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "author": "divbzero",
-      "score": 2,
-      "comment_count": 0,
-      "published_at": "2026-12-05T03:06:02+00:00",
-      "summary": "It may even train AI on your video.",
-      "comment_highlights": [],
-      "linked_context": {
-        "resolved_url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-        "page_title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-        "page_description": "It may even train AI on your video.",
-        "page_excerpt": "Posts from this topic will be added to your daily email digest and your homepage feed.\n\nA ‘perpetual, irrevocable, freely sublicensable’ right to your data — and that’s just the start.\n\nPosts from this author will be added to your daily email digest and your homepage feed."
-      },
-      "content_context": "It may even train AI on your video.\n\nPosts from this topic will be added to your daily email digest and your homepage feed. A ‘perpetual, irrevocable, freely sublicensable’ right to your data — and that’s just the start. Posts from this author will be added to your daily email digest and your homepage feed.",
-      "trend_score": 53.13,
-      "trend_breakdown": {
-        "freshness": 0.99,
-        "engagement": 0.074,
-        "topic_overlap": 0.143,
-        "source_weight": 0.9,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "hacker-news",
-      "category": "hacker_news",
-      "title": "No One Should Trust AI to Write Their Code",
-      "url": "https://www.adacore.com/blog/no-one-should-trust-ai-to-write-their-code",
-      "author": "RossBencina",
-      "score": 1,
-      "comment_count": 0,
-      "published_at": "2026-12-05T03:12:30+00:00",
-      "summary": "AI code generation for safety-critical software, made verifiable. GNAT Foundry pairs AI synthesis with SPARK formal proof and full requirementsâ¦",
-      "comment_highlights": [],
-      "linked_context": {
-        "resolved_url": "https://www.adacore.com/blog/no-one-should-trust-ai-to-write-their-code",
-        "page_title": "AI Code Generation for Safety-Critical Software | GNAT Foundry",
-        "page_description": "AI code generation for safety-critical software, made verifiable. GNAT Foundry pairs AI synthesis with SPARK formal proof and full requirementsâ¦",
-        "page_excerpt": "In the 1950s, loading a cargo ship was slow, manual work. Longshoremen moved loose cargo by hand, piece by piece, into the hold. It cost about $5.86 per ton, and a work gang moved fewer than 2 tons per hour. Ships spent half their working lives idle in port, waiting on crews of 20 or more per hold.\n\nThen Malcolm McLean and Keith Tantlinger rewrote the economics of global shipping.\n\nThey did not invent a new ship or a new engine. They paired two ordinary things, a steel box and a crane, and standardized them so every piece of the system fit every other piece. Loading cost fell from $5.86 per ton to roughly $0.16 per ton, a drop of more than 95%. Productivity rose to about 30 tons per hour. Ships turned around in hours instead of days, and a single crane operator replaced d..."
-      },
-      "content_context": "AI code generation for safety-critical software, made verifiable. GNAT Foundry pairs AI synthesis with SPARK formal proof and full requirementsâ¦\n\nIn the 1950s, loading a cargo ship was slow, manual work. Longshoremen moved loose cargo by hand, piece by piece, into the hold. It cost about $5.86 per ton, and a work gang moved fewer than 2 tons per hour. Ships spent half their working lives idle in port, waiting on crews of 20 or more per hold. Then Malcolm McLean and Keith Tantlinger rewrote the economics of global shipping. They did not invent a new ship or a new engine. They paired two ordinary things, a steel box and a crane, and standardized them so every piece of the system fit every other piece. Loading cost fell from $5.86 per ton to roughly $0.16 per ton, a drop of more than 95%. Productivity rose to about 30 tons per hour. Ships turned around in hours instead of days, and a single crane operator replaced d...",
-      "trend_score": 49.29,
-      "trend_breakdown": {
-        "freshness": 0.995,
-        "engagement": 0.047,
-        "topic_overlap": 0.0,
-        "source_weight": 0.9,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
+      "domains": []
     }
   ],
   "notes": [
     "Reddit fetch failed: all subreddit fetches failed: r/technology: 403 Client Error: Blocked for url: https://api.reddit.com/r/technology/hot?limit=20&raw_json=1; r/worldnews: 403 Client Error: Blocked for url: https://api.reddit.com/r/worldnews/hot?limit=20&raw_json=1; r/artificial: 403 Client Error: Blocked for url: https://api.reddit.com/r/artificial/hot?limit=20&raw_json=1"
   ],
   "summary": {
-    "overview": "今日AI领域开源项目热度集中，主要围绕AI开发工具与基础设施的扩展。Chrome DevTools团队开源了'chrome-devtools-mcp'项目，为AI编码助手提供浏览器调试能力，是AI与Web开发工具链深度结合的重要一步。Cursor编辑器发布了官方插件规范，旨在构建其AI原生工具的扩展生态。同时，吴恩达的OpenWorker项目获得高度关注，反映了社区对权威开源AI工具的期待。在标准与安全层面，OpenUI项目致力于建立生成式UI的开放标准，而Infisical则专注于保护包括AI代理在内的密钥与访问安全。此外，工程师技能库（mattpocock/skills）和比特币核心代码库也持续吸引开发者关注，分别代表了工程实践与去中心化基础设施的参考价值。",
+    "overview": "今日AI领域热点聚焦于开源工具与基础设施的持续创新。GitHub趋势榜上，多个项目获得显著关注：mattpocock/skills作为面向真实工程师的AI技能库，体现了AI辅助编程的实用化趋势；Strata和llama.cpp等项目致力于降低大型模型在消费级硬件上的部署与推理门槛，推动边缘AI普及；free-claude-code以提供免费访问多种AI编程工具链为卖点，引发社区热议；同时，OpenUI为生成式UI制定开放标准，Infisical关注AI Agent安全管理，Unsloth提供统一的本地模型运行与训练界面，均反映出开发者对标准化、易用性及安全性的迫切需求。比特币核心项目的热度回升，则提示了区块链与AI基础设施的交叉关注。",
     "named_hotspots": [
       {
         "name": "mattpocock/skills",
         "kind": "project",
         "source": "github-trending",
-        "what_happened": "GitHub 项目 'mattpocock/skills' 今日获得 694 颗星，总星数达 339,633，在技术社区中热度显著上升。",
-        "core_details": "该项目是一个名为 'Skills for Real Engineers' 的 Shell 语言项目，源自作者的 .agents 目录，旨在为工程师提供实用技能。项目由 mattpocock、claude、github-actions 和 gabimoncha 共同构建。",
-        "ai_take": "该项目可能涉及自动化工具或代理技能，与 AI 辅助开发或工程实践相关，反映了开发者对提升工程效率的关注。",
-        "hype_check": "高星数和趋势分数表明社区兴趣浓厚，但需注意其实际应用范围和成熟度，以避免过度炒作。",
-        "value_check": "作为开源项目，它提供了工程师技能资源，具有学习和参考价值，但具体内容需用户自行评估适用性。",
-        "follow_up": "关注项目更新和社区反馈，以了解其长期发展和实际影响。",
-        "evidence": "基于 GitHub 趋势数据：今日星数 694，总星数 339,633，语言为 Shell，项目描述为 'Skills for Real Engineers'。"
+        "what_happened": "GitHub项目'mattpocock/skills'登上趋势榜，这是一个面向真实工程师的技能库，源自作者的.agents目录。",
+        "core_details": "该项目使用Shell语言编写，今日新增1125颗星，总星数已达340,566，由mattpocock、claude、github-actions和gabimoncha共同构建。",
+        "ai_take": "该项目可能涉及AI代理或自动化工具的技能集合，暗示工程师可通过集成AI（如claude）来增强开发流程，反映了AI辅助编程的实用化趋势。",
+        "hype_check": "高星数和趋势排名显示社区关注度显著，但需注意其内容是否针对特定AI工具或工作流，可能更适合有相关经验的开发者。",
+        "value_check": "作为开源技能库，它提供了可复用的工程实践，潜在价值在于加速AI代理开发，但实际效用取决于具体技能的质量和文档完整性。",
+        "follow_up": "关注项目更新以了解新技能添加，并评估其与主流AI框架的兼容性；社区讨论（如GitHub issues）可能揭示使用案例和局限性。",
+        "evidence": "项目描述强调'Skills for Real Engineers'，且构建者包括claude，表明AI集成；高星数和趋势分数86.83佐证其流行度。"
       },
       {
-        "name": "Chrome DevTools MCP",
+        "name": "比特币核心",
         "kind": "project",
         "source": "GitHub Trending",
-        "what_happened": "Chrome DevTools 团队在 GitHub 上开源了一个名为 'chrome-devtools-mcp' 的项目，该项目旨在为编码智能体（coding agents）提供 Chrome DevTools 的功能支持。",
-        "core_details": "该项目使用 TypeScript 编写，今日新增 158 颗星，总星数已达 60646。主要贡献者包括 OrKoN、dependabot、Lightning00Blade、yulunz 和 browser-automation-bot。",
-        "ai_take": "该项目将 Chrome 强大的网页调试工具链开放给 AI 编码助手，使 AI 能够更深入地理解、操作和调试网页应用，可能提升 AI 在 Web 开发自动化任务中的能力与准确性。",
-        "hype_check": "趋势分高达 84.84，日增星数可观，表明开发者社区对此工具与 AI 结合的前景抱有较高兴趣和期待。",
-        "value_check": "为 AI 编码助手提供了直接操作浏览器 DevTools 的标准化接口，可能降低 Web 自动化开发的复杂度，并推动更智能的网页调试、测试与性能分析工作流的出现。",
-        "follow_up": "关注该项目后续的 API 设计、与主流 AI 编码助手的集成案例，以及其在真实 Web 开发自动化场景中的应用效果。",
-        "evidence": "项目描述明确指出其为 'Chrome DevTools for coding agents'，语言为 TypeScript，并由 ChromeDevTools 官方账号发布，GitHub 趋势数据支持其当前热度。"
+        "what_happened": "比特币核心（Bitcoin Core）项目在GitHub趋势榜上热度上升，今日新增307颗星，总星数达到91330。",
+        "core_details": "该项目是比特币的官方参考实现，使用C++语言开发，由laanwj、fanquake、achow101、sipa、hebasto等核心贡献者维护。",
+        "ai_take": "作为区块链技术的基石项目，其代码库的活跃度反映了加密货币底层基础设施的持续演进与社区关注。",
+        "hype_check": "趋势热度主要源于加密货币市场的周期性关注及开发者对底层技术迭代的跟踪，而非短期事件驱动。",
+        "value_check": "该项目是比特币网络运行的核心软件，其代码更新直接影响网络安全与功能，具有长期技术价值。",
+        "follow_up": "可关注GitHub提交记录以了解最新协议升级（如Taproot）的实施进展，或对比其他加密货币核心仓库的活跃度。",
+        "evidence": "数据来自GitHub趋势榜（趋势分84.23），项目语言为C++，总星数91330且今日新增307星，无评论摘要或相关头条补充信息。"
       },
       {
-        "name": "比特币核心代码库",
+        "name": "Strata",
         "kind": "project",
         "source": "GitHub Trending",
-        "what_happened": "比特币核心（Bitcoin Core）的官方代码仓库在GitHub趋势榜上热度显著，今日新增49颗星，总星数达91067，表明开发者社区持续关注。",
-        "core_details": "该项目是比特币核心客户端的集成/暂存树，主要使用C++语言开发，由核心维护者laanwj、fanquake、achow101、sipa、hebasto等构建和维护。",
-        "ai_take": "虽然比特币核心本身不直接涉及人工智能，但其开源协作模式、分布式共识算法和代码安全实践，为AI系统的去中心化治理与可靠基础设施提供了参考范式。",
-        "hype_check": "热度真实，基于客观数据：趋势分数80.73，日增星数反映实时关注度，总星数超9万证明长期影响力，但需注意这主要反映开发者兴趣，而非市场波动。",
-        "value_check": "高价值。作为比特币网络的参考实现，该代码库是区块链技术的基石，其开源透明性、持续迭代和安全审计对加密货币生态至关重要。",
-        "follow_up": "关注GitHub仓库的提交活动、版本发布及社区讨论，以了解协议升级（如Taproot）和技术演进；同时可对比其他加密货币核心实现。",
-        "evidence": "数据来自GitHub趋势榜：项目标题'bitcoin/bitcoin'，语言C++，今日星增49，总星91067，维护者列表明确，趋势分数80.73佐证热度。"
+        "what_happened": "开源项目Strata在GitHub上趋势飙升，今日获804颗星，总星数达52092。该项目旨在让大型AI模型能在任何消费级硬件上运行，提供Windows、Linux和Mac的一键安装。",
+        "core_details": "Strata是一个用C++编写的推理引擎，支持所有Intel、AMD、Nvidia和Apple硬件，由Niko1221等开发者构建。其核心目标是降低大型AI模型在个人设备上的部署门槛。",
+        "ai_take": "该项目直接针对AI推理的硬件兼容性和易用性痛点，若成熟可能推动边缘计算和本地化AI应用普及，降低对云端算力的依赖。",
+        "hype_check": "高星数和趋势排名反映社区对简化AI部署工具的强烈需求，但需验证其实际性能、模型支持范围及稳定性是否匹配热度。",
+        "value_check": "作为开源引擎，Strata若能实现宣称的广泛硬件支持和一键部署，将为开发者和小型团队提供低成本AI推理方案，具有实用价值。",
+        "follow_up": "关注其版本更新、支持的模型列表、性能基准测试以及社区反馈，以评估是否适合生产环境使用。",
+        "evidence": "项目描述强调'Big AI models on any consumer hardware'和'one-click install'，GitHub数据展示高关注度（总星数52092，今日星数804），开发者信息明确。"
       },
       {
-        "name": "OpenWorker",
+        "name": "free-claude-code",
         "kind": "project",
-        "source": "GitHub Trending",
-        "what_happened": "吴恩达（Andrew Ng）在GitHub上发布的开源项目OpenWorker今日获得显著关注，单日新增297颗星，总星数已达20464。",
-        "core_details": "该项目是一个Python语言开发的开源工具，由rohitprasad15、devikaverma、claude、rkfshakti、Ayushdevo等多位贡献者共同构建。",
-        "ai_take": "作为AI领域知名人物吴恩达的项目，OpenWorker可能涉及AI工具、框架或教育资源，旨在促进AI开发与协作，其高关注度反映了社区对权威开源AI项目的持续兴趣。",
-        "hype_check": "项目因吴恩达的个人影响力而迅速走红，单日趋势分达79.99，但具体功能和应用场景尚不明确，需警惕“名人效应”可能带来的过度炒作。",
-        "value_check": "高星数和活跃贡献者表明项目具有实际开发价值，可能为AI开发者提供实用工具，但需进一步验证其代码质量、文档完整性和社区支持度。",
-        "follow_up": "建议访问GitHub仓库查看项目描述、README文档和代码示例，以了解其具体用途；关注后续更新和用户反馈，评估其在AI工作流中的实际作用。",
-        "evidence": "GitHub趋势数据：单日星增297，总星20464，语言Python，作者andrewyng，贡献者列表；项目链接：https://github.com/andrewyng/openworker。"
+        "source": "github-trending",
+        "what_happened": "一个名为'free-claude-code'的GitHub项目在趋势榜上热度飙升，该项目宣称提供免费使用Claude Code、Codex、Antigravity、VSCode、Pi、OpenCode等12种AI编程工具链（harnesses）的途径，总计超过13亿免费令牌（tokens）。",
+        "core_details": "该项目由Alishahryar1等人开发，使用Python语言。它允许用户从终端、应用程序、IDE、手机，以及最新支持的浏览器原生会话中免费访问多种AI编程模型和工具链，包括支持语音交互且符合服务条款的OpenClaw。项目今日新增397颗星，总星数已达77,355，显示出极高的社区关注度。",
+        "ai_take": "该项目通过聚合和提供免费访问多种主流AI编程助手（如Claude Code、Codex）的接口，显著降低了开发者和研究者使用先进AI编码工具的门槛。其支持多工具链、多模型以及跨平台（包括新加入的浏览器原生会话）的特性，可能推动AI辅助编程的进一步普及和实验创新。",
+        "hype_check": "热度很高。项目在GitHub趋势榜上排名靠前（趋势得分82.51），单日获星近400，总星数超过7.7万，表明其在开发者社区中引起了广泛关注和兴趣。其“免费”和“多模型集成”的卖点极具吸引力。",
+        "value_check": "潜在价值高，但伴随风险。它为开发者，特别是资源有限的个人或学生，提供了接触强大AI编程工具的机会，可能促进学习和项目开发。然而，其“免费”模式的可持续性、对上游API服务条款的合规性，以及长期维护的可靠性都存在疑问，用户需谨慎评估依赖风险。",
+        "follow_up": "关注点应包括：1）项目如何实现“免费”访问这些通常需要付费的API服务，其技术原理和潜在限制是什么？2）项目维护者如何确保其使用方式符合Claude、Codex等原服务的服务条款，是否存在被封禁的风险？3）项目的长期维护计划和社区活跃度（如Issue和PR的处理情况）。4）用户的实际使用体验和反馈，尤其是在生产环境中的稳定性。",
+        "evidence": "证据来源于GitHub项目页面信息：项目描述明确指出提供“免费”使用多种AI编程工具链和超过13亿令牌；项目语言为Python；由Alishahryar1等人构建；今日星增397，总星数77,355；支持终端、IDE、手机及浏览器原生会话等多平台。"
       },
       {
-        "name": "Cursor插件",
+        "name": "llama.cpp",
         "kind": "project",
         "source": "GitHub Trending",
-        "what_happened": "Cursor的插件规范及官方插件仓库在GitHub上成为热门项目，今日获得279颗星，总星数达21687。",
-        "core_details": "该项目提供了Cursor AI代码编辑器的插件开发规范及一系列官方插件，使用TypeScript语言编写，由cursoragent、poteto等开发者维护。",
-        "ai_take": "这表明AI原生开发工具正通过插件生态扩展其能力边界，允许社区贡献来增强核心功能，是AI工具平台化的重要趋势。",
-        "hype_check": "热度较高，日增星数可观且总星数已突破两万，反映开发者对AI代码助手扩展生态的强烈兴趣。",
-        "value_check": "为Cursor用户提供了官方扩展支持，降低了插件开发门槛，有助于形成更丰富的工具生态，提升开发效率。",
-        "follow_up": "关注插件生态的后续增长、社区插件数量及Cursor是否会推出插件市场。",
-        "evidence": "GitHub仓库显示项目语言为TypeScript，今日星增279，总星21687，由cursor等官方账号维护。"
+        "what_happened": "llama.cpp 是一个用于大语言模型推理的 C/C++ 项目，今日在 GitHub 趋势榜上获得 173 颗星，总星数已达 137,674。",
+        "core_details": "该项目由 ggerganov、ngxson、CISC、JohannesGaessler、slaren 等开发者构建，专注于在 C/C++ 环境中实现高效的大语言模型推理。",
+        "ai_take": "llama.cpp 通过原生 C/C++ 实现，为资源受限或需要高性能推理的场景提供了轻量级解决方案，有助于降低部署门槛并提升效率。",
+        "hype_check": "项目持续受到开发者社区关注，总星数超过 13 万，表明其在开源 AI 工具中具有较高的实用价值和影响力。",
+        "value_check": "作为纯 C/C++ 实现的推理框架，它在性能优化和跨平台兼容性方面具有优势，适合需要精细控制计算资源的应用场景。",
+        "follow_up": "关注项目后续更新，了解其在更多模型支持和硬件加速方面的进展。",
+        "evidence": "GitHub 趋势数据显示项目今日获星 173，总星数 137,674，语言为 C++，由 ggml-org 组织维护。"
       },
       {
         "name": "OpenUI",
         "kind": "project",
         "source": "GitHub Trending",
-        "what_happened": "OpenUI项目在GitHub趋势榜上受到关注，今日获得231颗星，总星数达17293，项目旨在建立生成式UI的开放标准。",
-        "core_details": "OpenUI是一个用TypeScript编写的开源项目，由thesysdev团队维护，核心贡献者包括i-subham23、AbhinRustagi等。它专注于定义生成式用户界面的开放标准，以促进AI驱动的UI开发。",
-        "ai_take": "该项目直接针对AI在UI生成领域的应用，通过标准化可能降低开发门槛，加速AI工具集成到前端工作流中，体现了开源社区对生成式AI实用化的探索。",
-        "hype_check": "趋势分77.49和较高的星数增长表明社区兴趣浓厚，但作为标准而非成熟产品，实际采用和行业影响仍需时间验证。",
-        "value_check": "开源标准有助于避免碎片化，可能推动AI生成UI的互操作性和创新，但价值取决于生态采纳和工具链支持。",
-        "follow_up": "关注其GitHub仓库的更新、社区讨论及是否被主流框架或平台集成。",
-        "evidence": "项目在GitHub趋势榜排名靠前，语言为TypeScript，今日星增长231，总星17293，项目描述强调“生成式UI的开放标准”。"
+        "what_happened": "OpenUI项目在GitHub趋势榜上热度显著，单日获得964颗星，总星数达18312，表明其在开发者社区中受到广泛关注。",
+        "core_details": "OpenUI是一个用于生成式用户界面的开放标准项目，使用TypeScript语言开发，由thesysdev团队及多位贡献者共同构建。",
+        "ai_take": "该项目旨在为生成式UI建立开放标准，可能推动AI驱动的界面设计工具和框架的标准化发展，降低开发门槛并促进生态协作。",
+        "hype_check": "当前热度较高，单日星数增长近千，总星数超过1.8万，显示社区兴趣浓厚，但需观察其实际采用率和生态建设进展。",
+        "value_check": "作为开放标准，若成功推广可提升生成式UI开发的互操作性和效率，潜在价值在于统一碎片化的工具生态，但标准采纳需要行业共识和时间。",
+        "follow_up": "关注项目后续版本更新、社区参与度以及是否有主流框架或平台开始集成该标准。",
+        "evidence": "GitHub趋势数据：单日星数964，总星数18312，语言为TypeScript，项目描述为“生成式UI的开放标准”。"
       },
       {
         "name": "Infisical",
         "kind": "project",
         "source": "GitHub Trending",
-        "what_happened": "Infisical 是一个开源平台，专注于保护密钥、证书、访问权限以及AI代理的安全。",
-        "core_details": "该项目使用 TypeScript 编写，今日获得 66 颗星，总星数达 31421，由 varonix0、maidul98、akhilmhdh、scott-ray-wilson、sheensantoscapadngan 等开发者构建。",
-        "ai_take": "Infisical 将 AI 代理（AI Agents）纳入其安全保护范畴，表明其正适应 AI 应用普及带来的新型安全需求，为 AI 系统的秘密管理和访问控制提供了专门工具。",
-        "hype_check": "项目在 GitHub 上趋势热度较高（趋势得分 75.86），总星数超过 3.1 万，显示其在开发者社区中已获得相当关注和认可，但今日新增星数相对平稳，未出现爆发式增长。",
-        "value_check": "作为开源秘密管理平台，它解决了应用和基础设施中敏感的配置信息、API 密钥以及新兴 AI 代理的凭证安全存储与分发问题，对提升开发安全性和运维效率有实际价值。",
-        "follow_up": "可关注其如何具体实现对 AI 代理的安全支持，以及与其他秘密管理工具（如 HashiCorp Vault）的差异化优势。",
-        "evidence": "项目描述明确指出其是“用于保护密钥、证书、访问权限和 AI 代理的开源平台”，GitHub 数据证实了其流行度与核心技术栈。"
+        "what_happened": "开源项目Infisical在GitHub趋势榜上热度上升，单日新增499颗星，总星数达32020，关注度较高。",
+        "core_details": "Infisical是一个用于保护密钥、证书、访问权限以及AI Agent的开源平台，主要使用TypeScript语言开发，由多位贡献者共同构建。",
+        "ai_take": "该项目将AI Agent的安全管理纳入其核心功能，反映了在AI应用普及背景下，对AI系统访问控制和数据保密性的基础设施需求正在增长。",
+        "hype_check": "项目在GitHub上持续受到关注，单日星数增长显著，表明其在开发者社区中具有实际需求和认可度，但需观察其长期生态发展。",
+        "value_check": "作为开源秘密管理平台，Infisical提供了集中化的安全解决方案，尤其对涉及AI Agent和微服务架构的团队具有实用价值，有助于降低敏感信息泄露风险。",
+        "follow_up": "可关注其版本更新、企业采用情况以及与AI开发工具的集成进展，以评估其在实际生产环境中的成熟度和影响力。",
+        "evidence": "GitHub趋势数据显示项目单日获499星，总星数32020，项目描述明确其专注于秘密、证书、访问及AI Agent的安全管理。"
       },
       {
-        "name": "Universidade-Livre/ciencia-da-computacao",
+        "name": "Unsloth",
         "kind": "project",
-        "source": "github-trending",
-        "what_happened": "GitHub上的一个名为'ciencia-da-computacao'（计算机科学）的开源项目在趋势榜上热度上升，今日获得59颗星，总星数已达21334。",
-        "core_details": "该项目是一个为自学者设计的计算机科学教育路径指南，由多位贡献者（如Camilotk, mateusrovedaa等）共同维护。它提供了结构化的学习资源，旨在帮助人们系统性地自学计算机科学。",
-        "ai_take": "该项目本身不直接涉及AI，但其提供的计算机科学基础（如算法、数据结构、编程）是AI领域研究和开发的基石。一个强大的开源教育项目社区有助于培养更多潜在AI人才。",
-        "hype_check": "热度中等。作为长期存在的知名开源教育项目（总星数超2.1万），其今日登上趋势榜（趋势分74.77）和持续的社区讨论（评论数1746）表明它仍然是一个受欢迎且活跃的学习资源参考。",
-        "value_check": "价值高。它为全球，特别是葡萄牙语区的自学者提供了一个免费、结构化、社区驱动的学习路径，降低了计算机科学教育的门槛，具有显著的教育普惠价值。",
-        "follow_up": "关注其内容是否持续更新以跟上技术发展，以及社区（如讨论区）的活跃度是否能有效支持学习者。",
-        "evidence": "项目描述明确指出是'Um caminho para a educação autodidata em Ciência da Computação!'（一条自学计算机科学的路径）。GitHub数据：今日星增59，总星21334，评论数1746，趋势分74.77。"
+        "source": "GitHub Trending",
+        "what_happened": "Unsloth是一个开源项目，提供了一个本地用户界面（UI），用于运行和训练大型语言模型（LLMs）以及扩散模型。该项目在GitHub上趋势显著，今日获得181颗星，总星数已达81259。",
+        "core_details": "该项目支持多种模型格式和框架，包括GGUF、MLX，以及具体模型如Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4和FLUX等。它使用Python语言开发，由包括danielhanchen在内的多位贡献者维护。",
+        "ai_take": "Unsloth通过提供统一的本地UI，降低了开发者和研究人员运行与训练前沿AI模型的技术门槛，特别是对多种新兴模型格式的支持，可能加速模型实验和部署流程。",
+        "hype_check": "项目在GitHub上拥有极高的总星数（超过8万）和持续的日增星数，表明其在开发者社区中受到广泛关注和认可，热度真实且持续。",
+        "value_check": "该项目解决了本地运行和训练多样化AI模型时的工具碎片化问题，具有实际应用价值，尤其适合需要灵活实验不同模型的研究人员和开发者。",
+        "follow_up": "关注项目后续更新，看其是否持续集成更多新模型（如国产模型系列）和优化训练效率；评估其UI的易用性和对硬件资源的适配性。",
+        "evidence": "GitHub仓库描述明确指出其作为本地UI的功能，支持模型列表具体，且项目星数增长数据公开可查。"
       }
     ],
     "source_briefs": [
       {
         "source_group": "github_trending",
         "item_name": "mattpocock/skills",
-        "content_summary": "该项目名为“Skills for Real Engineers”，是一个从作者个人“.agents”目录中提取的技能集合，旨在为真正的工程师提供实用工具。项目使用Shell语言编写，今日新增694颗星，总星数已达339,633。",
-        "ai_comment": "该项目在GitHub上热度很高，表明开发者社区对实用工程技能工具集有强烈兴趣，可能反映了AI辅助编程或自动化工作流领域的趋势。"
-      },
-      {
-        "source_group": "github_trending",
-        "item_name": "ChromeDevTools/chrome-devtools-mcp",
-        "content_summary": "这是一个为编码智能体（coding agents）设计的Chrome DevTools扩展，使用TypeScript语言开发。项目今日获得158颗星，总星数达到60,646。",
-        "ai_comment": "该项目将Chrome开发者工具的能力扩展到AI编码助手领域，顺应了开发工具与AI融合的趋势，有助于提升自动化编程和调试的效率。"
+        "content_summary": "这是一个名为“skills”的Shell脚本项目，由开发者mattpocock从其个人.agents目录中分享。项目旨在为“真正的工程师”提供实用技能工具集。该项目今日获得了1125颗星，总星数已达340,566，显示出很高的社区关注度。",
+        "ai_comment": "该项目定位为工程师的实用工具集，高星数表明其内容可能对开发者社区有实际价值，或反映了当前对AI代理（Agents）相关工具集的兴趣。"
       },
       {
         "source_group": "github_trending",
         "item_name": "bitcoin/bitcoin",
-        "content_summary": "这是比特币核心（Bitcoin Core）的集成/暂存树仓库，是比特币网络的主要客户端实现，使用C++语言编写。项目今日新增49颗星，总星数为91,067。",
-        "ai_comment": "作为加密货币的基石项目，其持续活跃的星数增长反映了比特币生态系统和底层技术开发保持着稳定的社区关注度和开发活力。"
+        "content_summary": "这是比特币核心（Bitcoin Core）的官方代码仓库，是比特币网络的主要客户端实现。项目使用C++语言编写，今日新增307颗星，总星数达到91,330。",
+        "ai_comment": "作为加密货币领域的基石项目，其持续的关注度反映了比特币生态系统的活跃性和开发者对底层技术的持续兴趣。"
+      },
+      {
+        "source_group": "github_trending",
+        "item_name": "Niko1221/Strata",
+        "content_summary": "Strata是一个旨在让大型AI模型能在任何消费级硬件（包括Intel、AMD、Nvidia和Apple芯片）上运行的一键式推理引擎。它支持Windows、Linux和Mac系统。项目今日获得804颗星，总星数为52,092。",
+        "ai_comment": "该项目直接回应了当前AI模型部署的硬件门槛问题，其“一键安装”和跨平台支持的特性可能降低了AI模型本地运行的难度，符合模型轻量化和边缘计算趋势。"
       },
       {
         "source_group": "hacker_news",
-        "item_name": "John Bolton Is Sentenced to 6 Months in Prison for Mishandling Classified Info",
-        "content_summary": "Hacker News上关于此新闻的讨论中，有用户评论称，尽管不同意约翰·博尔顿的许多政治立场，但钦佩其坚持立场，并讽刺地表示“至少他没有从窗户摔下去”，暗指美国政治环境的“俄罗斯化”。",
-        "ai_comment": "此评论反映了技术社区对政治事件的关注点往往超越事件本身，更倾向于进行地缘政治类比和制度性批判，显示出该社区特有的视角。"
+        "item_name": "TerraLean: Declare Software in Lean",
+        "content_summary": "文章介绍了一个名为TerraLean的探索性项目，旨在通过声明式方法在Lean平台上构建软件，以减少管理和维护负担。作者以重建一个Linear克隆应用为例，称第二次构建仅花费不到一小时和20美元的代币成本，而首次构建则用了一个月和超过1525美元。文章探讨了如何创建“我们不应该去管理”的软件，并涉及自定义CI/CD策略的需求。",
+        "ai_comment": "这反映了软件开发领域对更高阶抽象和自动化（可能结合AI）的持续追求，目标是降低从构思到部署的复杂性和成本。案例中的成本和时间对比凸显了平台或方法演进可能带来的效率提升。"
       },
       {
         "source_group": "hacker_news",
-        "item_name": "Show HN: KiwiBasil – MangoMint Data Export",
-        "content_summary": "这是一个Chrome浏览器扩展，允许MangoMint（一个面向沙龙和水疗中心的预约SaaS平台）用户将其完整业务历史数据（包括预约、销售、付款、小费等）下载并整合到一个干净的Excel工作簿中。该工具直接调用MangoMint的API，在浏览器内完成数据同步和文件生成，完全免费且不收集用户数据。项目代码已在GitHub开源。",
-        "ai_comment": "该项目精准地解决了一个细分SaaS平台数据导出功能薄弱的问题，体现了开发者对用户实际工作流程痛点的洞察，是典型的“填补生态位”工具。"
+        "item_name": "Show HN: Photonic Reservoir Compressor – Hybrid Sin Optical and RANS Compression",
+        "content_summary": "这是一个开源项目，提出了一个超高速混合光电子数据压缩系统的架构蓝图和Python仿真原型。该系统结合了硅氮化物光子储备池计算和12位rANS熵编码，旨在解决高速传感器和遥测数据流（GHz级别）超出传统电子采集、存储和压缩能力处理极限的问题。项目指出传统数字预测器在熵编码前会引入计算和数据移动瓶颈，而该混合方案旨在突破这些瓶颈。",
+        "ai_comment": "该项目将前沿的光子计算技术与数据压缩相结合，针对物联网、高性能传感等产生的海量实时数据处理的痛点，是一个跨学科的硬核技术探索，代表了计算硬件与算法协同优化的前沿方向。"
       },
       {
         "source_group": "hacker_news",
-        "item_name": "Cannabis smoking probably causes cancer, WHO research agency says",
-        "content_summary": "世界卫生组织下属研究机构表示，吸食大麻很可能致癌。该消息由路透社报道，在Hacker News上引发了关注。",
-        "ai_comment": "尽管Hacker News上对此话题的当前讨论数据较少，但将健康研究与科技社区关联，可能预示着社区对公共健康科学和药物政策等跨界议题的兴趣。"
+        "item_name": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "content_summary": "斯坦福大学Hazy Research的研究博客提出“柏拉图表示假说”，并展示了其验证实验。研究发现，通过一个旋转变换和一个全局缩放因子（可通过闭式解拟合），就能让一个大语言模型直接使用另一个不同模型的内部表示。实验在12个不同家族的基础LLM上进行，例如，将捐赠模型对“法国”的隐藏状态经变换后，替换接收模型对“德国”的隐藏状态，能使接收模型的答案从“柏林”变为“巴黎”。这表明不同神经网络可能学习到了几何上可对齐的共享现实表示。",
+        "ai_comment": "这项研究为神经网络表示的可迁移性和统一性提供了有力证据。简单的线性变换即可实现表示交换，这不仅具有重要的理论意义，也可能为模型融合、知识迁移和跨模型分析开辟新的实用途径。"
       },
       {
         "source_group": "news",
-        "item_name": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information - The New York Times",
-        "content_summary": "美国前总统特朗普的国家安全顾问约翰·博尔顿因不当处理机密信息被判处6个月监禁。该新闻被《纽约时报》头条报道，并被Google News广泛聚合，相关报道包括对其刑期的不同视角和评论。",
-        "ai_comment": "此事件是近期美国政治司法领域的重要案件，凸显了机密信息处理法规的执行力度，以及政治人物法律责任的议题，引发了媒体多角度报道。"
+        "item_name": "What you need to know about new White House press secretary Mike Waltz - NPR",
+        "content_summary": "多家媒体报道，美国前总统特朗普任命前联合国大使迈克·沃尔兹为新任白宫新闻秘书。相关报道汇总了关于沃尔兹的背景信息，其中一份报道提及他曾在一次意外中向记者泄露了有关也门空袭的信息。",
+        "ai_comment": "这是关于美国政治人事变动的新闻，涉及政府关键沟通角色的任命。相关背景报道提供了对该官员过往经历的审视，属于政治新闻报道的常规范畴。"
       },
       {
         "source_group": "news",
-        "item_name": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-        "content_summary": "一架美国F-16战斗机在伊朗附近坠毁，前总统特朗普称飞行员状态良好。据报道，飞行员被无人艇救起。该事件发生在霍尔木兹海峡附近，引发了关于地区局势的广泛报道。",
-        "ai_comment": "该军事事件发生在敏感地缘政治区域，结合前政治人物的表态，使其迅速成为国际新闻焦点，可能影响市场对地区稳定性的评估。"
+        "item_name": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway - AP News",
+        "content_summary": "美联社报道，纽约市民在布鲁克林大桥上举行游行，以纪念一名在地铁上遇害的中国厨师。这起事件引发了社区关注和悼念活动。",
+        "ai_comment": "这是一起涉及华人社区的治安事件及后续社会反响的报道，反映了海外华人社群的安全议题以及当地社区的回应。"
       },
       {
         "source_group": "news",
-        "item_name": "Elko New Market police chief fatally shot in south Minneapolis, 2 people in custody - MPR News",
-        "content_summary": "明尼苏达州埃尔科新市场警察局长克雷格·贝尔在明尼阿波利斯南部遭遇枪击身亡，当时他正在下班期间应对一名“窥探者”。两名嫌疑人已被拘留，事发后当地曾发布就地避难令。",
-        "ai_comment": "这起涉及执法人员的暴力犯罪事件引发了当地社区安全与警务风险的讨论，是美国社会枪支暴力与公共安全议题的又一个案例。"
+        "item_name": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says - AP News",
+        "content_summary": "据美联社等媒体报道，美国移民和海关执法局（ICE）官员在圣安东尼奥一处购物中心开枪击中一名男子。 Hispanic民权组织称该男子情况危急但稳定。警方和律师均对此事件发表了声明。报道还提及抗议者呼吁对德克萨斯州最新的ICE枪击事件进行改革。",
+        "ai_comment": "这又是一起涉及美国执法部门（特别是移民执法部门）的枪击事件，引发了民权组织的关注和民众抗议，持续反映了美国社会在执法与移民问题上的紧张关系。"
       }
     ],
-    "closing_note": "今日趋势显示，AI开发正从单一模型能力向工具链集成、生态扩展和安全治理等纵深领域发展。开源社区在推动AI工具标准化（如OpenUI）、提升AI与现有开发环境互操作性（如Chrome DevTools MCP）以及保障AI系统安全（如Infisical）方面表现活跃。这些项目不仅提供了即时可用的工具，更在塑造AI驱动的软件开发新范式。关注这些项目的后续发展，有助于把握AI工程化落地的关键脉络。",
+    "closing_note": "整体来看，今日趋势凸显了AI开发工具正朝着更低门槛、更高效率与更强安全性的方向演进。开源社区通过构建技能库、推理引擎、统一界面及安全平台，积极应对模型部署、编程辅助与系统治理中的实际挑战。然而，对于‘免费’访问工具链的可持续性、新标准的采纳度以及工具在生产环境中的成熟度，仍需保持审慎观察。开发者可依据具体需求，持续跟踪这些项目的更新、社区反馈及生态整合进展。",
     "_errors": []
   }
 }
