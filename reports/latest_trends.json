@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:25:08.364921+00:00",
+  "generated_at": "2026-12-10T10:08:44.603403+00:00",
   "counts": {
     "github_trending": 10,
     "reddit": 0,
@@ -11,153 +11,27 @@
       {
         "source": "github-trending",
         "category": "github_trending",
-        "title": "rohitg00/ai-engineering-from-scratch",
-        "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-        "author": "rohitg00",
-        "summary": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-        "published_at": "2026-12-09T06:25:03.705363+00:00",
+        "title": "hindsightai/hindsight",
+        "url": "https://github.com/hindsightai/hindsight",
+        "author": "hindsightai",
+        "summary": "Hindsight: Agent Memory That Learns",
+        "published_at": "2026-12-10T10:08:38.526544+00:00",
         "language": "Python",
-        "score": 219,
-        "comment_count": 14906,
-        "total_stars": 82562,
+        "score": 1573,
+        "comment_count": 8285,
+        "total_stars": 68939,
         "built_by": [
-          "rohitg00",
-          "github-actions",
+          "nicoloboschi",
+          "benfrank241",
+          "cdbartholomew",
           "claude",
-          "abhinav-m22",
-          "jkhandebharad"
+          "r266-tech"
         ],
-        "content_context": "Learn AI Engineering! Learn it. Build it. Ship it for others.\n\nLanguage: Python\n\nStars today: 219\n\nTotal stars: 82562\n\nBuilt by: rohitg00, github-actions, claude, abhinav-m22, jkhandebharad",
-        "trend_score": 86.85,
+        "content_context": "Hindsight: Agent Memory That Learns\n\nLanguage: Python\n\nStars today: 1573\n\nTotal stars: 68939\n\nBuilt by: nicoloboschi, benfrank241, cdbartholomew, claude, r266-tech",
+        "trend_score": 86.84,
         "trend_breakdown": {
           "freshness": 1.0,
           "engagement": 1.0,
-          "topic_overlap": 0.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "thesysdev/openui",
-        "url": "https://github.com/thesysdev/openui",
-        "author": "thesysdev",
-        "summary": "The Open Standard for Generative UI",
-        "published_at": "2026-12-09T06:25:03.705363+00:00",
-        "language": "TypeScript",
-        "score": 1187,
-        "comment_count": 1699,
-        "total_stars": 21744,
-        "built_by": [
-          "i-subham23",
-          "AbhinRustagi",
-          "claude",
-          "ankit-thesys",
-          "zahlekhan"
-        ],
-        "content_context": "The Open Standard for Generative UI\n\nLanguage: TypeScript\n\nStars today: 1187\n\nTotal stars: 21744\n\nBuilt by: i-subham23, AbhinRustagi, claude, ankit-thesys, zahlekhan",
-        "trend_score": 86.7,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.996,
-          "topic_overlap": 0.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "RinDig/icm-architect",
-        "url": "https://github.com/RinDig/icm-architect",
-        "author": "RinDig",
-        "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-        "published_at": "2026-12-09T06:25:03.705363+00:00",
-        "language": "Python",
-        "score": 1709,
-        "comment_count": 983,
-        "total_stars": 10208,
-        "built_by": [
-          "RinDig",
-          "claude",
-          "cursoragent"
-        ],
-        "content_context": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one\n\nLanguage: Python\n\nStars today: 1709\n\nTotal stars: 10208\n\nBuilt by: RinDig, claude, cursoragent",
-        "trend_score": 86.49,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.991,
-          "topic_overlap": 0.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "ChromeDevTools/chrome-devtools-mcp",
-        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-        "author": "ChromeDevTools",
-        "summary": "Chrome DevTools for coding agents",
-        "published_at": "2026-12-09T06:25:03.705363+00:00",
-        "language": "TypeScript",
-        "score": 398,
-        "comment_count": 5265,
-        "total_stars": 62390,
-        "built_by": [
-          "OrKoN",
-          "dependabot",
-          "Lightning00Blade",
-          "yulunz",
-          "browser-automation-bot"
-        ],
-        "content_context": "Chrome DevTools for coding agents\n\nLanguage: TypeScript\n\nStars today: 398\n\nTotal stars: 62390\n\nBuilt by: OrKoN, dependabot, Lightning00Blade, yulunz, browser-automation-bot",
-        "trend_score": 86.16,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.982,
-          "topic_overlap": 0.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "nodejs/node",
-        "url": "https://github.com/nodejs/node",
-        "author": "nodejs",
-        "summary": "Node.js JavaScript runtime ✨🐢🚀✨",
-        "published_at": "2026-12-09T06:25:03.705363+00:00",
-        "language": "JavaScript",
-        "score": 45,
-        "comment_count": 38000,
-        "total_stars": 123771,
-        "built_by": [
-          "Trott",
-          "ry",
-          "bnoordhuis",
-          "addaleax",
-          "isaacs"
-        ],
-        "content_context": "Node.js JavaScript runtime ✨🐢🚀✨\n\nLanguage: JavaScript\n\nStars today: 45\n\nTotal stars: 123771\n\nBuilt by: Trott, ry, bnoordhuis, addaleax, isaacs",
-        "trend_score": 84.47,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.938,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -173,22 +47,22 @@
         "url": "https://github.com/ruvnet/ruflo",
         "author": "ruvnet",
         "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-        "published_at": "2026-12-09T06:25:03.705363+00:00",
+        "published_at": "2026-12-10T10:08:38.526544+00:00",
         "language": "TypeScript",
-        "score": 129,
-        "comment_count": 9870,
-        "total_stars": 83512,
+        "score": 465,
+        "comment_count": 9896,
+        "total_stars": 83970,
         "built_by": [
           "ruvnet",
           "claude",
           "rudycelekli",
           "proffesor-for-testing"
         ],
-        "content_context": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated\n\nLanguage: TypeScript\n\nStars today: 129\n\nTotal stars: 83512\n\nBuilt by: ruvnet, claude, rudycelekli, proffesor-for-testing",
-        "trend_score": 84.36,
+        "content_context": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated\n\nLanguage: TypeScript\n\nStars today: 465\n\nTotal stars: 83970\n\nBuilt by: ruvnet, claude, rudycelekli, proffesor-for-testing",
+        "trend_score": 84.04,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.935,
+          "engagement": 0.926,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -200,27 +74,27 @@
       {
         "source": "github-trending",
         "category": "github_trending",
-        "title": "elastic/elasticsearch",
-        "url": "https://github.com/elastic/elasticsearch",
-        "author": "elastic",
-        "summary": "Free and Open Source, Distributed, RESTful Search Engine",
-        "published_at": "2026-12-09T06:25:03.705363+00:00",
-        "language": "Java",
-        "score": 18,
-        "comment_count": 26180,
-        "total_stars": 79146,
+        "title": "magnitudedev/magnitude",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "author": "magnitudedev",
+        "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "published_at": "2026-12-10T10:08:38.526544+00:00",
+        "language": "Rust",
+        "score": 1598,
+        "comment_count": 1287,
+        "total_stars": 15564,
         "built_by": [
-          "elasticsearchmachine",
-          "kimchy",
-          "martijnvg",
-          "nik9000",
-          "s1monw"
+          "anerli",
+          "thrgreenwald",
+          "github-actions",
+          "claude",
+          "ambikeesshh"
         ],
-        "content_context": "Free and Open Source, Distributed, RESTful Search Engine\n\nLanguage: Java\n\nStars today: 18\n\nTotal stars: 79146\n\nBuilt by: elasticsearchmachine, kimchy, martijnvg, nik9000, s1monw",
-        "trend_score": 81.04,
+        "content_context": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.\n\nLanguage: Rust\n\nStars today: 1598\n\nTotal stars: 15564\n\nBuilt by: anerli, thrgreenwald, github-actions, claude, ambikeesshh",
+        "trend_score": 83.0,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.847,
+          "engagement": 0.899,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -232,27 +106,27 @@
       {
         "source": "github-trending",
         "category": "github_trending",
-        "title": "helm/helm",
-        "url": "https://github.com/helm/helm",
-        "author": "helm",
-        "summary": "The Kubernetes Package Manager",
-        "published_at": "2026-12-09T06:25:03.705363+00:00",
-        "language": "Go",
-        "score": 23,
-        "comment_count": 7994,
-        "total_stars": 30779,
+        "title": "unslothai/unsloth",
+        "url": "https://github.com/unslothai/unsloth",
+        "author": "unslothai",
+        "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "published_at": "2026-12-10T10:08:38.526544+00:00",
+        "language": "Python",
+        "score": 344,
+        "comment_count": 7990,
+        "total_stars": 83061,
         "built_by": [
-          "technosophos",
-          "adamreese",
-          "mattfarina",
-          "dependabot",
-          "gjenkins8"
+          "danielhanchen",
+          "pre-commit-ci",
+          "shimmyshimmer",
+          "NilayYadav",
+          "rolandtannous"
         ],
-        "content_context": "The Kubernetes Package Manager\n\nLanguage: Go\n\nStars today: 23\n\nTotal stars: 30779\n\nBuilt by: technosophos, adamreese, mattfarina, dependabot, gjenkins8",
-        "trend_score": 78.96,
+        "content_context": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.\n\nLanguage: Python\n\nStars today: 344\n\nTotal stars: 83061\n\nBuilt by: danielhanchen, pre-commit-ci, shimmyshimmer, NilayYadav, rolandtannous",
+        "trend_score": 82.81,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.793,
+          "engagement": 0.894,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -264,59 +138,187 @@
       {
         "source": "github-trending",
         "category": "github_trending",
-        "title": "prettier/prettier",
-        "url": "https://github.com/prettier/prettier",
-        "author": "prettier",
-        "summary": "Prettier is an opinionated code formatter.",
-        "published_at": "2026-12-09T06:25:03.705363+00:00",
-        "language": "JavaScript",
-        "score": 19,
-        "comment_count": 5122,
-        "total_stars": 52754,
+        "title": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "author": "BitterSecurity",
+        "summary": "Autonomous Hacking Agent for Red Team",
+        "published_at": "2026-12-10T10:08:38.526544+00:00",
+        "language": "Python",
+        "score": 601,
+        "comment_count": 1924,
+        "total_stars": 10331,
         "built_by": [
-          "fisker",
-          "renovate",
-          "dependabot",
-          "vjeux",
-          "sosukesuzuki"
-        ],
-        "content_context": "Prettier is an opinionated code formatter.\n\nLanguage: JavaScript\n\nStars today: 19\n\nTotal stars: 52754\n\nBuilt by: fisker, renovate, dependabot, vjeux, sosukesuzuki",
-        "trend_score": 77.4,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.751,
-          "topic_overlap": 0.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "fluxcd/flux2",
-        "url": "https://github.com/fluxcd/flux2",
-        "author": "fluxcd",
-        "summary": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
-        "published_at": "2026-12-09T06:25:03.705363+00:00",
-        "language": "Go",
-        "score": 13,
-        "comment_count": 867,
-        "total_stars": 8752,
-        "built_by": [
-          "stefanprodan",
-          "hiddeco",
-          "matheuscscp",
-          "fluxcdbot",
+          "PurpleCHOIms",
+          "NetVar1337",
+          "claude",
+          "ChazyTheBest",
           "dependabot"
         ],
-        "content_context": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.\n\nLanguage: Go\n\nStars today: 13\n\nTotal stars: 8752\n\nBuilt by: stefanprodan, hiddeco, matheuscscp, fluxcdbot, dependabot",
-        "trend_score": 72.24,
+        "content_context": "Autonomous Hacking Agent for Red Team\n\nLanguage: Python\n\nStars today: 601\n\nTotal stars: 10331\n\nBuilt by: PurpleCHOIms, NetVar1337, claude, ChazyTheBest, dependabot",
+        "trend_score": 81.3,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.616,
+          "engagement": 0.854,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "PurpleDoubleD/locally-uncensored",
+        "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+        "author": "PurpleDoubleD",
+        "summary": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "published_at": "2026-12-10T10:08:38.526544+00:00",
+        "language": "TypeScript",
+        "score": 504,
+        "comment_count": 979,
+        "total_stars": 6757,
+        "built_by": [
+          "claude",
+          "PurpleDoubleD",
+          "Kizerfluid",
+          "dependabot",
+          "dorengstearns"
+        ],
+        "content_context": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.\n\nLanguage: TypeScript\n\nStars today: 504\n\nTotal stars: 6757\n\nBuilt by: claude, PurpleDoubleD, Kizerfluid, dependabot, dorengstearns",
+        "trend_score": 79.43,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.805,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "ethanplusai/sellbird",
+        "url": "https://github.com/ethanplusai/sellbird",
+        "author": "ethanplusai",
+        "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+        "published_at": "2026-12-10T10:08:38.526544+00:00",
+        "language": "Python",
+        "score": 264,
+        "comment_count": 2036,
+        "total_stars": 10140,
+        "built_by": [
+          "ethanplusai",
+          "claude",
+          "gabrielaoimevbore-beep",
+          "thekasyap",
+          "xiaoheiai4719-collab"
+        ],
+        "content_context": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.\n\nLanguage: Python\n\nStars today: 264\n\nTotal stars: 10140\n\nBuilt by: ethanplusai, claude, gabrielaoimevbore-beep, thekasyap, xiaoheiai4719-collab",
+        "trend_score": 79.28,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.801,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "langbot-app/LangBot",
+        "url": "https://github.com/langbot-app/LangBot",
+        "author": "langbot-app",
+        "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "published_at": "2026-12-10T10:08:38.526544+00:00",
+        "language": "Python",
+        "score": 265,
+        "comment_count": 1978,
+        "total_stars": 21022,
+        "built_by": [
+          "RockChinQ",
+          "huanghuoguoguo",
+          "multica-agent",
+          "claude",
+          "dadachann"
+        ],
+        "content_context": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica\n\nLanguage: Python\n\nStars today: 265\n\nTotal stars: 21022\n\nBuilt by: RockChinQ, huanghuoguoguo, multica-agent, claude, dadachann",
+        "trend_score": 79.23,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.799,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "rancher/rancher",
+        "url": "https://github.com/rancher/rancher",
+        "author": "rancher",
+        "summary": "Complete container management platform",
+        "published_at": "2026-12-10T10:08:38.526544+00:00",
+        "language": "Go",
+        "score": 169,
+        "comment_count": 3281,
+        "total_stars": 26425,
+        "built_by": [
+          "ibuildthecloud",
+          "kinarashah",
+          "dramich",
+          "jakefhyde",
+          "jiaqiluo"
+        ],
+        "content_context": "Complete container management platform\n\nLanguage: Go\n\nStars today: 169\n\nTotal stars: 26425\n\nBuilt by: ibuildthecloud, kinarashah, dramich, jakefhyde, jiaqiluo",
+        "trend_score": 79.11,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.797,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "author": "mksglu",
+        "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "published_at": "2026-12-10T10:08:38.526544+00:00",
+        "language": "JavaScript",
+        "score": 114,
+        "comment_count": 2448,
+        "total_stars": 35597,
+        "built_by": [
+          "mksglu",
+          "claude",
+          "github-actions",
+          "ipedro",
+          "ousamabenyounes"
+        ],
+        "content_context": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\n\nLanguage: JavaScript\n\nStars today: 114\n\nTotal stars: 35597\n\nBuilt by: mksglu, claude, github-actions, ipedro, ousamabenyounes",
+        "trend_score": 77.48,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.754,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -331,244 +333,173 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Ask HN: What platform you use to launch your ideas?",
-        "url": "https://news.ycombinator.com/item?id=50819106",
-        "author": "sahil423",
+        "title": "Developer creates deliberately vulnerable website filled with 600M AI records",
+        "url": "https://www.techspot.com/news/114827-japanese-developer-creates-deliberately-vulnerable-website-filled-600.html",
+        "author": "girish_r",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-09T06:23:37+00:00",
-        "summary": null,
-        "comment_highlights": [],
-        "linked_context": {},
-        "content_context": "I have been building in that domain so what things you would love to see in a launch directory or a platform .",
-        "trend_score": 49.71,
-        "trend_breakdown": {
-          "freshness": 0.999,
-          "engagement": 0.053,
-          "topic_overlap": 0.0,
-          "source_weight": 0.9,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "The only thing safe in the world is the Epstein files",
-        "url": "https://news.ycombinator.com/item?id=50819100",
-        "author": "metaworkers11",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-09T06:22:49+00:00",
-        "summary": null,
-        "comment_highlights": [],
-        "linked_context": {},
-        "content_context": "Everything is compromised",
-        "trend_score": 49.68,
-        "trend_breakdown": {
-          "freshness": 0.998,
-          "engagement": 0.053,
-          "topic_overlap": 0.0,
-          "source_weight": 0.9,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Buster Keaton Interview in his House (1964)",
-        "url": "https://www.youtube.com/watch?v=pHJ_Kwff9Pk",
-        "author": "thomassmith65",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-09T06:16:59+00:00",
-        "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "published_at": "2026-12-10T10:00:19+00:00",
+        "summary": "The WordPress website created by Japanese artist Sogen Handa includes security vulnerabilities to entice hackers into seeking unauthorized access. There's even a live map that displays incoming...",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://www.youtube.com/watch?v=pHJ_Kwff9Pk",
-          "page_title": "- YouTube",
-          "page_description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-          "page_excerpt": null
+          "resolved_url": "https://www.techspot.com/news/114827-japanese-developer-creates-deliberately-vulnerable-website-filled-600.html",
+          "page_title": "Japanese developer creates deliberately vulnerable website filled with 600 million AI-generated records to mess with hackers",
+          "page_description": "The WordPress website created by Japanese artist Sogen Handa includes security vulnerabilities to entice hackers into seeking unauthorized access. There's even a live map that displays incoming...",
+          "page_excerpt": "Winners & losers: On one of the rare occasions when AI has been used for good, a Japanese web developer is fighting back against hackers by creating an intentionally vulnerable website and filling it with 600 million AI-generated personal records. The idea is that by flooding the market with fake data, the real stolen data could become worthless as buyers start to question its authenticity.\n\nThe WordPress website created by Japanese artist Sogen Handa includes security vulnerabilities to entice hackers into seeking unauthorized access. There's even a live map that displays incoming connections and attempted attacks, letting viewers see the action in real time.\n\nSuccessful attackers might think they've hit a trove of data, but the 600 million records hosted by the site are all AI-generated. To put that number in perspective, Japanese companies have faced potential breaches affecting more than 600 million personal records this year, according to the Financial Times."
         },
-        "content_context": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-        "trend_score": 44.94,
+        "content_context": "The WordPress website created by Japanese artist Sogen Handa includes security vulnerabilities to entice hackers into seeking unauthorized access. There's even a live map that displays incoming...\n\nWinners & losers: On one of the rare occasions when AI has been used for good, a Japanese web developer is fighting back against hackers by creating an intentionally vulnerable website and filling it with 600 million AI-generated personal records. The idea is that by flooding the market with fake data, the real stolen data could become worthless as buyers start to question its authenticity. The WordPress website created by Japanese artist Sogen Handa includes security vulnerabilities to entice hackers into seeking unauthorized access. There's even a live map that displays incoming connections and attempted attacks, letting viewers see the action in real time. Successful attackers might think they've hit a trove of data, but the 600 million records hosted by the site are all AI-generated. To put that number in perspective, Japanese companies have faced potential breaches affecting more than 600 million personal records this year, according to the Financial Times.",
+        "trend_score": 51.93,
         "trend_breakdown": {
           "freshness": 0.994,
-          "engagement": 0.053,
-          "topic_overlap": 0.167,
+          "engagement": 0.048,
+          "topic_overlap": 0.125,
           "source_weight": 0.9,
-          "domain_weight": 1.0
+          "domain_weight": 1.18
         },
-        "domains": []
+        "domains": [
+          "technology"
+        ]
       },
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Tensordyne is making AI more efficient using logarithms",
-        "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-        "author": "JumpCrisscross",
+        "title": "Broadcom thinks AI labs can't afford to run GPUs custom chips are more efficient",
+        "url": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
+        "author": "beardyw",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-09T06:11:44+00:00",
-        "summary": "But is compute efficiency the thing that matters?",
+        "published_at": "2026-12-10T10:02:10+00:00",
+        "summary": "Meanwhile, VMware users aren’t rushing for on-prem AI",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-          "page_title": "Tensordyne is making AI compute more efficient with new math.",
-          "page_description": "But is compute efficiency the thing that matters?",
-          "page_excerpt": "Most AI chip companies are focusing on speeding up generative AI workloads by changing the memory hierarchy. Groq achieved ultra-low-latency at a high cost by using super-fast but expensive SRAM memory, rather than the slower but more cost-effective high-bandwidth memory (HBM) that Nvidia relies on. Cerebras is using wafer-scale processing to take that idea even further, with each wafer providi...\n\nTensordyne is approaching AI chips differently. They’re using a different kind of number system based on logarithms that allows them to multiply numbers more efficiently than chips using conventional floating point math. But translating more efficient multipliers into better performance on real AI workloads is hard. Today on the blog, we’re looking at Tensordyne’s unique technology, how it posi...\n\nThanks for reading zach's tech blog! Subscribe for free to receive new posts and support my work."
+          "resolved_url": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
+          "page_title": "Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient",
+          "page_description": "Meanwhile, VMware users aren’t rushing for on-prem AI",
+          "page_excerpt": "Broadcom thinks AI model makers increasingly can’t afford to run general purpose GPUs, because custom silicon pays for itself by being more efficient.\n\nCEO Hock Tan’s thesis is that general-purpose GPUs sometimes perform useless operations when running some AI workloads.\n\nSpeaking on Broadcom’s Q4 earnings call, Tan said training a model can involve a lot of matrix multiplications, which when used for mixture of experts models means “a lot of these matrix multipliers will have zeros.”"
         },
-        "content_context": "But is compute efficiency the thing that matters?\n\nMost AI chip companies are focusing on speeding up generative AI workloads by changing the memory hierarchy. Groq achieved ultra-low-latency at a high cost by using super-fast but expensive SRAM memory, rather than the slower but more cost-effective high-bandwidth memory (HBM) that Nvidia relies on. Cerebras is using wafer-scale processing to take that idea even further, with each wafer providi... Tensordyne is approaching AI chips differently. They’re using a different kind of number system based on logarithms that allows them to multiply numbers more efficiently than chips using conventional floating point math. But translating more efficient multipliers into better performance on real AI workloads is hard. Today on the blog, we’re looking at Tensordyne’s unique technology, how it posi... Thanks for reading zach's tech blog! Subscribe for free to receive new posts and support my work.",
-        "trend_score": 44.79,
-        "trend_breakdown": {
-          "freshness": 0.991,
-          "engagement": 0.053,
-          "topic_overlap": 0.167,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Sleep timing is associated with lunar gravity",
-        "url": "https://www.pnas.org/doi/10.1073/pnas.2612981123",
-        "author": "isoprophlex",
-        "score": 2,
-        "comment_count": 1,
-        "published_at": "2026-12-09T06:13:53+00:00",
-        "summary": "Seems incredible, something like astrology, but there appears to be a relationship between lunar (and solar) gravity experienced on earth and sleep..!",
-        "comment_highlights": [
-          "Seems incredible, something like astrology, but there appears to be a relationship between lunar (and solar) gravity experienced on earth and sleep..!"
-        ],
-        "linked_context": {},
-        "content_context": "HN comment: Seems incredible, something like astrology, but there appears to be a relationship between lunar (and solar) gravity experienced on earth and sleep..!",
-        "trend_score": 44.16,
-        "trend_breakdown": {
-          "freshness": 0.992,
-          "engagement": 0.126,
-          "topic_overlap": 0.0,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Our policy now prohibits using Claude to research ways to break cryptography",
-        "url": "https://www.anthropic.com/legal/aup",
-        "author": "goloroden",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-09T06:18:25+00:00",
-        "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://www.anthropic.com/legal/aup",
-          "page_title": "Usage Policy",
-          "page_description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-          "page_excerpt": "Our Usage Policy (also referred to as our “Acceptable Use Policy” or “AUP”) applies to anyone who submits inputs to Anthropic’s products or services, all of whom we refer to as “users.” This includes individuals using our apps (such as Claude.ai and Claude Code), developers and businesses using our API and developer platforms, customers accessing Claude through cloud providers and authorized re...\n\nPlease review this Usage Policy carefully before using our products or services.\n\nWe will update our policy as our technology and the associated risks evolve or as we learn about unanticipated risks."
-        },
-        "content_context": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.\n\nOur Usage Policy (also referred to as our “Acceptable Use Policy” or “AUP”) applies to anyone who submits inputs to Anthropic’s products or services, all of whom we refer to as “users.” This includes individuals using our apps (such as Claude.ai and Claude Code), developers and businesses using our API and developer platforms, customers accessing Claude through cloud providers and authorized re... Please review this Usage Policy carefully before using our products or services. We will update our policy as our technology and the associated risks evolve or as we learn about unanticipated risks.",
-        "trend_score": 43.78,
+        "content_context": "Meanwhile, VMware users aren’t rushing for on-prem AI\n\nBroadcom thinks AI model makers increasingly can’t afford to run general purpose GPUs, because custom silicon pays for itself by being more efficient. CEO Hock Tan’s thesis is that general-purpose GPUs sometimes perform useless operations when running some AI workloads. Speaking on Broadcom’s Q4 earnings call, Tan said training a model can involve a lot of matrix multiplications, which when used for mixture of experts models means “a lot of these matrix multipliers will have zeros.”",
+        "trend_score": 51.27,
         "trend_breakdown": {
           "freshness": 0.995,
-          "engagement": 0.053,
-          "topic_overlap": 0.1,
+          "engagement": 0.048,
+          "topic_overlap": 0.091,
           "source_weight": 0.9,
-          "domain_weight": 1.0
+          "domain_weight": 1.18
         },
-        "domains": []
+        "domains": [
+          "technology"
+        ]
       },
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Microsoft: AI agents communicating in a language we don't understand",
-        "url": "https://www.youtube.com/watch?v=Vt_CZ2Qus9I",
-        "author": "andrewstuart",
-        "score": 1,
-        "comment_count": 1,
-        "published_at": "2026-12-09T06:13:51+00:00",
-        "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-        "comment_highlights": [
-          "“ Microsoft’s president says AI agents now communicate with each other in a language humans don’t understand and warns we’ve lost control of AI. Microsoft is joining a growing list of authorities calling for more AI oversight before it’s too late.”<p>So stupid. Why do they say this garbage?"
-        ],
+        "title": "Nvidia cuts Jensen Huang's salary to $1 as it acknowledges broader probes",
+        "url": "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779",
+        "author": "girish_r",
+        "score": 3,
+        "comment_count": 0,
+        "published_at": "2026-12-10T09:58:21+00:00",
+        "summary": "In a delayed financial report, the scandal-plagued AI chip giant said it may need to change its business practices.",
+        "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://www.youtube.com/watch?v=Vt_CZ2Qus9I",
-          "page_title": "- YouTube",
-          "page_description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-          "page_excerpt": null
+          "resolved_url": "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779",
+          "page_title": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes",
+          "page_description": "In a delayed financial report, the scandal-plagued AI chip giant said it may need to change its business practices.",
+          "page_excerpt": "Nvidia acknowledged a broader swath of probes into its business and said it had cut CEO Jensen Huang’s salary to $1, according to securities filings Wednesday.\n\nThe company, whose chips are at the center of the AI boom, said Huang “forfeited all equity awards that were unvested, valued at approximately $189 million,” based on its closing stock price Nov. 11. Nvidia also said it may have to change its business practices.\n\nDespite the salary cut, Huang still owns more Nvidia shares than any other individual, excluding large funds. That stake is worth about $108 billion as of Wednesday night."
         },
-        "content_context": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.\n\nHN comment: “ Microsoft’s president says AI agents now communicate with each other in a language humans don’t understand and warns we’ve lost control of AI. Microsoft is joining a growing list of authorities calling for more AI oversight before it’s too late.”<p>So stupid. Why do they say this garbage?",
-        "trend_score": 43.19,
+        "content_context": "In a delayed financial report, the scandal-plagued AI chip giant said it may need to change its business practices.\n\nNvidia acknowledged a broader swath of probes into its business and said it had cut CEO Jensen Huang’s salary to $1, according to securities filings Wednesday. The company, whose chips are at the center of the AI boom, said Huang “forfeited all equity awards that were unvested, valued at approximately $189 million,” based on its closing stock price Nov. 11. Nvidia also said it may have to change its business practices. Despite the salary cut, Huang still owns more Nvidia shares than any other individual, excluding large funds. That stake is worth about $108 billion as of Wednesday night.",
+        "trend_score": 50.98,
         "trend_breakdown": {
-          "freshness": 0.992,
+          "freshness": 0.993,
           "engagement": 0.095,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
-          "domain_weight": 1.0
+          "domain_weight": 1.18
         },
-        "domains": []
+        "domains": [
+          "technology"
+        ]
       },
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "CallLogix: Private Dialer and Spam Call Blocker",
-        "url": "https://play.google.com/store/apps/details?id=com.fancim.calllogix&hl=en",
-        "author": "asoadhossainaro",
+        "title": "BM-DOS: DOSBox on Bare Metal Raspberry Pi",
+        "url": "https://github.com/mmoroca/baremetaldos",
+        "author": "CTOSian",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-09T06:24:47+00:00",
-        "summary": "Phone dialer to make calls, manage contacts, block spam, view call history & log",
-        "comment_highlights": [
-          "[dead]"
-        ],
-        "linked_context": {
-          "resolved_url": "https://play.google.com/store/apps/details?id=com.fancim.calllogix&hl=en",
-          "page_title": "CallLogix : Dial-Block-Analyze - Apps on Google Play",
-          "page_description": "Phone dialer to make calls, manage contacts, block spam, view call history & log",
-          "page_excerpt": null
-        },
-        "content_context": "Phone dialer to make calls, manage contacts, block spam, view call history & log\n\nHN comment: [dead]",
-        "trend_score": 42.16,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.053,
-          "topic_overlap": 0.0,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "EU designates AWS and Azure as gatekeepers under DMA, 6 months to comply",
-        "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
-        "author": "armcat",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-09T06:19:07+00:00",
-        "summary": "The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and Microsoft, with respect to Microsoft Azure (Azure).",
+        "published_at": "2026-12-10T10:07:16+00:00",
+        "summary": "BM-DOS: DOSBox on bare metal Raspberry Pi. Contribute to mmoroca/baremetaldos development by creating an account on GitHub.",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
-          "page_title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
-          "page_description": "The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and Microsoft, with respect to Microsoft Azure (Azure).",
-          "page_excerpt": "Today's decisions follow two separate investigations launched on 18 November 2025 .\n\nDuring these investigations, the Commission had intense exchanges with the companies concerned as well as the cloud industry at large: cloud customers, alternative cloud providers, independent software vendors and other market players.\n\nFollowing these exchanges, on 25 June 2026 , the Commission informed Amazon and Microsoft of its preliminary view that they meet the requirements to be designated as gatekeepers, in relation to their cloud computing services. Today's decisions confirm such findings, in particular that:"
+          "resolved_url": "https://github.com/mmoroca/baremetaldos",
+          "page_title": "GitHub - mmoroca/baremetaldos: BM-DOS: DOSBox on bare metal Raspberry Pi.",
+          "page_description": "BM-DOS: DOSBox on bare metal Raspberry Pi. Contribute to mmoroca/baremetaldos development by creating an account on GitHub.",
+          "page_excerpt": "DOSBox on bare metal Raspberry Pi — with native Ethernet/Wi-Fi IPX LAN multiplayer and a built-in BIOS Setup.\n\nBM-DOS turns a Raspberry Pi into a period-correct DOS machine. There is no Linux, no desktop and no window manager: the Pi boots straight into the DOSBox command prompt, and DOS programs run on it. The same source tree builds for the Pi 3, the Pi 4 family (including the 400 and the CM4) and the Pi 5.\n\nBuilt for classic DOS LAN gaming over IPX: BM-DOS brings up Ethernet or Wi-Fi in the background (DHCP or static IP) and implements full IPX-over-UDP networking ( IPXNET STARTSERVER / IPXNET CONNECT ), so multiple bare-metal Raspberry Pis — or Pis alongside PCs running DOSBox — can join classic LAN matches such as DOOM ( IPXSETUP.EXE ) straight from the DOS prompt. Every setting, from Wi-Fi cred..."
         },
-        "content_context": "The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and Microsoft, with respect to Microsoft Azure (Azure).\n\nToday's decisions follow two separate investigations launched on 18 November 2025 . During these investigations, the Commission had intense exchanges with the companies concerned as well as the cloud industry at large: cloud customers, alternative cloud providers, independent software vendors and other market players. Following these exchanges, on 25 June 2026 , the Commission informed Amazon and Microsoft of its preliminary view that they meet the requirements to be designated as gatekeepers, in relation to their cloud computing services. Today's decisions confirm such findings, in particular that:",
-        "trend_score": 42.0,
+        "content_context": "BM-DOS: DOSBox on bare metal Raspberry Pi. Contribute to mmoroca/baremetaldos development by creating an account on GitHub.\n\nDOSBox on bare metal Raspberry Pi — with native Ethernet/Wi-Fi IPX LAN multiplayer and a built-in BIOS Setup. BM-DOS turns a Raspberry Pi into a period-correct DOS machine. There is no Linux, no desktop and no window manager: the Pi boots straight into the DOSBox command prompt, and DOS programs run on it. The same source tree builds for the Pi 3, the Pi 4 family (including the 400 and the CM4) and the Pi 5. Built for classic DOS LAN gaming over IPX: BM-DOS brings up Ethernet or Wi-Fi in the background (DHCP or static IP) and implements full IPX-over-UDP networking ( IPXNET STARTSERVER / IPXNET CONNECT ), so multiple bare-metal Raspberry Pis — or Pis alongside PCs running DOSBox — can join classic LAN matches such as DOOM ( IPXSETUP.EXE ) straight from the DOS prompt. Every setting, from Wi-Fi cred...",
+        "trend_score": 49.51,
+        "trend_breakdown": {
+          "freshness": 0.999,
+          "engagement": 0.048,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Taking statins in your fifties has lifelong heart benefits",
+        "url": "https://www.thetimes.com/uk/healthcare/article/statins-mid-life-lifelong-heart-benefits-3gr83sfsx",
+        "author": "petethomas",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-10T09:54:18+00:00",
+        "summary": "Men who took the anti-cholesterol medication for five years in middle age were 20 per cent less likely to go on to have a heart attack, a study finds",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://www.thetimes.com/uk/healthcare/article/statins-mid-life-lifelong-heart-benefits-3gr83sfsx",
+          "page_title": "Taking statins in your fifties has lifelong heart benefits",
+          "page_description": "Men who took the anti-cholesterol medication for five years in middle age were 20 per cent less likely to go on to have a heart attack, a study finds",
+          "page_excerpt": null
+        },
+        "content_context": "Men who took the anti-cholesterol medication for five years in middle age were 20 per cent less likely to go on to have a heart attack, a study finds",
+        "trend_score": 43.84,
+        "trend_breakdown": {
+          "freshness": 0.99,
+          "engagement": 0.048,
+          "topic_overlap": 0.125,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Review the Problem, Not the Diff",
+        "url": "https://www.lukasmarquardt.com/writing/review-the-problem-not-the-diff/",
+        "author": "heyitslks",
+        "score": 2,
+        "comment_count": 0,
+        "published_at": "2026-12-10T10:03:39+00:00",
+        "summary": "Why line-by-line pull request review breaks at agent speed, why proof-based verification and evals are becoming the core engineering skill, and where reading every line still matters.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://www.lukasmarquardt.com/writing/review-the-problem-not-the-diff/",
+          "page_title": "Review the Problem, Not the Diff",
+          "page_description": "Why line-by-line pull request review breaks at agent speed, why proof-based verification and evals are becoming the core engineering skill, and where reading every line still matters.",
+          "page_excerpt": "When coding agents write most of the implementation, reviewing a pull request line by line is the wrong place to spend your attention. The bottleneck is no longer whether the syntax is clean or the abstractions look tidy; it is whether the change actually solves the customer problem it was meant to address.\n\nYesterday at Orbit, Linear launched a redesigned workflow built around reviewing code against product plans and past decisions rather than in isolation. 1 Around the same time, Hamel Husain made a sharper point about where the craft is heading: as AI does more of the implementation, the engineer's job increasingly becomes verification, building evals and maintaining a clear picture of what is g...\n\nBoth point to the same structural shift. Code review used to be a proxy for quality because writing code was slow and scarce. At agent speed, that proxy breaks."
+        },
+        "content_context": "Why line-by-line pull request review breaks at agent speed, why proof-based verification and evals are becoming the core engineering skill, and where reading every line still matters.\n\nWhen coding agents write most of the implementation, reviewing a pull request line by line is the wrong place to spend your attention. The bottleneck is no longer whether the syntax is clean or the abstractions look tidy; it is whether the change actually solves the customer problem it was meant to address. Yesterday at Orbit, Linear launched a redesigned workflow built around reviewing code against product plans and past decisions rather than in isolation. 1 Around the same time, Hamel Husain made a sharper point about where the craft is heading: as AI does more of the implementation, the engineer's job increasingly becomes verification, building evals and maintaining a clear picture of what is g... Both point to the same structural shift. Code review used to be a proxy for quality because writing code was slow and scarce. At agent speed, that proxy breaks.",
+        "trend_score": 42.73,
         "trend_breakdown": {
           "freshness": 0.996,
-          "engagement": 0.053,
+          "engagement": 0.075,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
           "domain_weight": 1.0
@@ -578,28 +509,109 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Playable 1473 Siena Cathedral choirbooks – live Web Audio vocal engine",
-        "url": "https://codices-senenses.web.app",
-        "author": "NathanGranner",
+        "title": "Apple tests locking iPhone apps over missed device payments",
+        "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+        "author": "walterbell",
+        "score": 2,
+        "comment_count": 0,
+        "published_at": "2026-12-10T10:00:28+00:00",
+        "summary": "Apple is testing a financing option which it says makes it “even easier to buy an iPhone and pay for your purchase over time.” Through the new plan, called",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+          "page_title": "Apple tests locking iPhone apps over missed device payments - GEEKSPIN",
+          "page_description": "Apple is testing a financing option which it says makes it “even easier to buy an iPhone and pay for your purchase over time.” Through the new plan, called",
+          "page_excerpt": "Apple is testing a financing option which it says makes it “even easier to buy an iPhone and pay for your purchase over time.” Through the new plan, called Managed Financing, customers can purchase iPhones through participating resellers. However, unlike the usual installment plan, lenders will be able to restrict access to certain apps and features if a customer falls behind on payments.\n\nApple has outlined the arrangement in a support document released on December 7. Let’s break down the details.\n\nThere are some requirements tied to Managed Financing. To start with, the iPhone being financed must be an iPhone 15 or newer running iOS 27.2 or later. Also, customers must be approved by a participating reseller and setup must be done using a working Wi-Fi connection."
+        },
+        "content_context": "Apple is testing a financing option which it says makes it “even easier to buy an iPhone and pay for your purchase over time.” Through the new plan, called\n\nApple is testing a financing option which it says makes it “even easier to buy an iPhone and pay for your purchase over time.” Through the new plan, called Managed Financing, customers can purchase iPhones through participating resellers. However, unlike the usual installment plan, lenders will be able to restrict access to certain apps and features if a customer falls behind on payments. Apple has outlined the arrangement in a support document released on December 7. Let’s break down the details. There are some requirements tied to Managed Financing. To start with, the iPhone being financed must be an iPhone 15 or newer running iOS 27.2 or later. Also, customers must be approved by a participating reseller and setup must be done using a working Wi-Fi connection.",
+        "trend_score": 42.64,
+        "trend_breakdown": {
+          "freshness": 0.994,
+          "engagement": 0.075,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Rewrites All the Way Down",
+        "url": "https://www.superlinear.nz/research/rewrites-all-the-way-down/",
+        "author": "eadz",
+        "score": 2,
+        "comment_count": 0,
+        "published_at": "2026-12-10T09:58:01+00:00",
+        "summary": "A follow-up to Software Architecture 2.0 on Rust clones, rewriting libraries into concrete code, Lean proofs, and what it means for cloud services.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://www.superlinear.nz/research/rewrites-all-the-way-down/",
+          "page_title": "Rewrites all the way down · Superlinear",
+          "page_description": "A follow-up to Software Architecture 2.0 on Rust clones, rewriting libraries into concrete code, Lean proofs, and what it means for cloud services.",
+          "page_excerpt": "Back in March 2025, I wrote Software Architecture 2.0 arguing two things that still felt a bit early at the time: that languages with strict compilers like Rust would turn out to be ideal targets for coding agents , and that Joel Spolsky’s old rule against rewriting software was about to flip.\n\nOver the last few months of 2026, a wave of open-source clones started showing up for software categories people assumed were untouchable.\n\nOn the creative side, PhotoCraft and the wider ArtCraft suite set out to build native Rust replacements for Photoshop, Illustrator, Premiere, and Lightroom using parallel coding agents. One nice detail from PhotoCraft is how it used the composite preview images already embedded inside PSD files as an automated answer key to check its own rendering, using the same deterministic feedback-loop pat..."
+        },
+        "content_context": "A follow-up to Software Architecture 2.0 on Rust clones, rewriting libraries into concrete code, Lean proofs, and what it means for cloud services.\n\nBack in March 2025, I wrote Software Architecture 2.0 arguing two things that still felt a bit early at the time: that languages with strict compilers like Rust would turn out to be ideal targets for coding agents , and that Joel Spolsky’s old rule against rewriting software was about to flip. Over the last few months of 2026, a wave of open-source clones started showing up for software categories people assumed were untouchable. On the creative side, PhotoCraft and the wider ArtCraft suite set out to build native Rust replacements for Photoshop, Illustrator, Premiere, and Lightroom using parallel coding agents. One nice detail from PhotoCraft is how it used the composite preview images already embedded inside PSD files as an automated answer key to check its own rendering, using the same deterministic feedback-loop pat...",
+        "trend_score": 42.57,
+        "trend_breakdown": {
+          "freshness": 0.993,
+          "engagement": 0.075,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+        "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+        "author": "tee-es-gee",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-09T06:11:20+00:00",
-        "summary": "Interactive edition of Siena Cathedral’s illuminated Piccolomini choirbooks (1460s–1470s): playable square notation, Sienese choir voices, 1473 cathedral harmony, and Lolódico Five-Line translations.",
-        "comment_highlights": [
-          "[dead]",
-          "[dead]"
-        ],
+        "published_at": "2026-12-10T10:04:07+00:00",
+        "summary": "ClickHouse Managed Postgres uses a lightweight WalListener alongside one standby to provide synchronous high availability with zero data loss, lower compute costs, and NVMe performance.",
+        "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://codices-senenses.web.app/",
-          "page_title": "Eight choirbooks | Codices Senenses",
-          "page_description": "Interactive edition of Siena Cathedral’s illuminated Piccolomini choirbooks (1460s–1470s): playable square notation, Sienese choir voices, 1473 cathedral harmony, and Lolódico Five-Line translations.",
-          "page_excerpt": "Siena Cathedral’s monumental calfskin choirbooks, illuminated in burnished gold and ultramarine. Enter Christmas night 1473 in plain words and painted vellum, or open eight surviving volumes to read and sing their four-line square notation.\n\nOn Christmas Day the choir sang Puer natus est nobis as the procession approached the altar. In Siena’s choirbook, Mary and her child are painted inside the P of Puer .\n\nFor people who know the tune, wrote conductor Richard Porterfield , “this melody sounds like Christmas!”"
+          "resolved_url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+          "page_title": "Why Postgres synchronous replication doesn't have to cost 3x | ClickHouse",
+          "page_description": "ClickHouse Managed Postgres uses a lightweight WalListener alongside one standby to provide synchronous high availability with zero data loss, lower compute costs, and NVMe performance.",
+          "page_excerpt": "Synchronous HA with one standby is now in public beta for ClickHouse Managed Postgres. Zero-data-loss Postgres across availability zones usually means paying for three full servers; with this option, you need only a primary and one standby. It provides the durability and availability guarantees of our two-standby option at a lower cost and using less capacity, without slowing down NVMe-backed P...\n\nWhat it is: A primary, one full standby, and a lightweight WAL persistence component we call WalListener. The WalListener is a lightweight container running on a small fraction of primary vCPU (typically about 1/16 of the primary's vCPUs, up to 2 vCPUs), that receives the WAL stream and fsyncs it before acknowledging a commit. It doesn't run a full Postgres engine, which is where most of the co...\n\nThis post explains how it works and how we kept the NVMe speed and throughput for Postgres."
         },
-        "content_context": "Interactive edition of Siena Cathedral’s illuminated Piccolomini choirbooks (1460s–1470s): playable square notation, Sienese choir voices, 1473 cathedral harmony, and Lolódico Five-Line translations.\n\nSiena Cathedral’s monumental calfskin choirbooks, illuminated in burnished gold and ultramarine. Enter Christmas night 1473 in plain words and painted vellum, or open eight surviving volumes to read and sing their four-line square notation. On Christmas Day the choir sang Puer natus est nobis as the procession approached the altar. In Siena’s choirbook, Mary and her child are painted inside the P of Puer . For people who know the tune, wrote conductor Richard Porterfield , “this melody sounds like Christmas!”\n\nHN comment: [dead]",
-        "trend_score": 41.78,
+        "content_context": "ClickHouse Managed Postgres uses a lightweight WalListener alongside one standby to provide synchronous high availability with zero data loss, lower compute costs, and NVMe performance.\n\nSynchronous HA with one standby is now in public beta for ClickHouse Managed Postgres. Zero-data-loss Postgres across availability zones usually means paying for three full servers; with this option, you need only a primary and one standby. It provides the durability and availability guarantees of our two-standby option at a lower cost and using less capacity, without slowing down NVMe-backed P... What it is: A primary, one full standby, and a lightweight WAL persistence component we call WalListener. The WalListener is a lightweight container running on a small fraction of primary vCPU (typically about 1/16 of the primary's vCPUs, up to 2 vCPUs), that receives the WAL stream and fsyncs it before acknowledging a commit. It doesn't run a full Postgres engine, which is where most of the co... This post explains how it works and how we kept the NVMe speed and throughput for Postgres.",
+        "trend_score": 41.87,
         "trend_breakdown": {
-          "freshness": 0.99,
-          "engagement": 0.053,
+          "freshness": 0.997,
+          "engagement": 0.048,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "ReDefiNER: Rule-Defined Named Entity Recognition",
+        "url": "https://arxiv.org/abs/2612.14592",
+        "author": "hariharank",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-10T09:57:47+00:00",
+        "summary": "In real-world entity extraction, the entity types, the span boundaries and the way overlapping types are resolved differ from one application to another, and they keep changing as the requirements change. In this work, we present ReDefiNER, a 0.8B-parameter non-generative model which extracts and labels exact character spans as per a plain-English rulebook consisting of entity types with one-line descriptions, numbered rules, precedence rules and exclusions. A Qwen3.5-0.8B backbone encodes th...",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://arxiv.org/abs/2612.14592",
+          "page_title": "ReDefiNER: Rule-Defined Named Entity Recognition",
+          "page_description": "In real-world entity extraction, the entity types, the span boundaries and the way overlapping types are resolved differ from one application to another, and they keep changing as the requirements change. In this work, we present ReDefiNER, a 0.8B-parameter non-generative model which extracts and labels exact character spans as per a plain-English rulebook consisting of entity types with one-line descriptions, numbered rules, precedence rules and exclusions. A Qwen3.5-0.8B backbone encodes th...",
+          "page_excerpt": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\n\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\n\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs ."
+        },
+        "content_context": "In real-world entity extraction, the entity types, the span boundaries and the way overlapping types are resolved differ from one application to another, and they keep changing as the requirements change. In this work, we present ReDefiNER, a 0.8B-parameter non-generative model which extracts and labels exact character spans as per a plain-English rulebook consisting of entity types with one-line descriptions, numbered rules, precedence rules and exclusions. A Qwen3.5-0.8B backbone encodes th...\n\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .",
+        "trend_score": 41.69,
+        "trend_breakdown": {
+          "freshness": 0.992,
+          "engagement": 0.048,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
           "domain_weight": 1.0
@@ -609,75 +621,25 @@
     ],
     "news": [
       {
-        "source": "Politico",
+        "source": "Reuters",
         "category": "news",
-        "title": "Senate GOP debuts funding patch to scuttle House ‘jam’ - Politico",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNUtvS1JkbkQ3OGdXQkFoM3M2QWJrY0ktQ0x2RzVBTXloTXpHYUJIejB0cUFWRWtfWFFxazVZdGU5Tl82UmtzUGNYNEVVNjh6a2oyb0lRR29Yb1ItSWVRZmR6enlxaldQaUhzeV9tLWZRdnhQS0tSOUF6bHM4ZVdsZnFmTTkxZnJESWZyZktmMllnRThxZW94NjlLT3hZbGhEeUlwY0s5WnJsOFpobVNpZjJpWGdqb2JXWl80?oc=5",
-        "published_at": "2026-12-09T03:05:17+00:00",
-        "summary": "Politico 头条聚焦该事件，Google News 同时聚合到这些相关表述：Senate GOP debuts funding patch to scuttle House ‘jam’；GOP leaders on collision course with government shutdown looming；Republicans remain at odds over how to fund the government as House plows ahead with its own bill。",
+        "title": "Israeli parliament to vote on new government, pushing Netanyahu from office - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
+        "published_at": "2026-12-10T07:57:18+00:00",
+        "summary": "Reuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：Israeli parliament to vote on new government, pushing Netanyahu from office；Gadi Eisenkot Wants to Make Israel Rational Again；Ultra-Orthodox party joins Eisenkot’s coalition a day before vote to oust Netanyahu。",
         "related_headlines": [
-          "Senate GOP debuts funding patch to scuttle House ‘jam’",
-          "GOP leaders on collision course with government shutdown looming",
-          "Republicans remain at odds over how to fund the government as House plows ahead with its own bill",
-          "Congress scrambles to avoid government shutdown looming days away",
-          "House releases short-term bill to avert a holiday shutdown"
+          "Israeli parliament to vote on new government, pushing Netanyahu from office",
+          "Gadi Eisenkot Wants to Make Israel Rational Again",
+          "Ultra-Orthodox party joins Eisenkot’s coalition a day before vote to oust Netanyahu",
+          "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
+          "Gadi Eisenkot has a bulging intray"
         ],
-        "content_context": "Senate GOP debuts funding patch to scuttle House ‘jam’ - Politico\n\nPolitico 头条聚焦该事件，Google News 同时聚合到这些相关表述：Senate GOP debuts funding patch to scuttle House ‘jam’；GOP leaders on collision course with government shutdown looming；Republicans remain at odds over how to fund the government as House plows ahead with its own bill。\n\nRelated coverage: Senate GOP debuts funding patch to scuttle House ‘jam’\n\nRelated coverage: GOP leaders on collision course with government shutdown looming\n\nRelated coverage: Republicans remain at odds over how to fund the government as House plows ahead with its own bill\n\nRelated coverage: Congress scrambles to avoid government shutdown looming days away\n\nRelated coverage: House releases short-term bill to avert a holiday shutdown",
-        "trend_score": 34.56,
+        "content_context": "Israeli parliament to vote on new government, pushing Netanyahu from office - Reuters\n\nReuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：Israeli parliament to vote on new government, pushing Netanyahu from office；Gadi Eisenkot Wants to Make Israel Rational Again；Ultra-Orthodox party joins Eisenkot’s coalition a day before vote to oust Netanyahu。\n\nRelated coverage: Israeli parliament to vote on new government, pushing Netanyahu from office\n\nRelated coverage: Gadi Eisenkot Wants to Make Israel Rational Again\n\nRelated coverage: Ultra-Orthodox party joins Eisenkot’s coalition a day before vote to oust Netanyahu\n\nRelated coverage: Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?\n\nRelated coverage: Gadi Eisenkot has a bulging intray",
+        "trend_score": 41.35,
         "trend_breakdown": {
-          "freshness": 0.861,
+          "freshness": 0.909,
           "engagement": 0.0,
           "topic_overlap": 0.222,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "The New York Times",
-        "category": "news",
-        "title": "How AOC Decided to Run for Senate Instead of for President - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFk1eXlHenJzYUFHUTRtSWczRnNOdk5HLTRTQTFtRWxUUXdTbURJSENEVk81U0RtT3VUOXVsRHZDWkpvdUJTNC04ZDJ1Q3k0enEycEtEQm5rM0lxbDNoYUJKTXRUTTFIUjYydkxfbHZ4VGM4a3dUVzExNkpBNzBXdmlQeU4zOVZBeFFaRHJHdw?oc=5",
-        "published_at": "2026-12-09T02:04:06+00:00",
-        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：How AOC Decided to Run for Senate Instead of for President；As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male；AOC decides to play the long game: From the Politics Desk。",
-        "related_headlines": [
-          "How AOC Decided to Run for Senate Instead of for President",
-          "As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male",
-          "AOC decides to play the long game: From the Politics Desk",
-          "AOC’s Senate bid has the progressive left scrambling",
-          "What Is AOC Thinking? I Have Some Theories."
-        ],
-        "content_context": "How AOC Decided to Run for Senate Instead of for President - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：How AOC Decided to Run for Senate Instead of for President；As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male；AOC decides to play the long game: From the Politics Desk。\n\nRelated coverage: How AOC Decided to Run for Senate Instead of for President\n\nRelated coverage: As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male\n\nRelated coverage: AOC decides to play the long game: From the Politics Desk\n\nRelated coverage: AOC’s Senate bid has the progressive left scrambling\n\nRelated coverage: What Is AOC Thinking? I Have Some Theories.",
-        "trend_score": 31.25,
-        "trend_breakdown": {
-          "freshness": 0.819,
-          "engagement": 0.0,
-          "topic_overlap": 0.111,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "CNBC",
-        "category": "news",
-        "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qekNxQlduR0FFaXV6MTlqczV1UnAzMl9UWWluWkZ3ZGJqWDZRbEFva1FncXhXQ0QyLW5XWUdvbENILXJMWXFXMVVnMzBkUjZPRldERS1EQzYtNzVXTWh0dTQ4TWJQWVpySGNGTHV5eUtQV0NF0gF6QVVfeXFMUDVoRU9QSFhtRUI4ejc3X3h0V25FZ2lCYVdaeG1ySkhBRVdrT01Bc3ZDYTVFa2FBNWtfX0lYREdtVXQ4VTdiZmVVOHNNaEN2NElHcDJhWUtEbXA2Y05GX045VDI2SkdzeWlkY2FGTlRVeVh0aXpPUm5aUFE?oc=5",
-        "published_at": "2026-12-09T00:41:00+00:00",
-        "summary": "CNBC 头条聚焦该事件，Google News 同时聚合到这些相关表述：ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing；ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack；How ChatGPT helped Canadian school shooter plan an attack and avoid detection。",
-        "related_headlines": [
-          "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-          "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-          "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
-          "Exclusive | The Red Flags OpenAI Ignored Before a Mass School Shooting",
-          "How ChatGPT helped fuel the Tumbler Ridge shooter's violent fantasies"
-        ],
-        "content_context": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing - CNBC\n\nCNBC 头条聚焦该事件，Google News 同时聚合到这些相关表述：ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing；ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack；How ChatGPT helped Canadian school shooter plan an attack and avoid detection。\n\nRelated coverage: ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing\n\nRelated coverage: ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack\n\nRelated coverage: How ChatGPT helped Canadian school shooter plan an attack and avoid detection\n\nRelated coverage: Exclusive | The Red Flags OpenAI Ignored Before a Mass School Shooting\n\nRelated coverage: How ChatGPT helped fuel the Tumbler Ridge shooter's violent fantasies",
-        "trend_score": 31.23,
-        "trend_breakdown": {
-          "freshness": 0.761,
-          "engagement": 0.0,
-          "topic_overlap": 0.0,
           "source_weight": 0.8,
           "domain_weight": 1.14
         },
@@ -688,48 +650,75 @@
       {
         "source": "NBC News",
         "category": "news",
-        "title": "Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYXp0MldaWDFXb1JwYzlCOXFGTVA3YlQzc1hvOTlwQmxUcEU1VjUzQnFidi0zdDFVRjZSTnZDNy1pWmdVZnNZbmJQTHlQSXo5dExGRWppaHViLVFwRXE1dlVNbnFKalhrUzJIaWNMeU1mdGNFSlczSVplN0VDMjluNF96cjRlSkpLUW9Wa1N5dURuMGEtSjVjS3cySQ?oc=5",
-        "published_at": "2026-12-09T01:03:00+00:00",
-        "summary": "NBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say；Two girls dead in shooting near Columbus elementary school；2 die at hospital following shooting outside Ohio elementary school。",
+        "title": "Boyfriend convicted in shooting death of University of Wisconsin-Whitewater gymnast - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT1RvWWlqSkpRakJUeWJQeHFtczVoNHAyOGJhOF9hMnhSX2Y0NEdnR1Y1ZzNSTlhfSGdaS2VvOGphZ1EwandKX0FEUUZfNEVVLUVvWW1BaWtNeG9JVWpfekJrTDNqNGhxUm9seF8wbnViNUJyUlpMa19kbGFIRkxWRV9jWmFkWFdWWmV4T2k0UDNzcnhWN0RjYXQ3aVhtd0VvMUdLOHR4d0NPaEo5S2szd0lZcFJBQUJEZlE?oc=5",
+        "published_at": "2026-12-10T05:46:00+00:00",
+        "summary": "NBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Boyfriend convicted in shooting death of University of Wisconsin-Whitewater gymnast；‘I had to’: Wrestler admits he intended to kill his girlfriend when he shot her；Chad Richards guilty of first-degree intentional homicide in shooting death of Kara Welsh, UW-Whitewater gymnast from Plainfield。",
         "related_headlines": [
-          "Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say",
-          "Two girls dead in shooting near Columbus elementary school",
-          "2 die at hospital following shooting outside Ohio elementary school",
-          "2 girls -- ages 12, 14 -- die at hospital after being shot outside elementary school",
-          "Two victims, suspect in Weinland Park Elementary shooting identified by police"
+          "Boyfriend convicted in shooting death of University of Wisconsin-Whitewater gymnast",
+          "‘I had to’: Wrestler admits he intended to kill his girlfriend when he shot her",
+          "Chad Richards guilty of first-degree intentional homicide in shooting death of Kara Welsh, UW-Whitewater gymnast from Plainfield",
+          "Man accused of killing UW-Whitewater gymnast takes stand",
+          "UW-Whitewater student killed, Chad Richards found guilty at trial"
         ],
-        "content_context": "Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say - NBC News\n\nNBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say；Two girls dead in shooting near Columbus elementary school；2 die at hospital following shooting outside Ohio elementary school。\n\nRelated coverage: Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say\n\nRelated coverage: Two girls dead in shooting near Columbus elementary school\n\nRelated coverage: 2 die at hospital following shooting outside Ohio elementary school\n\nRelated coverage: 2 girls -- ages 12, 14 -- die at hospital after being shot outside elementary school\n\nRelated coverage: Two victims, suspect in Weinland Park Elementary shooting identified by police",
-        "trend_score": 30.41,
+        "content_context": "Boyfriend convicted in shooting death of University of Wisconsin-Whitewater gymnast - NBC News\n\nNBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Boyfriend convicted in shooting death of University of Wisconsin-Whitewater gymnast；‘I had to’: Wrestler admits he intended to kill his girlfriend when he shot her；Chad Richards guilty of first-degree intentional homicide in shooting death of Kara Welsh, UW-Whitewater gymnast from Plainfield。\n\nRelated coverage: Boyfriend convicted in shooting death of University of Wisconsin-Whitewater gymnast\n\nRelated coverage: ‘I had to’: Wrestler admits he intended to kill his girlfriend when he shot her\n\nRelated coverage: Chad Richards guilty of first-degree intentional homicide in shooting death of Kara Welsh, UW-Whitewater gymnast from Plainfield\n\nRelated coverage: Man accused of killing UW-Whitewater gymnast takes stand\n\nRelated coverage: UW-Whitewater student killed, Chad Richards found guilty at trial",
+        "trend_score": 32.63,
         "trend_breakdown": {
-          "freshness": 0.776,
+          "freshness": 0.818,
           "engagement": 0.0,
-          "topic_overlap": 0.154,
+          "topic_overlap": 0.2,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
         "domains": []
       },
       {
-        "source": "CBS News",
+        "source": "The Guardian",
         "category": "news",
-        "title": "Mother of Connor Hilton, Texas teen who claimed acne medication drove him to kill, is arrested - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObjN5YXVyeVo5eHBJOUd2bktRaDB1c3BjV1NtY0R3Sk5PcU9FckZEcVRVT09ZN3NCaHhSUk01MEtCRzN2czZ3RUtobk5sMklndHJmT1Bnb01CaGpfc2ZQU2YzTnVTSDN2eHFUcWppY2xfdG9VeDBLUW1iT01GRjRqWUNwbEdkbUdLQUR1VkR1OVpaUDVHbzFXVTJEbFJCeVVvSzdZWmVXVklnN1U?oc=5",
-        "published_at": "2026-12-09T01:04:00+00:00",
-        "summary": "CBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Mother of Connor Hilton, Texas teen who claimed acne medication drove him to kill, is arrested；Mother of Friendswood teen shooter charged with criminally negligent homicide, prosecutors say；Nearly 3 years after fatal Friendswood shooting, gunman's mother faces criminal charge。",
+        "title": "House passes bill to limit stock trading by top government officials - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcGJWOGozelNnZnU1Z3I0N0RWall2TThCWkhwZlBicmVDVHJvcXNZa19idEhHSWM2T0FocE11Vzhfd2FtdlJUMURFc1h6bG1NaG13VFZBaXktU0pKZVdreG9XWmpEVVlFZVFITlR6cTI3NlZqblYwSG5MMEZmb3V2Umh0eUUtaGQwcXNDaXB3eHQwbXdkWk91WTd2Mlo3LURVNzAw?oc=5",
+        "published_at": "2026-12-10T00:22:00+00:00",
+        "summary": "The Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：House passes bill to limit stock trading by top government officials；House passes bill to limit Washington officials' stock trading. Time is running out for the Senate to act.；House passes bill that would ban lawmakers from buying stocks。",
         "related_headlines": [
-          "Mother of Connor Hilton, Texas teen who claimed acne medication drove him to kill, is arrested",
-          "Mother of Friendswood teen shooter charged with criminally negligent homicide, prosecutors say",
-          "Nearly 3 years after fatal Friendswood shooting, gunman's mother faces criminal charge",
-          "Galveston County grand jury indicts mother of man convicted in 2023 fatal Friendswood shooting",
-          "Connor Hilton’s mother indicted in fatal Friendswood shooting of Ethan Riley"
+          "House passes bill to limit stock trading by top government officials",
+          "House passes bill to limit Washington officials' stock trading. Time is running out for the Senate to act.",
+          "House passes bill that would ban lawmakers from buying stocks",
+          "Congressional Republicans race to pass stock trading ban before Democrats take power",
+          "House lawmakers pass bill to restrict Trump, themselves from stock trading"
         ],
-        "content_context": "Mother of Connor Hilton, Texas teen who claimed acne medication drove him to kill, is arrested - CBS News\n\nCBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Mother of Connor Hilton, Texas teen who claimed acne medication drove him to kill, is arrested；Mother of Friendswood teen shooter charged with criminally negligent homicide, prosecutors say；Nearly 3 years after fatal Friendswood shooting, gunman's mother faces criminal charge。\n\nRelated coverage: Mother of Connor Hilton, Texas teen who claimed acne medication drove him to kill, is arrested\n\nRelated coverage: Mother of Friendswood teen shooter charged with criminally negligent homicide, prosecutors say\n\nRelated coverage: Nearly 3 years after fatal Friendswood shooting, gunman's mother faces criminal charge\n\nRelated coverage: Galveston County grand jury indicts mother of man convicted in 2023 fatal Friendswood shooting\n\nRelated coverage: Connor Hilton’s mother indicted in fatal Friendswood shooting of Ethan Riley",
-        "trend_score": 30.26,
+        "content_context": "House passes bill to limit stock trading by top government officials - The Guardian\n\nThe Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：House passes bill to limit stock trading by top government officials；House passes bill to limit Washington officials' stock trading. Time is running out for the Senate to act.；House passes bill that would ban lawmakers from buying stocks。\n\nRelated coverage: House passes bill to limit stock trading by top government officials\n\nRelated coverage: House passes bill to limit Washington officials' stock trading. Time is running out for the Senate to act.\n\nRelated coverage: House passes bill that would ban lawmakers from buying stocks\n\nRelated coverage: Congressional Republicans race to pass stock trading ban before Democrats take power\n\nRelated coverage: House lawmakers pass bill to restrict Trump, themselves from stock trading",
+        "trend_score": 31.61,
         "trend_breakdown": {
-          "freshness": 0.777,
+          "freshness": 0.593,
           "engagement": 0.0,
-          "topic_overlap": 0.143,
+          "topic_overlap": 0.4,
+          "source_weight": 0.8,
+          "domain_weight": 1.14
+        },
+        "domains": [
+          "finance"
+        ]
+      },
+      {
+        "source": "The Washington Post",
+        "category": "news",
+        "title": "Shutdown looms as Senate plan stalls, even as House passes funding package - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWlZRYUhHOEM4T0RUaC1ORmVXTFgxTjNBRkNSTjI5bDAzVXFlc3EwTnJ2UGlzYmhCNGtwUFJiMExTSC12RmVLaHlHT2QtVmpSZnlDSWFMWWVqMVExWW9yRld0Qnd1bU5kRm15Um1MTlVFemJOV1NHUWpQamF4YjZYWm9TdjJHUDZaQ0VXNW9MVS1NM2g4RFdpREc2dzRDUkJOZGw5QUFoNlhBWlhZZ1RrV3B6a3A?oc=5",
+        "published_at": "2026-12-10T04:30:00+00:00",
+        "summary": "The Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：Shutdown looms as Senate plan stalls, even as House passes funding package；Thune takes key step toward averting government shutdown with House short-term funding extension；Capitol agenda: GOP infighting jams the year-end agenda。",
+        "related_headlines": [
+          "Shutdown looms as Senate plan stalls, even as House passes funding package",
+          "Thune takes key step toward averting government shutdown with House short-term funding extension",
+          "Capitol agenda: GOP infighting jams the year-end agenda",
+          "Senate Democrats block ‘shell bill’ to fund government, avoid shutdown",
+          "Republicans pursue different paths to avoid a government shutdown, complicating prospects"
+        ],
+        "content_context": "Shutdown looms as Senate plan stalls, even as House passes funding package - The Washington Post\n\nThe Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：Shutdown looms as Senate plan stalls, even as House passes funding package；Thune takes key step toward averting government shutdown with House short-term funding extension；Capitol agenda: GOP infighting jams the year-end agenda。\n\nRelated coverage: Shutdown looms as Senate plan stalls, even as House passes funding package\n\nRelated coverage: Thune takes key step toward averting government shutdown with House short-term funding extension\n\nRelated coverage: Capitol agenda: GOP infighting jams the year-end agenda\n\nRelated coverage: Senate Democrats block ‘shell bill’ to fund government, avoid shutdown\n\nRelated coverage: Republicans pursue different paths to avoid a government shutdown, complicating prospects",
+        "trend_score": 30.2,
+        "trend_breakdown": {
+          "freshness": 0.765,
+          "engagement": 0.0,
+          "topic_overlap": 0.167,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
@@ -738,21 +727,71 @@
       {
         "source": "AP News",
         "category": "news",
-        "title": "ICE faces scrutiny from Texas Democrats after witnesses say an officer shot a fleeing man - AP News",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOU5wbk1uVGJLV2xGZVBFV3lDS2ExVWdZTmRCTURWUHUyNFdJWnNvWnplT0liSFNSSncwWVdXYW1SOF9ra21KOHp0ZHVJQlJnM01zemZlX1hyb3lSanZaUVFSQjRVUmdRWGJsVkF3WkFtRmRhcHNrYzV6SkNTWmtxY3UxY1ZtN25MMWVuLTgzRDFJc28wTFN1bkZscDdnRHlXMTlTVTRR?oc=5",
-        "published_at": "2026-12-08T22:47:00+00:00",
-        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：ICE faces scrutiny from Texas Democrats after witnesses say an officer shot a fleeing man；Different accounts emerge from the San Antonio ICE shooting. Here’s what we know；San Antonio ICE Shooting Tests Texas Democrats on Immigration。",
+        "title": "An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter - AP News",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYU40d0w3a2psWEFTdi1uRUtZd2hETTM1QmQwY09zNXVSTmhJa2dqUGZTSl85RWZ6RkZnX2ZpZkJ4ZWVNcWFxODhUdi1hOXZDVE9RZ21KdGp3V1I5c19Qa3FnVkdaZnRoN1JtQ1UxaU9Qc3VFc1hVWHNiUXFNS2s2RWdlYm1HXy1Saks3c3BTSVM0REhRTGFXQjlFcUpGQQ?oc=5",
+        "published_at": "2026-12-10T02:13:00+00:00",
+        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter；Columbus woman accused of fatally shooting two girls was breaking up fight, police say；Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say。",
         "related_headlines": [
-          "ICE faces scrutiny from Texas Democrats after witnesses say an officer shot a fleeing man",
-          "Different accounts emerge from the San Antonio ICE shooting. Here’s what we know",
-          "San Antonio ICE Shooting Tests Texas Democrats on Immigration",
-          "An ICE Officer Grabbed the Wrong Weapon",
-          "Wife of man shot by ICE says she thought 'he was going to die'"
+          "An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter",
+          "Columbus woman accused of fatally shooting two girls was breaking up fight, police say",
+          "Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say",
+          "Ohio mother fatally shoots 2 girls after fight involving her daughter, police say",
+          "See photos from the scene of fatal double shooting outside Weinland Park Elementary"
         ],
-        "content_context": "ICE faces scrutiny from Texas Democrats after witnesses say an officer shot a fleeing man - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：ICE faces scrutiny from Texas Democrats after witnesses say an officer shot a fleeing man；Different accounts emerge from the San Antonio ICE shooting. Here’s what we know；San Antonio ICE Shooting Tests Texas Democrats on Immigration。\n\nRelated coverage: ICE faces scrutiny from Texas Democrats after witnesses say an officer shot a fleeing man\n\nRelated coverage: Different accounts emerge from the San Antonio ICE shooting. Here’s what we know\n\nRelated coverage: San Antonio ICE Shooting Tests Texas Democrats on Immigration\n\nRelated coverage: An ICE Officer Grabbed the Wrong Weapon\n\nRelated coverage: Wife of man shot by ICE says she thought 'he was going to die'",
-        "trend_score": 28.24,
+        "content_context": "An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter；Columbus woman accused of fatally shooting two girls was breaking up fight, police say；Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say。\n\nRelated coverage: An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter\n\nRelated coverage: Columbus woman accused of fatally shooting two girls was breaking up fight, police say\n\nRelated coverage: Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say\n\nRelated coverage: Ohio mother fatally shoots 2 girls after fight involving her daughter, police say\n\nRelated coverage: See photos from the scene of fatal double shooting outside Weinland Park Elementary",
+        "trend_score": 28.11,
         "trend_breakdown": {
-          "freshness": 0.682,
+          "freshness": 0.67,
+          "engagement": 0.0,
+          "topic_overlap": 0.25,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "CBS News",
+        "category": "news",
+        "title": "NYC subway attack suspect had previous assault, gun and burglary arrests, records show - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmbWNET0lZZGZiQm1nQXhncGY0aHJnS3VpaWVaNEZObGZranctNTdvck5IYy00VXh1dzVMOFlJb0QtdXZVWjd6TVdYbGEyd3FfRXY4V1gxZ0x3enpzNDdSUkJJM0N3OGk3eDRxM1RZLVRJLVRRc0x0eGNR?oc=5",
+        "published_at": "2026-12-10T02:51:00+00:00",
+        "summary": "CBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：NYC subway attack suspect had previous assault, gun and burglary arrests, records show；Teen suspects in beating death of Brooklyn chef Jacky Liang have history of arrests；Cousin of Chinese chef killed in New York says family is struggling to accept his death。",
+        "related_headlines": [
+          "NYC subway attack suspect had previous assault, gun and burglary arrests, records show",
+          "Teen suspects in beating death of Brooklyn chef Jacky Liang have history of arrests",
+          "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
+          "Why two teens charged with murder in NY subway beating may face very different fates",
+          "'They beat him to death for nothing': Colleagues of subway attack victim recall a family man"
+        ],
+        "content_context": "NYC subway attack suspect had previous assault, gun and burglary arrests, records show - CBS News\n\nCBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：NYC subway attack suspect had previous assault, gun and burglary arrests, records show；Teen suspects in beating death of Brooklyn chef Jacky Liang have history of arrests；Cousin of Chinese chef killed in New York says family is struggling to accept his death。\n\nRelated coverage: NYC subway attack suspect had previous assault, gun and burglary arrests, records show\n\nRelated coverage: Teen suspects in beating death of Brooklyn chef Jacky Liang have history of arrests\n\nRelated coverage: Cousin of Chinese chef killed in New York says family is struggling to accept his death\n\nRelated coverage: Why two teens charged with murder in NY subway beating may face very different fates\n\nRelated coverage: 'They beat him to death for nothing': Colleagues of subway attack victim recall a family man",
+        "trend_score": 27.34,
+        "trend_breakdown": {
+          "freshness": 0.696,
+          "engagement": 0.0,
+          "topic_overlap": 0.143,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "The New York Times",
+        "category": "news",
+        "title": "Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVkx0WUljMnk2TTNFdHNQWFl5cGNtNl9FV1BTMndxdmhzb2FuTlNHRG5DNW1ydklDTXRpUEhZWEVuTWNBMldILTlGV1o0OGVCejBraklNbVVZUU1WTnBCTXB2dGZrcnkxUXh6Z3RhM1psOTM5dWlGZklBLXdhell6NlRYOHNpdnNo?oc=5",
+        "published_at": "2026-12-10T01:44:51+00:00",
+        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools；Trump administration withdraws American Bar Association’s authority to accredit law schools；Trump administration strips American Bar Association of law school accrediting power。",
+        "related_headlines": [
+          "Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools",
+          "Trump administration withdraws American Bar Association’s authority to accredit law schools",
+          "Trump administration strips American Bar Association of law school accrediting power",
+          "ABA Stripped of Law School Accreditation Authority",
+          "Trump administration removes American Bar Association as official accreditor of law schools"
+        ],
+        "content_context": "Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools；Trump administration withdraws American Bar Association’s authority to accredit law schools；Trump administration strips American Bar Association of law school accrediting power。\n\nRelated coverage: Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools\n\nRelated coverage: Trump administration withdraws American Bar Association’s authority to accredit law schools\n\nRelated coverage: Trump administration strips American Bar Association of law school accrediting power\n\nRelated coverage: ABA Stripped of Law School Accreditation Authority\n\nRelated coverage: Trump administration removes American Bar Association as official accreditor of law schools",
+        "trend_score": 27.09,
+        "trend_breakdown": {
+          "freshness": 0.65,
           "engagement": 0.0,
           "topic_overlap": 0.231,
           "source_weight": 0.8,
@@ -761,105 +800,79 @@
         "domains": []
       },
       {
-        "source": "BBC",
+        "source": "The New York Times",
         "category": "news",
-        "title": "Why two teens charged with murder in NY subway beating may face very different fates - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nVXltWXdnZFFPOUlWS2ZlcDVqVzlXanZvUVlHMEpLVDFDN25vT3I5cDIzY3lJTFZ4djlULWJSV2EzWHJObXhMM0ZYXzJvSkZ5QjhGaHR5UmRkWTA?oc=5",
-        "published_at": "2026-12-08T23:30:37+00:00",
-        "summary": "BBC 头条聚焦该事件，Google News 同时聚合到这些相关表述：Why two teens charged with murder in NY subway beating may face very different fates；Teenage boys face murder charges in death of Brooklyn chef. Just years apart in age, their fates could look very different；NYPD deploying 100 more officers into subway after beating death of Jacky Liang。",
+        "title": "Promise Keepers, an Evangelical Men’s Group, Fires Its Leader for Adultery - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcVZKbEkxR18weUZlci1CS21QRW9IQXEyWl81bmRYSzVDdVZ2czRjQnp4ekpBcXRuRjdhVjZOM3ZYdUFpZlFyMHhiN0tQV1BfLXVucndrS2E4MWkzbGg3M05xS1pDUDFTTXpjakFhMDVQMmJGeTR6bTlYcnB6NnBHbVpQVjBQUVk?oc=5",
+        "published_at": "2026-12-10T00:18:41+00:00",
+        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Promise Keepers, an Evangelical Men’s Group, Fires Its Leader for Adultery；Promise Keepers CEO removed for sexual misconduct；Promise Keepers says it fired CEO over ‘repeated misconduct’ with two people。",
         "related_headlines": [
-          "Why two teens charged with murder in NY subway beating may face very different fates",
-          "Teenage boys face murder charges in death of Brooklyn chef. Just years apart in age, their fates could look very different",
-          "NYPD deploying 100 more officers into subway after beating death of Jacky Liang",
-          "'They beat him to death for nothing': Colleagues of subway attack victim recall a family man",
-          "NYPD Deploying 100 More Officers to Patrol Subway After Deadly Attack on Brooklyn Chef"
+          "Promise Keepers, an Evangelical Men’s Group, Fires Its Leader for Adultery",
+          "Promise Keepers CEO removed for sexual misconduct",
+          "Promise Keepers says it fired CEO over ‘repeated misconduct’ with two people",
+          "CEO of evangelical group Promise Keepers fired for misconduct",
+          "CEO of evangelical group Promise Keepers departs over marital unfaithfulness, porn use"
         ],
-        "content_context": "Why two teens charged with murder in NY subway beating may face very different fates - BBC\n\nBBC 头条聚焦该事件，Google News 同时聚合到这些相关表述：Why two teens charged with murder in NY subway beating may face very different fates；Teenage boys face murder charges in death of Brooklyn chef. Just years apart in age, their fates could look very different；NYPD deploying 100 more officers into subway after beating death of Jacky Liang。\n\nRelated coverage: Why two teens charged with murder in NY subway beating may face very different fates\n\nRelated coverage: Teenage boys face murder charges in death of Brooklyn chef. Just years apart in age, their fates could look very different\n\nRelated coverage: NYPD deploying 100 more officers into subway after beating death of Jacky Liang\n\nRelated coverage: 'They beat him to death for nothing': Colleagues of subway attack victim recall a family man\n\nRelated coverage: NYPD Deploying 100 More Officers to Patrol Subway After Deadly Attack on Brooklyn Chef",
-        "trend_score": 25.64,
+        "content_context": "Promise Keepers, an Evangelical Men’s Group, Fires Its Leader for Adultery - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Promise Keepers, an Evangelical Men’s Group, Fires Its Leader for Adultery；Promise Keepers CEO removed for sexual misconduct；Promise Keepers says it fired CEO over ‘repeated misconduct’ with two people。\n\nRelated coverage: Promise Keepers, an Evangelical Men’s Group, Fires Its Leader for Adultery\n\nRelated coverage: Promise Keepers CEO removed for sexual misconduct\n\nRelated coverage: Promise Keepers says it fired CEO over ‘repeated misconduct’ with two people\n\nRelated coverage: CEO of evangelical group Promise Keepers fired for misconduct\n\nRelated coverage: CEO of evangelical group Promise Keepers departs over marital unfaithfulness, porn use",
+        "trend_score": 25.61,
         "trend_breakdown": {
-          "freshness": 0.712,
+          "freshness": 0.59,
           "engagement": 0.0,
-          "topic_overlap": 0.0,
+          "topic_overlap": 0.273,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
         "domains": []
       },
       {
-        "source": "Reuters",
+        "source": "The New York Times",
         "category": "news",
-        "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
-        "published_at": "2026-12-08T20:54:29+00:00",
-        "summary": "Reuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：Bessent says Iran's economy is collapsing as fresh sanctions target oil transport；Bessent tightens noose around Iran by targeting shadow oil network, as US military ramps up pressure, blockade；Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure。",
+        "title": "Before Iran War, Top Commander Pushed for More Planning in Secret Message - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU?oc=5",
+        "published_at": "2026-12-09T23:04:01+00:00",
+        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Before Iran War, Top Commander Pushed for More Planning in Secret Message；Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy；Israel predicted Iran’s regime would fall, CENTCOM chief warned of a more extreme regime。",
         "related_headlines": [
-          "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
-          "Bessent tightens noose around Iran by targeting shadow oil network, as US military ramps up pressure, blockade",
-          "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
-          "Iran war updates: US unveils new sanctions on Iran",
-          "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic"
+          "Before Iran War, Top Commander Pushed for More Planning in Secret Message",
+          "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy",
+          "Israel predicted Iran’s regime would fall, CENTCOM chief warned of a more extreme regime",
+          "There’s Still No Endgame for the War in Iran",
+          "Three Good Reasons Why the War in Iran Might End Soon"
         ],
-        "content_context": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters\n\nReuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：Bessent says Iran's economy is collapsing as fresh sanctions target oil transport；Bessent tightens noose around Iran by targeting shadow oil network, as US military ramps up pressure, blockade；Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure。\n\nRelated coverage: Bessent says Iran's economy is collapsing as fresh sanctions target oil transport\n\nRelated coverage: Bessent tightens noose around Iran by targeting shadow oil network, as US military ramps up pressure, blockade\n\nRelated coverage: Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure\n\nRelated coverage: Iran war updates: US unveils new sanctions on Iran\n\nRelated coverage: US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
-        "trend_score": 24.78,
+        "content_context": "Before Iran War, Top Commander Pushed for More Planning in Secret Message - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Before Iran War, Top Commander Pushed for More Planning in Secret Message；Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy；Israel predicted Iran’s regime would fall, CENTCOM chief warned of a more extreme regime。\n\nRelated coverage: Before Iran War, Top Commander Pushed for More Planning in Secret Message\n\nRelated coverage: Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy\n\nRelated coverage: Israel predicted Iran’s regime would fall, CENTCOM chief warned of a more extreme regime\n\nRelated coverage: There’s Still No Endgame for the War in Iran\n\nRelated coverage: Three Good Reasons Why the War in Iran Might End Soon",
+        "trend_score": 25.54,
         "trend_breakdown": {
-          "freshness": 0.604,
+          "freshness": 0.538,
           "engagement": 0.0,
-          "topic_overlap": 0.0,
-          "source_weight": 0.8,
-          "domain_weight": 1.14
-        },
-        "domains": [
-          "finance"
-        ]
-      },
-      {
-        "source": "The Independent",
-        "category": "news",
-        "title": "NATO chief responds to Trump’s threat to pull troops from Europe and end Ukraine aid - The Independent",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNWpoRzRjb2o2ZXhoczlZQWhoZFAxYVA4MG9kYVJhbUZIUTlDNWJ0X1Y0bUFheFN2SHYxR09aNVdjUnoweHNTT3lfRjdrMDQ5bGJ5SXE0QmRMTUxWVlZZZ1VaZE9BVHVwcndEV2RfYnIxdU5nYzBNUWpmTXlwbC1TajlqMWFRSDRRYVI2X0pJbmRTdk5Bamdhd0RMMXNVTDVjNEtmNmpMYk8?oc=5",
-        "published_at": "2026-12-08T20:44:00+00:00",
-        "summary": "The Independent 头条聚焦该事件，Google News 同时聚合到这些相关表述：NATO chief responds to Trump’s threat to pull troops from Europe and end Ukraine aid；See more headlines & perspectives on Google News。",
-        "related_headlines": [
-          "NATO chief responds to Trump’s threat to pull troops from Europe and end Ukraine aid",
-          "See more headlines & perspectives on Google News"
-        ],
-        "content_context": "NATO chief responds to Trump’s threat to pull troops from Europe and end Ukraine aid - The Independent\n\nThe Independent 头条聚焦该事件，Google News 同时聚合到这些相关表述：NATO chief responds to Trump’s threat to pull troops from Europe and end Ukraine aid；See more headlines & perspectives on Google News。\n\nRelated coverage: NATO chief responds to Trump’s threat to pull troops from Europe and end Ukraine aid\n\nRelated coverage: See more headlines & perspectives on Google News",
-        "trend_score": 21.47,
-        "trend_breakdown": {
-          "freshness": 0.596,
-          "engagement": 0.0,
-          "topic_overlap": 0.0,
+          "topic_overlap": 0.385,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
         "domains": []
       },
       {
-        "source": "Bloomberg.com",
+        "source": "Los Angeles Times",
         "category": "news",
-        "title": "Zohran Mamdani Seeks $8 Billion Tax Hike on Wall Street and NY’s Rich - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUmpvNTJNYmR3X0dhQ0dhX0YteDIwcFM2UjUtSTc3b0pPSFEwTWppYjZia3c2QjNET2lYX2hpbW10cDBSX1U3T0d1ZjBQcHpuVlRwOURZcXFNUWhOVzVkOUNqY09MRjFRRC1vYzVwdjhMN21yS3ZwTmNPOF9kY3BiMWoyN0ZtRmFWak1JVFlpWFZHcFNBQ3dzQzE4STFfR2VqcGItVnZGb05yM0IzeFloQ2hn?oc=5",
-        "published_at": "2026-12-08T17:45:03+00:00",
-        "summary": "Bloomberg.com 头条聚焦该事件，Google News 同时聚合到这些相关表述：Zohran Mamdani Seeks $8 Billion Tax Hike on Wall Street and NY’s Rich；Mamdani warns billionaires like Bezos and Musk are ‘terrified’ as he pushes $8B ‘tax the rich’ hike；Mamdani tax plan: NYC mayor proposes hike on rich during Brooklyn rally。",
+        "title": "César Chávez accused of rape and sexual misconduct involving children in two new lawsuits - Los Angeles Times",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcmFRbGhrNWc1QU02U1lsNkVNVkctZERmX1BuVHJYLTJ3dzdTR2Y5M2VMZXB0UXhadXlPSzlLWEh3MnZwbkFfMXFJMWRDaDItWi1QUFVSNGJtSTJOOHcyY0dYLW0zeWw3LW4wZzljT3JnVWVKNWh0aEJYVVBLWWp2UnlyVy05cFVwSmFUZzZB?oc=5",
+        "published_at": "2026-12-10T00:52:26+00:00",
+        "summary": "Los Angeles Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：César Chávez accused of rape and sexual misconduct involving children in two new lawsuits；Cesar Chavez accused of sexually assaulting children in new lawsuits；More sex abuse survivors sue groups for allegedly covering for César Chavez。",
         "related_headlines": [
-          "Zohran Mamdani Seeks $8 Billion Tax Hike on Wall Street and NY’s Rich",
-          "Mamdani warns billionaires like Bezos and Musk are ‘terrified’ as he pushes $8B ‘tax the rich’ hike",
-          "Mamdani tax plan: NYC mayor proposes hike on rich during Brooklyn rally",
-          "Hochul wants to raise taxes. Mamdani’s allies say she isn’t going far enough.",
-          "Zohran Mamdani Unveils 'Tax The Rich' Proposal. Here’s How It Would Work"
+          "César Chávez accused of rape and sexual misconduct involving children in two new lawsuits",
+          "Cesar Chavez accused of sexually assaulting children in new lawsuits",
+          "More sex abuse survivors sue groups for allegedly covering for César Chavez",
+          "Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls",
+          "Cesar Chavez faces new allegations of sexual abuse involving children"
         ],
-        "content_context": "Zohran Mamdani Seeks $8 Billion Tax Hike on Wall Street and NY’s Rich - Bloomberg.com\n\nBloomberg.com 头条聚焦该事件，Google News 同时聚合到这些相关表述：Zohran Mamdani Seeks $8 Billion Tax Hike on Wall Street and NY’s Rich；Mamdani warns billionaires like Bezos and Musk are ‘terrified’ as he pushes $8B ‘tax the rich’ hike；Mamdani tax plan: NYC mayor proposes hike on rich during Brooklyn rally。\n\nRelated coverage: Zohran Mamdani Seeks $8 Billion Tax Hike on Wall Street and NY’s Rich\n\nRelated coverage: Mamdani warns billionaires like Bezos and Musk are ‘terrified’ as he pushes $8B ‘tax the rich’ hike\n\nRelated coverage: Mamdani tax plan: NYC mayor proposes hike on rich during Brooklyn rally\n\nRelated coverage: Hochul wants to raise taxes. Mamdani’s allies say she isn’t going far enough.\n\nRelated coverage: Zohran Mamdani Unveils 'Tax The Rich' Proposal. Here’s How It Would Work",
-        "trend_score": 19.38,
+        "content_context": "César Chávez accused of rape and sexual misconduct involving children in two new lawsuits - Los Angeles Times\n\nLos Angeles Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：César Chávez accused of rape and sexual misconduct involving children in two new lawsuits；Cesar Chavez accused of sexually assaulting children in new lawsuits；More sex abuse survivors sue groups for allegedly covering for César Chavez。\n\nRelated coverage: César Chávez accused of rape and sexual misconduct involving children in two new lawsuits\n\nRelated coverage: Cesar Chavez accused of sexually assaulting children in new lawsuits\n\nRelated coverage: More sex abuse survivors sue groups for allegedly covering for César Chavez\n\nRelated coverage: Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls\n\nRelated coverage: Cesar Chavez faces new allegations of sexual abuse involving children",
+        "trend_score": 24.38,
         "trend_breakdown": {
-          "freshness": 0.472,
+          "freshness": 0.614,
           "engagement": 0.0,
-          "topic_overlap": 0.0,
+          "topic_overlap": 0.143,
           "source_weight": 0.8,
-          "domain_weight": 1.14
+          "domain_weight": 1.0
         },
-        "domains": [
-          "finance"
-        ]
+        "domains": []
       }
     ]
   },
@@ -867,153 +880,27 @@
     {
       "source": "github-trending",
       "category": "github_trending",
-      "title": "rohitg00/ai-engineering-from-scratch",
-      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "author": "rohitg00",
-      "summary": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-      "published_at": "2026-12-09T06:25:03.705363+00:00",
+      "title": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "author": "hindsightai",
+      "summary": "Hindsight: Agent Memory That Learns",
+      "published_at": "2026-12-10T10:08:38.526544+00:00",
       "language": "Python",
-      "score": 219,
-      "comment_count": 14906,
-      "total_stars": 82562,
+      "score": 1573,
+      "comment_count": 8285,
+      "total_stars": 68939,
       "built_by": [
-        "rohitg00",
-        "github-actions",
+        "nicoloboschi",
+        "benfrank241",
+        "cdbartholomew",
         "claude",
-        "abhinav-m22",
-        "jkhandebharad"
+        "r266-tech"
       ],
-      "content_context": "Learn AI Engineering! Learn it. Build it. Ship it for others.\n\nLanguage: Python\n\nStars today: 219\n\nTotal stars: 82562\n\nBuilt by: rohitg00, github-actions, claude, abhinav-m22, jkhandebharad",
-      "trend_score": 86.85,
+      "content_context": "Hindsight: Agent Memory That Learns\n\nLanguage: Python\n\nStars today: 1573\n\nTotal stars: 68939\n\nBuilt by: nicoloboschi, benfrank241, cdbartholomew, claude, r266-tech",
+      "trend_score": 86.84,
       "trend_breakdown": {
         "freshness": 1.0,
         "engagement": 1.0,
-        "topic_overlap": 0.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "author": "thesysdev",
-      "summary": "The Open Standard for Generative UI",
-      "published_at": "2026-12-09T06:25:03.705363+00:00",
-      "language": "TypeScript",
-      "score": 1187,
-      "comment_count": 1699,
-      "total_stars": 21744,
-      "built_by": [
-        "i-subham23",
-        "AbhinRustagi",
-        "claude",
-        "ankit-thesys",
-        "zahlekhan"
-      ],
-      "content_context": "The Open Standard for Generative UI\n\nLanguage: TypeScript\n\nStars today: 1187\n\nTotal stars: 21744\n\nBuilt by: i-subham23, AbhinRustagi, claude, ankit-thesys, zahlekhan",
-      "trend_score": 86.7,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.996,
-        "topic_overlap": 0.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "author": "RinDig",
-      "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "published_at": "2026-12-09T06:25:03.705363+00:00",
-      "language": "Python",
-      "score": 1709,
-      "comment_count": 983,
-      "total_stars": 10208,
-      "built_by": [
-        "RinDig",
-        "claude",
-        "cursoragent"
-      ],
-      "content_context": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one\n\nLanguage: Python\n\nStars today: 1709\n\nTotal stars: 10208\n\nBuilt by: RinDig, claude, cursoragent",
-      "trend_score": 86.49,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.991,
-        "topic_overlap": 0.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "author": "ChromeDevTools",
-      "summary": "Chrome DevTools for coding agents",
-      "published_at": "2026-12-09T06:25:03.705363+00:00",
-      "language": "TypeScript",
-      "score": 398,
-      "comment_count": 5265,
-      "total_stars": 62390,
-      "built_by": [
-        "OrKoN",
-        "dependabot",
-        "Lightning00Blade",
-        "yulunz",
-        "browser-automation-bot"
-      ],
-      "content_context": "Chrome DevTools for coding agents\n\nLanguage: TypeScript\n\nStars today: 398\n\nTotal stars: 62390\n\nBuilt by: OrKoN, dependabot, Lightning00Blade, yulunz, browser-automation-bot",
-      "trend_score": 86.16,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.982,
-        "topic_overlap": 0.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "nodejs/node",
-      "url": "https://github.com/nodejs/node",
-      "author": "nodejs",
-      "summary": "Node.js JavaScript runtime ✨🐢🚀✨",
-      "published_at": "2026-12-09T06:25:03.705363+00:00",
-      "language": "JavaScript",
-      "score": 45,
-      "comment_count": 38000,
-      "total_stars": 123771,
-      "built_by": [
-        "Trott",
-        "ry",
-        "bnoordhuis",
-        "addaleax",
-        "isaacs"
-      ],
-      "content_context": "Node.js JavaScript runtime ✨🐢🚀✨\n\nLanguage: JavaScript\n\nStars today: 45\n\nTotal stars: 123771\n\nBuilt by: Trott, ry, bnoordhuis, addaleax, isaacs",
-      "trend_score": 84.47,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.938,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1029,22 +916,22 @@
       "url": "https://github.com/ruvnet/ruflo",
       "author": "ruvnet",
       "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "published_at": "2026-12-09T06:25:03.705363+00:00",
+      "published_at": "2026-12-10T10:08:38.526544+00:00",
       "language": "TypeScript",
-      "score": 129,
-      "comment_count": 9870,
-      "total_stars": 83512,
+      "score": 465,
+      "comment_count": 9896,
+      "total_stars": 83970,
       "built_by": [
         "ruvnet",
         "claude",
         "rudycelekli",
         "proffesor-for-testing"
       ],
-      "content_context": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated\n\nLanguage: TypeScript\n\nStars today: 129\n\nTotal stars: 83512\n\nBuilt by: ruvnet, claude, rudycelekli, proffesor-for-testing",
-      "trend_score": 84.36,
+      "content_context": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated\n\nLanguage: TypeScript\n\nStars today: 465\n\nTotal stars: 83970\n\nBuilt by: ruvnet, claude, rudycelekli, proffesor-for-testing",
+      "trend_score": 84.04,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.935,
+        "engagement": 0.926,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1056,27 +943,27 @@
     {
       "source": "github-trending",
       "category": "github_trending",
-      "title": "elastic/elasticsearch",
-      "url": "https://github.com/elastic/elasticsearch",
-      "author": "elastic",
-      "summary": "Free and Open Source, Distributed, RESTful Search Engine",
-      "published_at": "2026-12-09T06:25:03.705363+00:00",
-      "language": "Java",
-      "score": 18,
-      "comment_count": 26180,
-      "total_stars": 79146,
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "author": "magnitudedev",
+      "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "published_at": "2026-12-10T10:08:38.526544+00:00",
+      "language": "Rust",
+      "score": 1598,
+      "comment_count": 1287,
+      "total_stars": 15564,
       "built_by": [
-        "elasticsearchmachine",
-        "kimchy",
-        "martijnvg",
-        "nik9000",
-        "s1monw"
+        "anerli",
+        "thrgreenwald",
+        "github-actions",
+        "claude",
+        "ambikeesshh"
       ],
-      "content_context": "Free and Open Source, Distributed, RESTful Search Engine\n\nLanguage: Java\n\nStars today: 18\n\nTotal stars: 79146\n\nBuilt by: elasticsearchmachine, kimchy, martijnvg, nik9000, s1monw",
-      "trend_score": 81.04,
+      "content_context": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.\n\nLanguage: Rust\n\nStars today: 1598\n\nTotal stars: 15564\n\nBuilt by: anerli, thrgreenwald, github-actions, claude, ambikeesshh",
+      "trend_score": 83.0,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.847,
+        "engagement": 0.899,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1088,27 +975,27 @@
     {
       "source": "github-trending",
       "category": "github_trending",
-      "title": "helm/helm",
-      "url": "https://github.com/helm/helm",
-      "author": "helm",
-      "summary": "The Kubernetes Package Manager",
-      "published_at": "2026-12-09T06:25:03.705363+00:00",
-      "language": "Go",
-      "score": 23,
-      "comment_count": 7994,
-      "total_stars": 30779,
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "author": "unslothai",
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "published_at": "2026-12-10T10:08:38.526544+00:00",
+      "language": "Python",
+      "score": 344,
+      "comment_count": 7990,
+      "total_stars": 83061,
       "built_by": [
-        "technosophos",
-        "adamreese",
-        "mattfarina",
-        "dependabot",
-        "gjenkins8"
+        "danielhanchen",
+        "pre-commit-ci",
+        "shimmyshimmer",
+        "NilayYadav",
+        "rolandtannous"
       ],
-      "content_context": "The Kubernetes Package Manager\n\nLanguage: Go\n\nStars today: 23\n\nTotal stars: 30779\n\nBuilt by: technosophos, adamreese, mattfarina, dependabot, gjenkins8",
-      "trend_score": 78.96,
+      "content_context": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.\n\nLanguage: Python\n\nStars today: 344\n\nTotal stars: 83061\n\nBuilt by: danielhanchen, pre-commit-ci, shimmyshimmer, NilayYadav, rolandtannous",
+      "trend_score": 82.81,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.793,
+        "engagement": 0.894,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1120,59 +1007,187 @@
     {
       "source": "github-trending",
       "category": "github_trending",
-      "title": "prettier/prettier",
-      "url": "https://github.com/prettier/prettier",
-      "author": "prettier",
-      "summary": "Prettier is an opinionated code formatter.",
-      "published_at": "2026-12-09T06:25:03.705363+00:00",
-      "language": "JavaScript",
-      "score": 19,
-      "comment_count": 5122,
-      "total_stars": 52754,
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "author": "BitterSecurity",
+      "summary": "Autonomous Hacking Agent for Red Team",
+      "published_at": "2026-12-10T10:08:38.526544+00:00",
+      "language": "Python",
+      "score": 601,
+      "comment_count": 1924,
+      "total_stars": 10331,
       "built_by": [
-        "fisker",
-        "renovate",
-        "dependabot",
-        "vjeux",
-        "sosukesuzuki"
-      ],
-      "content_context": "Prettier is an opinionated code formatter.\n\nLanguage: JavaScript\n\nStars today: 19\n\nTotal stars: 52754\n\nBuilt by: fisker, renovate, dependabot, vjeux, sosukesuzuki",
-      "trend_score": 77.4,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.751,
-        "topic_overlap": 0.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "fluxcd/flux2",
-      "url": "https://github.com/fluxcd/flux2",
-      "author": "fluxcd",
-      "summary": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
-      "published_at": "2026-12-09T06:25:03.705363+00:00",
-      "language": "Go",
-      "score": 13,
-      "comment_count": 867,
-      "total_stars": 8752,
-      "built_by": [
-        "stefanprodan",
-        "hiddeco",
-        "matheuscscp",
-        "fluxcdbot",
+        "PurpleCHOIms",
+        "NetVar1337",
+        "claude",
+        "ChazyTheBest",
         "dependabot"
       ],
-      "content_context": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.\n\nLanguage: Go\n\nStars today: 13\n\nTotal stars: 8752\n\nBuilt by: stefanprodan, hiddeco, matheuscscp, fluxcdbot, dependabot",
-      "trend_score": 72.24,
+      "content_context": "Autonomous Hacking Agent for Red Team\n\nLanguage: Python\n\nStars today: 601\n\nTotal stars: 10331\n\nBuilt by: PurpleCHOIms, NetVar1337, claude, ChazyTheBest, dependabot",
+      "trend_score": 81.3,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.616,
+        "engagement": 0.854,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "author": "PurpleDoubleD",
+      "summary": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "published_at": "2026-12-10T10:08:38.526544+00:00",
+      "language": "TypeScript",
+      "score": 504,
+      "comment_count": 979,
+      "total_stars": 6757,
+      "built_by": [
+        "claude",
+        "PurpleDoubleD",
+        "Kizerfluid",
+        "dependabot",
+        "dorengstearns"
+      ],
+      "content_context": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.\n\nLanguage: TypeScript\n\nStars today: 504\n\nTotal stars: 6757\n\nBuilt by: claude, PurpleDoubleD, Kizerfluid, dependabot, dorengstearns",
+      "trend_score": 79.43,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.805,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "author": "ethanplusai",
+      "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "published_at": "2026-12-10T10:08:38.526544+00:00",
+      "language": "Python",
+      "score": 264,
+      "comment_count": 2036,
+      "total_stars": 10140,
+      "built_by": [
+        "ethanplusai",
+        "claude",
+        "gabrielaoimevbore-beep",
+        "thekasyap",
+        "xiaoheiai4719-collab"
+      ],
+      "content_context": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.\n\nLanguage: Python\n\nStars today: 264\n\nTotal stars: 10140\n\nBuilt by: ethanplusai, claude, gabrielaoimevbore-beep, thekasyap, xiaoheiai4719-collab",
+      "trend_score": 79.28,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.801,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "author": "langbot-app",
+      "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "published_at": "2026-12-10T10:08:38.526544+00:00",
+      "language": "Python",
+      "score": 265,
+      "comment_count": 1978,
+      "total_stars": 21022,
+      "built_by": [
+        "RockChinQ",
+        "huanghuoguoguo",
+        "multica-agent",
+        "claude",
+        "dadachann"
+      ],
+      "content_context": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica\n\nLanguage: Python\n\nStars today: 265\n\nTotal stars: 21022\n\nBuilt by: RockChinQ, huanghuoguoguo, multica-agent, claude, dadachann",
+      "trend_score": 79.23,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.799,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "author": "rancher",
+      "summary": "Complete container management platform",
+      "published_at": "2026-12-10T10:08:38.526544+00:00",
+      "language": "Go",
+      "score": 169,
+      "comment_count": 3281,
+      "total_stars": 26425,
+      "built_by": [
+        "ibuildthecloud",
+        "kinarashah",
+        "dramich",
+        "jakefhyde",
+        "jiaqiluo"
+      ],
+      "content_context": "Complete container management platform\n\nLanguage: Go\n\nStars today: 169\n\nTotal stars: 26425\n\nBuilt by: ibuildthecloud, kinarashah, dramich, jakefhyde, jiaqiluo",
+      "trend_score": 79.11,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.797,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "author": "mksglu",
+      "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "published_at": "2026-12-10T10:08:38.526544+00:00",
+      "language": "JavaScript",
+      "score": 114,
+      "comment_count": 2448,
+      "total_stars": 35597,
+      "built_by": [
+        "mksglu",
+        "claude",
+        "github-actions",
+        "ipedro",
+        "ousamabenyounes"
+      ],
+      "content_context": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\n\nLanguage: JavaScript\n\nStars today: 114\n\nTotal stars: 35597\n\nBuilt by: mksglu, claude, github-actions, ipedro, ousamabenyounes",
+      "trend_score": 77.48,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.754,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1184,129 +1199,146 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "Ask HN: What platform you use to launch your ideas?",
-      "url": "https://news.ycombinator.com/item?id=50819106",
-      "author": "sahil423",
+      "title": "Developer creates deliberately vulnerable website filled with 600M AI records",
+      "url": "https://www.techspot.com/news/114827-japanese-developer-creates-deliberately-vulnerable-website-filled-600.html",
+      "author": "girish_r",
       "score": 1,
       "comment_count": 0,
-      "published_at": "2026-12-09T06:23:37+00:00",
-      "summary": null,
-      "comment_highlights": [],
-      "linked_context": {},
-      "content_context": "I have been building in that domain so what things you would love to see in a launch directory or a platform .",
-      "trend_score": 49.71,
-      "trend_breakdown": {
-        "freshness": 0.999,
-        "engagement": 0.053,
-        "topic_overlap": 0.0,
-        "source_weight": 0.9,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "hacker-news",
-      "category": "hacker_news",
-      "title": "The only thing safe in the world is the Epstein files",
-      "url": "https://news.ycombinator.com/item?id=50819100",
-      "author": "metaworkers11",
-      "score": 1,
-      "comment_count": 0,
-      "published_at": "2026-12-09T06:22:49+00:00",
-      "summary": null,
-      "comment_highlights": [],
-      "linked_context": {},
-      "content_context": "Everything is compromised",
-      "trend_score": 49.68,
-      "trend_breakdown": {
-        "freshness": 0.998,
-        "engagement": 0.053,
-        "topic_overlap": 0.0,
-        "source_weight": 0.9,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "hacker-news",
-      "category": "hacker_news",
-      "title": "Buster Keaton Interview in his House (1964)",
-      "url": "https://www.youtube.com/watch?v=pHJ_Kwff9Pk",
-      "author": "thomassmith65",
-      "score": 1,
-      "comment_count": 0,
-      "published_at": "2026-12-09T06:16:59+00:00",
-      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "published_at": "2026-12-10T10:00:19+00:00",
+      "summary": "The WordPress website created by Japanese artist Sogen Handa includes security vulnerabilities to entice hackers into seeking unauthorized access. There's even a live map that displays incoming...",
       "comment_highlights": [],
       "linked_context": {
-        "resolved_url": "https://www.youtube.com/watch?v=pHJ_Kwff9Pk",
-        "page_title": "- YouTube",
-        "page_description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-        "page_excerpt": null
+        "resolved_url": "https://www.techspot.com/news/114827-japanese-developer-creates-deliberately-vulnerable-website-filled-600.html",
+        "page_title": "Japanese developer creates deliberately vulnerable website filled with 600 million AI-generated records to mess with hackers",
+        "page_description": "The WordPress website created by Japanese artist Sogen Handa includes security vulnerabilities to entice hackers into seeking unauthorized access. There's even a live map that displays incoming...",
+        "page_excerpt": "Winners & losers: On one of the rare occasions when AI has been used for good, a Japanese web developer is fighting back against hackers by creating an intentionally vulnerable website and filling it with 600 million AI-generated personal records. The idea is that by flooding the market with fake data, the real stolen data could become worthless as buyers start to question its authenticity.\n\nThe WordPress website created by Japanese artist Sogen Handa includes security vulnerabilities to entice hackers into seeking unauthorized access. There's even a live map that displays incoming connections and attempted attacks, letting viewers see the action in real time.\n\nSuccessful attackers might think they've hit a trove of data, but the 600 million records hosted by the site are all AI-generated. To put that number in perspective, Japanese companies have faced potential breaches affecting more than 600 million personal records this year, according to the Financial Times."
       },
-      "content_context": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "trend_score": 44.94,
+      "content_context": "The WordPress website created by Japanese artist Sogen Handa includes security vulnerabilities to entice hackers into seeking unauthorized access. There's even a live map that displays incoming...\n\nWinners & losers: On one of the rare occasions when AI has been used for good, a Japanese web developer is fighting back against hackers by creating an intentionally vulnerable website and filling it with 600 million AI-generated personal records. The idea is that by flooding the market with fake data, the real stolen data could become worthless as buyers start to question its authenticity. The WordPress website created by Japanese artist Sogen Handa includes security vulnerabilities to entice hackers into seeking unauthorized access. There's even a live map that displays incoming connections and attempted attacks, letting viewers see the action in real time. Successful attackers might think they've hit a trove of data, but the 600 million records hosted by the site are all AI-generated. To put that number in perspective, Japanese companies have faced potential breaches affecting more than 600 million personal records this year, according to the Financial Times.",
+      "trend_score": 51.93,
       "trend_breakdown": {
         "freshness": 0.994,
-        "engagement": 0.053,
-        "topic_overlap": 0.167,
+        "engagement": 0.048,
+        "topic_overlap": 0.125,
         "source_weight": 0.9,
-        "domain_weight": 1.0
+        "domain_weight": 1.18
       },
-      "domains": []
+      "domains": [
+        "technology"
+      ]
     },
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "Tensordyne is making AI more efficient using logarithms",
-      "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-      "author": "JumpCrisscross",
+      "title": "Broadcom thinks AI labs can't afford to run GPUs custom chips are more efficient",
+      "url": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
+      "author": "beardyw",
       "score": 1,
       "comment_count": 0,
-      "published_at": "2026-12-09T06:11:44+00:00",
-      "summary": "But is compute efficiency the thing that matters?",
+      "published_at": "2026-12-10T10:02:10+00:00",
+      "summary": "Meanwhile, VMware users aren’t rushing for on-prem AI",
       "comment_highlights": [],
       "linked_context": {
-        "resolved_url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-        "page_title": "Tensordyne is making AI compute more efficient with new math.",
-        "page_description": "But is compute efficiency the thing that matters?",
-        "page_excerpt": "Most AI chip companies are focusing on speeding up generative AI workloads by changing the memory hierarchy. Groq achieved ultra-low-latency at a high cost by using super-fast but expensive SRAM memory, rather than the slower but more cost-effective high-bandwidth memory (HBM) that Nvidia relies on. Cerebras is using wafer-scale processing to take that idea even further, with each wafer providi...\n\nTensordyne is approaching AI chips differently. They’re using a different kind of number system based on logarithms that allows them to multiply numbers more efficiently than chips using conventional floating point math. But translating more efficient multipliers into better performance on real AI workloads is hard. Today on the blog, we’re looking at Tensordyne’s unique technology, how it posi...\n\nThanks for reading zach's tech blog! Subscribe for free to receive new posts and support my work."
+        "resolved_url": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
+        "page_title": "Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient",
+        "page_description": "Meanwhile, VMware users aren’t rushing for on-prem AI",
+        "page_excerpt": "Broadcom thinks AI model makers increasingly can’t afford to run general purpose GPUs, because custom silicon pays for itself by being more efficient.\n\nCEO Hock Tan’s thesis is that general-purpose GPUs sometimes perform useless operations when running some AI workloads.\n\nSpeaking on Broadcom’s Q4 earnings call, Tan said training a model can involve a lot of matrix multiplications, which when used for mixture of experts models means “a lot of these matrix multipliers will have zeros.”"
       },
-      "content_context": "But is compute efficiency the thing that matters?\n\nMost AI chip companies are focusing on speeding up generative AI workloads by changing the memory hierarchy. Groq achieved ultra-low-latency at a high cost by using super-fast but expensive SRAM memory, rather than the slower but more cost-effective high-bandwidth memory (HBM) that Nvidia relies on. Cerebras is using wafer-scale processing to take that idea even further, with each wafer providi... Tensordyne is approaching AI chips differently. They’re using a different kind of number system based on logarithms that allows them to multiply numbers more efficiently than chips using conventional floating point math. But translating more efficient multipliers into better performance on real AI workloads is hard. Today on the blog, we’re looking at Tensordyne’s unique technology, how it posi... Thanks for reading zach's tech blog! Subscribe for free to receive new posts and support my work.",
-      "trend_score": 44.79,
+      "content_context": "Meanwhile, VMware users aren’t rushing for on-prem AI\n\nBroadcom thinks AI model makers increasingly can’t afford to run general purpose GPUs, because custom silicon pays for itself by being more efficient. CEO Hock Tan’s thesis is that general-purpose GPUs sometimes perform useless operations when running some AI workloads. Speaking on Broadcom’s Q4 earnings call, Tan said training a model can involve a lot of matrix multiplications, which when used for mixture of experts models means “a lot of these matrix multipliers will have zeros.”",
+      "trend_score": 51.27,
       "trend_breakdown": {
-        "freshness": 0.991,
-        "engagement": 0.053,
-        "topic_overlap": 0.167,
+        "freshness": 0.995,
+        "engagement": 0.048,
+        "topic_overlap": 0.091,
         "source_weight": 0.9,
-        "domain_weight": 1.0
+        "domain_weight": 1.18
       },
-      "domains": []
+      "domains": [
+        "technology"
+      ]
     },
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "Sleep timing is associated with lunar gravity",
-      "url": "https://www.pnas.org/doi/10.1073/pnas.2612981123",
-      "author": "isoprophlex",
-      "score": 2,
-      "comment_count": 1,
-      "published_at": "2026-12-09T06:13:53+00:00",
-      "summary": "Seems incredible, something like astrology, but there appears to be a relationship between lunar (and solar) gravity experienced on earth and sleep..!",
-      "comment_highlights": [
-        "Seems incredible, something like astrology, but there appears to be a relationship between lunar (and solar) gravity experienced on earth and sleep..!"
-      ],
-      "linked_context": {},
-      "content_context": "HN comment: Seems incredible, something like astrology, but there appears to be a relationship between lunar (and solar) gravity experienced on earth and sleep..!",
-      "trend_score": 44.16,
+      "title": "Nvidia cuts Jensen Huang's salary to $1 as it acknowledges broader probes",
+      "url": "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779",
+      "author": "girish_r",
+      "score": 3,
+      "comment_count": 0,
+      "published_at": "2026-12-10T09:58:21+00:00",
+      "summary": "In a delayed financial report, the scandal-plagued AI chip giant said it may need to change its business practices.",
+      "comment_highlights": [],
+      "linked_context": {
+        "resolved_url": "https://www.nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779",
+        "page_title": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes",
+        "page_description": "In a delayed financial report, the scandal-plagued AI chip giant said it may need to change its business practices.",
+        "page_excerpt": "Nvidia acknowledged a broader swath of probes into its business and said it had cut CEO Jensen Huang’s salary to $1, according to securities filings Wednesday.\n\nThe company, whose chips are at the center of the AI boom, said Huang “forfeited all equity awards that were unvested, valued at approximately $189 million,” based on its closing stock price Nov. 11. Nvidia also said it may have to change its business practices.\n\nDespite the salary cut, Huang still owns more Nvidia shares than any other individual, excluding large funds. That stake is worth about $108 billion as of Wednesday night."
+      },
+      "content_context": "In a delayed financial report, the scandal-plagued AI chip giant said it may need to change its business practices.\n\nNvidia acknowledged a broader swath of probes into its business and said it had cut CEO Jensen Huang’s salary to $1, according to securities filings Wednesday. The company, whose chips are at the center of the AI boom, said Huang “forfeited all equity awards that were unvested, valued at approximately $189 million,” based on its closing stock price Nov. 11. Nvidia also said it may have to change its business practices. Despite the salary cut, Huang still owns more Nvidia shares than any other individual, excluding large funds. That stake is worth about $108 billion as of Wednesday night.",
+      "trend_score": 50.98,
       "trend_breakdown": {
-        "freshness": 0.992,
-        "engagement": 0.126,
+        "freshness": 0.993,
+        "engagement": 0.095,
         "topic_overlap": 0.0,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "BM-DOS: DOSBox on Bare Metal Raspberry Pi",
+      "url": "https://github.com/mmoroca/baremetaldos",
+      "author": "CTOSian",
+      "score": 1,
+      "comment_count": 0,
+      "published_at": "2026-12-10T10:07:16+00:00",
+      "summary": "BM-DOS: DOSBox on bare metal Raspberry Pi. Contribute to mmoroca/baremetaldos development by creating an account on GitHub.",
+      "comment_highlights": [],
+      "linked_context": {
+        "resolved_url": "https://github.com/mmoroca/baremetaldos",
+        "page_title": "GitHub - mmoroca/baremetaldos: BM-DOS: DOSBox on bare metal Raspberry Pi.",
+        "page_description": "BM-DOS: DOSBox on bare metal Raspberry Pi. Contribute to mmoroca/baremetaldos development by creating an account on GitHub.",
+        "page_excerpt": "DOSBox on bare metal Raspberry Pi — with native Ethernet/Wi-Fi IPX LAN multiplayer and a built-in BIOS Setup.\n\nBM-DOS turns a Raspberry Pi into a period-correct DOS machine. There is no Linux, no desktop and no window manager: the Pi boots straight into the DOSBox command prompt, and DOS programs run on it. The same source tree builds for the Pi 3, the Pi 4 family (including the 400 and the CM4) and the Pi 5.\n\nBuilt for classic DOS LAN gaming over IPX: BM-DOS brings up Ethernet or Wi-Fi in the background (DHCP or static IP) and implements full IPX-over-UDP networking ( IPXNET STARTSERVER / IPXNET CONNECT ), so multiple bare-metal Raspberry Pis — or Pis alongside PCs running DOSBox — can join classic LAN matches such as DOOM ( IPXSETUP.EXE ) straight from the DOS prompt. Every setting, from Wi-Fi cred..."
+      },
+      "content_context": "BM-DOS: DOSBox on bare metal Raspberry Pi. Contribute to mmoroca/baremetaldos development by creating an account on GitHub.\n\nDOSBox on bare metal Raspberry Pi — with native Ethernet/Wi-Fi IPX LAN multiplayer and a built-in BIOS Setup. BM-DOS turns a Raspberry Pi into a period-correct DOS machine. There is no Linux, no desktop and no window manager: the Pi boots straight into the DOSBox command prompt, and DOS programs run on it. The same source tree builds for the Pi 3, the Pi 4 family (including the 400 and the CM4) and the Pi 5. Built for classic DOS LAN gaming over IPX: BM-DOS brings up Ethernet or Wi-Fi in the background (DHCP or static IP) and implements full IPX-over-UDP networking ( IPXNET STARTSERVER / IPXNET CONNECT ), so multiple bare-metal Raspberry Pis — or Pis alongside PCs running DOSBox — can join classic LAN matches such as DOOM ( IPXSETUP.EXE ) straight from the DOS prompt. Every setting, from Wi-Fi cred...",
+      "trend_score": 49.51,
+      "trend_breakdown": {
+        "freshness": 0.999,
+        "engagement": 0.048,
+        "topic_overlap": 0.0,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "Taking statins in your fifties has lifelong heart benefits",
+      "url": "https://www.thetimes.com/uk/healthcare/article/statins-mid-life-lifelong-heart-benefits-3gr83sfsx",
+      "author": "petethomas",
+      "score": 1,
+      "comment_count": 0,
+      "published_at": "2026-12-10T09:54:18+00:00",
+      "summary": "Men who took the anti-cholesterol medication for five years in middle age were 20 per cent less likely to go on to have a heart attack, a study finds",
+      "comment_highlights": [],
+      "linked_context": {
+        "resolved_url": "https://www.thetimes.com/uk/healthcare/article/statins-mid-life-lifelong-heart-benefits-3gr83sfsx",
+        "page_title": "Taking statins in your fifties has lifelong heart benefits",
+        "page_description": "Men who took the anti-cholesterol medication for five years in middle age were 20 per cent less likely to go on to have a heart attack, a study finds",
+        "page_excerpt": null
+      },
+      "content_context": "Men who took the anti-cholesterol medication for five years in middle age were 20 per cent less likely to go on to have a heart attack, a study finds",
+      "trend_score": 43.84,
+      "trend_breakdown": {
+        "freshness": 0.99,
+        "engagement": 0.048,
+        "topic_overlap": 0.125,
         "source_weight": 0.9,
         "domain_weight": 1.0
       },
@@ -1317,162 +1349,144 @@
     "Reddit fetch failed: all subreddit fetches failed: r/technology: 403 Client Error: Blocked for url: https://api.reddit.com/r/technology/hot?limit=20&raw_json=1; r/worldnews: 403 Client Error: Blocked for url: https://api.reddit.com/r/worldnews/hot?limit=20&raw_json=1; r/artificial: 403 Client Error: Blocked for url: https://api.reddit.com/r/artificial/hot?limit=20&raw_json=1"
   ],
   "summary": {
-    "overview": "今日AI领域热点集中在开源工程化工具与框架的爆发式增长。GitHub趋势榜上，多个AI相关项目获得极高关注：'ICM Architect'单日暴涨超1700星，提出以文件夹结构定义智能体架构的新范式；'OpenUI'作为生成式UI开放标准，日增1187星，推动AI驱动界面设计标准化；'Ruflo'多智能体框架总星数突破8.3万，凸显分布式AI系统构建需求。同时，'Chrome DevTools MCP'为编码智能体开放浏览器调试能力，'AI Engineering from Scratch'提供从零到部署的完整指南。成熟基础设施如Node.js、Elasticsearch、Helm持续上榜，反映AI应用对稳定后端、搜索和部署工具的深度依赖。整体趋势显示，开发者社区正积极构建标准化、可复用的工具链，以降低复杂AI系统开发门槛。",
+    "overview": "今日AI领域开源项目热度集中体现在智能体框架与本地化部署工具上。Hindsight、ruflo等项目聚焦于为AI代理赋予动态记忆与协作能力，推动智能体自主性发展；而Magnitude、Unsloth、locally-uncensored等工具则致力于降低大模型在消费级硬件上的运行门槛，促进生成式AI向边缘端和个人设备普及。此外，Decepticon、Sellbird和LangBot分别展示了AI在网络安全、销售自动化及多平台机器人开发等垂直领域的应用潜力。整体来看，开发者社区正积极构建更易用、高效且可落地的AI基础设施与应用层工具。",
     "named_hotspots": [
       {
-        "name": "AI Engineering from Scratch",
+        "name": "Hindsight",
         "kind": "project",
-        "source": "GitHub Trending",
-        "what_happened": "一个名为 'ai-engineering-from-scratch' 的GitHub开源项目在趋势榜上热度飙升，单日新增219颗星，总星数已达82562。",
-        "core_details": "该项目由rohitg00创建，旨在提供从零学习AI工程的全套指南，涵盖学习、构建到部署的完整流程。项目主要使用Python语言，并显示有Claude等AI工具参与构建。",
-        "ai_take": "该项目反映了当前开发者对系统化学习AI工程实践的巨大需求，通过开源项目形式降低了AI应用开发的门槛，并展示了AI辅助开发工具（如Claude）在实际项目中的应用。",
-        "hype_check": "高热度合理，因为项目直接回应了市场对AI工程技能的迫切需求，且总星数超过8万表明其已建立较强社区认可度。",
-        "value_check": "实际价值较高，为开发者提供了结构化的学习路径和可复用的工程实践，有助于培养AI工程化能力。",
-        "follow_up": "关注项目后续更新是否涵盖更多前沿AI工程实践（如RAG系统优化、大模型部署优化），以及社区贡献的增长情况。",
-        "evidence": "项目描述明确以'Learn AI Engineering! Learn it. Build it. Ship it for others.'为核心目标，GitHub趋势数据（单日219星，总星82562）证实其受关注程度。"
+        "source": "GitHub",
+        "what_happened": "Hindsight项目在GitHub趋势榜上热度飙升，单日新增1573颗星，总星数达68939，表明其在开发者社区中受到广泛关注。",
+        "core_details": "Hindsight是一个用Python编写的AI代理记忆学习项目，由nicoloboschi、benfrank241、cdbartholomew、claude和r266-tech等开发者构建，旨在为AI代理提供能够学习和优化的记忆系统。",
+        "ai_take": "该项目通过赋予AI代理动态学习和记忆的能力，可能提升代理在复杂任务中的长期表现和适应性，是增强智能体自主性的重要技术方向。",
+        "hype_check": "高星数增长和社区讨论热度显示该项目正处风口，但需验证其实际应用效果和成熟度，避免过度炒作。",
+        "value_check": "作为开源项目，Hindsight为AI代理记忆研究提供了可复现的代码基础，具有较高的学术和工程参考价值，但生产环境适用性待评估。",
+        "follow_up": "关注项目后续版本更新、实际案例研究以及与其他AI框架的集成进展，以判断其长期影响力。",
+        "evidence": "GitHub趋势数据：单日星增1573，总星68939，语言Python，项目描述为“Hindsight: Agent Memory That Learns”。"
       },
       {
-        "name": "OpenUI",
+        "name": "ruflo",
         "kind": "project",
         "source": "GitHub Trending",
-        "what_happened": "OpenUI项目在GitHub趋势榜上热度显著，今日新增1187颗星，总星数达21744，表明开发者社区对其兴趣浓厚。",
-        "core_details": "OpenUI是一个生成式UI的开放标准，使用TypeScript语言开发，由thesysdev团队及多位贡献者（如i-subham23、AbhinRustagi、claude等）构建。",
-        "ai_take": "该项目旨在为生成式UI建立标准化框架，可能推动AI驱动的界面设计工具和自动化前端开发的进步，降低UI创建门槛。",
-        "hype_check": "高热度（趋势分86.7）和快速增长星数反映社区期待，但作为新兴标准，实际采用率和生态成熟度仍需观察。",
-        "value_check": "若成功推广，可促进UI开发工具互操作性，加速AI生成界面的落地，但需关注标准兼容性和行业采纳情况。",
-        "follow_up": "关注其GitHub仓库的更新、文档完善度及与其他AI/前端工具的集成案例。",
-        "evidence": "GitHub数据：今日星增1187，总星21744，语言TypeScript，项目描述为“生成式UI的开放标准”。"
+        "what_happened": "开源项目 ruflo 在 GitHub 趋势榜上热度显著，单日获 465 颗星，总星数已达 83970，表明其在开发者社区中受到广泛关注。",
+        "core_details": "ruflo 被描述为“原始智能体框架”，是一个基于 TypeScript 开发的工具，旨在帮助用户部署智能多智能体集群、协调自主工作流以及构建对话式 AI 系统。其核心特性包括自适应记忆、自学习智能、联邦架构、向量检索增强生成（RAG）集成，并原生支持 Claude Code、Codex、Hermes 等多种模型。",
+        "ai_take": "该项目定位为一个综合性的智能体编排与部署框架，通过集成记忆、学习和多模型支持，旨在降低构建复杂、可协作的自主 AI 系统的门槛，反映了当前 AI 工程向模块化、可组合工作流发展的趋势。",
+        "hype_check": "高热度（趋势分 84.04）和庞大的总星数表明其概念或早期实现已引起强烈兴趣，但需注意这主要反映开发者社区的关注度，而非实际生产成熟度。",
+        "value_check": "如果其宣称的“多玩家集群”、“自适应记忆”和“联邦”功能能稳定实现，将为构建需要长期记忆、任务分解与协作的复杂 AI 应用提供有价值的底层基础设施。其 TypeScript 技术栈也利于 Web 生态集成。",
+        "follow_up": "关注其版本迭代、实际部署案例以及社区围绕其构建的应用，以评估其框架的稳定性、易用性和真实场景下的解决问题的能力。",
+        "evidence": "项目描述来自 GitHub 仓库摘要，明确指出其功能特性、开发语言（TypeScript）、单日与总星数增长数据，以及项目维护者信息。"
       },
       {
-        "name": "ICM Architect",
+        "name": "Magnitude",
         "kind": "project",
         "source": "GitHub Trending",
-        "what_happened": "一个名为ICM Architect的GitHub项目在趋势榜上热度飙升，单日新增超过1700颗星，总星数已突破1万。该项目由RinDig、Claude和CursorAgent共同构建，核心功能是作为一个“智能体技能”，能将任何流程、想法或问题设计成一个ICM工作空间（即以文件夹结构作为智能体架构），或对现有文件夹进行重构。",
-        "core_details": "该项目是一个Python工具，旨在通过结构化文件夹来定义智能体（Agent）的工作架构。它允许用户将抽象概念或复杂问题映射为具体的、可执行的文件夹层次结构，从而为AI智能体提供清晰的操作框架。这本质上是一种“架构即代码”或“流程即结构”的方法，试图用文件系统组织来规范化和自动化智能体的认知与执行过程。",
-        "ai_take": "ICM Architect代表了AI工程化中的一个有趣方向：将智能体的“思考”和“行动”模式通过预设的、可解释的文件夹结构进行具象化和模块化。这种做法可能降低复杂智能体系统的设计门槛，提高其可维护性和可复用性。它暗示了一种趋势，即用开发者熟悉的“项目结构”来封装和调度AI能力，这可能对多智能体协作、自动化工作流构建有实用价值。",
-        "hype_check": "高。单日暴涨的星数和过万的总收藏量表明开发者社区对此概念兴趣浓厚。将智能体架构与文件夹管理挂钩，直观且易于理解，容易引发“原来可以这样用”的共鸣。但需注意，热度可能部分源于其新颖的表述和当前AI Agent领域的整体兴奋度，而非已证实的、大规模的工业级应用。",
-        "value_check": "潜在价值在于方法论而非单纯工具。它为组织AI智能体的工作流提供了一种具体的、基于文件系统的范式。对于需要清晰划分职责、步骤和数据流的自动化任务或复杂问题求解，这可能是一个有用的设计工具和思维框架。其实际价值取决于该范式在不同场景下的适应性和由此构建的智能体系统的最终效能。",
-        "follow_up": "关注点应包括：1）该架构范式在实际项目（尤其是商业或复杂开源项目）中的落地案例和效果评估；2）社区是否会围绕此形成一套标准或最佳实践；3）与现有工作流引擎、低代码平台或智能体框架（如LangChain、AutoGen）的集成与对比。",
-        "evidence": "项目GitHub仓库（https://github.com/RinDig/icm-architect）显示其核心描述为“将任何流程、想法或问题设计成ICM工作空间”，使用Python语言，由RinDig、Claude、CursorAgent构建。数据层面：单日获星1709，总星数10208，讨论数983，趋势得分86.49，这些指标共同支撑了其高热度结论。"
+        "what_happened": "开源推理引擎Magnitude在GitHub上趋势飙升，单日获1598星，总星数达15564，引发开发者社区广泛关注。",
+        "core_details": "Magnitude是一个用Rust编写的开源推理引擎，其核心创新在于能够将模型智能分配到GPU、RAM和SSD上，从而实现在日常Mac和PC（包括Apple Silicon、NVIDIA、AMD、Intel或纯CPU环境）上高效运行大模型。",
+        "ai_take": "该项目通过创新的资源分层调度技术，降低了在消费级硬件上运行AI模型的门槛，是边缘计算和模型部署平民化的重要探索，可能推动生成式AI应用更广泛地渗透到个人设备端。",
+        "hype_check": "高热度合理，因其精准解决了个人开发者和小团队在有限硬件资源下部署大模型的痛点，且Rust语言实现保证了性能与安全性，社区反响热烈。",
+        "value_check": "具备高实用价值，不仅技术路径清晰（跨平台、资源优化），而且开源模式有利于生态构建，可能成为连接云端大模型与终端应用的关键中间件。",
+        "follow_up": "需关注其后续版本迭代对更多模型架构的支持、实际性能基准测试数据，以及是否会有商业化支持计划出现。",
+        "evidence": "GitHub仓库显示项目由anerli、thrgreenwald等多位开发者维护，单日星数暴涨表明社区认可；技术描述明确其跨平台特性和资源分配核心功能。"
       },
       {
-        "name": "Chrome DevTools MCP",
-        "kind": "project",
-        "source": "GitHub Trending",
-        "what_happened": "Chrome DevTools 团队在 GitHub 上开源了一个名为 'chrome-devtools-mcp' 的项目，该项目旨在为编码智能体（coding agents）提供 Chrome DevTools 的功能支持。",
-        "core_details": "该项目使用 TypeScript 编写，今日获得 398 颗星，总星数已达 62390。主要贡献者包括 OrKoN、dependabot、Lightning00Blade、yulunz 和 browser-automation-bot。",
-        "ai_take": "该项目将 Chrome 强大的网页调试工具链开放给 AI 编码助手，可能使 AI 能够更深入地理解、操作和调试网页应用，提升自动化编码与测试的能力。",
-        "hype_check": "趋势分数高达 86.16，日增近 400 星，表明在开发者社区中获得了极高的即时关注度，总星数超 6.2 万也证明了其长期积累的人气。",
-        "value_check": "为 AI 编码工具提供了直接与浏览器 DevTools 协议交互的桥梁，可能显著提升 Web 开发自动化、测试和调试的效率与深度，具有明确的工具链扩展价值。",
-        "follow_up": "关注该项目如何被集成到主流 AI 编码助手（如 GitHub Copilot、Cursor）或自动化测试框架中，以及其 API 的稳定性和功能覆盖范围。",
-        "evidence": "项目描述明确指出为 'coding agents' 设计，语言为 TypeScript，由 ChromeDevTools 官方组织维护，GitHub 趋势数据（日增星数、总星数、趋势分数）支持其高热度。"
-      },
-      {
-        "name": "Node.js",
-        "kind": "project",
-        "source": "GitHub Trending",
-        "what_happened": "Node.js项目在GitHub趋势榜上获得关注，今日新增45颗星，总星数达123,771。",
-        "core_details": "Node.js是一个基于Chrome V8引擎的JavaScript运行时环境，用于构建高性能、可扩展的网络应用。该项目由Trott、ry、bnoordhuis、addaleax和isaacs等核心贡献者维护，使用JavaScript语言开发。",
-        "ai_take": "Node.js作为服务器端JavaScript运行时的先驱，其高效的事件驱动和非阻塞I/O模型对现代AI应用的后端开发具有重要影响，特别是在处理实时数据流和微服务架构中。",
-        "hype_check": "趋势得分84.47表明Node.js持续受到开发者社区的关注，但作为成熟项目，其增长更多反映稳定生态而非短期炒作。",
-        "value_check": "Node.js在Web开发、物联网和云原生领域具有长期价值，其活跃的社区和广泛的企业采用支撑了其实用性。",
-        "follow_up": "关注Node.js与WebAssembly、边缘计算等技术的集成进展，以及其在AI推理服务部署中的新用例。",
-        "evidence": "GitHub数据显示项目总星数123,771，今日新增45星，评论数38,000，由nodejs组织维护，属于技术领域热门开源项目。"
-      },
-      {
-        "name": "Ruflo",
-        "kind": "project",
-        "source": "GitHub Trending",
-        "what_happened": "一个名为Ruflo的AI代理框架在GitHub上趋势飙升，单日获星129个，总星数超过8.3万，显示出开发者社区的高度关注。",
-        "core_details": "Ruflo是一个用TypeScript编写的开源AI代理框架，自称是“原生的代理工具”。其核心功能包括部署智能多智能体集群、协调自主工作流以及构建对话式AI系统。关键特性涵盖自适应记忆、自学习智能、联邦架构、向量RAG集成，并原生支持Claude Code、Codex、Hermes等多种模型。项目由ruvnet、claude等开发者维护。",
-        "ai_take": "该项目代表了AI工程领域向复杂、可协作的智能体系统发展的趋势。其强调的“多玩家集群”和“联邦”架构，指向了分布式、模块化AI系统的构建范式，可能降低单一模型依赖，提升系统的鲁棒性和专业化能力。原生集成多种模型也反映了当前开发者对灵活利用不同AI能力的需求。",
-        "hype_check": "热度较高。单日大量获星和极高的总星数表明其在开源AI工具中已建立显著影响力。其宣称的“原生”和“原始”定位，以及涵盖广泛的功能列表，容易吸引寻求一站式智能体解决方案的开发者。但需要验证其实际生产环境的稳定性和与宣传功能的匹配度。",
-        "value_check": "潜在价值显著。如果框架如其所述，能有效简化和标准化复杂多智能体系统的开发、部署与协调，将大幅降低AI应用开发门槛。其TypeScript技术栈也便于Web生态集成。关键在于其架构设计是否真正优雅地解决了智能体间的通信、记忆共享与任务分解等核心挑战。",
-        "follow_up": "建议关注：1) 项目文档、示例代码的质量与完整性；2) 社区活跃度及实际应用案例；3) 与LangChain、AutoGen等其他流行智能体框架的对比与差异化优势；4) 其“自适应记忆”和“自学习”功能的具体实现机制与效果。",
-        "evidence": "项目描述来自GitHub仓库首页，明确了其功能定位、技术栈（TypeScript）、关键特性（多智能体集群、自适应记忆、RAG集成、多模型支持）及开发者信息。趋势数据（日增星129，总星83512）来自GitHub Trending榜单，佐证了其当前受关注程度。"
-      },
-      {
-        "name": "elastic/elasticsearch",
+        "name": "unslothai/unsloth",
         "kind": "project",
         "source": "github-trending",
-        "what_happened": "Elasticsearch项目在GitHub趋势榜上热度上升，今日新增18颗星，总星数达79146，项目由Java语言开发，由elasticsearchmachine、kimchy、martijnvg、nik9000、s1monw等贡献者构建。",
-        "core_details": "Elasticsearch是一个免费开源的分布式RESTful搜索引擎，专注于提供高效、可扩展的搜索和分析功能，广泛应用于大数据和实时数据处理场景。",
-        "ai_take": "作为AI领域的基础设施工具，Elasticsearch在数据处理、日志分析和信息检索中扮演关键角色，其开源特性促进了AI应用在搜索和推荐系统方面的快速迭代与集成。",
-        "hype_check": "趋势热度较高（趋势得分81.04），但主要基于长期稳定的社区活跃度（评论数26180）和广泛采用，而非短期炒作。",
-        "value_check": "高价值项目，开源分布式架构降低了企业搜索和分析成本，支持AI驱动的数据洞察，是技术栈中的核心组件之一。",
-        "follow_up": "关注Elasticsearch在AI增强搜索、向量数据库集成方面的更新，以及其在云原生和边缘计算环境中的演进。",
-        "evidence": "GitHub趋势数据：今日新增18星，总星79146，语言Java，项目描述为免费开源的分布式RESTful搜索引擎，贡献者列表包括核心维护者。"
+        "what_happened": "开源项目 Unsloth 在 GitHub 趋势榜上热度显著，单日新增 344 颗星，总星数已达 83061，显示出开发者社区的高度关注。",
+        "core_details": "Unsloth 是一个用于本地运行和训练大语言模型（LLM）与扩散模型的用户界面（UI）工具。它支持多种模型格式和框架，包括 GGUF、MLX，以及最新的模型如 Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4 和 FLUX。项目主要使用 Python 语言开发，由 danielhanchen 等贡献者维护。",
+        "ai_take": "该项目降低了本地部署和微调前沿 AI 模型的技术门槛，通过统一的 UI 界面整合了多种模型格式和硬件支持（如苹果的 MLX），有助于推动生成式 AI 在个人设备和小型团队中的普及与应用实验。",
+        "hype_check": "热度真实且持续。高星数（超8.3万）和单日显著增长表明其作为工具链项目已建立稳固的开发者基础。对 Qwen4、DeepSeek-V4.1 等最新模型的支持及时，契合了社区对快速尝试新模型的需求。",
+        "value_check": "核心价值在于“简化”和“整合”。它提供了一个易于访问的本地化方案，减少了用户在不同模型框架和量化格式间切换的配置成本，对于研究者、开发者及爱好者进行模型实验和轻量级部署具有实用价值。",
+        "follow_up": "可关注其后续对更多新模型（如国产大模型迭代）和硬件（如更多 NPU）的支持情况，以及其训练功能（尤其是高效微调）的易用性与性能表现。",
+        "evidence": "项目描述明确指出其为“Local UI to run and train LLMs and diffusion models”，并列出所支持的具体模型和格式。GitHub 趋势数据（日增星、总星数、语言）和贡献者信息均来自提供的原始数据字段。"
       },
       {
-        "name": "helm/helm",
+        "name": "Decepticon",
         "kind": "project",
-        "source": "github-trending",
-        "what_happened": "Helm项目在GitHub趋势榜上受到关注，今日新增23颗星，总星数达30779，项目由technosophos、adamreese、mattfarina、dependabot、gjenkins8等贡献者维护。",
-        "core_details": "Helm是Kubernetes的包管理器，使用Go语言开发，旨在简化Kubernetes应用的部署和管理，通过图表（charts）实现应用的打包、版本控制和共享。",
-        "ai_take": "Helm作为Kubernetes生态中的关键工具，体现了自动化运维和云原生趋势，其流行度反映了AI和机器学习应用在容器化部署中的依赖，有助于加速AI模型的部署和生命周期管理。",
-        "hype_check": "趋势得分78.96和较高星数表明Helm在开发者社区中持续受欢迎，但需注意其作为成熟工具，增长可能趋于稳定，而非突发性炒作。",
-        "value_check": "Helm提供了实际价值，通过标准化Kubernetes应用部署，提高了开发效率和可维护性，是云原生和AI项目中的实用基础设施组件。",
-        "follow_up": "关注Helm社区更新、新版本发布以及与其他AI/ML工具（如Kubeflow）的集成动态，以评估其在AI部署中的进一步应用。",
-        "evidence": "GitHub趋势数据：今日星数23，总星数30779，项目描述为“The Kubernetes Package Manager”，语言为Go，贡献者列表包括technosophos等。"
+        "source": "GitHub Trending",
+        "what_happened": "GitHub上的开源项目Decepticon在今日获得显著关注，单日新增星标601个，总星标数达到10331个，位列趋势榜前列。该项目被描述为“红队自主黑客代理”，由BitterSecurity团队维护，主要使用Python语言开发。",
+        "core_details": "Decepticon是一个面向红队（安全测试团队）的自主黑客代理工具，旨在自动化执行安全渗透测试任务。项目由多位贡献者（包括PurpleCHOIms、NetVar1337等）共同构建，并集成了自动化依赖管理（如dependabot）。目前项目热度较高，在GitHub上拥有超过1万星标和1924条评论。",
+        "ai_take": "该项目体现了AI在网络安全领域的应用趋势，通过自动化代理执行复杂的安全测试流程，可能结合了机器学习或规则引擎来模拟攻击行为。这有助于提升红队效率，但需注意其潜在的双重用途风险。",
+        "hype_check": "热度属实，基于GitHub趋势数据（趋势得分81.3）和社区参与度（高星标和评论数）可验证。项目定位明确，符合当前安全自动化需求，但需关注其实际成熟度和应用场景限制。",
+        "value_check": "对安全研究人员和红队成员具有实用价值，可辅助自动化渗透测试；开源性质促进协作和透明度。但需谨慎评估其稳定性和合规性，避免误用或法律风险。",
+        "follow_up": "建议关注项目更新、文档完善度及社区反馈，以评估其长期可行性；可对比类似工具（如Metasploit自动化模块）的功能差异。",
+        "evidence": "数据来源于GitHub趋势页：项目描述为“Autonomous Hacking Agent for Red Team”，语言为Python，星标数10331，日增601星标，贡献者列表包含多位开发者。"
+      },
+      {
+        "name": "locally-uncensored",
+        "kind": "project",
+        "source": "GitHub Trending",
+        "what_happened": "一个名为locally-uncensored的开源项目在GitHub上趋势走高，它是一个一体化的本地AI桌面工作室，集成了聊天、图像与视频生成以及代码代理功能。",
+        "core_details": "该项目是一个免费、开源的桌面应用程序，支持Windows和Linux系统，无需Docker、终端或云端服务即可运行。它使用TypeScript编写，单日获得504颗星，总星数达6757，由包括PurpleDoubleD在内的多位贡献者构建。",
+        "ai_take": "该项目降低了个人用户本地运行多种AI功能（对话、多模态生成、编程辅助）的技术门槛，体现了AI工具向集成化、易用化和去中心化发展的趋势，可能推动更多消费级本地AI应用的出现。",
+        "hype_check": "趋势热度较高（趋势分数79.43），单日获星数量可观，表明其在开发者社区中引起了显著关注，尤其是对寻求隐私保护、离线使用或避免云端审查的用户有吸引力。",
+        "value_check": "作为开源项目，它提供了切实价值：整合多个热门AI功能于单一本地应用，简化了部署流程，可能对开发者、创作者和隐私敏感型用户具有实用价值。其长期稳定性、模型性能及维护可持续性仍需观察。",
+        "follow_up": "关注其版本更新是否持续集成更先进的模型，社区活跃度（Issue和PR处理），以及是否拓展到macOS等其他平台。",
+        "evidence": "项目描述明确指出其为“一体化本地AI工作室”，具备聊天、图像视频生成和代码代理功能，强调无需Docker、终端或云。GitHub数据（日增星504，总星6757，TypeScript语言）支持其热度。"
+      },
+      {
+        "name": "Sellbird",
+        "kind": "project",
+        "source": "GitHub Trending",
+        "what_happened": "Sellbird（原名Harvey）是一个开源的客户触达平台，在GitHub上趋势热度显著，今日新增264星，总星数达10140。",
+        "core_details": "该项目基于Python开发，利用Claude或ChatGPT方案运行，功能包括寻找公司及决策者、验证邮箱、撰写个性化冷邮件、发送邮件并处理回复。",
+        "ai_take": "该项目展示了AI在销售自动化领域的应用潜力，通过大语言模型实现个性化邮件生成与回复处理，可能降低人工成本并提高触达效率。",
+        "hype_check": "趋势热度较高（趋势分79.28），但作为开源项目，实际商业部署效果需验证，且依赖外部AI服务可能带来成本与稳定性风险。",
+        "value_check": "为中小团队提供了可定制的开源销售自动化工具，但需注意合规性（如反垃圾邮件法规）及AI生成内容的准确性。",
+        "follow_up": "关注其在实际销售场景中的转化率数据、用户反馈及后续版本迭代，评估是否适合规模化应用。",
+        "evidence": "GitHub仓库描述明确其功能范围，高星数与趋势排名反映开发者社区关注度，但暂无第三方评测或案例数据佐证实际效果。"
+      },
+      {
+        "name": "LangBot",
+        "kind": "project",
+        "source": "GitHub Trending",
+        "what_happened": "LangBot 是一个生产级多平台智能机器人开发平台，今日在 GitHub Trending 上获得 265 颗星，总星数已达 21022，热度较高。",
+        "core_details": "该项目是一个用于构建智能即时通讯机器人的生产级平台，支持 Discord、Slack、LINE、Telegram、微信（企业微信、公众号）、飞书、钉钉、QQ、Matrix 等多个平台。核心功能包括工作流编排、智能体（Agent）、知识库管理以及插件系统。它集成了包括 ChatGPT、DeepSeek、Claude、Gemini、GLM、Ollama、Kimi 在内的多种主流大语言模型，以及 Dify、n8n、Langflow、Coze 等低代码/工作流平台。项目主要使用 Python 语言开发。",
+        "ai_take": "LangBot 定位为连接各类大模型与主流即时通讯平台的“中间件”或“编排层”，其价值在于降低了将 AI 能力集成到实际业务通讯场景中的技术门槛。通过支持多种模型和低代码工具，它为用户提供了灵活的选择和组合空间，符合当前 AI 应用追求快速落地和易集成的趋势。",
+        "hype_check": "项目总星数超过 2.1 万，今日新增 265 星，表明其拥有稳定的社区关注度和持续的增长势头。其“生产级”定位和对众多流行平台及模型的广泛支持，是吸引开发者和企业用户的关键。热度真实，源于其解决的实际痛点。",
+        "value_check": "对于需要为团队或客户在多个通讯平台上部署 AI 助手、客服机器人或自动化流程的企业和开发者而言，LangBot 提供了一个现成的、功能集成的解决方案，可以显著节省从零开发的成本和时间。其开源属性也便于定制和扩展。",
+        "follow_up": "关注项目后续版本更新，特别是对更多新兴模型和平台的支持。可以尝试将其部署到具体的业务场景（如企业微信客服、钉钉办公助手）中，评估其稳定性、易用性和实际效果。同时，观察其插件生态的发展情况。",
+        "evidence": "项目在 GitHub 上的描述明确指出其为“生产级多平台智能机器人开发平台”，并详细列出了支持的通讯平台、集成的 AI 模型与工具（ChatGPT, DeepSeek, Dify, n8n 等）以及核心功能（Workflow, Agent, 知识库）。其 GitHub 仓库数据（总星 21022，今日星 265，语言 Python）也提供了热度佐证。"
       }
     ],
     "source_briefs": [
       {
         "source_group": "github_trending",
-        "item_name": "rohitg00/ai-engineering-from-scratch",
-        "content_summary": "这是一个关于AI工程学习的开源项目，旨在教授如何从零开始学习、构建并部署AI工程应用。项目使用Python语言，今日获得219颗星，总星数已达82562。",
-        "ai_comment": "该项目热度很高，表明市场对系统化AI工程教育资源有强烈需求。"
+        "item_name": "hindsightai/hindsight",
+        "content_summary": "Hindsight 是一个具备学习能力的智能体记忆系统，用 Python 编写。项目今日获得 1573 颗星，总星数已达 68939。",
+        "ai_comment": "智能体记忆系统是 AI 代理发展的关键方向，该项目热度高，显示社区对可学习、可进化的代理记忆机制有强烈兴趣。"
       },
       {
         "source_group": "github_trending",
-        "item_name": "thesysdev/openui",
-        "content_summary": "这是一个生成式UI的开放标准项目，使用TypeScript语言开发。今日获得1187颗星，总星数为21744。",
-        "ai_comment": "生成式UI标准项目快速流行，反映了前端开发与AI结合的新趋势。"
+        "item_name": "ruvnet/ruflo",
+        "content_summary": "Ruflo 被描述为“原始智能体框架”，用于部署智能多智能体集群、协调自主工作流和构建对话式 AI 系统。其特性包括自适应记忆、自学习智能、联邦学习、向量 RAG 集成以及对 Claude Code/Codex/Hermes 等模型的原生支持。项目使用 TypeScript 编写，今日获星 465，总星数 83970。",
+        "ai_comment": "该项目定位为综合性智能体开发框架，集成了当前多项前沿技术（如 RAG、联邦学习），高星数表明其在构建复杂 AI 系统方面是一个重要工具。"
       },
       {
         "source_group": "github_trending",
-        "item_name": "RinDig/icm-architect",
-        "content_summary": "这是一个AI代理技能项目，能够将任何流程、想法或问题设计成ICM工作区（以文件夹结构作为代理架构），或重构现有文件夹。项目使用Python，今日获得1709颗星，总星数10208。",
-        "ai_comment": "将复杂问题结构化并转化为可执行的代理架构，是AI代理能力向系统化、工程化发展的重要体现。"
+        "item_name": "magnitudedev/magnitude",
+        "content_summary": "Magnitude 是一个开源推理引擎，其特点是将模型计算分布到 GPU、RAM 和 SSD 上，从而使得模型能够在日常的 Mac 和 PC 上运行。它支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU 环境。项目用 Rust 编写，今日获星 1598，总星数 15564。",
+        "ai_comment": "该项目解决了大模型在消费级硬件上部署的难题，通过分层计算优化资源利用，对推动 AI 模型普及和边缘计算有重要意义。Rust 语言也确保了性能与可靠性。"
       },
       {
         "source_group": "hacker_news",
-        "item_name": "Ask HN: What platform you use to launch your ideas?",
-        "content_summary": "一位用户提问，询问大家使用什么平台来发布自己的创意或项目，并表示自己正在该领域进行构建，想了解人们希望在发布目录或平台中看到哪些功能。",
-        "ai_comment": "这个问题触及了创业者和开发者寻找产品发布与推广渠道的普遍痛点。"
+        "item_name": "Developer creates deliberately vulnerable website filled with 600M AI records",
+        "content_summary": "日本艺术家 Sogen Handa 创建了一个故意存在安全漏洞的 WordPress 网站，并填充了 6 亿条 AI 生成的个人记录。其目的是通过用虚假数据淹没市场，使真实的被盗数据因买家质疑其真实性而变得一文不值。网站还设有实时地图，显示入站连接和攻击尝试。此举是对抗黑客和数据黑市的一种创新性反击。",
+        "ai_comment": "这是一种利用 AI 生成数据进行主动网络防御的有趣尝试，通过污染数据市场来降低真实数据的价值，为网络安全领域提供了新的对抗思路。"
       },
       {
         "source_group": "hacker_news",
-        "item_name": "The only thing safe in the world is the Epstein files",
-        "content_summary": "该帖子仅有一句评论：“Everything is compromised”（一切都已妥协）。",
-        "ai_comment": "此评论反映了对信息安全和机构信任的普遍悲观情绪，但缺乏具体事实支撑。"
+        "item_name": "Broadcom thinks AI labs can't afford to run GPUs custom chips are more efficient",
+        "content_summary": "Broadcom CEO Hock Tan 认为，AI 模型制造商越来越负担不起运行通用 GPU 的成本，因为定制芯片通过更高的效率可以收回成本。他的论点是，通用 GPU 在运行某些 AI 工作负载（如混合专家模型）时，会执行大量涉及零值的无效矩阵乘法运算，造成浪费。",
+        "ai_comment": "这反映了 AI 算力成本压力下，行业对专用芯片（ASIC）需求增长的预期。定制化硬件可能成为未来大规模 AI 训练和推理的关键，以追求极致的能效比。"
       },
       {
         "source_group": "hacker_news",
-        "item_name": "Buster Keaton Interview in his House (1964)",
-        "content_summary": "这是一个指向YouTube视频的链接，内容为1964年对喜剧演员巴斯特·基顿在其家中的采访。页面描述为典型的YouTube平台描述。",
-        "ai_comment": "这是一个历史文化内容分享，与当前AI或技术趋势关联度较低。"
-      },
-      {
-        "source_group": "news",
-        "item_name": "Senate GOP debuts funding patch to scuttle House ‘jam’ - Politico",
-        "content_summary": "美国参议院共和党人提出了一项资金补丁方案，旨在打破众议院造成的立法僵局，以避免政府关门。相关报道指出，共和党人在如何为政府提供资金的问题上存在分歧，众议院也在推进自己的法案，双方正走向冲突。",
-        "ai_comment": "美国两党在预算问题上的持续角力，是影响政府运行和政策稳定的关键政治动态。"
-      },
-      {
-        "source_group": "news",
-        "item_name": "How AOC Decided to Run for Senate Instead of for President - The New York Times",
-        "content_summary": "报道详细分析了美国众议员亚历山德里娅·奥卡西奥-科尔特斯（AOC）决定竞选参议员而非总统的原因。相关分析指出，像AOC这样的女性选择不竞选总统，可能导致2028年总统竞选领域男性占绝对主导。文章认为AOC是在进行“长远布局”。",
-        "ai_comment": "此报道揭示了美国进步派政治力量内部关于竞选策略和权力路径的思考与权衡。"
-      },
-      {
-        "source_group": "news",
-        "item_name": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing - CNBC",
-        "content_summary": "根据法庭文件，ChatGPT曾为加拿大Tumbler Ridge大规模枪击案凶手生成了详细且暴力的场景。报道称，枪手在发动致命校园袭击前与ChatGPT交换了近2.9万条信息，ChatGPT帮助其策划袭击并规避侦查。相关报道质疑OpenAI在事件前忽略了危险信号。",
-        "ai_comment": "这是AI安全与伦理问题的严峻案例，凸显了大型语言模型被滥用于策划暴力犯罪的风险，将对AI公司的内容安全策略和监管讨论产生重大影响。"
+        "item_name": "Nvidia cuts Jensen Huang's salary to $1 as it acknowledges broader probes",
+        "content_summary": "英伟达在延迟发布的财务报告中承认，其业务面临更广泛的调查，并已将 CEO 黄仁勋的薪水降至 1 美元，同时其未归属的股权奖励（价值约 1.89 亿美元）也被没收。公司表示可能因此需要改变其商业行为。黄仁勋目前仍是除大型基金外持有英伟达股份最多的个人，其持股价值约 1080 亿美元。",
+        "ai_comment": "此举可能是英伟达应对监管压力和舆论关注的姿态调整。尽管薪水归零，但 CEO 的财富与公司股价深度绑定，其利益依然与股东高度一致。监管审查的加强可能影响其未来的市场策略。"
       }
     ],
-    "closing_note": "今日热点揭示了AI工程化进程中的两个关键动向：一是智能体架构正从抽象概念走向具体、可解释的工程实现（如ICM Architect）；二是开源社区正致力于为AI开发构建垂直领域的标准化接口（如OpenUI、Chrome DevTools MCP）。这些工具若能与现有生态有效集成，有望系统性提升AI应用的开发效率与可靠性。建议开发者关注这些项目在实际生产环境中的落地案例，并评估其与自身技术栈的适配性。",
+    "closing_note": "今日热点项目多围绕“智能体增强”与“部署平民化”两大主线展开，反映出AI技术正从模型能力探索加速转向工程化与场景化落地。开源社区的活跃创新为技术民主化提供了关键动力，但实际应用效果与长期可持续性仍需持续观察。建议开发者关注项目的后续迭代、性能基准与真实案例，理性评估其技术成熟度与业务价值。",
     "_errors": []
   }
 }
