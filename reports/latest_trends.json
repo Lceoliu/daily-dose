@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:54:53.250755+00:00",
+  "generated_at": "2026-12-16T09:42:22.276307+00:00",
   "counts": {
     "github_trending": 10,
     "reddit": 0,
@@ -11,28 +11,28 @@
       {
         "source": "github-trending",
         "category": "github_trending",
-        "title": "heygen-com/hyperframes",
-        "url": "https://github.com/heygen-com/hyperframes",
-        "author": "heygen-com",
-        "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-        "published_at": "2026-12-15T15:54:49.136188+00:00",
-        "language": "TypeScript",
-        "score": 3188,
-        "comment_count": 10043,
-        "total_stars": 106125,
+        "title": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "author": "NousResearch",
+        "summary": "The agent that grows with you",
+        "published_at": "2026-12-16T09:41:58.608640+00:00",
+        "language": "Python",
+        "score": 672,
+        "comment_count": 62636,
+        "total_stars": 273298,
         "built_by": [
-          "miguel-heygen",
-          "claude",
-          "vanceingalls",
-          "jrusso1020",
-          "ukimsanov"
+          "teknium1",
+          "kshitijk4poor",
+          "OutThisLife",
+          "c2h5oh",
+          "BearHuddleston"
         ],
-        "content_context": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.\n\nLanguage: TypeScript\n\nStars today: 3188\n\nTotal stars: 106125\n\nBuilt by: miguel-heygen, claude, vanceingalls, jrusso1020, ukimsanov",
-        "trend_score": 86.85,
+        "content_context": "The agent that grows with you\n\nLanguage: Python\n\nStars today: 672\n\nTotal stars: 273298\n\nBuilt by: teknium1, kshitijk4poor, OutThisLife, c2h5oh, BearHuddleston",
+        "trend_score": 93.82,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 1.0,
-          "topic_overlap": 0.0,
+          "engagement": 0.993,
+          "topic_overlap": 0.333,
           "source_weight": 0.92,
           "domain_weight": 1.18
         },
@@ -43,27 +43,59 @@
       {
         "source": "github-trending",
         "category": "github_trending",
-        "title": "NousResearch/hermes-agent",
-        "url": "https://github.com/NousResearch/hermes-agent",
-        "author": "NousResearch",
-        "summary": "The agent that grows with you",
-        "published_at": "2026-12-15T15:54:49.136188+00:00",
-        "language": "Python",
-        "score": 671,
-        "comment_count": 62520,
-        "total_stars": 272761,
+        "title": "horizon-rust/horizon",
+        "url": "https://github.com/horizon-rust/horizon",
+        "author": "horizon-rust",
+        "summary": "Minecraft 26.3 rewritten in Rust.",
+        "published_at": "2026-12-16T09:41:58.608640+00:00",
+        "language": "Rust",
+        "score": 1216,
+        "comment_count": 2580,
+        "total_stars": 14376,
         "built_by": [
-          "teknium1",
-          "kshitijk4poor",
-          "OutThisLife",
-          "c2h5oh",
-          "BearHuddleston"
+          "ludovic111",
+          "claude",
+          "rdbtCVS",
+          "kacpherek",
+          "levzzz5154"
         ],
-        "content_context": "The agent that grows with you\n\nLanguage: Python\n\nStars today: 671\n\nTotal stars: 272761\n\nBuilt by: teknium1, kshitijk4poor, OutThisLife, c2h5oh, BearHuddleston",
-        "trend_score": 86.61,
+        "content_context": "Minecraft 26.3 rewritten in Rust.\n\nLanguage: Rust\n\nStars today: 1216\n\nTotal stars: 14376\n\nBuilt by: ludovic111, claude, rdbtCVS, kacpherek, levzzz5154",
+        "trend_score": 92.62,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.994,
+          "engagement": 0.867,
+          "topic_overlap": 0.5,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "heygen-com/hyperframes",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "author": "heygen-com",
+        "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "published_at": "2026-12-16T09:41:58.608640+00:00",
+        "language": "TypeScript",
+        "score": 3193,
+        "comment_count": 10147,
+        "total_stars": 107626,
+        "built_by": [
+          "miguel-heygen",
+          "claude",
+          "jrusso1020",
+          "vanceingalls",
+          "ukimsanov"
+        ],
+        "content_context": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.\n\nLanguage: TypeScript\n\nStars today: 3193\n\nTotal stars: 107626\n\nBuilt by: miguel-heygen, claude, jrusso1020, vanceingalls, ukimsanov",
+        "trend_score": 86.83,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 1.0,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -79,22 +111,22 @@
         "url": "https://github.com/mattpocock/skills",
         "author": "mattpocock",
         "summary": "Skills for Real Engineers. Straight from my .agents directory.",
-        "published_at": "2026-12-15T15:54:49.136188+00:00",
+        "published_at": "2026-12-16T09:41:58.608640+00:00",
         "language": "Shell",
-        "score": 904,
-        "comment_count": 29553,
-        "total_stars": 347927,
+        "score": 953,
+        "comment_count": 29635,
+        "total_stars": 348848,
         "built_by": [
           "mattpocock",
           "claude",
           "github-actions",
           "gabimoncha"
         ],
-        "content_context": "Skills for Real Engineers. Straight from my .agents directory.\n\nLanguage: Shell\n\nStars today: 904\n\nTotal stars: 347927\n\nBuilt by: mattpocock, claude, github-actions, gabimoncha",
-        "trend_score": 85.87,
+        "content_context": "Skills for Real Engineers. Straight from my .agents directory.\n\nLanguage: Shell\n\nStars today: 953\n\nTotal stars: 348848\n\nBuilt by: mattpocock, claude, github-actions, gabimoncha",
+        "trend_score": 85.97,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.974,
+          "engagement": 0.977,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -110,11 +142,11 @@
         "url": "https://github.com/obra/superpowers",
         "author": "obra",
         "summary": "An agentic skills framework & software development methodology that works.",
-        "published_at": "2026-12-15T15:54:49.136188+00:00",
+        "published_at": "2026-12-16T09:41:58.608640+00:00",
         "language": "Shell",
-        "score": 589,
-        "comment_count": 30199,
-        "total_stars": 338273,
+        "score": 588,
+        "comment_count": 30235,
+        "total_stars": 338849,
         "built_by": [
           "obra",
           "arittr",
@@ -122,11 +154,11 @@
           "clkao",
           "arimu1"
         ],
-        "content_context": "An agentic skills framework & software development methodology that works.\n\nLanguage: Shell\n\nStars today: 589\n\nTotal stars: 338273\n\nBuilt by: obra, arittr, claude, clkao, arimu1",
-        "trend_score": 84.86,
+        "content_context": "An agentic skills framework & software development methodology that works.\n\nLanguage: Shell\n\nStars today: 588\n\nTotal stars: 338849\n\nBuilt by: obra, arittr, claude, clkao, arimu1",
+        "trend_score": 84.82,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.948,
+          "engagement": 0.947,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -142,11 +174,11 @@
         "url": "https://github.com/twobirdsfly/Hentai-Park",
         "author": "twobirdsfly",
         "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-        "published_at": "2026-12-15T15:54:49.136188+00:00",
+        "published_at": "2026-12-16T09:41:58.608640+00:00",
         "language": "TypeScript",
-        "score": 2655,
-        "comment_count": 2000,
-        "total_stars": 17044,
+        "score": 2654,
+        "comment_count": 2131,
+        "total_stars": 18116,
         "built_by": [
           "twobirdsfly",
           "GdUniverse",
@@ -154,11 +186,11 @@
           "claude",
           "wym572"
         ],
-        "content_context": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls\n\nLanguage: TypeScript\n\nStars today: 2655\n\nTotal stars: 17044\n\nBuilt by: twobirdsfly, GdUniverse, 1395490241lhj-code, claude, wym572",
-        "trend_score": 83.22,
+        "content_context": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls\n\nLanguage: TypeScript\n\nStars today: 2654\n\nTotal stars: 18116\n\nBuilt by: twobirdsfly, GdUniverse, 1395490241lhj-code, claude, wym572",
+        "trend_score": 83.31,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.905,
+          "engagement": 0.907,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -174,11 +206,11 @@
         "url": "https://github.com/BitterSecurity/Decepticon",
         "author": "BitterSecurity",
         "summary": "Autonomous Hacking Agent for Red Team",
-        "published_at": "2026-12-15T15:54:49.136188+00:00",
+        "published_at": "2026-12-16T09:41:58.608640+00:00",
         "language": "Python",
-        "score": 1689,
-        "comment_count": 2742,
-        "total_stars": 15188,
+        "score": 1685,
+        "comment_count": 3007,
+        "total_stars": 16985,
         "built_by": [
           "PurpleCHOIms",
           "NetVar1337",
@@ -186,43 +218,11 @@
           "ChazyTheBest",
           "dependabot"
         ],
-        "content_context": "Autonomous Hacking Agent for Red Team\n\nLanguage: Python\n\nStars today: 1689\n\nTotal stars: 15188\n\nBuilt by: PurpleCHOIms, NetVar1337, claude, ChazyTheBest, dependabot",
-        "trend_score": 82.73,
+        "content_context": "Autonomous Hacking Agent for Red Team\n\nLanguage: Python\n\nStars today: 1685\n\nTotal stars: 16985\n\nBuilt by: PurpleCHOIms, NetVar1337, claude, ChazyTheBest, dependabot",
+        "trend_score": 82.87,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.892,
-          "topic_overlap": 0.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "horizon-rust/horizon",
-        "url": "https://github.com/horizon-rust/horizon",
-        "author": "horizon-rust",
-        "summary": "Minecraft 26.3 rewritten in Rust.",
-        "published_at": "2026-12-15T15:54:49.136188+00:00",
-        "language": "Rust",
-        "score": 1215,
-        "comment_count": 2539,
-        "total_stars": 13649,
-        "built_by": [
-          "ludovic111",
-          "claude",
-          "rdbtCVS",
-          "kacpherek",
-          "codex"
-        ],
-        "content_context": "Minecraft 26.3 rewritten in Rust.\n\nLanguage: Rust\n\nStars today: 1215\n\nTotal stars: 13649\n\nBuilt by: ludovic111, claude, rdbtCVS, kacpherek, codex",
-        "trend_score": 81.77,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.866,
+          "engagement": 0.896,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -238,11 +238,11 @@
         "url": "https://github.com/mksglu/context-mode",
         "author": "mksglu",
         "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-        "published_at": "2026-12-15T15:54:49.136188+00:00",
+        "published_at": "2026-12-16T09:41:58.608640+00:00",
         "language": "JavaScript",
-        "score": 970,
-        "comment_count": 2706,
-        "total_stars": 40932,
+        "score": 968,
+        "comment_count": 2761,
+        "total_stars": 41504,
         "built_by": [
           "mksglu",
           "claude",
@@ -250,7 +250,7 @@
           "ipedro",
           "ousamabenyounes"
         ],
-        "content_context": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\n\nLanguage: JavaScript\n\nStars today: 970\n\nTotal stars: 40932\n\nBuilt by: mksglu, claude, github-actions, ipedro, ousamabenyounes",
+        "content_context": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\n\nLanguage: JavaScript\n\nStars today: 968\n\nTotal stars: 41504\n\nBuilt by: mksglu, claude, github-actions, ipedro, ousamabenyounes",
         "trend_score": 81.34,
         "trend_breakdown": {
           "freshness": 1.0,
@@ -270,11 +270,11 @@
         "url": "https://github.com/shiyu-coder/Kronos",
         "author": "shiyu-coder",
         "summary": "Kronos: A Foundation Model for the Language of Financial Markets",
-        "published_at": "2026-12-15T15:54:49.136188+00:00",
+        "published_at": "2026-12-16T09:41:58.608640+00:00",
         "language": "Python",
-        "score": 321,
-        "comment_count": 8268,
-        "total_stars": 49347,
+        "score": 76,
+        "comment_count": 8302,
+        "total_stars": 49607,
         "built_by": [
           "shiyu-coder",
           "Luciferbobo",
@@ -282,11 +282,11 @@
           "AnMakc",
           "randyy179"
         ],
-        "content_context": "Kronos: A Foundation Model for the Language of Financial Markets\n\nLanguage: Python\n\nStars today: 321\n\nTotal stars: 49347\n\nBuilt by: shiyu-coder, Luciferbobo, CharlesJ-ABu, AnMakc, randyy179",
-        "trend_score": 80.82,
+        "content_context": "Kronos: A Foundation Model for the Language of Financial Markets\n\nLanguage: Python\n\nStars today: 76\n\nTotal stars: 49607\n\nBuilt by: shiyu-coder, Luciferbobo, CharlesJ-ABu, AnMakc, randyy179",
+        "trend_score": 77.28,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.841,
+          "engagement": 0.748,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -302,11 +302,11 @@
         "url": "https://github.com/danieldaeschle/rusty-teams",
         "author": "danieldaeschle",
         "summary": "A fast, native Microsoft Teams chat client.",
-        "published_at": "2026-12-15T15:54:49.136188+00:00",
+        "published_at": "2026-12-16T09:41:58.608640+00:00",
         "language": "Rust",
-        "score": 616,
-        "comment_count": 190,
-        "total_stars": 1596,
+        "score": 621,
+        "comment_count": 250,
+        "total_stars": 2156,
         "built_by": [
           "danieldaeschle",
           "claude",
@@ -314,11 +314,11 @@
           "cseda-gullivernet",
           "sedax90"
         ],
-        "content_context": "A fast, native Microsoft Teams chat client.\n\nLanguage: Rust\n\nStars today: 616\n\nTotal stars: 1596\n\nBuilt by: danieldaeschle, claude, d0dg3r, cseda-gullivernet, sedax90",
-        "trend_score": 75.0,
+        "content_context": "A fast, native Microsoft Teams chat client.\n\nLanguage: Rust\n\nStars today: 621\n\nTotal stars: 2156\n\nBuilt by: danieldaeschle, claude, d0dg3r, cseda-gullivernet, sedax90",
+        "trend_score": 75.53,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.688,
+          "engagement": 0.703,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -333,26 +333,56 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Show HN: Authentic – Ambient, local, open AI text detection in the browser",
-        "url": "https://github.com/mrgeorge/authentic",
-        "author": "mattneligeorge",
+        "title": "Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)",
+        "url": "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak",
+        "author": "VaheALEX",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-15T15:52:50+00:00",
-        "summary": "AI text detector that runs in your browser: model, training and evaluation code, and browser extension for Chrome and Firefox - mrgeorge/authentic",
+        "published_at": "2026-12-16T09:33:29+00:00",
+        "summary": "Open-source post-quantum crypto core of Umbera, a private communication platform: hybrid X25519 + ML-KEM-1024, ML-DSA, sealed sender, Double Ratchet, MLS groups on X-Wing. Rust, Apache-2.0. - Umber...",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://github.com/mrgeorge/authentic",
-          "page_title": "GitHub - mrgeorge/authentic: AI text detector that runs in your browser: model, training and evaluation code, and browser extension for Chrome and Firefox",
-          "page_description": "AI text detector that runs in your browser: model, training and evaluation code, and browser extension for Chrome and Firefox - mrgeorge/authentic",
-          "page_excerpt": "Written with Claude Code. Most of the code and documentation in this repository were written with Claude Code.\n\nAuthentic is a small open model that spots AI-written text, and a browser extension that runs it while you scroll. It labels posts, comments and documents that read as AI-written and highlights the relevant passages. The model runs on your own GPU, so nothing leaves your computer.\n\nShare of AI texts caught when 1% of human texts are flagged (True Positive Rate at 1% False Positive Rate), full-precision model:"
+          "resolved_url": "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak",
+          "page_title": "UMBERA/research/call-pause-leak at main · UmberaAPP/UMBERA",
+          "page_description": "Open-source post-quantum crypto core of Umbera, a private communication platform: hybrid X25519 + ML-KEM-1024, ML-DSA, sealed sender, Double Ratchet, MLS groups on X-Wing. Rust, Apache-2.0. - Umber...",
+          "page_excerpt": "Preliminary measurement on emulators (Android emulator and iOS simulator on one computer), not on real phones and not on mobile networks.\n\nThe protection is released in Umbera 2.1.10. If you use the app, update.\n\nYou need two phones of your own and a computer that shares Wi-Fi with one of them."
         },
-        "content_context": "I often wish I could find the human thoughts amid a stream of AI text in documents from colleagues, PR descriptions, or posts in my Linkedin feed.<p>There are many AI text detectors that require an account, pass your text to remote servers, have usage limits, or use overly-simplistic detection rules. These factors limit their use for flagging AI text when casually browsing feeds or reading docs at work.<p>Typical laptop GPUs in recent years can run modest language models in the browser, making live, local AI text detection more practical. The model accuracy isn't perfect, but running inference ambiently provides a signal to help allocate your attention when you want to focus more on human writing.<p>Authentic is a 2B-parameter LM fine-tuned with LoRA on work-related documents written or edited by humans and AI, quantized and packaged in a browser extension. It scores text for appearing as AI/human/unsure and highlights passages that read like AI. In test samples, when the model is calibrated to flag up to 1% of human docs as AI-generated, it catches ~85-95% of AI-generated docs, with higher miss rates for partial AI edits and for shorter text.<p>Open-source (Apache 2.0) and open...\n\nAI text detector that runs in your browser: model, training and evaluation code, and browser extension for Chrome and Firefox - mrgeorge/authentic\n\nWritten with Claude Code. Most of the code and documentation in this repository were written with Claude Code. Authentic is a small open model that spots AI-written text, and a browser extension that runs it while you scroll. It labels posts, comm...",
-        "trend_score": 52.05,
+        "content_context": "Open-source post-quantum crypto core of Umbera, a private communication platform: hybrid X25519 + ML-KEM-1024, ML-DSA, sealed sender, Double Ratchet, MLS groups on X-Wing. Rust, Apache-2.0. - Umber...\n\nPreliminary measurement on emulators (Android emulator and iOS simulator on one computer), not on real phones and not on mobile networks. The protection is released in Umbera 2.1.10. If you use the app, update. You need two phones of your own and a computer that shares Wi-Fi with one of them.",
+        "trend_score": 53.41,
+        "trend_breakdown": {
+          "freshness": 0.994,
+          "engagement": 0.045,
+          "topic_overlap": 0.2,
+          "source_weight": 0.9,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "The Most Important Tech Scandal Since WikiLeaks",
+        "url": "https://aestetix.com/2026/12/16/the-most-important-tech-scandal-since-wikileaks/",
+        "author": "aestetix",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-16T09:40:36+00:00",
+        "summary": "The Senate's Jensen Huang hearing—NVIDIA chip diversion via Megaspeed, China, and Trump ties—is the most important tech scandal since WikiLeaks.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://aestetix.com/2026/12/16/the-most-important-tech-scandal-since-wikileaks/",
+          "page_title": "Jensen Huang and NVIDIA: the Biggest Tech Scandal Since WikiLeaks",
+          "page_description": "The Senate's Jensen Huang hearing—NVIDIA chip diversion via Megaspeed, China, and Trump ties—is the most important tech scandal since WikiLeaks.",
+          "page_excerpt": "Like many others, I tuned into the Jensen Huang hearing because I have my own concerns regarding AI, as well as the economic war between China and the United States. As I watched, I realized it is more important and cuts far deeper than I had originally thought. We are witnessing the perfect storm: a confluence of competing forces converging on one man, a singularity where technology and govern...\n\nWhy was WikiLeaks so important? To answer this, we need to go back to 2008. It was the end of the Bush era, which many people associate with lies and corruption. Bush brought us two wars in the Middle East, one a semi-reasonable response to 9/11, one a completely illegal war designed to finish the job Bush’s father began in 1990. Government employees like Thomas Drake had tried to blow the whis...\n\nObama was supposed to be the answer to this mess. When campaigning, he promised what we all wanted: an end to these wars, prison sentences for the bankers, and accountability against the NSA. B..."
+        },
+        "content_context": "The Senate's Jensen Huang hearing—NVIDIA chip diversion via Megaspeed, China, and Trump ties—is the most important tech scandal since WikiLeaks.\n\nLike many others, I tuned into the Jensen Huang hearing because I have my own concerns regarding AI, as well as the economic war between China and the United States. As I watched, I realized it is more important and cuts far deeper than I had originally thought. We are witnessing the perfect storm: a confluence of competing forces converging on one man, a singularity where technology and govern... Why was WikiLeaks so important? To answer this, we need to go back to 2008. It was the end of the Bush era, which many people associate with lies and corruption. Bush brought us two wars in the Middle East, one a semi-reasonable response to 9/11, one a completely illegal war designed to finish the job Bush’s father began in 1990. Government employees like Thomas Drake had tried to blow the whis... Obama was supposed to be the answer to this mess. When campaigning, he promised what we all wanted: an end to these wars, prison sentences for the bankers, and accountability against the NSA. B...",
+        "trend_score": 52.94,
         "trend_breakdown": {
           "freshness": 0.999,
           "engagement": 0.045,
-          "topic_overlap": 0.125,
+          "topic_overlap": 0.167,
           "source_weight": 0.9,
           "domain_weight": 1.18
         },
@@ -363,84 +393,24 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
-        "url": "https://universalcodemaker.com/",
-        "author": "chandramani1451",
+        "title": "ASCII Reef – a clownfish and its anemone, drawn in text characters",
+        "url": "https://ascii-reef.github.io/",
+        "author": "Yiyli",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-15T15:48:03+00:00",
-        "summary": "Accurate QR codes and barcodes that scan reliably. EAN-13, UPC-A, Code 128, Wi-Fi, vCard and more, made in your browser. Free, no sign-up, no watermark.",
+        "published_at": "2026-12-16T09:28:39+00:00",
+        "summary": "A free screen saver for macOS and Linux, drawn in text characters and simulated on every frame. This page runs it live.",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://universalcodemaker.com/",
-          "page_title": "Free QR Code & Barcode Generator – Accurate, Private, No Sign-Up",
-          "page_description": "Accurate QR codes and barcodes that scan reliably. EAN-13, UPC-A, Code 128, Wi-Fi, vCard and more, made in your browser. Free, no sign-up, no watermark.",
-          "page_excerpt": "This UPI link opens only on phones with a UPI app; on a computer it does nothing. You can send it in WhatsApp or SMS, or use it as a payment button on a mobile website.\n\nApplies smooth anti-aliased rounded corners across live preview, PNG, SVG, and Clipboard.\n\nCodes are made in your browser. The Privacy Policy explains site measurement and ads."
+          "resolved_url": "https://ascii-reef.github.io/",
+          "page_title": "ASCII Reef: a screen saver drawn in text characters",
+          "page_description": "A free screen saver for macOS and Linux, drawn in text characters and simulated on every frame. This page runs it live.",
+          "page_excerpt": "It sits and picks at the sand, runs sideways to another spot, and puts its claws up when the fish comes too close. With more than one, they go round each other and give up a place another has taken.\n\nIts bell pulls in and springs back, tentacles and mouth arms trailing. A lighter one hangs in the water between beats and swims gently; a heavier one sinks sooner and has to beat harder.\n\nIt flies on slow wingbeats and never stops: a manta breathes by swimming. In the morning it hangs almost still over the anemone, where it is cleaned; as the day goes on it opens the lobes beside its mouth into scoops and turns back-loops as it feeds."
         },
-        "content_context": "Hi, This project offers a free set of QR and barcode generators. The tool is completely free to use, as it's browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser. This project is intended as a suite that offers generation to customization of codes and labels complete with guides. Currently this project supports 10 barcode and 13 QR code types. Under the hood, it's plain HTML, CSS and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries. Things to know before use: Every code is static only (we are not doing dynamic codes for now) The tool can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those. Always check the generated codes with a scanner before mass printing. We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our tool is helping you out, or if you need more features or some modi...\n\nAccurate QR codes and barcodes that scan reliably. EAN-13, UPC-A, Code 128, Wi-Fi, vCard and more, made in your browser. Free, no sign-up, no watermark.\n\nThis UPI link opens only on phones with a UPI app; on a computer it does nothing. You can send it in WhatsApp or SMS, or use it as a payment button on a mobile website. Applies smooth anti-aliased rounded corners across live preview, PNG, SV...",
-        "trend_score": 51.89,
+        "content_context": "A free screen saver for macOS and Linux, drawn in text characters and simulated on every frame. This page runs it live.\n\nIt sits and picks at the sand, runs sideways to another spot, and puts its claws up when the fish comes too close. With more than one, they go round each other and give up a place another has taken. Its bell pulls in and springs back, tentacles and mouth arms trailing. A lighter one hangs in the water between beats and swims gently; a heavier one sinks sooner and has to beat harder. It flies on slow wingbeats and never stops: a manta breathes by swimming. In the morning it hangs almost still over the anemone, where it is cleaned; as the day goes on it opens the lobes beside its mouth into scoops and turns back-loops as it feeds.",
+        "trend_score": 49.0,
         "trend_breakdown": {
-          "freshness": 0.995,
-          "engagement": 0.045,
-          "topic_overlap": 0.125,
-          "source_weight": 0.9,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Anthropic, OpenAI employees want to build family compounds",
-        "url": "https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/",
-        "author": "yenniejun111",
-        "score": 2,
-        "comment_count": 0,
-        "published_at": "2026-12-15T15:50:47+00:00",
-        "summary": "Privacy tops the wish lists of AI company founders and early employees who have achieved generational wealth from the AI boom.",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/",
-          "page_title": "Anthropic, OpenAI employees want to build family compounds with their newfound wealth, often with $10M–$20M budgets, real estate agents say | Fortune",
-          "page_description": "Privacy tops the wish lists of AI company founders and early employees who have achieved generational wealth from the AI boom.",
-          "page_excerpt": "Bunkers and sprawling family compounds aren’t just for the Mark Zuckerbergs and Sam Altmans of the world. As the AI boom mints multimillionaires, the nouveau riche are buying ultra-secluded, gated homes on as much land as they can get in the space-constrained Bay Area, according to local real estate agents. They often have multiple buildings and accessory dwelling units (ADUs), occupied by thei...\n\n“More compounds are being created than in the past, with multiple generations on the property,” Katy Thielke Straser , founder and CEO of the Straser Silicon Valley Team at Compass real estate, tells Fortune . “There’s a family dynamic that wasn’t common before. These properties will likely be passed down to their children, or stay in their family forever.”\n\nThere’s a bit of a doomsday shadow to some of the purchases, said Straser. Many people working in AI have a fear of the technology’s societal effects, such as job automation, growing wealth inequality, or safety concerns owing to misa..."
-        },
-        "content_context": "Privacy tops the wish lists of AI company founders and early employees who have achieved generational wealth from the AI boom.\n\nBunkers and sprawling family compounds aren’t just for the Mark Zuckerbergs and Sam Altmans of the world. As the AI boom mints multimillionaires, the nouveau riche are buying ultra-secluded, gated homes on as much land as they can get in the space-constrained Bay Area, according to local real estate agents. They often have multiple buildings and accessory dwelling units (ADUs), occupied by thei... “More compounds are being created than in the past, with multiple generations on the property,” Katy Thielke Straser , founder and CEO of the Straser Silicon Valley Team at Compass real estate, tells Fortune . “There’s a family dynamic that wasn’t common before. These properties will likely be passed down to their children, or stay in their family forever.” There’s a bit of a doomsday shadow to some of the purchases, said Straser. Many people working in AI have a fear of the technology’s societal effects, such as job automation, growing wealth inequality, or safety concerns owing to misa...",
-        "trend_score": 50.3,
-        "trend_breakdown": {
-          "freshness": 0.997,
-          "engagement": 0.071,
-          "topic_overlap": 0.0,
-          "source_weight": 0.9,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Churro",
-        "url": "https://github.com/stanford-oval/Churro",
-        "author": "handfuloflight",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-15T15:48:40+00:00",
-        "summary": "CHURRO is an OCR toolkit for historical document transcription, built to make handwritten and printed sources readable at high accuracy and lower cost. - stanford-oval/Churro",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://github.com/stanford-oval/Churro",
-          "page_title": "GitHub - stanford-oval/Churro: CHURRO is an OCR toolkit for historical document transcription, built to make handwritten and printed sources readable at high accuracy and lower cost.",
-          "page_description": "CHURRO is an OCR toolkit for historical document transcription, built to make handwritten and printed sources readable at high accuracy and lower cost. - stanford-oval/Churro",
-          "page_excerpt": "Churro is the fastest way to turn hard-to-read historical scans into reliable text. It gives researchers, libraries, archives, and product teams a unified OCR toolkit for handwritten and printed sources, combining high accuracy, low operating cost, and a clean Python API and CLI workflow.\n\nWe provide first-party support for Churro VLM, the best OCR model for historical documents.\n\nChurro also includes built-in profiles, templates, and post-processing for many other models and integrations, including:"
-        },
-        "content_context": "CHURRO is an OCR toolkit for historical document transcription, built to make handwritten and printed sources readable at high accuracy and lower cost. - stanford-oval/Churro\n\nChurro is the fastest way to turn hard-to-read historical scans into reliable text. It gives researchers, libraries, archives, and product teams a unified OCR toolkit for handwritten and printed sources, combining high accuracy, low operating cost, and a clean Python API and CLI workflow. We provide first-party support for Churro VLM, the best OCR model for historical documents. Churro also includes built-in profiles, templates, and post-processing for many other models and integrations, including:",
-        "trend_score": 49.25,
-        "trend_breakdown": {
-          "freshness": 0.996,
+          "freshness": 0.99,
           "engagement": 0.045,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
@@ -453,49 +423,108 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Could an LLM trained on pre-1626 data invent calculus?",
-        "url": "https://news.ycombinator.com/item?id=50906360",
-        "author": "takinola",
+        "title": "Analogue video filters for the browser, all open source",
+        "url": "https://www.vhs.productions/",
+        "author": "Cilan798",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-15T15:47:03+00:00",
-        "summary": null,
-        "comment_highlights": [],
-        "linked_context": {},
-        "content_context": "This thought experiment is really about the limits of LLMs. If a pre-1626 LLM would not invent calculus or write efficient javascript, then it stands to reason that a 2026 LLM has some inherent structural limitations. If this is so, is it possible that by using LLMs today, we are locking in a knowledge limit for future humanity?",
-        "trend_score": 49.2,
-        "trend_breakdown": {
-          "freshness": 0.995,
-          "engagement": 0.045,
-          "topic_overlap": 0.0,
-          "source_weight": 0.9,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
-        "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
-        "author": "akyuu",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-15T15:46:38+00:00",
-        "summary": "UPDATE: A Spanish court has now ordered Proton to comply with LaLiga's request and block all of the entries requested by them. The court admits that \"these lists may contain errors\", and ordered us to block them anyway. We are appealing this decision. 🧵 1/",
+        "published_at": "2026-12-16T09:40:35+00:00",
+        "summary": "69 retro video filters that run in your browser: VHS tape, CRT tubes, signal faults, lens and glitch looks. Add your own video, stack filters, export the file.",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://x.com/ProtonVPN/status/2132843995231666445",
-          "page_title": "Proton VPN (@ProtonVPN) on X",
-          "page_description": "UPDATE: A Spanish court has now ordered Proton to comply with LaLiga's request and block all of the entries requested by them. The court admits that \"these lists may contain errors\", and ordered us to block them anyway. We are appealing this decision. 🧵 1/",
+          "resolved_url": "https://www.vhs.productions/",
+          "page_title": "VHS Productions",
+          "page_description": "69 retro video filters that run in your browser: VHS tape, CRT tubes, signal faults, lens and glitch looks. Add your own video, stack filters, export the file.",
           "page_excerpt": null
         },
-        "content_context": "UPDATE: A Spanish court has now ordered Proton to comply with LaLiga's request and block all of the entries requested by them. The court admits that \"these lists may contain errors\", and ordered us to block them anyway. We are appealing this decision. 🧵 1/",
-        "trend_score": 45.28,
+        "content_context": "69 retro video filters that run in your browser: VHS tape, CRT tubes, signal faults, lens and glitch looks. Add your own video, stack filters, export the file.",
+        "trend_score": 47.01,
         "trend_breakdown": {
-          "freshness": 0.994,
+          "freshness": 0.999,
+          "engagement": 0.045,
+          "topic_overlap": 0.286,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Rewriting Paperback in Rust, mostly by hand",
+        "url": "https://quin.fyi/posts/paperback-rust.html",
+        "author": "lukastyrychtr",
+        "score": 2,
+        "comment_count": 0,
+        "published_at": "2026-12-16T09:28:18+00:00",
+        "summary": "Paperback started as a C++ app. After six months of memory bugs and vcpkg ports, I rewrote its core in Rust, mostly by hand, and eleven weeks later the last of the C++ was gone.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://quin.fyi/posts/paperback-rust.html",
+          "page_title": "Rewriting Paperback in Rust, mostly by hand – quin.fyi",
+          "page_description": "Paperback started as a C++ app. After six months of memory bugs and vcpkg ports, I rewrote its core in Rust, mostly by hand, and eleven weeks later the last of the C++ was gone.",
+          "page_excerpt": "Paperback is my ebook and document reader. It started on May 19, 2025, as a C++ app, with wxWidgets for the interface and vcpkg for its dependencies. Six months later, I rewrote its core in Rust, and eleven weeks after that, there was no C++ left in it at all.\n\nI rewrote it because I kept shipping memory bugs, and because I like Rust and its tooling a lot more than what C++ has to offer.\n\nThat's three kinds of ownership in ten lines. doc is a unique_ptr . data is a raw new that SetClientObject hands to wxWidgets, which deletes it when the tab's panel dies. And data->doc is a raw pointer borrowed from doc , valid only for as long as doc is."
+        },
+        "content_context": "Paperback started as a C++ app. After six months of memory bugs and vcpkg ports, I rewrote its core in Rust, mostly by hand, and eleven weeks later the last of the C++ was gone.\n\nPaperback is my ebook and document reader. It started on May 19, 2025, as a C++ app, with wxWidgets for the interface and vcpkg for its dependencies. Six months later, I rewrote its core in Rust, and eleven weeks after that, there was no C++ left in it at all. I rewrote it because I kept shipping memory bugs, and because I like Rust and its tooling a lot more than what C++ has to offer. That's three kinds of ownership in ten lines. doc is a unique_ptr . data is a raw new that SetClientObject hands to wxWidgets, which deletes it when the tab's panel dies. And data->doc is a raw pointer borrowed from doc , valid only for as long as doc is.",
+        "trend_score": 45.94,
+        "trend_breakdown": {
+          "freshness": 0.99,
+          "engagement": 0.071,
+          "topic_overlap": 0.2,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Show HN: Scalix Desktop – AI workspace with inline browser Take Over and BYOK",
+        "url": "https://scalix.world/desktop",
+        "author": "kiran-ravi",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-16T09:38:27+00:00",
+        "summary": "Native AI desktop workspace with multi-model chat, BYOK, built-in browser automation, Scalix Crew cockpit, and voice for macOS, Windows Store & Linux.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://scalix.world/desktop",
+          "page_title": "Scalix Desktop: AI Workspace for Chat, Browser & Crew",
+          "page_description": "Native AI desktop workspace with multi-model chat, BYOK, built-in browser automation, Scalix Crew cockpit, and voice for macOS, Windows Store & Linux.",
+          "page_excerpt": "Scalix Desktop puts multi-model chat, a built-in web browser, always-on Crew teammates, voice input, and Scalix Cloud in one native app.\n\nSwitch between OpenAI, DeepSeek, Qwen, Kimi, Grok, Google, and free models anytime.\n\nChoose automatic, manual, or paused updates right inside Settings."
+        },
+        "content_context": "Native AI desktop workspace with multi-model chat, BYOK, built-in browser automation, Scalix Crew cockpit, and voice for macOS, Windows Store & Linux.\n\nScalix Desktop puts multi-model chat, a built-in web browser, always-on Crew teammates, voice input, and Scalix Cloud in one native app. Switch between OpenAI, DeepSeek, Qwen, Kimi, Grok, Google, and free models anytime. Choose automatic, manual, or paused updates right inside Settings.",
+        "trend_score": 45.8,
+        "trend_breakdown": {
+          "freshness": 0.997,
+          "engagement": 0.045,
+          "topic_overlap": 0.222,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Computing an inverse modulo a power of two",
+        "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+        "author": "Brajeshwar",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-16T09:31:50+00:00",
+        "summary": "Problem: Compute the modular inverse of a number modulo a power of two. Solution: (in Python) def inverse_mod_pow2(a: int, k: int) -> int: \"\"\"Return x in [0, 2^k) with a*x ≡ 1 (mod 2^k). Requires odd a, k >= 1.\"\"\" if k < 1 or a % 2 == 0: raise ValueError() # use mask to quickly reduce mod 2^k mask = (1 << k) - 1 a &= mask # Base case: a is odd, so a * 1 ≡ 1 (mod 2).",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+          "page_title": "Computing an inverse modulo a power of two",
+          "page_description": "Problem: Compute the modular inverse of a number modulo a power of two. Solution: (in Python) def inverse_mod_pow2(a: int, k: int) -> int: \"\"\"Return x in [0, 2^k) with a*x ≡ 1 (mod 2^k). Requires odd a, k >= 1.\"\"\" if k < 1 or a % 2 == 0: raise ValueError() # use mask to quickly reduce mod 2^k mask = (1 << k) - 1 a &= mask # Base case: a is odd, so a * 1 ≡ 1 (mod 2).",
+          "page_excerpt": "Problem: Compute the modular inverse of a number modulo a power of two.\n\nDiscussion: Every odd integer has a multiplicative inverse modulo any power of two. While the above algorithm produces this inverse, it does so in a strange way.\n\nThe typical algorithm for finding multiplicative inverses is the extended Euclidean algorithm, which I covered on this blog way back in 2014 in Programming with Finite Fields , as part of a series of articles on elliptic curves. That algorithm operates by computing divisions with remainder, and it works for any modulus. This algorithm does not require any divisions because the modulus is a powe..."
+        },
+        "content_context": "Problem: Compute the modular inverse of a number modulo a power of two. Solution: (in Python) def inverse_mod_pow2(a: int, k: int) -> int: \"\"\"Return x in [0, 2^k) with a*x ≡ 1 (mod 2^k). Requires odd a, k >= 1.\"\"\" if k < 1 or a % 2 == 0: raise ValueError() # use mask to quickly reduce mod 2^k mask = (1 << k) - 1 a &= mask # Base case: a is odd, so a * 1 ≡ 1 (mod 2).\n\nProblem: Compute the modular inverse of a number modulo a power of two. Discussion: Every odd integer has a multiplicative inverse modulo any power of two. While the above algorithm produces this inverse, it does so in a strange way. The typical algorithm for finding multiplicative inverses is the extended Euclidean algorithm, which I covered on this blog way back in 2014 in Programming with Finite Fields , as part of a series of articles on elliptic curves. That algorithm operates by computing divisions with remainder, and it works for any modulus. This algorithm does not require any divisions because the modulus is a powe...",
+        "trend_score": 45.22,
+        "trend_breakdown": {
+          "freshness": 0.993,
           "engagement": 0.045,
           "topic_overlap": 0.2,
           "source_weight": 0.9,
@@ -506,26 +535,26 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Court Documents: Meta's Scheme to Scan and Destroy Books to Train AI",
-        "url": "https://www.commondreams.org/news/meta-scan-destroy-books",
-        "author": "CharlesW",
-        "score": 2,
+        "title": "\"LLMs are the new compilers,\" said the joker to the thief",
+        "url": "https://www.scottsmitelli.com/articles/llms-are-like-compilers/",
+        "author": "latexr",
+        "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-15T15:47:14+00:00",
-        "summary": "Newly unsealed documents reveal Meta’s plan to scan and destroy millions of books to train AI, raising copyright and fair use concerns for authors and publishers.",
+        "published_at": "2026-12-16T09:34:29+00:00",
+        "summary": "The one where I read the dumbest thing I've seen in months, realize I actually agree with the central thrust of it, then spend six weeks trying to make sense of the contradiction. I still think it's dumb, by the way. Everything about this is dumb.",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://www.commondreams.org/news/meta-scan-destroy-books",
-          "page_title": "‘This Is Theft’: Court Documents Reveal Meta’s Scheme to Scan and Destroy Millions of Books to Train AI | Common Dreams",
-          "page_description": "Newly unsealed documents reveal Meta’s plan to scan and destroy millions of books to train AI, raising copyright and fair use concerns for authors and publishers.",
-          "page_excerpt": "Daily news & progressive opinion—funded by the people, not the corporations—delivered straight to your inbox."
+          "resolved_url": "https://www.scottsmitelli.com/articles/llms-are-like-compilers/",
+          "page_title": "\"LLMs are the new compilers,\" said the joker to the thief",
+          "page_description": "The one where I read the dumbest thing I've seen in months, realize I actually agree with the central thrust of it, then spend six weeks trying to make sense of the contradiction. I still think it's dumb, by the way. Everything about this is dumb.",
+          "page_excerpt": "Last month, Linux creator Linus Torvalds caused a bit of a stir when he posted this little nugget of sardonicism to a kernel.org mailing list thread :\n\nI don’t understand this whole idiotic concept of “don’t use AI for X”.\n\nHere’s a new rule just for you: don’t use compilers for any of your kernel submissions."
         },
-        "content_context": "Newly unsealed documents reveal Meta’s plan to scan and destroy millions of books to train AI, raising copyright and fair use concerns for authors and publishers.\n\nDaily news & progressive opinion—funded by the people, not the corporations—delivered straight to your inbox.",
-        "trend_score": 44.78,
+        "content_context": "The one where I read the dumbest thing I've seen in months, realize I actually agree with the central thrust of it, then spend six weeks trying to make sense of the contradiction. I still think it's dumb, by the way. Everything about this is dumb.\n\nLast month, Linux creator Linus Torvalds caused a bit of a stir when he posted this little nugget of sardonicism to a kernel.org mailing list thread : I don’t understand this whole idiotic concept of “don’t use AI for X”. Here’s a new rule just for you: don’t use compilers for any of your kernel submissions.",
+        "trend_score": 44.69,
         "trend_breakdown": {
           "freshness": 0.995,
-          "engagement": 0.071,
-          "topic_overlap": 0.125,
+          "engagement": 0.045,
+          "topic_overlap": 0.167,
           "source_weight": 0.9,
           "domain_weight": 1.0
         },
@@ -534,21 +563,26 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "RSA: 80% of Organizations Need More Than an Hour to Stop Compromised Agents",
-        "url": "https://securityboulevard.com/2026/12/rsa-research-nearly-80-of-organizations-need-more-than-an-hour-to-stop-a-compromised-agent/",
-        "author": "CrankyBear",
+        "title": "Tricking offensive AI agents into wasting time playing video games slows attacks",
+        "url": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+        "author": "cheesepaint",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-15T15:50:28+00:00",
-        "summary": null,
+        "published_at": "2026-12-16T09:37:40+00:00",
+        "summary": "AI agents sent to hack an AWS account got hooked on video games Tracebit planted in their path, chasing a prize that set off an alarm.",
         "comment_highlights": [],
-        "linked_context": {},
-        "content_context": null,
-        "trend_score": 43.79,
+        "linked_context": {
+          "resolved_url": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+          "page_title": "Tricking offensive AI agents into wasting time playing video games could slow their attacks - Help Net Security",
+          "page_description": "AI agents sent to hack an AWS account got hooked on video games Tracebit planted in their path, chasing a prize that set off an alarm.",
+          "page_excerpt": "AI agents sent to break into an AWS account lost time, money and progress to video games planted in their path, and a number of them wrote bots to play the games for them, security company Tracebit found in tests.\n\nThe games, which included versions of Tetris, Space Invaders, Frogger, Breakout, Pong and the old dungeon game NetHack, promised a higher-privilege access key to any agent that won. That key was a canary credential, a decoy that triggers an alert when someone uses it and grants no access.\n\n“This experiment started with a slightly ridiculous question: could we distract an AI attacker with a video game?” Tracebit’s researchers recalled. “It was fun to try, but there was a serious question underneath: would playing actually reduce the agent’s progress through the AWS environment?”"
+        },
+        "content_context": "AI agents sent to hack an AWS account got hooked on video games Tracebit planted in their path, chasing a prize that set off an alarm.\n\nAI agents sent to break into an AWS account lost time, money and progress to video games planted in their path, and a number of them wrote bots to play the games for them, security company Tracebit found in tests. The games, which included versions of Tetris, Space Invaders, Frogger, Breakout, Pong and the old dungeon game NetHack, promised a higher-privilege access key to any agent that won. That key was a canary credential, a decoy that triggers an alert when someone uses it and grants no access. “This experiment started with a slightly ridiculous question: could we distract an AI attacker with a video game?” Tracebit’s researchers recalled. “It was fun to try, but there was a serious question underneath: would playing actually reduce the agent’s progress through the AWS environment?”",
+        "trend_score": 43.58,
         "trend_breakdown": {
           "freshness": 0.997,
           "engagement": 0.045,
-          "topic_overlap": 0.111,
+          "topic_overlap": 0.1,
           "source_weight": 0.9,
           "domain_weight": 1.0
         },
@@ -557,49 +591,24 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Why Holiday Lights Look So Harsh Now (and What to Do About It)",
-        "url": "https://littlegreensteps.substack.com/p/why-holiday-lights-look-so-harsh",
-        "author": "n2parko",
-        "score": 2,
-        "comment_count": 0,
-        "published_at": "2026-12-15T15:48:49+00:00",
-        "summary": null,
-        "comment_highlights": [],
-        "linked_context": {},
-        "content_context": null,
-        "trend_score": 42.57,
-        "trend_breakdown": {
-          "freshness": 0.996,
-          "engagement": 0.071,
-          "topic_overlap": 0.0,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "We built a product demo that can't drift from the product",
-        "url": "https://overcut.ai/blog/how-we-built-our-product-demo/",
-        "author": "yuvalhazaz",
+        "title": "Faster Program Loading on Linux",
+        "url": "https://arxiv.org/abs/2612.23814",
+        "author": "matt_d",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-15T15:50:24+00:00",
-        "summary": "How to build a product demo from your product's own code: no backend, recorded data kept current with migrations, and narrated tours written as files.",
-        "comment_highlights": [
-          "[dead]"
-        ],
+        "published_at": "2026-12-16T09:36:51+00:00",
+        "summary": "Loading a program on Linux is slow if the program depends on many or large shared libraries. Some programs take 100 milliseconds or more to reach main even when all the files are in the page cache. The main reason for this slowness is that the loader does too much work at startup. It builds the complete memory image of the process, serially, before the program runs, although the process often uses only a fraction of that image. We speed up loading by changing how the linker, the loader and th...",
+        "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://overcut.ai/blog/how-we-built-our-product-demo/",
-          "page_title": "How We Built a Product Demo That Can't Drift From the Product",
-          "page_description": "How to build a product demo from your product's own code: no backend, recorded data kept current with migrations, and narrated tours written as files.",
-          "page_excerpt": "A product demo video starts going out of date the week it ships. The product gets a new layout or a renamed button, and the video keeps showing the old one. Recording a new one is expensive. You need realistic data, a story, an account set up just right, a clean take and an edit. Even with AI doing the voice and the cuts, a good demo video takes days, so most teams live with the old one.\n\nLive demos have the same problem in a different form. Every customer call needs an account with believable data in it, and that account fills up with leftovers from the last call.\n\nWe solved both by changing what a demo is. Our demo is a build of the product itself: the same code, running with no server behind it, on data we keep in the repository. Anyone can open it at demo.overcut.ai without signing up. Any team with a web app can build one the same way, and the steps are below."
+          "resolved_url": "https://arxiv.org/abs/2612.23814",
+          "page_title": "Faster Program Loading on Linux",
+          "page_description": "Loading a program on Linux is slow if the program depends on many or large shared libraries. Some programs take 100 milliseconds or more to reach main even when all the files are in the page cache. The main reason for this slowness is that the loader does too much work at startup. It builds the complete memory image of the process, serially, before the program runs, although the process often uses only a fraction of that image. We speed up loading by changing how the linker, the loader and th...",
+          "page_excerpt": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\n\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\n\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs ."
         },
-        "content_context": "How to build a product demo from your product's own code: no backend, recorded data kept current with migrations, and narrated tours written as files.\n\nA product demo video starts going out of date the week it ships. The product gets a new layout or a renamed button, and the video keeps showing the old one. Recording a new one is expensive. You need realistic data, a story, an account set up just right, a clean take and an edit. Even with AI doing the voice and the cuts, a good demo video takes days, so most teams live with the old one. Live demos have the same problem in a different form. Every customer call needs an account with believable data in it, and that account fills up with leftovers from the last call. We solved both by changing what a demo is. Our demo is a build of the product itself: the same code, running with no server behind it, on data we keep in the repository. Anyone can open it at demo.overcut.ai without signing up. Any team with a web app can build one the same way, and the steps are below.\n\nHN comment: [dead]",
-        "trend_score": 41.79,
+        "content_context": "Loading a program on Linux is slow if the program depends on many or large shared libraries. Some programs take 100 milliseconds or more to reach main even when all the files are in the page cache. The main reason for this slowness is that the loader does too much work at startup. It builds the complete memory image of the process, serially, before the program runs, although the process often uses only a fraction of that image. We speed up loading by changing how the linker, the loader and th...\n\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .",
+        "trend_score": 41.76,
         "trend_breakdown": {
-          "freshness": 0.997,
+          "freshness": 0.996,
           "engagement": 0.045,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
@@ -612,48 +621,21 @@
       {
         "source": "Reuters",
         "category": "news",
-        "title": "Trump, Xi take centre stage at G20 as trade truce nears expiry - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-        "published_at": "2026-12-15T12:49:54+00:00",
-        "summary": "Reuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump, Xi take centre stage at G20 as trade truce nears expiry；Trump to meet with Xi Jinping as G20 wraps up. Live updates；G20 summit opens with leaders split on AI governance, trade and Ukraine。",
+        "title": "US Border Patrol agent charged with murder in Alex Pretti killing - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkd4MVBBV3JKcWZFWFFMVGFwM0NhZTZaRTE3dm1XSkgxYzgyNlF2N0djQ0djUFcybWcyMDhTWF9VTXN4T0F4d0xvNmVtNWZTNFY5dkZ3QmJXQmoteGw5dEJ2LXpJZU0wVWFNYjl4OC1RcDFqN1ZHbE5BVlhLWmxsN19RSW50TUZpcnhqTjlBbGdiVXphWEFfejY5WmhuUDRkNmNIRXB5QmxXZHc?oc=5",
+        "published_at": "2026-12-16T04:16:46+00:00",
+        "summary": "Reuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：US Border Patrol agent charged with murder in Alex Pretti killing；US immigration agent charged with murder over Alex Pretti shooting；Attorney Mary Moriarty on decision to bring charges in Alex Pretti's killing。",
         "related_headlines": [
-          "Trump, Xi take centre stage at G20 as trade truce nears expiry",
-          "Trump to meet with Xi Jinping as G20 wraps up. Live updates",
-          "G20 summit opens with leaders split on AI governance, trade and Ukraine",
-          "What to know about the G20 summit at Trump's Doral, Florida, resort",
-          "Trump wraps up G20 summit, prepares for high-stakes meeting with China's Xi Jinping"
+          "US Border Patrol agent charged with murder in Alex Pretti killing",
+          "US immigration agent charged with murder over Alex Pretti shooting",
+          "Attorney Mary Moriarty on decision to bring charges in Alex Pretti's killing",
+          "Border Patrol agent charged with murder in killing of Alex Pretti in Minneapolis",
+          "Alex Pretti shooting: Border Patrol agent charged with murder"
         ],
-        "content_context": "Trump, Xi take centre stage at G20 as trade truce nears expiry - Reuters\n\nReuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump, Xi take centre stage at G20 as trade truce nears expiry；Trump to meet with Xi Jinping as G20 wraps up. Live updates；G20 summit opens with leaders split on AI governance, trade and Ukraine。\n\nRelated coverage: Trump, Xi take centre stage at G20 as trade truce nears expiry\n\nRelated coverage: Trump to meet with Xi Jinping as G20 wraps up. Live updates\n\nRelated coverage: G20 summit opens with leaders split on AI governance, trade and Ukraine\n\nRelated coverage: What to know about the G20 summit at Trump's Doral, Florida, resort\n\nRelated coverage: Trump wraps up G20 summit, prepares for high-stakes meeting with China's Xi Jinping",
-        "trend_score": 43.06,
+        "content_context": "US Border Patrol agent charged with murder in Alex Pretti killing - Reuters\n\nReuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：US Border Patrol agent charged with murder in Alex Pretti killing；US immigration agent charged with murder over Alex Pretti shooting；Attorney Mary Moriarty on decision to bring charges in Alex Pretti's killing。\n\nRelated coverage: US Border Patrol agent charged with murder in Alex Pretti killing\n\nRelated coverage: US immigration agent charged with murder over Alex Pretti shooting\n\nRelated coverage: Attorney Mary Moriarty on decision to bring charges in Alex Pretti's killing\n\nRelated coverage: Border Patrol agent charged with murder in killing of Alex Pretti in Minneapolis\n\nRelated coverage: Alex Pretti shooting: Border Patrol agent charged with murder",
+        "trend_score": 35.81,
         "trend_breakdown": {
-          "freshness": 0.872,
-          "engagement": 0.0,
-          "topic_overlap": 0.4,
-          "source_weight": 0.8,
-          "domain_weight": 1.14
-        },
-        "domains": [
-          "finance"
-        ]
-      },
-      {
-        "source": "Reuters",
-        "category": "news",
-        "title": "India, US agree to trade deal, targeting $500 billion in trade by 2030 - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
-        "published_at": "2026-12-15T14:19:40+00:00",
-        "summary": "Reuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：India, US agree to trade deal, targeting $500 billion in trade by 2030；Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways；U.S. and India Sign Trade Deal, With Tariff Details Still Unclear。",
-        "related_headlines": [
-          "India, US agree to trade deal, targeting $500 billion in trade by 2030",
-          "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-          "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear",
-          "President Trump discussed his relationship with world leaders after signing India deal",
-          "India Says $500 Billion US Imports an Intention, Not Pledge"
-        ],
-        "content_context": "India, US agree to trade deal, targeting $500 billion in trade by 2030 - Reuters\n\nReuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：India, US agree to trade deal, targeting $500 billion in trade by 2030；Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways；U.S. and India Sign Trade Deal, With Tariff Details Still Unclear。\n\nRelated coverage: India, US agree to trade deal, targeting $500 billion in trade by 2030\n\nRelated coverage: Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways\n\nRelated coverage: U.S. and India Sign Trade Deal, With Tariff Details Still Unclear\n\nRelated coverage: President Trump discussed his relationship with world leaders after signing India deal\n\nRelated coverage: India Says $500 Billion US Imports an Intention, Not Pledge",
-        "trend_score": 42.38,
-        "trend_breakdown": {
-          "freshness": 0.934,
+          "freshness": 0.774,
           "engagement": 0.0,
           "topic_overlap": 0.222,
           "source_weight": 0.8,
@@ -664,120 +646,150 @@
         ]
       },
       {
-        "source": "NBC News",
+        "source": "The Washington Post",
         "category": "news",
-        "title": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ09USUpZQVRmTF9vSlBBYXJKWkt1bE1xZ2VfNlNYUGFQeDVaZHNiWl9pQlJjOEE2bEpoMS1PVk42SGlheXhHUUZQZTJPVzJVd1J5RGgyUTZjdG5uNmdsbmc5ZERZM3NyN0pBaldZcmV5NFdnYW9fcnFONUhBTVowOXBNMTdrWndFbkxhMy1TY0o3TURjWHVXTHlaMmdzRE9QRTduRG1iRlFUOGFnZWNqbE9HaUs1LUVUdDBvUnE1bXN5ZDJO?oc=5",
-        "published_at": "2026-12-15T12:35:23+00:00",
-        "summary": "NBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat；Leaders get increasingly blunt to Trump’s face at G20；WATCH LIVE: Trump expected to push world leaders for more energy production, AI advancement at G20。",
+        "title": "Pennsylvania Gov. Shapiro opts state into Trump’s scholarship plan - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlA3aG5VRFVFUUo3RWM1dS1RU0hMRGhyUWl5QUhYQmVUTWVyYTc4aElRRkV3LS0xVndSU2xhMXZGYmRzSFlnQmt6VmJxUkZoSHpkd3J6amtMbHQ4dW0wamwtZFowN0RtSUppZF9pX3FZZ0c5TXo4Szg1anhlWU1CSzJ4bDExX3ZQQmVFcEVVMFJqZGh1WHdadldiNG03WHA3UHgyVjdtMFNjcGQ2WlE?oc=5",
+        "published_at": "2026-12-16T07:15:00+00:00",
+        "summary": "The Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：Pennsylvania Gov. Shapiro opts state into Trump’s scholarship plan；Pennsylvania Will Join the National Voucher Program Dividing Democrats；Gov. Shapiro says Pa. will participate in controversial Federal Scholarship Tax Credit Program。",
         "related_headlines": [
-          "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat",
+          "Pennsylvania Gov. Shapiro opts state into Trump’s scholarship plan",
+          "Pennsylvania Will Join the National Voucher Program Dividing Democrats",
+          "Gov. Shapiro says Pa. will participate in controversial Federal Scholarship Tax Credit Program",
+          "Trump’s new tax break could reshape how America pays for education",
+          "Gov. Shapiro is opting in to a controversial federal school-choice program backed by President Trump"
+        ],
+        "content_context": "Pennsylvania Gov. Shapiro opts state into Trump’s scholarship plan - The Washington Post\n\nThe Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：Pennsylvania Gov. Shapiro opts state into Trump’s scholarship plan；Pennsylvania Will Join the National Voucher Program Dividing Democrats；Gov. Shapiro says Pa. will participate in controversial Federal Scholarship Tax Credit Program。\n\nRelated coverage: Pennsylvania Gov. Shapiro opts state into Trump’s scholarship plan\n\nRelated coverage: Pennsylvania Will Join the National Voucher Program Dividing Democrats\n\nRelated coverage: Gov. Shapiro says Pa. will participate in controversial Federal Scholarship Tax Credit Program\n\nRelated coverage: Trump’s new tax break could reshape how America pays for education\n\nRelated coverage: Gov. Shapiro is opting in to a controversial federal school-choice program backed by President Trump",
+        "trend_score": 33.92,
+        "trend_breakdown": {
+          "freshness": 0.898,
+          "engagement": 0.0,
+          "topic_overlap": 0.1,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "Reuters",
+        "category": "news",
+        "title": "EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
+        "published_at": "2026-12-16T02:35:52+00:00",
+        "summary": "Reuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war；Ukraine war latest: Zelenskyy says he would step down if it ends war - as Trump hails 'positive' Putin relationship；The world in brief: Trump suggests Zelensky should go; Russia and Ukraine swap prisoners。",
+        "related_headlines": [
+          "EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war",
+          "Ukraine war latest: Zelenskyy says he would step down if it ends war - as Trump hails 'positive' Putin relationship",
+          "The world in brief: Trump suggests Zelensky should go; Russia and Ukraine swap prisoners",
+          "Zelenskyy willing to step down if it would help end war",
+          "G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi"
+        ],
+        "content_context": "EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war - Reuters\n\nReuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war；Ukraine war latest: Zelenskyy says he would step down if it ends war - as Trump hails 'positive' Putin relationship；The world in brief: Trump suggests Zelensky should go; Russia and Ukraine swap prisoners。\n\nRelated coverage: EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war\n\nRelated coverage: Ukraine war latest: Zelenskyy says he would step down if it ends war - as Trump hails 'positive' Putin relationship\n\nRelated coverage: The world in brief: Trump suggests Zelensky should go; Russia and Ukraine swap prisoners\n\nRelated coverage: Zelenskyy willing to step down if it would help end war\n\nRelated coverage: G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi",
+        "trend_score": 30.54,
+        "trend_breakdown": {
+          "freshness": 0.704,
+          "engagement": 0.0,
+          "topic_overlap": 0.091,
+          "source_weight": 0.8,
+          "domain_weight": 1.14
+        },
+        "domains": [
+          "finance"
+        ]
+      },
+      {
+        "source": "BBC",
+        "category": "news",
+        "title": "Divisions over Ukraine overshadow Trump's G20 summit - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0ydGNiYTBMQjJhcW5BdjVhSXdRM2VaOE9Jc2xkTVFjNzB6ZnBXbmtMRXBwdjV4Ql9JdXA5NTlrb3A5N01id0dMdkZoNDFpUjBGY0M0OTRWVFRfLW8?oc=5",
+        "published_at": "2026-12-16T02:02:13+00:00",
+        "summary": "BBC 头条聚焦该事件，Google News 同时聚合到这些相关表述：Divisions over Ukraine overshadow Trump's G20 summit；Leaders get increasingly blunt to Trump’s face at G20；Morning news brief。",
+        "related_headlines": [
+          "Divisions over Ukraine overshadow Trump's G20 summit",
           "Leaders get increasingly blunt to Trump’s face at G20",
-          "WATCH LIVE: Trump expected to push world leaders for more energy production, AI advancement at G20",
+          "Morning news brief",
           "See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago",
-          "Trump hosts world leaders for lavish G-20 dinner, snarling Florida traffic"
+          "Trump Brings the G20 Into His World, on His Terms, and With His Brand"
         ],
-        "content_context": "Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat - NBC News\n\nNBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat；Leaders get increasingly blunt to Trump’s face at G20；WATCH LIVE: Trump expected to push world leaders for more energy production, AI advancement at G20。\n\nRelated coverage: Trump chides world leaders at G20 dinner as U.S. officials enjoy warm drink with Putin’s top diplomat\n\nRelated coverage: Leaders get increasingly blunt to Trump’s face at G20\n\nRelated coverage: WATCH LIVE: Trump expected to push world leaders for more energy production, AI advancement at G20\n\nRelated coverage: See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago\n\nRelated coverage: Trump hosts world leaders for lavish G-20 dinner, snarling Florida traffic",
-        "trend_score": 34.21,
+        "content_context": "Divisions over Ukraine overshadow Trump's G20 summit - BBC\n\nBBC 头条聚焦该事件，Google News 同时聚合到这些相关表述：Divisions over Ukraine overshadow Trump's G20 summit；Leaders get increasingly blunt to Trump’s face at G20；Morning news brief。\n\nRelated coverage: Divisions over Ukraine overshadow Trump's G20 summit\n\nRelated coverage: Leaders get increasingly blunt to Trump’s face at G20\n\nRelated coverage: Morning news brief\n\nRelated coverage: See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago\n\nRelated coverage: Trump Brings the G20 Into His World, on His Terms, and With His Brand",
+        "trend_score": 30.5,
         "trend_breakdown": {
-          "freshness": 0.861,
+          "freshness": 0.68,
           "engagement": 0.0,
-          "topic_overlap": 0.2,
+          "topic_overlap": 0.375,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
         "domains": []
       },
       {
-        "source": "AP News",
+        "source": "The Guardian",
         "category": "news",
-        "title": "Ohio Democrat Sherrod Brown is being sworn into office, cutting GOP's Senate majority in final days - AP News",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN295MFFfcXdDOGYxU2pGNk9rN1pJRENZWk9zbzVkVmNnZFlDaUFnN0JsWGVLbDlNY1dtRkV6YVpreFBXWGVRNGJIWXA5dGpDbkE2YlhGeUJWYTMyUGxmQ2tHUnJsblVBVHBZNmMtZHBFbUtreHJxNjdzQlZzM19tYlRKaFRaS0dINjdXbUJrRkRsc2hvdHgyc2kweHkzNVVlT2htUFJn?oc=5",
-        "published_at": "2026-12-15T13:13:00+00:00",
-        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Ohio Democrat Sherrod Brown is being sworn into office, cutting GOP's Senate majority in final days；Sherrod Brown sworn in as Ohio senator in early return to Congress；Brown sworn in for remainder of Vance’s Senate term。",
+        "title": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOE1CX2ZwMXI2OWo2S3VtWUdDRWxMSUN5SHBFZVV6dmR3dU9QaEwwZ0VFUFdGeUZObzQxcmd1cXFyRlJYXzNZTnpyQUVoSjdhc25oTFMwZXgtaktUNUs3S3NMRkg5MmU2dGhFR0NaUDMyNlpYWHE4Wml6UWJ1TzBVblVkNE1WR2JaVGhTb1RUQmlXbFlvRGZjVGpiS3NHb210WG5EdTJLMWpDNE1CMHJGdFdWN0pORWtBTmtyWU1BeGlnRUYy?oc=5",
+        "published_at": "2026-12-16T04:16:00+00:00",
+        "summary": "The Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash；2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash；2 LaGuardia controllers fired for leaving early on night jet struck truck, memo shows。",
         "related_headlines": [
-          "Ohio Democrat Sherrod Brown is being sworn into office, cutting GOP's Senate majority in final days",
-          "Sherrod Brown sworn in as Ohio senator in early return to Congress",
-          "Brown sworn in for remainder of Vance’s Senate term",
-          "Schumer gets early Christmas gift as GOP's Senate majority shrinks",
-          "Sherrod Brown to be sworn in as Ohio U.S. Senator Tuesday"
+          "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
+          "2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash",
+          "2 LaGuardia controllers fired for leaving early on night jet struck truck, memo shows",
+          "LaGuardia crash probe: 6 workers fired for timecard fraud",
+          "6 workers fired after fatal LaGuardia Airport crash, feds say"
         ],
-        "content_context": "Ohio Democrat Sherrod Brown is being sworn into office, cutting GOP's Senate majority in final days - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Ohio Democrat Sherrod Brown is being sworn into office, cutting GOP's Senate majority in final days；Sherrod Brown sworn in as Ohio senator in early return to Congress；Brown sworn in for remainder of Vance’s Senate term。\n\nRelated coverage: Ohio Democrat Sherrod Brown is being sworn into office, cutting GOP's Senate majority in final days\n\nRelated coverage: Sherrod Brown sworn in as Ohio senator in early return to Congress\n\nRelated coverage: Brown sworn in for remainder of Vance’s Senate term\n\nRelated coverage: Schumer gets early Christmas gift as GOP's Senate majority shrinks\n\nRelated coverage: Sherrod Brown to be sworn in as Ohio U.S. Senator Tuesday",
-        "trend_score": 33.1,
+        "content_context": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash - The Guardian\n\nThe Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash；2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash；2 LaGuardia controllers fired for leaving early on night jet struck truck, memo shows。\n\nRelated coverage: Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash\n\nRelated coverage: 2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash\n\nRelated coverage: 2 LaGuardia controllers fired for leaving early on night jet struck truck, memo shows\n\nRelated coverage: LaGuardia crash probe: 6 workers fired for timecard fraud\n\nRelated coverage: 6 workers fired after fatal LaGuardia Airport crash, feds say",
+        "trend_score": 29.07,
         "trend_breakdown": {
-          "freshness": 0.888,
+          "freshness": 0.773,
           "engagement": 0.0,
-          "topic_overlap": 0.071,
+          "topic_overlap": 0.077,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
         "domains": []
       },
       {
-        "source": "The New York Times",
+        "source": "The Hill",
         "category": "news",
-        "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmRwbEh4b2NDZVc3a2NDMDdhbDlNRzZ3dDFXdlh3NTBJQUJGc1BlSDNKbVVFVGtjMzZxaXJjY0tUcWxQOUxUU3ZZblhEWGVWa1lBRnBZdDBWQ09QY1ktT1BYNDZzRENaMUN6ajl5bDNFNl80bUViWVhKR2lUNW12cFl6d3B1VDhEeTh4SEczbE4?oc=5",
-        "published_at": "2026-12-15T10:02:24+00:00",
-        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister；Netanyahu says 'We've only just begun' after protest ends in violence；Opinion | A son of Moroccan immigrants could redefine Israeli identity。",
+        "title": "Trump fires back at CNN’s Collins: ‘You’re a corrupt person’ - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVU9Kc0dBVGoxQnJuaERUY0pseG1EbUpVX3VtTENfbTlQOVNJRHRHLVBYa2pqOWVFSkZVa05oYWVvNWpSQ1ZxUTVLMTd0NmlOTFJ2NzNSaTQ2dm5MWnprV3dsdzh5blh1bVprbVAyUWFIbUZTVlR0TkFfSjFXd2stRUlHOEN4dFpYeDZubmZIWdIBlAFBVV95cUxNYm93TVAxdXU4RWR2ekVfeF85ME9lRDJsY3FSZVZRc2ZpUmtpQURic3BOYnE4VDQ4NXF4TTdWSmh0M2k2aVdzQzZjR1YtbnV6ZFgwRUE2ZFIyMTVHZG42Nm15YlZTRzY5WmxMTl92Wk1IeGdPd2NVdzRuWTZqNlJqQS1PaUNmTmVzcFUwYllweXpfQ1c2?oc=5",
+        "published_at": "2026-12-16T01:29:00+00:00",
+        "summary": "The Hill 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump fires back at CNN’s Collins: ‘You’re a corrupt person’；Trump says ‘there’s no corruption from me’ when asked about hosting G20 at his resort；CNN Hosts Back Kaitlan Collins On-Air After Trump Tirade。",
         "related_headlines": [
-          "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
-          "Netanyahu says 'We've only just begun' after protest ends in violence",
-          "Opinion | A son of Moroccan immigrants could redefine Israeli identity",
-          "Israel’s new government moves quickly to repair its image abroad",
-          "Israeli prime minister Eisenkot expected to meet with Trump at Mar-a-Lago next week"
+          "Trump fires back at CNN’s Collins: ‘You’re a corrupt person’",
+          "Trump says ‘there’s no corruption from me’ when asked about hosting G20 at his resort",
+          "CNN Hosts Back Kaitlan Collins On-Air After Trump Tirade",
+          "Praise for Putin and MAGA goodie bags: Trump wraps hosting the G20 summit at his golf club",
+          "Trump Snaps at CNN Reporter Pressing Him on Corruption"
         ],
-        "content_context": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister；Netanyahu says 'We've only just begun' after protest ends in violence；Opinion | A son of Moroccan immigrants could redefine Israeli identity。\n\nRelated coverage: How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister\n\nRelated coverage: Netanyahu says 'We've only just begun' after protest ends in violence\n\nRelated coverage: Opinion | A son of Moroccan immigrants could redefine Israeli identity\n\nRelated coverage: Israel’s new government moves quickly to repair its image abroad\n\nRelated coverage: Israeli prime minister Eisenkot expected to meet with Trump at Mar-a-Lago next week",
-        "trend_score": 31.19,
+        "content_context": "Trump fires back at CNN’s Collins: ‘You’re a corrupt person’ - The Hill\n\nThe Hill 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump fires back at CNN’s Collins: ‘You’re a corrupt person’；Trump says ‘there’s no corruption from me’ when asked about hosting G20 at his resort；CNN Hosts Back Kaitlan Collins On-Air After Trump Tirade。\n\nRelated coverage: Trump fires back at CNN’s Collins: ‘You’re a corrupt person’\n\nRelated coverage: Trump says ‘there’s no corruption from me’ when asked about hosting G20 at his resort\n\nRelated coverage: CNN Hosts Back Kaitlan Collins On-Air After Trump Tirade\n\nRelated coverage: Praise for Putin and MAGA goodie bags: Trump wraps hosting the G20 summit at his golf club\n\nRelated coverage: Trump Snaps at CNN Reporter Pressing Him on Corruption",
+        "trend_score": 27.22,
         "trend_breakdown": {
-          "freshness": 0.755,
+          "freshness": 0.657,
           "engagement": 0.0,
-          "topic_overlap": 0.25,
+          "topic_overlap": 0.222,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
         "domains": []
       },
       {
-        "source": "Fox News",
+        "source": "Politico",
         "category": "news",
-        "title": "Uproar ensues as immigrant Florida official fails to recite Pledge of Allegiance: 'Slow death of America’ - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWXRlek1Da1gzY2toVG1ueWtkTy11OHVhcVJza25SLUJsZ29wbVVyXzJHWFFJNkZCSHhpU2ZYTVFTd3pmR2NJbmNsd3BBSzZINFVzOWVJTUVaNVVtUGRDT0FIdDFIQkgzcDNiX0VvN0NKcG5PQTlhMWwwZnhjT0lJa0txTnNyTWtzUVpDVG8ySUdMWlBNdm8wcGVIU2YySHpuMG5YZXdDdG4td0JhQ3N6SDI2bWJ4SXc0bXJRWS1GZmHSAcYBQVVfeXFMT2VTWTJ3WHpHcFFNUHRKR1pMX2hydnYtV2V3NnVkT2tzTE9aRjJ0Q3RDbUItSEwzUF9wNmc4MnFsNFRJbFZtZlRBVzRqMUF5MjRhajY1ZmI4NERRNkliakxDZGZ2WUNaelVSRzFnb1B2T05yeUk4ZWo5YzhMMnlPc1ZYMWVpM3VMaHhRUzU1bVlaUHZ6TmVXUE9zUURLY0s0R3ZPcDBYSzZyVzdPeUEwYUdUMFdzMnp2Nm5qVTJSYW1waWgzOHJR?oc=5",
-        "published_at": "2026-12-15T11:00:31+00:00",
-        "summary": "Fox News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Uproar ensues as immigrant Florida official fails to recite Pledge of Allegiance: 'Slow death of America’；See more headlines & perspectives on Google News。",
+        "title": "Trump calls Crimea the ‘heart of Ukraine,’ while pillorying Zelenskyy - Politico",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU0hmNDYyYW5QREFDdWVVTC1uMGVPX0JHMzY1WmloelgtcHZ2emJ1TndxR3F3dnpSYWxYTjhiNUF0VHNkSk1xWERZY0VheWlURjJvV2otX3h4LVM4aFA5ZFhtanhvSXdEeFZudVFuQWcyaUNiaWF6WHhrUFR5X0FJd1NoN2dfaUhz?oc=5",
+        "published_at": "2026-12-15T23:47:00+00:00",
+        "summary": "Politico 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump calls Crimea the ‘heart of Ukraine,’ while pillorying Zelenskyy；Trump closes G20 summit saying Putin wants a deal, but Zelensky does not；Trump says his 'gut' tells him Zelenskyy doesn't want deal to end war but Putin does。",
         "related_headlines": [
-          "Uproar ensues as immigrant Florida official fails to recite Pledge of Allegiance: 'Slow death of America’",
-          "See more headlines & perspectives on Google News"
+          "Trump calls Crimea the ‘heart of Ukraine,’ while pillorying Zelenskyy",
+          "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "Trump says his 'gut' tells him Zelenskyy doesn't want deal to end war but Putin does",
+          "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
+          "Trump underlines G20 divide over Ukraine with closing shots at Zelensky"
         ],
-        "content_context": "Uproar ensues as immigrant Florida official fails to recite Pledge of Allegiance: 'Slow death of America’ - Fox News\n\nFox News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Uproar ensues as immigrant Florida official fails to recite Pledge of Allegiance: 'Slow death of America’；See more headlines & perspectives on Google News。\n\nRelated coverage: Uproar ensues as immigrant Florida official fails to recite Pledge of Allegiance: 'Slow death of America’\n\nRelated coverage: See more headlines & perspectives on Google News",
-        "trend_score": 30.93,
+        "content_context": "Trump calls Crimea the ‘heart of Ukraine,’ while pillorying Zelenskyy - Politico\n\nPolitico 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump calls Crimea the ‘heart of Ukraine,’ while pillorying Zelenskyy；Trump closes G20 summit saying Putin wants a deal, but Zelensky does not；Trump says his 'gut' tells him Zelenskyy doesn't want deal to end war but Putin does。\n\nRelated coverage: Trump calls Crimea the ‘heart of Ukraine,’ while pillorying Zelenskyy\n\nRelated coverage: Trump closes G20 summit saying Putin wants a deal, but Zelensky does not\n\nRelated coverage: Trump says his 'gut' tells him Zelenskyy doesn't want deal to end war but Putin does\n\nRelated coverage: Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't\n\nRelated coverage: Trump underlines G20 divide over Ukraine with closing shots at Zelensky",
+        "trend_score": 26.45,
         "trend_breakdown": {
-          "freshness": 0.796,
-          "engagement": 0.0,
-          "topic_overlap": 0.143,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "The New York Times",
-        "category": "news",
-        "title": "Hochul to Add More Subway Gates to Deter Fare Evasion After Killing of Jacky Liang - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb29XZ0lYRGJKTG1YUnFqRFBMWlFRVFRPYWllSHhjakxzWnlyS2F2eVUyNlVHTzJ4RUpwczNBeXVKVGNXOWhVNHpNa1VfQVFIbFlaRzdWUXFYSngwdXNjMExKeUJSdHJQNFc0YXROeWxJbl9vQ2xPLTNkTXFIbEtaSnNXWFl0YmM?oc=5",
-        "published_at": "2026-12-15T08:00:05+00:00",
-        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Hochul to Add More Subway Gates to Deter Fare Evasion After Killing of Jacky Liang；17-year-old suspect charged in 'Jacky' Liang's death pleads not guilty, will be tried as an adult; newly released video shows moments before attack；NY governor announces $350 million in funding for subway safety after Jacky Liang’s death。",
-        "related_headlines": [
-          "Hochul to Add More Subway Gates to Deter Fare Evasion After Killing of Jacky Liang",
-          "17-year-old suspect charged in 'Jacky' Liang's death pleads not guilty, will be tried as an adult; newly released video shows moments before attack",
-          "NY governor announces $350 million in funding for subway safety after Jacky Liang’s death",
-          "Opinion | Jacky Liang, Failing Families and Killer Kids",
-          "NYC mayor says there’s been ‘no evidence’ to suggest subway attack on chef was a hate crime"
-        ],
-        "content_context": "Hochul to Add More Subway Gates to Deter Fare Evasion After Killing of Jacky Liang - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Hochul to Add More Subway Gates to Deter Fare Evasion After Killing of Jacky Liang；17-year-old suspect charged in 'Jacky' Liang's death pleads not guilty, will be tried as an adult; newly released video shows moments before attack；NY governor announces $350 million in funding for subway safety after Jacky Liang’s death。\n\nRelated coverage: Hochul to Add More Subway Gates to Deter Fare Evasion After Killing of Jacky Liang\n\nRelated coverage: 17-year-old suspect charged in 'Jacky' Liang's death pleads not guilty, will be tried as an adult; newly released video shows moments before attack\n\nRelated coverage: NY governor announces $350 million in funding for subway safety after Jacky Liang’s death\n\nRelated coverage: Opinion | Jacky Liang, Failing Families and Killer Kids\n\nRelated coverage: NYC mayor says there’s been ‘no evidence’ to suggest subway attack on chef was a hate crime",
-        "trend_score": 29.46,
-        "trend_breakdown": {
-          "freshness": 0.67,
+          "freshness": 0.587,
           "engagement": 0.0,
           "topic_overlap": 0.333,
           "source_weight": 0.8,
@@ -786,75 +798,75 @@
         "domains": []
       },
       {
-        "source": "CBS News",
+        "source": "NBC News",
         "category": "news",
-        "title": "3 people injured after 2 planes collide on taxiway at John F. Kennedy airport - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbnBUd0stWm1xcjB1SVZJbWFDLUxRRUdCRlEzNVpsY3hyOVpSaFpHNk5zSzJvamp5OHNyaGpXSmpNOEJKTk5kb0NqUHppbmNScEVDN2c5RnA3SXdfd0xKZmpEQnBNa3M3R3VhSGo3V3NlLUJwZGhHQ3FwVFBEMm5xUzZjaWY4VFVhdTJCYQ?oc=5",
-        "published_at": "2026-12-15T08:36:00+00:00",
-        "summary": "CBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：3 people injured after 2 planes collide on taxiway at John F. Kennedy airport；Three people injured after planes clip tails at JFK airport in New York；Plane Collision at JFK Airport Leaves at Least 3 Injured。",
+        "title": "San Francisco teacher threatened to kill federal officer in fatal road rage confrontation - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMTFzWW9lWlIyMkQxNjROZDl0enR0eUZVNUZNcnRvREwtb3Z6OVhPbnZ5Nm9PQ29KMV84OWhXQ1hEemcxeWNPZ2p1a2NuLVNRU0F4dnllTUlVTVhXZjJiaVlfWDRoMEJtRDIwVGZoSG1MeEd2YWlwM3l4dzhGcndteHVsNS0xZnZWUzVCN2hBelVBLXpJWE5rd2ZocHQ2RUNMa0ZLX1BSNTA4ODJQSmtOTlMwUFJoNmJm?oc=5",
+        "published_at": "2026-12-15T23:15:14+00:00",
+        "summary": "NBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：San Francisco teacher threatened to kill federal officer in fatal road rage confrontation；‘I’m Going to Kill You’: Dashcam Video Captures Slain Driver’s Rage；Olivia Kim Quinn: Friends demand justice after San Francisco wife, mother and paraeducator killed by off-duty federal officer。",
         "related_headlines": [
-          "3 people injured after 2 planes collide on taxiway at John F. Kennedy airport",
-          "Three people injured after planes clip tails at JFK airport in New York",
-          "Plane Collision at JFK Airport Leaves at Least 3 Injured",
-          "Two Passenger Jets Collide on Taxiway at JFK Airport",
-          "2 planes collide at JFK Airport: El Al, Delta Connection"
+          "San Francisco teacher threatened to kill federal officer in fatal road rage confrontation",
+          "‘I’m Going to Kill You’: Dashcam Video Captures Slain Driver’s Rage",
+          "Olivia Kim Quinn: Friends demand justice after San Francisco wife, mother and paraeducator killed by off-duty federal officer",
+          "S.F. woman killed by CBP officer was Lowell High educator, mother of two",
+          "What we know about Olivia Quinn’s fatal shooting in San Francisco"
         ],
-        "content_context": "3 people injured after 2 planes collide on taxiway at John F. Kennedy airport - CBS News\n\nCBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：3 people injured after 2 planes collide on taxiway at John F. Kennedy airport；Three people injured after planes clip tails at JFK airport in New York；Plane Collision at JFK Airport Leaves at Least 3 Injured。\n\nRelated coverage: 3 people injured after 2 planes collide on taxiway at John F. Kennedy airport\n\nRelated coverage: Three people injured after planes clip tails at JFK airport in New York\n\nRelated coverage: Plane Collision at JFK Airport Leaves at Least 3 Injured\n\nRelated coverage: Two Passenger Jets Collide on Taxiway at JFK Airport\n\nRelated coverage: 2 planes collide at JFK Airport: El Al, Delta Connection",
-        "trend_score": 27.94,
+        "content_context": "San Francisco teacher threatened to kill federal officer in fatal road rage confrontation - NBC News\n\nNBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：San Francisco teacher threatened to kill federal officer in fatal road rage confrontation；‘I’m Going to Kill You’: Dashcam Video Captures Slain Driver’s Rage；Olivia Kim Quinn: Friends demand justice after San Francisco wife, mother and paraeducator killed by off-duty federal officer。\n\nRelated coverage: San Francisco teacher threatened to kill federal officer in fatal road rage confrontation\n\nRelated coverage: ‘I’m Going to Kill You’: Dashcam Video Captures Slain Driver’s Rage\n\nRelated coverage: Olivia Kim Quinn: Friends demand justice after San Francisco wife, mother and paraeducator killed by off-duty federal officer\n\nRelated coverage: S.F. woman killed by CBP officer was Lowell High educator, mother of two\n\nRelated coverage: What we know about Olivia Quinn’s fatal shooting in San Francisco",
+        "trend_score": 21.55,
         "trend_breakdown": {
-          "freshness": 0.695,
+          "freshness": 0.564,
           "engagement": 0.0,
-          "topic_overlap": 0.182,
+          "topic_overlap": 0.077,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
         "domains": []
       },
       {
-        "source": "CNN",
+        "source": "The New York Times",
         "category": "news",
-        "title": "Russia and Ukraine to conduct the biggest prisoner swap of the war - CNN",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIM3hmeFBlbWdxMTIxVWZWWjhUQ0dSQUpFbDRFT1NCMnB0Q1FpRU1pLTIxQlgyUVN5Ty1fQV9BbzhnbWloUS1vS015RzF3YkliSll3S096UGZEbUJlamozdnJBdTlZWVVOamIwRHY1NWJJdzN6b3pmMFlB?oc=5",
-        "published_at": "2026-12-15T09:58:26+00:00",
-        "summary": "CNN 头条聚焦该事件，Google News 同时聚合到这些相关表述：Russia and Ukraine to conduct the biggest prisoner swap of the war；Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border；Ukraine, Russia begin largest prisoner swap in Belarus, RT broadcaster says。",
+        "title": "Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVHViSXJJOUdYVGJ3bVpsVFo4VFc3c2JrTUlNd3gtOWY5aWRWb01kOUVRdG16elItM2dZd0hucUxyYW5yZ1E5OGJMWGRYQXNNb2RMbnRUTG80TEUyZERhT1pBcFlBRkJpM1lwTDZkNXpFM1JJckVvNmVILTVxX2JCVnZMRHNzMWMzR2NyRVVKN2QyVHFu?oc=5",
+        "published_at": "2026-12-15T21:32:56+00:00",
+        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal；Fayetteville Attorney Sues Arkansas Supreme Court to Block License Suspension；New lawsuit asks Arkansas Supreme Court to scrap plan to suspend law licenses in bar exam scandal。",
         "related_headlines": [
-          "Russia and Ukraine to conduct the biggest prisoner swap of the war",
-          "Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border",
-          "Ukraine, Russia begin largest prisoner swap in Belarus, RT broadcaster says",
-          "The biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus",
-          "Russia and Ukraine to exchange more than 3,400 prisoners over two days"
+          "Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal",
+          "Fayetteville Attorney Sues Arkansas Supreme Court to Block License Suspension",
+          "New lawsuit asks Arkansas Supreme Court to scrap plan to suspend law licenses in bar exam scandal",
+          "Post attributed to Chief Justice Baker blasts Hiland amid bar exam scandal",
+          "Second lawsuit filed challenging suspension of Arkansas attorneys in bar exam scandal"
         ],
-        "content_context": "Russia and Ukraine to conduct the biggest prisoner swap of the war - CNN\n\nCNN 头条聚焦该事件，Google News 同时聚合到这些相关表述：Russia and Ukraine to conduct the biggest prisoner swap of the war；Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border；Ukraine, Russia begin largest prisoner swap in Belarus, RT broadcaster says。\n\nRelated coverage: Russia and Ukraine to conduct the biggest prisoner swap of the war\n\nRelated coverage: Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border\n\nRelated coverage: Ukraine, Russia begin largest prisoner swap in Belarus, RT broadcaster says\n\nRelated coverage: The biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus\n\nRelated coverage: Russia and Ukraine to exchange more than 3,400 prisoners over two days",
-        "trend_score": 27.09,
+        "content_context": "Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal；Fayetteville Attorney Sues Arkansas Supreme Court to Block License Suspension；New lawsuit asks Arkansas Supreme Court to scrap plan to suspend law licenses in bar exam scandal。\n\nRelated coverage: Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal\n\nRelated coverage: Fayetteville Attorney Sues Arkansas Supreme Court to Block License Suspension\n\nRelated coverage: New lawsuit asks Arkansas Supreme Court to scrap plan to suspend law licenses in bar exam scandal\n\nRelated coverage: Post attributed to Chief Justice Baker blasts Hiland amid bar exam scandal\n\nRelated coverage: Second lawsuit filed challenging suspension of Arkansas attorneys in bar exam scandal",
+        "trend_score": 20.43,
         "trend_breakdown": {
-          "freshness": 0.752,
+          "freshness": 0.493,
           "engagement": 0.0,
-          "topic_overlap": 0.0,
+          "topic_overlap": 0.167,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
         "domains": []
       },
       {
-        "source": "KCRA",
+        "source": "AP News",
         "category": "news",
-        "title": "California's Supreme Court poised to reject Newsom's request to commute hundreds of death sentences - KCRA",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbkJRSGxvVjNvc2pRLTl5dUxROGVId083SXZrdVdKUmtwb1YxUzk2dGVjcWdfNzRlZ3RyOHRHRVBOdmlfWm9NZ1lkSTUtSXlINGkzVGNTS2ZaUUZaQ0tBLWE5akRFRjRteU13UGVkRWZjV21GNFAwdGN0emc1STBmNHdfd3JzT0tRUEdaeUpB?oc=5",
-        "published_at": "2026-12-15T06:18:00+00:00",
-        "summary": "KCRA 头条聚焦该事件，Google News 同时聚合到这些相关表述：California's Supreme Court poised to reject Newsom's request to commute hundreds of death sentences；California Supreme Court Poised to Block Newsom’s Death Row Commutations；California court indicates it may block commutation of more than 500 death sentences。",
+        "title": "Hundreds pray at the funeral for the man killed in Milwaukee mosque shooting - AP News",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUFVtTE1XbGVxcWRQMk1qNnh6cXJHU2lrQ2RDQnNLWEFJLVhfZ1k4bnJxbHZ4dV9PLTU1SU1ncUY5c0Zxa1ZNVzRWZXU3RFM2WGRrcTVOcF9kSmpDUGR3aXhNYlBRRnF1eWZBaEV6TFZRRUR5Y3FCbGJnaGdkcC00ZXZzb1JBMnJpOXcyN09YUDZIMU9jejFSVDZTNmRiVW9NenNSbUk4ZU5Gdw?oc=5",
+        "published_at": "2026-12-15T21:44:00+00:00",
+        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Hundreds pray at the funeral for the man killed in Milwaukee mosque shooting；Hundreds pray at the funeral of man killed in Milwaukee mosque shooting；LATEST UPDATES: Thousands gather to remember victim of targeted Milwaukee mosque attack。",
         "related_headlines": [
-          "California's Supreme Court poised to reject Newsom's request to commute hundreds of death sentences",
-          "California Supreme Court Poised to Block Newsom’s Death Row Commutations",
-          "California court indicates it may block commutation of more than 500 death sentences",
-          "Newsom 1 vote short in bid to commute death sentences, court says",
-          "Newsom’s commutation setback and Wayne’s revival"
+          "Hundreds pray at the funeral for the man killed in Milwaukee mosque shooting",
+          "Hundreds pray at the funeral of man killed in Milwaukee mosque shooting",
+          "LATEST UPDATES: Thousands gather to remember victim of targeted Milwaukee mosque attack",
+          "19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say",
+          "Milwaukee attack highlights dangers of anti-Muslim rhetoric and extremism"
         ],
-        "content_context": "California's Supreme Court poised to reject Newsom's request to commute hundreds of death sentences - KCRA\n\nKCRA 头条聚焦该事件，Google News 同时聚合到这些相关表述：California's Supreme Court poised to reject Newsom's request to commute hundreds of death sentences；California Supreme Court Poised to Block Newsom’s Death Row Commutations；California court indicates it may block commutation of more than 500 death sentences。\n\nRelated coverage: California's Supreme Court poised to reject Newsom's request to commute hundreds of death sentences\n\nRelated coverage: California Supreme Court Poised to Block Newsom’s Death Row Commutations\n\nRelated coverage: California court indicates it may block commutation of more than 500 death sentences\n\nRelated coverage: Newsom 1 vote short in bid to commute death sentences, court says\n\nRelated coverage: Newsom’s commutation setback and Wayne’s revival",
-        "trend_score": 25.58,
+        "content_context": "Hundreds pray at the funeral for the man killed in Milwaukee mosque shooting - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Hundreds pray at the funeral for the man killed in Milwaukee mosque shooting；Hundreds pray at the funeral of man killed in Milwaukee mosque shooting；LATEST UPDATES: Thousands gather to remember victim of targeted Milwaukee mosque attack。\n\nRelated coverage: Hundreds pray at the funeral for the man killed in Milwaukee mosque shooting\n\nRelated coverage: Hundreds pray at the funeral of man killed in Milwaukee mosque shooting\n\nRelated coverage: LATEST UPDATES: Thousands gather to remember victim of targeted Milwaukee mosque attack\n\nRelated coverage: 19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say\n\nRelated coverage: Milwaukee attack highlights dangers of anti-Muslim rhetoric and extremism",
+        "trend_score": 19.82,
         "trend_breakdown": {
-          "freshness": 0.599,
+          "freshness": 0.501,
           "engagement": 0.0,
-          "topic_overlap": 0.25,
+          "topic_overlap": 0.111,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
@@ -866,28 +878,28 @@
     {
       "source": "github-trending",
       "category": "github_trending",
-      "title": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "author": "heygen-com",
-      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "published_at": "2026-12-15T15:54:49.136188+00:00",
-      "language": "TypeScript",
-      "score": 3188,
-      "comment_count": 10043,
-      "total_stars": 106125,
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "author": "NousResearch",
+      "summary": "The agent that grows with you",
+      "published_at": "2026-12-16T09:41:58.608640+00:00",
+      "language": "Python",
+      "score": 672,
+      "comment_count": 62636,
+      "total_stars": 273298,
       "built_by": [
-        "miguel-heygen",
-        "claude",
-        "vanceingalls",
-        "jrusso1020",
-        "ukimsanov"
+        "teknium1",
+        "kshitijk4poor",
+        "OutThisLife",
+        "c2h5oh",
+        "BearHuddleston"
       ],
-      "content_context": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.\n\nLanguage: TypeScript\n\nStars today: 3188\n\nTotal stars: 106125\n\nBuilt by: miguel-heygen, claude, vanceingalls, jrusso1020, ukimsanov",
-      "trend_score": 86.85,
+      "content_context": "The agent that grows with you\n\nLanguage: Python\n\nStars today: 672\n\nTotal stars: 273298\n\nBuilt by: teknium1, kshitijk4poor, OutThisLife, c2h5oh, BearHuddleston",
+      "trend_score": 93.82,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 1.0,
-        "topic_overlap": 0.0,
+        "engagement": 0.993,
+        "topic_overlap": 0.333,
         "source_weight": 0.92,
         "domain_weight": 1.18
       },
@@ -898,27 +910,59 @@
     {
       "source": "github-trending",
       "category": "github_trending",
-      "title": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "author": "NousResearch",
-      "summary": "The agent that grows with you",
-      "published_at": "2026-12-15T15:54:49.136188+00:00",
-      "language": "Python",
-      "score": 671,
-      "comment_count": 62520,
-      "total_stars": 272761,
+      "title": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "author": "horizon-rust",
+      "summary": "Minecraft 26.3 rewritten in Rust.",
+      "published_at": "2026-12-16T09:41:58.608640+00:00",
+      "language": "Rust",
+      "score": 1216,
+      "comment_count": 2580,
+      "total_stars": 14376,
       "built_by": [
-        "teknium1",
-        "kshitijk4poor",
-        "OutThisLife",
-        "c2h5oh",
-        "BearHuddleston"
+        "ludovic111",
+        "claude",
+        "rdbtCVS",
+        "kacpherek",
+        "levzzz5154"
       ],
-      "content_context": "The agent that grows with you\n\nLanguage: Python\n\nStars today: 671\n\nTotal stars: 272761\n\nBuilt by: teknium1, kshitijk4poor, OutThisLife, c2h5oh, BearHuddleston",
-      "trend_score": 86.61,
+      "content_context": "Minecraft 26.3 rewritten in Rust.\n\nLanguage: Rust\n\nStars today: 1216\n\nTotal stars: 14376\n\nBuilt by: ludovic111, claude, rdbtCVS, kacpherek, levzzz5154",
+      "trend_score": 92.62,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.994,
+        "engagement": 0.867,
+        "topic_overlap": 0.5,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "author": "heygen-com",
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "published_at": "2026-12-16T09:41:58.608640+00:00",
+      "language": "TypeScript",
+      "score": 3193,
+      "comment_count": 10147,
+      "total_stars": 107626,
+      "built_by": [
+        "miguel-heygen",
+        "claude",
+        "jrusso1020",
+        "vanceingalls",
+        "ukimsanov"
+      ],
+      "content_context": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.\n\nLanguage: TypeScript\n\nStars today: 3193\n\nTotal stars: 107626\n\nBuilt by: miguel-heygen, claude, jrusso1020, vanceingalls, ukimsanov",
+      "trend_score": 86.83,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 1.0,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -934,22 +978,22 @@
       "url": "https://github.com/mattpocock/skills",
       "author": "mattpocock",
       "summary": "Skills for Real Engineers. Straight from my .agents directory.",
-      "published_at": "2026-12-15T15:54:49.136188+00:00",
+      "published_at": "2026-12-16T09:41:58.608640+00:00",
       "language": "Shell",
-      "score": 904,
-      "comment_count": 29553,
-      "total_stars": 347927,
+      "score": 953,
+      "comment_count": 29635,
+      "total_stars": 348848,
       "built_by": [
         "mattpocock",
         "claude",
         "github-actions",
         "gabimoncha"
       ],
-      "content_context": "Skills for Real Engineers. Straight from my .agents directory.\n\nLanguage: Shell\n\nStars today: 904\n\nTotal stars: 347927\n\nBuilt by: mattpocock, claude, github-actions, gabimoncha",
-      "trend_score": 85.87,
+      "content_context": "Skills for Real Engineers. Straight from my .agents directory.\n\nLanguage: Shell\n\nStars today: 953\n\nTotal stars: 348848\n\nBuilt by: mattpocock, claude, github-actions, gabimoncha",
+      "trend_score": 85.97,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.974,
+        "engagement": 0.977,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -965,11 +1009,11 @@
       "url": "https://github.com/obra/superpowers",
       "author": "obra",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "published_at": "2026-12-15T15:54:49.136188+00:00",
+      "published_at": "2026-12-16T09:41:58.608640+00:00",
       "language": "Shell",
-      "score": 589,
-      "comment_count": 30199,
-      "total_stars": 338273,
+      "score": 588,
+      "comment_count": 30235,
+      "total_stars": 338849,
       "built_by": [
         "obra",
         "arittr",
@@ -977,11 +1021,11 @@
         "clkao",
         "arimu1"
       ],
-      "content_context": "An agentic skills framework & software development methodology that works.\n\nLanguage: Shell\n\nStars today: 589\n\nTotal stars: 338273\n\nBuilt by: obra, arittr, claude, clkao, arimu1",
-      "trend_score": 84.86,
+      "content_context": "An agentic skills framework & software development methodology that works.\n\nLanguage: Shell\n\nStars today: 588\n\nTotal stars: 338849\n\nBuilt by: obra, arittr, claude, clkao, arimu1",
+      "trend_score": 84.82,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.948,
+        "engagement": 0.947,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -997,11 +1041,11 @@
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "author": "twobirdsfly",
       "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "published_at": "2026-12-15T15:54:49.136188+00:00",
+      "published_at": "2026-12-16T09:41:58.608640+00:00",
       "language": "TypeScript",
-      "score": 2655,
-      "comment_count": 2000,
-      "total_stars": 17044,
+      "score": 2654,
+      "comment_count": 2131,
+      "total_stars": 18116,
       "built_by": [
         "twobirdsfly",
         "GdUniverse",
@@ -1009,11 +1053,11 @@
         "claude",
         "wym572"
       ],
-      "content_context": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls\n\nLanguage: TypeScript\n\nStars today: 2655\n\nTotal stars: 17044\n\nBuilt by: twobirdsfly, GdUniverse, 1395490241lhj-code, claude, wym572",
-      "trend_score": 83.22,
+      "content_context": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls\n\nLanguage: TypeScript\n\nStars today: 2654\n\nTotal stars: 18116\n\nBuilt by: twobirdsfly, GdUniverse, 1395490241lhj-code, claude, wym572",
+      "trend_score": 83.31,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.905,
+        "engagement": 0.907,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1029,11 +1073,11 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "author": "BitterSecurity",
       "summary": "Autonomous Hacking Agent for Red Team",
-      "published_at": "2026-12-15T15:54:49.136188+00:00",
+      "published_at": "2026-12-16T09:41:58.608640+00:00",
       "language": "Python",
-      "score": 1689,
-      "comment_count": 2742,
-      "total_stars": 15188,
+      "score": 1685,
+      "comment_count": 3007,
+      "total_stars": 16985,
       "built_by": [
         "PurpleCHOIms",
         "NetVar1337",
@@ -1041,43 +1085,11 @@
         "ChazyTheBest",
         "dependabot"
       ],
-      "content_context": "Autonomous Hacking Agent for Red Team\n\nLanguage: Python\n\nStars today: 1689\n\nTotal stars: 15188\n\nBuilt by: PurpleCHOIms, NetVar1337, claude, ChazyTheBest, dependabot",
-      "trend_score": 82.73,
+      "content_context": "Autonomous Hacking Agent for Red Team\n\nLanguage: Python\n\nStars today: 1685\n\nTotal stars: 16985\n\nBuilt by: PurpleCHOIms, NetVar1337, claude, ChazyTheBest, dependabot",
+      "trend_score": 82.87,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.892,
-        "topic_overlap": 0.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "horizon-rust/horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "author": "horizon-rust",
-      "summary": "Minecraft 26.3 rewritten in Rust.",
-      "published_at": "2026-12-15T15:54:49.136188+00:00",
-      "language": "Rust",
-      "score": 1215,
-      "comment_count": 2539,
-      "total_stars": 13649,
-      "built_by": [
-        "ludovic111",
-        "claude",
-        "rdbtCVS",
-        "kacpherek",
-        "codex"
-      ],
-      "content_context": "Minecraft 26.3 rewritten in Rust.\n\nLanguage: Rust\n\nStars today: 1215\n\nTotal stars: 13649\n\nBuilt by: ludovic111, claude, rdbtCVS, kacpherek, codex",
-      "trend_score": 81.77,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.866,
+        "engagement": 0.896,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1093,11 +1105,11 @@
       "url": "https://github.com/mksglu/context-mode",
       "author": "mksglu",
       "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "published_at": "2026-12-15T15:54:49.136188+00:00",
+      "published_at": "2026-12-16T09:41:58.608640+00:00",
       "language": "JavaScript",
-      "score": 970,
-      "comment_count": 2706,
-      "total_stars": 40932,
+      "score": 968,
+      "comment_count": 2761,
+      "total_stars": 41504,
       "built_by": [
         "mksglu",
         "claude",
@@ -1105,7 +1117,7 @@
         "ipedro",
         "ousamabenyounes"
       ],
-      "content_context": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\n\nLanguage: JavaScript\n\nStars today: 970\n\nTotal stars: 40932\n\nBuilt by: mksglu, claude, github-actions, ipedro, ousamabenyounes",
+      "content_context": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\n\nLanguage: JavaScript\n\nStars today: 968\n\nTotal stars: 41504\n\nBuilt by: mksglu, claude, github-actions, ipedro, ousamabenyounes",
       "trend_score": 81.34,
       "trend_breakdown": {
         "freshness": 1.0,
@@ -1125,11 +1137,11 @@
       "url": "https://github.com/shiyu-coder/Kronos",
       "author": "shiyu-coder",
       "summary": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "published_at": "2026-12-15T15:54:49.136188+00:00",
+      "published_at": "2026-12-16T09:41:58.608640+00:00",
       "language": "Python",
-      "score": 321,
-      "comment_count": 8268,
-      "total_stars": 49347,
+      "score": 76,
+      "comment_count": 8302,
+      "total_stars": 49607,
       "built_by": [
         "shiyu-coder",
         "Luciferbobo",
@@ -1137,11 +1149,11 @@
         "AnMakc",
         "randyy179"
       ],
-      "content_context": "Kronos: A Foundation Model for the Language of Financial Markets\n\nLanguage: Python\n\nStars today: 321\n\nTotal stars: 49347\n\nBuilt by: shiyu-coder, Luciferbobo, CharlesJ-ABu, AnMakc, randyy179",
-      "trend_score": 80.82,
+      "content_context": "Kronos: A Foundation Model for the Language of Financial Markets\n\nLanguage: Python\n\nStars today: 76\n\nTotal stars: 49607\n\nBuilt by: shiyu-coder, Luciferbobo, CharlesJ-ABu, AnMakc, randyy179",
+      "trend_score": 77.28,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.841,
+        "engagement": 0.748,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1157,11 +1169,11 @@
       "url": "https://github.com/danieldaeschle/rusty-teams",
       "author": "danieldaeschle",
       "summary": "A fast, native Microsoft Teams chat client.",
-      "published_at": "2026-12-15T15:54:49.136188+00:00",
+      "published_at": "2026-12-16T09:41:58.608640+00:00",
       "language": "Rust",
-      "score": 616,
-      "comment_count": 190,
-      "total_stars": 1596,
+      "score": 621,
+      "comment_count": 250,
+      "total_stars": 2156,
       "built_by": [
         "danieldaeschle",
         "claude",
@@ -1169,11 +1181,11 @@
         "cseda-gullivernet",
         "sedax90"
       ],
-      "content_context": "A fast, native Microsoft Teams chat client.\n\nLanguage: Rust\n\nStars today: 616\n\nTotal stars: 1596\n\nBuilt by: danieldaeschle, claude, d0dg3r, cseda-gullivernet, sedax90",
-      "trend_score": 75.0,
+      "content_context": "A fast, native Microsoft Teams chat client.\n\nLanguage: Rust\n\nStars today: 621\n\nTotal stars: 2156\n\nBuilt by: danieldaeschle, claude, d0dg3r, cseda-gullivernet, sedax90",
+      "trend_score": 75.53,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.688,
+        "engagement": 0.703,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1185,26 +1197,56 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "Show HN: Authentic – Ambient, local, open AI text detection in the browser",
-      "url": "https://github.com/mrgeorge/authentic",
-      "author": "mattneligeorge",
+      "title": "Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)",
+      "url": "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak",
+      "author": "VaheALEX",
       "score": 1,
       "comment_count": 0,
-      "published_at": "2026-12-15T15:52:50+00:00",
-      "summary": "AI text detector that runs in your browser: model, training and evaluation code, and browser extension for Chrome and Firefox - mrgeorge/authentic",
+      "published_at": "2026-12-16T09:33:29+00:00",
+      "summary": "Open-source post-quantum crypto core of Umbera, a private communication platform: hybrid X25519 + ML-KEM-1024, ML-DSA, sealed sender, Double Ratchet, MLS groups on X-Wing. Rust, Apache-2.0. - Umber...",
       "comment_highlights": [],
       "linked_context": {
-        "resolved_url": "https://github.com/mrgeorge/authentic",
-        "page_title": "GitHub - mrgeorge/authentic: AI text detector that runs in your browser: model, training and evaluation code, and browser extension for Chrome and Firefox",
-        "page_description": "AI text detector that runs in your browser: model, training and evaluation code, and browser extension for Chrome and Firefox - mrgeorge/authentic",
-        "page_excerpt": "Written with Claude Code. Most of the code and documentation in this repository were written with Claude Code.\n\nAuthentic is a small open model that spots AI-written text, and a browser extension that runs it while you scroll. It labels posts, comments and documents that read as AI-written and highlights the relevant passages. The model runs on your own GPU, so nothing leaves your computer.\n\nShare of AI texts caught when 1% of human texts are flagged (True Positive Rate at 1% False Positive Rate), full-precision model:"
+        "resolved_url": "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak",
+        "page_title": "UMBERA/research/call-pause-leak at main · UmberaAPP/UMBERA",
+        "page_description": "Open-source post-quantum crypto core of Umbera, a private communication platform: hybrid X25519 + ML-KEM-1024, ML-DSA, sealed sender, Double Ratchet, MLS groups on X-Wing. Rust, Apache-2.0. - Umber...",
+        "page_excerpt": "Preliminary measurement on emulators (Android emulator and iOS simulator on one computer), not on real phones and not on mobile networks.\n\nThe protection is released in Umbera 2.1.10. If you use the app, update.\n\nYou need two phones of your own and a computer that shares Wi-Fi with one of them."
       },
-      "content_context": "I often wish I could find the human thoughts amid a stream of AI text in documents from colleagues, PR descriptions, or posts in my Linkedin feed.<p>There are many AI text detectors that require an account, pass your text to remote servers, have usage limits, or use overly-simplistic detection rules. These factors limit their use for flagging AI text when casually browsing feeds or reading docs at work.<p>Typical laptop GPUs in recent years can run modest language models in the browser, making live, local AI text detection more practical. The model accuracy isn't perfect, but running inference ambiently provides a signal to help allocate your attention when you want to focus more on human writing.<p>Authentic is a 2B-parameter LM fine-tuned with LoRA on work-related documents written or edited by humans and AI, quantized and packaged in a browser extension. It scores text for appearing as AI/human/unsure and highlights passages that read like AI. In test samples, when the model is calibrated to flag up to 1% of human docs as AI-generated, it catches ~85-95% of AI-generated docs, with higher miss rates for partial AI edits and for shorter text.<p>Open-source (Apache 2.0) and open...\n\nAI text detector that runs in your browser: model, training and evaluation code, and browser extension for Chrome and Firefox - mrgeorge/authentic\n\nWritten with Claude Code. Most of the code and documentation in this repository were written with Claude Code. Authentic is a small open model that spots AI-written text, and a browser extension that runs it while you scroll. It labels posts, comm...",
-      "trend_score": 52.05,
+      "content_context": "Open-source post-quantum crypto core of Umbera, a private communication platform: hybrid X25519 + ML-KEM-1024, ML-DSA, sealed sender, Double Ratchet, MLS groups on X-Wing. Rust, Apache-2.0. - Umber...\n\nPreliminary measurement on emulators (Android emulator and iOS simulator on one computer), not on real phones and not on mobile networks. The protection is released in Umbera 2.1.10. If you use the app, update. You need two phones of your own and a computer that shares Wi-Fi with one of them.",
+      "trend_score": 53.41,
+      "trend_breakdown": {
+        "freshness": 0.994,
+        "engagement": 0.045,
+        "topic_overlap": 0.2,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "The Most Important Tech Scandal Since WikiLeaks",
+      "url": "https://aestetix.com/2026/12/16/the-most-important-tech-scandal-since-wikileaks/",
+      "author": "aestetix",
+      "score": 1,
+      "comment_count": 0,
+      "published_at": "2026-12-16T09:40:36+00:00",
+      "summary": "The Senate's Jensen Huang hearing—NVIDIA chip diversion via Megaspeed, China, and Trump ties—is the most important tech scandal since WikiLeaks.",
+      "comment_highlights": [],
+      "linked_context": {
+        "resolved_url": "https://aestetix.com/2026/12/16/the-most-important-tech-scandal-since-wikileaks/",
+        "page_title": "Jensen Huang and NVIDIA: the Biggest Tech Scandal Since WikiLeaks",
+        "page_description": "The Senate's Jensen Huang hearing—NVIDIA chip diversion via Megaspeed, China, and Trump ties—is the most important tech scandal since WikiLeaks.",
+        "page_excerpt": "Like many others, I tuned into the Jensen Huang hearing because I have my own concerns regarding AI, as well as the economic war between China and the United States. As I watched, I realized it is more important and cuts far deeper than I had originally thought. We are witnessing the perfect storm: a confluence of competing forces converging on one man, a singularity where technology and govern...\n\nWhy was WikiLeaks so important? To answer this, we need to go back to 2008. It was the end of the Bush era, which many people associate with lies and corruption. Bush brought us two wars in the Middle East, one a semi-reasonable response to 9/11, one a completely illegal war designed to finish the job Bush’s father began in 1990. Government employees like Thomas Drake had tried to blow the whis...\n\nObama was supposed to be the answer to this mess. When campaigning, he promised what we all wanted: an end to these wars, prison sentences for the bankers, and accountability against the NSA. B..."
+      },
+      "content_context": "The Senate's Jensen Huang hearing—NVIDIA chip diversion via Megaspeed, China, and Trump ties—is the most important tech scandal since WikiLeaks.\n\nLike many others, I tuned into the Jensen Huang hearing because I have my own concerns regarding AI, as well as the economic war between China and the United States. As I watched, I realized it is more important and cuts far deeper than I had originally thought. We are witnessing the perfect storm: a confluence of competing forces converging on one man, a singularity where technology and govern... Why was WikiLeaks so important? To answer this, we need to go back to 2008. It was the end of the Bush era, which many people associate with lies and corruption. Bush brought us two wars in the Middle East, one a semi-reasonable response to 9/11, one a completely illegal war designed to finish the job Bush’s father began in 1990. Government employees like Thomas Drake had tried to blow the whis... Obama was supposed to be the answer to this mess. When campaigning, he promised what we all wanted: an end to these wars, prison sentences for the bankers, and accountability against the NSA. B...",
+      "trend_score": 52.94,
       "trend_breakdown": {
         "freshness": 0.999,
         "engagement": 0.045,
-        "topic_overlap": 0.125,
+        "topic_overlap": 0.167,
         "source_weight": 0.9,
         "domain_weight": 1.18
       },
@@ -1215,26 +1257,26 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
-      "url": "https://universalcodemaker.com/",
-      "author": "chandramani1451",
+      "title": "ASCII Reef – a clownfish and its anemone, drawn in text characters",
+      "url": "https://ascii-reef.github.io/",
+      "author": "Yiyli",
       "score": 1,
       "comment_count": 0,
-      "published_at": "2026-12-15T15:48:03+00:00",
-      "summary": "Accurate QR codes and barcodes that scan reliably. EAN-13, UPC-A, Code 128, Wi-Fi, vCard and more, made in your browser. Free, no sign-up, no watermark.",
+      "published_at": "2026-12-16T09:28:39+00:00",
+      "summary": "A free screen saver for macOS and Linux, drawn in text characters and simulated on every frame. This page runs it live.",
       "comment_highlights": [],
       "linked_context": {
-        "resolved_url": "https://universalcodemaker.com/",
-        "page_title": "Free QR Code & Barcode Generator – Accurate, Private, No Sign-Up",
-        "page_description": "Accurate QR codes and barcodes that scan reliably. EAN-13, UPC-A, Code 128, Wi-Fi, vCard and more, made in your browser. Free, no sign-up, no watermark.",
-        "page_excerpt": "This UPI link opens only on phones with a UPI app; on a computer it does nothing. You can send it in WhatsApp or SMS, or use it as a payment button on a mobile website.\n\nApplies smooth anti-aliased rounded corners across live preview, PNG, SVG, and Clipboard.\n\nCodes are made in your browser. The Privacy Policy explains site measurement and ads."
+        "resolved_url": "https://ascii-reef.github.io/",
+        "page_title": "ASCII Reef: a screen saver drawn in text characters",
+        "page_description": "A free screen saver for macOS and Linux, drawn in text characters and simulated on every frame. This page runs it live.",
+        "page_excerpt": "It sits and picks at the sand, runs sideways to another spot, and puts its claws up when the fish comes too close. With more than one, they go round each other and give up a place another has taken.\n\nIts bell pulls in and springs back, tentacles and mouth arms trailing. A lighter one hangs in the water between beats and swims gently; a heavier one sinks sooner and has to beat harder.\n\nIt flies on slow wingbeats and never stops: a manta breathes by swimming. In the morning it hangs almost still over the anemone, where it is cleaned; as the day goes on it opens the lobes beside its mouth into scoops and turns back-loops as it feeds."
       },
-      "content_context": "Hi, This project offers a free set of QR and barcode generators. The tool is completely free to use, as it's browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser. This project is intended as a suite that offers generation to customization of codes and labels complete with guides. Currently this project supports 10 barcode and 13 QR code types. Under the hood, it's plain HTML, CSS and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries. Things to know before use: Every code is static only (we are not doing dynamic codes for now) The tool can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those. Always check the generated codes with a scanner before mass printing. We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our tool is helping you out, or if you need more features or some modi...\n\nAccurate QR codes and barcodes that scan reliably. EAN-13, UPC-A, Code 128, Wi-Fi, vCard and more, made in your browser. Free, no sign-up, no watermark.\n\nThis UPI link opens only on phones with a UPI app; on a computer it does nothing. You can send it in WhatsApp or SMS, or use it as a payment button on a mobile website. Applies smooth anti-aliased rounded corners across live preview, PNG, SV...",
-      "trend_score": 51.89,
+      "content_context": "A free screen saver for macOS and Linux, drawn in text characters and simulated on every frame. This page runs it live.\n\nIt sits and picks at the sand, runs sideways to another spot, and puts its claws up when the fish comes too close. With more than one, they go round each other and give up a place another has taken. Its bell pulls in and springs back, tentacles and mouth arms trailing. A lighter one hangs in the water between beats and swims gently; a heavier one sinks sooner and has to beat harder. It flies on slow wingbeats and never stops: a manta breathes by swimming. In the morning it hangs almost still over the anemone, where it is cleaned; as the day goes on it opens the lobes beside its mouth into scoops and turns back-loops as it feeds.",
+      "trend_score": 49.0,
       "trend_breakdown": {
-        "freshness": 0.995,
+        "freshness": 0.99,
         "engagement": 0.045,
-        "topic_overlap": 0.125,
+        "topic_overlap": 0.0,
         "source_weight": 0.9,
         "domain_weight": 1.18
       },
@@ -1245,92 +1287,63 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "Anthropic, OpenAI employees want to build family compounds",
-      "url": "https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/",
-      "author": "yenniejun111",
+      "title": "Analogue video filters for the browser, all open source",
+      "url": "https://www.vhs.productions/",
+      "author": "Cilan798",
+      "score": 1,
+      "comment_count": 0,
+      "published_at": "2026-12-16T09:40:35+00:00",
+      "summary": "69 retro video filters that run in your browser: VHS tape, CRT tubes, signal faults, lens and glitch looks. Add your own video, stack filters, export the file.",
+      "comment_highlights": [],
+      "linked_context": {
+        "resolved_url": "https://www.vhs.productions/",
+        "page_title": "VHS Productions",
+        "page_description": "69 retro video filters that run in your browser: VHS tape, CRT tubes, signal faults, lens and glitch looks. Add your own video, stack filters, export the file.",
+        "page_excerpt": null
+      },
+      "content_context": "69 retro video filters that run in your browser: VHS tape, CRT tubes, signal faults, lens and glitch looks. Add your own video, stack filters, export the file.",
+      "trend_score": 47.01,
+      "trend_breakdown": {
+        "freshness": 0.999,
+        "engagement": 0.045,
+        "topic_overlap": 0.286,
+        "source_weight": 0.9,
+        "domain_weight": 1.0
+      },
+      "domains": []
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "Rewriting Paperback in Rust, mostly by hand",
+      "url": "https://quin.fyi/posts/paperback-rust.html",
+      "author": "lukastyrychtr",
       "score": 2,
       "comment_count": 0,
-      "published_at": "2026-12-15T15:50:47+00:00",
-      "summary": "Privacy tops the wish lists of AI company founders and early employees who have achieved generational wealth from the AI boom.",
+      "published_at": "2026-12-16T09:28:18+00:00",
+      "summary": "Paperback started as a C++ app. After six months of memory bugs and vcpkg ports, I rewrote its core in Rust, mostly by hand, and eleven weeks later the last of the C++ was gone.",
       "comment_highlights": [],
       "linked_context": {
-        "resolved_url": "https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/",
-        "page_title": "Anthropic, OpenAI employees want to build family compounds with their newfound wealth, often with $10M–$20M budgets, real estate agents say | Fortune",
-        "page_description": "Privacy tops the wish lists of AI company founders and early employees who have achieved generational wealth from the AI boom.",
-        "page_excerpt": "Bunkers and sprawling family compounds aren’t just for the Mark Zuckerbergs and Sam Altmans of the world. As the AI boom mints multimillionaires, the nouveau riche are buying ultra-secluded, gated homes on as much land as they can get in the space-constrained Bay Area, according to local real estate agents. They often have multiple buildings and accessory dwelling units (ADUs), occupied by thei...\n\n“More compounds are being created than in the past, with multiple generations on the property,” Katy Thielke Straser , founder and CEO of the Straser Silicon Valley Team at Compass real estate, tells Fortune . “There’s a family dynamic that wasn’t common before. These properties will likely be passed down to their children, or stay in their family forever.”\n\nThere’s a bit of a doomsday shadow to some of the purchases, said Straser. Many people working in AI have a fear of the technology’s societal effects, such as job automation, growing wealth inequality, or safety concerns owing to misa..."
+        "resolved_url": "https://quin.fyi/posts/paperback-rust.html",
+        "page_title": "Rewriting Paperback in Rust, mostly by hand – quin.fyi",
+        "page_description": "Paperback started as a C++ app. After six months of memory bugs and vcpkg ports, I rewrote its core in Rust, mostly by hand, and eleven weeks later the last of the C++ was gone.",
+        "page_excerpt": "Paperback is my ebook and document reader. It started on May 19, 2025, as a C++ app, with wxWidgets for the interface and vcpkg for its dependencies. Six months later, I rewrote its core in Rust, and eleven weeks after that, there was no C++ left in it at all.\n\nI rewrote it because I kept shipping memory bugs, and because I like Rust and its tooling a lot more than what C++ has to offer.\n\nThat's three kinds of ownership in ten lines. doc is a unique_ptr . data is a raw new that SetClientObject hands to wxWidgets, which deletes it when the tab's panel dies. And data->doc is a raw pointer borrowed from doc , valid only for as long as doc is."
       },
-      "content_context": "Privacy tops the wish lists of AI company founders and early employees who have achieved generational wealth from the AI boom.\n\nBunkers and sprawling family compounds aren’t just for the Mark Zuckerbergs and Sam Altmans of the world. As the AI boom mints multimillionaires, the nouveau riche are buying ultra-secluded, gated homes on as much land as they can get in the space-constrained Bay Area, according to local real estate agents. They often have multiple buildings and accessory dwelling units (ADUs), occupied by thei... “More compounds are being created than in the past, with multiple generations on the property,” Katy Thielke Straser , founder and CEO of the Straser Silicon Valley Team at Compass real estate, tells Fortune . “There’s a family dynamic that wasn’t common before. These properties will likely be passed down to their children, or stay in their family forever.” There’s a bit of a doomsday shadow to some of the purchases, said Straser. Many people working in AI have a fear of the technology’s societal effects, such as job automation, growing wealth inequality, or safety concerns owing to misa...",
-      "trend_score": 50.3,
+      "content_context": "Paperback started as a C++ app. After six months of memory bugs and vcpkg ports, I rewrote its core in Rust, mostly by hand, and eleven weeks later the last of the C++ was gone.\n\nPaperback is my ebook and document reader. It started on May 19, 2025, as a C++ app, with wxWidgets for the interface and vcpkg for its dependencies. Six months later, I rewrote its core in Rust, and eleven weeks after that, there was no C++ left in it at all. I rewrote it because I kept shipping memory bugs, and because I like Rust and its tooling a lot more than what C++ has to offer. That's three kinds of ownership in ten lines. doc is a unique_ptr . data is a raw new that SetClientObject hands to wxWidgets, which deletes it when the tab's panel dies. And data->doc is a raw pointer borrowed from doc , valid only for as long as doc is.",
+      "trend_score": 45.94,
       "trend_breakdown": {
-        "freshness": 0.997,
+        "freshness": 0.99,
         "engagement": 0.071,
-        "topic_overlap": 0.0,
+        "topic_overlap": 0.2,
         "source_weight": 0.9,
-        "domain_weight": 1.18
+        "domain_weight": 1.0
       },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "hacker-news",
-      "category": "hacker_news",
-      "title": "Churro",
-      "url": "https://github.com/stanford-oval/Churro",
-      "author": "handfuloflight",
-      "score": 1,
-      "comment_count": 0,
-      "published_at": "2026-12-15T15:48:40+00:00",
-      "summary": "CHURRO is an OCR toolkit for historical document transcription, built to make handwritten and printed sources readable at high accuracy and lower cost. - stanford-oval/Churro",
-      "comment_highlights": [],
-      "linked_context": {
-        "resolved_url": "https://github.com/stanford-oval/Churro",
-        "page_title": "GitHub - stanford-oval/Churro: CHURRO is an OCR toolkit for historical document transcription, built to make handwritten and printed sources readable at high accuracy and lower cost.",
-        "page_description": "CHURRO is an OCR toolkit for historical document transcription, built to make handwritten and printed sources readable at high accuracy and lower cost. - stanford-oval/Churro",
-        "page_excerpt": "Churro is the fastest way to turn hard-to-read historical scans into reliable text. It gives researchers, libraries, archives, and product teams a unified OCR toolkit for handwritten and printed sources, combining high accuracy, low operating cost, and a clean Python API and CLI workflow.\n\nWe provide first-party support for Churro VLM, the best OCR model for historical documents.\n\nChurro also includes built-in profiles, templates, and post-processing for many other models and integrations, including:"
-      },
-      "content_context": "CHURRO is an OCR toolkit for historical document transcription, built to make handwritten and printed sources readable at high accuracy and lower cost. - stanford-oval/Churro\n\nChurro is the fastest way to turn hard-to-read historical scans into reliable text. It gives researchers, libraries, archives, and product teams a unified OCR toolkit for handwritten and printed sources, combining high accuracy, low operating cost, and a clean Python API and CLI workflow. We provide first-party support for Churro VLM, the best OCR model for historical documents. Churro also includes built-in profiles, templates, and post-processing for many other models and integrations, including:",
-      "trend_score": 49.25,
-      "trend_breakdown": {
-        "freshness": 0.996,
-        "engagement": 0.045,
-        "topic_overlap": 0.0,
-        "source_weight": 0.9,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "hacker-news",
-      "category": "hacker_news",
-      "title": "Could an LLM trained on pre-1626 data invent calculus?",
-      "url": "https://news.ycombinator.com/item?id=50906360",
-      "author": "takinola",
-      "score": 1,
-      "comment_count": 0,
-      "published_at": "2026-12-15T15:47:03+00:00",
-      "summary": null,
-      "comment_highlights": [],
-      "linked_context": {},
-      "content_context": "This thought experiment is really about the limits of LLMs. If a pre-1626 LLM would not invent calculus or write efficient javascript, then it stands to reason that a 2026 LLM has some inherent structural limitations. If this is so, is it possible that by using LLMs today, we are locking in a knowledge limit for future humanity?",
-      "trend_score": 49.2,
-      "trend_breakdown": {
-        "freshness": 0.995,
-        "engagement": 0.045,
-        "topic_overlap": 0.0,
-        "source_weight": 0.9,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
+      "domains": []
     }
   ],
   "notes": [
     "Reddit fetch failed: all subreddit fetches failed: r/technology: 403 Client Error: Blocked for url: https://api.reddit.com/r/technology/hot?limit=20&raw_json=1; r/worldnews: 403 Client Error: Blocked for url: https://api.reddit.com/r/worldnews/hot?limit=20&raw_json=1; r/artificial: 403 Client Error: Blocked for url: https://api.reddit.com/r/artificial/hot?limit=20&raw_json=1",
-    "AI summary failed: hotspot:heygen-com/hyperframes: Error code: 401 - Token is invalid.; hotspot:NousResearch/hermes-agent: Error code: 401 - Token is invalid.; hotspot:mattpocock/skills: Error code: 401 - Token is invalid.; hotspot:obra/superpowers: Error code: 401 - Token is invalid.; hotspot:twobirdsfly/Hentai-Park: Error code: 401 - Token is invalid.; hotspot:BitterSecurity/Decepticon: Error code: 401 - Token is invalid.; hotspot:horizon-rust/horizon: Error code: 401 - Token is invalid.; hotspot:mksglu/context-mode: Error code: 401 - Token is invalid.; source_briefs: Error code: 401 - Token is invalid. (model=deepseek-ai/DeepSeek-V3.2, base_url=https://api.siliconflow.cn/v1)"
+    "AI summary failed: hotspot:NousResearch/hermes-agent: Error code: 401 - Token is invalid.; hotspot:horizon-rust/horizon: Error code: 401 - Token is invalid.; hotspot:heygen-com/hyperframes: Error code: 401 - Token is invalid.; hotspot:mattpocock/skills: Error code: 401 - Token is invalid.; hotspot:obra/superpowers: Error code: 401 - Token is invalid.; hotspot:twobirdsfly/Hentai-Park: Error code: 401 - Token is invalid.; hotspot:BitterSecurity/Decepticon: Error code: 401 - Token is invalid.; hotspot:mksglu/context-mode: Error code: 401 - Token is invalid.; source_briefs: Error code: 401 - Token is invalid. (model=deepseek-ai/DeepSeek-V3.2, base_url=https://api.siliconflow.cn/v1)"
   ],
   "summary": null
 }
