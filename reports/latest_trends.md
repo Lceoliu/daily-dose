@@ -1,9 +1,9 @@
 # AI 热点日报
 
-> 更新时间：2026-12-20 08:28（北京时间）
+> 更新时间：2026-12-21 08:54（北京时间）
 
 ## 今日一句话
-今日 AI 热点主要集中在 mattpocock/skills、sickn33/agentic-awesome-skills、commaai/openpilot，GitHub Trending 与 Reddit 仍是主要热度来源。
+今日 AI 热点主要集中在 google/GNM、google-research/harness2、SnailSploit/Claude-Red，GitHub Trending 与 Reddit 仍是主要热度来源。
 
 ## 数据概览
 - GitHub Trending：10
@@ -15,50 +15,52 @@
 - AI 摘要本次未启用或调用失败，下方内容为基于规则整理的热点日报。
 
 ## GitHub Trending 观察
-### 1. [mattpocock/skills](https://github.com/mattpocock/skills)
-- 热度：trend_score=97.7 | 语言=Shell | 今日星标=1170 | 总星标=353052 | forks=29930
-- 看点：Skills for Real Engineers. Straight from my .agents directory.
-### 2. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
-- 热度：trend_score=83.24 | 语言=Python | 今日星标=91 | 总星标=52146 | forks=7595
-- 看点：3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-### 3. [commaai/openpilot](https://github.com/commaai/openpilot)
-- 热度：trend_score=82.2 | 语言=Python | 今日星标=382 | 总星标=66198 | forks=11639
-- 看点：openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+### 1. [google/GNM](https://github.com/google/GNM)
+- 热度：trend_score=92.99 | 语言=Python | 今日星标=1240 | 总星标=4238 | forks=388
+- 看点：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+### 2. [google-research/harness2](https://github.com/google-research/harness2)
+- 热度：trend_score=90.48 | 语言=Python | 今日星标=352 | 总星标=30914 | forks=3077
+- 看点：这个 GitHub Trending 项目今日持续爬升，主要贡献者包括 rux001, rudycelekli, cuizy3。
+### 3. [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)
+- 热度：trend_score=87.59 | 语言=Python | 今日星标=188 | 总星标=12962 | forks=1841
+- 看点：claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
 
 ## Hacker News 观察
-### 1. [Malware Iran Used on US Water Utilities Was Disruptive, Simple, Likely AI-Coded](https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/)
-- 热度：trend_score=54.09 | 热度分=1 | 评论=0 | 来源=hacker-news
-- 看点：Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.
-### 2. [Towards More Robust Semantic Representations: From Vectors to Distributions](https://github.com/jietra/semantic-invariants)
-- 热度：trend_score=52.43 | 热度分=1 | 评论=0 | 来源=hacker-news
-- 看点：Exploring distributional semantic representations, Wasserstein geometry, and semantic transformations. - jietra/semantic-invariants
-### 3. [The China I Know](https://www.lisnewsletter.com/p/the-china-i-know)
-- 热度：trend_score=50.83 | 热度分=1 | 评论=0 | 来源=hacker-news
-- 看点：Six months in China and a lifetime between two worlds
+### 1. [DeepSeek 20%, Qwen 20%, Kimi 15%, Mistral 15%, Google 8%, OpenAI 8%,Anthropic 4%](https://biomiv.com/lab)
+- 热度：trend_score=57.25 | 热度分=1 | 评论=1 | 来源=hacker-news
+- 看点：80% local models with proprietary hidden-relationship vectors, 20% frontier models. Hidden relationships lead to novel discoveries in biology.
+### 2. [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667)
+- 热度：trend_score=56.74 | 热度分=3 | 评论=0 | 来源=hacker-news
+- 看点：We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.
+
+Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.
+### 3. [Hope everyone put the MIT and NO Claude license on GitHub](https://news.ycombinator.com/item?id=50983722)
+- 热度：trend_score=55.57 | 热度分=1 | 评论=0 | 来源=hacker-news
+- 看点：这条 Hacker News 链接在开发者圈内获得了较高点赞和评论。
 
 ## 新闻头条观察
-### 1. [New York Subway Killing Case Puts Spotlight on Youth Offender Laws - WSJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbmZYQzE4M1pUUlJKeUpvVm5oNmZBVy1WTU9LVGgwOHB4cFRMVG1GOGRrY25MQ1VMblN6MnU1c3lRd1M5UDVVdkt5dmF1TjhhZ2xXdW9vOWpYSXQ2VDgydy12WUtfdnpqZnE3a1VJV2lWOFAtX1MtQUI2Z2pMdlhVYUZTQTE5bnQ5aHNoZThxZXpJT2gwYlpPNnR0N0ZjVmxhOVpFblh6bXpUSjQ?oc=5)
-- 热度：trend_score=36.77 | 来源=WSJ
-- 看点：WSJ 头条聚焦该事件，Google News 同时聚合到这些相关表述：New York Subway Killing Case Puts Spotlight on Youth Offender Laws；The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway；Jacky Liang case: Girl, 15, released to mother's custody。
-### 2. [JD Vance booed and heckled at Turning Point conference - Politico](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUFNxUHF2NnlUZjNtNnE0NXhPM3NyZV92VjhLMDFsaFBsUnJpMGQ1RU1uTmtCNm1uUFJBOGhfMk5pUUlzeUJKYVVmX3dJUmxWV005TXRVdko1Qk9ETDJERFZyVzBNOW51Ujd2eGFZX2dKQVk2bURWVk9UaTFIRjVZaF9ZMlBuSnIyQTZvUjFRVnU?oc=5)
-- 热度：trend_score=33.79 | 来源=Politico
-- 看点：Politico 头条聚焦该事件，Google News 同时聚合到这些相关表述：JD Vance booed and heckled at Turning Point conference；JD Vance Is Jeered During Speech at Conservative Conference；Demoralized young conservatives are divided on their future — and Vance。
-### 3. [Trump administration paves way to deport more than 4,000 Somali refugees - The Washington Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxQdU91Z2o5Q0JueDQ4V1dLYVl1Z3VLbFV4VS16c1VYdC1SMEdidm5NY2Y1UW8yUVoyNE0zSkFOcjlEX1RBak9URzlDbU1kS0FIS3puU3VRejJpd2JVSTg4QjZfQVQweEU4TGZjeFhxWXExMjRZU3FQNDdPX0d6QTdFVE5VZlVSQ2ZJYXN0cHF5UFAtREJzSWt1ckJsWkxKWUswYUF6ZW5xX1p1dzYxTnJ1T182eDFPTFlsODNSVg?oc=5)
-- 热度：trend_score=33.56 | 来源=The Washington Post
-- 看点：The Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump administration paves way to deport more than 4,000 Somali refugees；Rubio says Somali refugees are a 'threat,' moves to deport thousands；ICE prepares for nationwide arrests of Somali refugees following Rubio directive。
+### 1. [Local New York governments sue Trump over Lake Ontario name change - Al Jazeera](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOWxPcnBzRGE3WFU4TGFyX3BGLTBTWWItMnNtMkhDNzVYTzFuSzlhdVJNY2RiSHhZLXd2VnpPQXNFLWlWNHBDd3BvX3ZOMFpDZWlSdEpmSHk4bXU5QnlnV0RHVWUzMXNVaVFLUlI4QkNUbXJ0LUhpRU9qanpZWWFCbkZMZnVCbmJnVU8yMGhnLWc0NWNnUTRnbHpkRXlTMzRuX0xBLTJPM2hOYmNt0gGyAUFVX3lxTE1rR0htSFpNbW9jRExRSWotVk1TMEJoa3N4aDd3eHl6cWxMdk9USW1nS1I4Z09hRUlNd0thb3VDVnZDcmJPWlk0eXRNbTAwMWNjMnlpLTNaendCZ0lHNVRIeHpEeHljUW9wdG1IVXVBQzBFWEl1Zl9VUmFaOVNqbHRWVi1GLTFGZUNJVDV2ZGNZbzcycHpuVGhOY1JDQURXYTJ5UFZDZDZvZGFnUGhBd3I4ZHc?oc=5)
+- 热度：trend_score=35.08 | 来源=Al Jazeera
+- 看点：Al Jazeera 头条聚焦该事件，Google News 同时聚合到这些相关表述：Local New York governments sue Trump over Lake Ontario name change；Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique；Upstate New York governments sue Trump over renaming Lake Ontario。
+### 2. [John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming - The New York Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPMi1IYUxsQkJKQmZtZEgwbUZaakRzR3Z2UjMwdUJkYXZGWDB4ZFFQY2taWkVvczA5Zlg3NldnQ3dpSlJ5QkF3UHZHUWI0WUtEVVlXV0hkbXJKN0NnQi1Ma2xGUUdiQWpsYkt0eTNLNUJISEhUTXFjVnNVdHNOT3M1VnFUSjYzMFlhOVFxb01YNUU3Wkx0MFdiYg?oc=5)
+- 热度：trend_score=34.71 | 来源=The New York Times
+- 看点：The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming；Vance calls out hecklers as he's booed at conservative conference；Vance faces boos at TPUSA event, and ‘Dunesday’ has a record-setting open: Weekend Rundown。
+### 3. [Annual defense bill fails for first time in over six decades - CNBC](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaU83d2x1XzZkalE3d0NSOURvS0dUOEwyUGs4c0NLN0ZnSy1TSnVEeW9TZDRSclJOUFVtVWFnMEtIZi1mR0lMWlJmYklhcllUSGF2UVdkQTRmWXV6M0xnSGFTandLWUlOSEtBUWFJVjRzQi1iVUhDblJhb3l0V0ZRWnkyZ3rSAYoBQVVfeXFMTktybmZMdzFCaktyMXhsaFhrYlkxeUYybE1HZktVckRQWTVvMjRsVGJrVjlzNkRMR0RRcUh2SlhCTzhncmR0djhHQTNpb1B0UjRGUDdDMTQwOTJMSEVQLXpic0NqRVF5VTJJQjcxakhjbWYwcnV0Rm9PWTNIUU1zVmpZX2JrQVNHdkRn?oc=5)
+- 热度：trend_score=34.67 | 来源=CNBC
+- 看点：CNBC 头条聚焦该事件，Google News 同时聚合到这些相关表述：Annual defense bill fails for first time in over six decades；Kennedy: Trump ‘did not like the language’ Democrats proposed for the annual defense bill；Sen. Jack Reed says 'critical issues' need to be addressed after Senate fails to approve defense policy bill。
 
 ## 热榜 Top 10
-1. [mattpocock/skills](https://github.com/mattpocock/skills) | github-trending | trend_score=97.7
-2. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | github-trending | trend_score=83.24
-3. [commaai/openpilot](https://github.com/commaai/openpilot) | github-trending | trend_score=82.2
-4. [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | github-trending | trend_score=79.07
-5. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | github-trending | trend_score=78.25
-6. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | github-trending | trend_score=78.22
-7. [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | github-trending | trend_score=76.57
-8. [antirez/ds4](https://github.com/antirez/ds4) | github-trending | trend_score=75.15
-9. [google/GNM](https://github.com/google/GNM) | github-trending | trend_score=74.6
-10. [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | github-trending | trend_score=67.63
+1. [google/GNM](https://github.com/google/GNM) | github-trending | trend_score=92.99
+2. [google-research/harness2](https://github.com/google-research/harness2) | github-trending | trend_score=90.48
+3. [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | github-trending | trend_score=87.59
+4. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | github-trending | trend_score=86.84
+5. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | github-trending | trend_score=82.76
+6. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | github-trending | trend_score=81.75
+7. [antirez/ds4](https://github.com/antirez/ds4) | github-trending | trend_score=81.2
+8. [1jehuang/jcode](https://github.com/1jehuang/jcode) | github-trending | trend_score=81.11
+9. [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | github-trending | trend_score=77.97
+10. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | github-trending | trend_score=77.3
 
 ## 备注
 - Reddit fetch failed: all subreddit fetches failed: r/technology: 403 Client Error: Blocked for url: https://api.reddit.com/r/technology/hot?limit=20&raw_json=1; r/worldnews: 403 Client Error: Blocked for url: https://api.reddit.com/r/worldnews/hot?limit=20&raw_json=1; r/artificial: 403 Client Error: Blocked for url: https://api.reddit.com/r/artificial/hot?limit=20&raw_json=1
-- AI summary failed: hotspot:mattpocock/skills: Error code: 401 - Token is invalid.; hotspot:sickn33/agentic-awesome-skills: Error code: 401 - Token is invalid.; hotspot:commaai/openpilot: Error code: 401 - Token is invalid.; hotspot:0x4m4/hexstrike-ai: Error code: 401 - Token is invalid.; hotspot:Leonxlnx/cinetic: Error code: 401 - Token is invalid.; hotspot:fastrepl/anarlog: Error code: 401 - Token is invalid.; hotspot:NVIDIA/physicsnemo: Error code: 401 - Token is invalid.; hotspot:antirez/ds4: Error code: 401 - Token is invalid.; source_briefs: Error code: 401 - Token is invalid. (model=deepseek-ai/DeepSeek-V3.2, base_url=https://api.siliconflow.cn/v1)
+- AI summary failed: hotspot:google/GNM: Error code: 401 - Token is invalid.; hotspot:google-research/harness2: Error code: 401 - Token is invalid.; hotspot:SnailSploit/Claude-Red: Error code: 401 - Token is invalid.; hotspot:sickn33/agentic-awesome-skills: Error code: 401 - Token is invalid.; hotspot:Leonxlnx/cinetic: Error code: 401 - Token is invalid.; hotspot:fastrepl/anarlog: Error code: 401 - Token is invalid.; hotspot:antirez/ds4: Error code: 401 - Token is invalid.; hotspot:1jehuang/jcode: Error code: 401 - Token is invalid.; source_briefs: Error code: 401 - Token is invalid. (model=deepseek-ai/DeepSeek-V3.2, base_url=https://api.siliconflow.cn/v1)
