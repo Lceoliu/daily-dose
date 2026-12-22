@@ -1,9 +1,9 @@
 # AI 热点日报
 
-> 更新时间：2026-12-21 08:54（北京时间）
+> 更新时间：2026-12-22 11:00（北京时间）
 
 ## 今日一句话
-今日 AI 热点主要集中在 google/GNM、google-research/harness2、SnailSploit/Claude-Red，GitHub Trending 与 Reddit 仍是主要热度来源。
+今日 AI 热点主要集中在 sickn33/agentic-awesome-skills、debpalash/VoiceStudio、affaan-m/ECC，GitHub Trending 与 Reddit 仍是主要热度来源。
 
 ## 数据概览
 - GitHub Trending：10
@@ -15,52 +15,50 @@
 - AI 摘要本次未启用或调用失败，下方内容为基于规则整理的热点日报。
 
 ## GitHub Trending 观察
-### 1. [google/GNM](https://github.com/google/GNM)
-- 热度：trend_score=92.99 | 语言=Python | 今日星标=1240 | 总星标=4238 | forks=388
-- 看点：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
-### 2. [google-research/harness2](https://github.com/google-research/harness2)
-- 热度：trend_score=90.48 | 语言=Python | 今日星标=352 | 总星标=30914 | forks=3077
-- 看点：这个 GitHub Trending 项目今日持续爬升，主要贡献者包括 rux001, rudycelekli, cuizy3。
-### 3. [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)
-- 热度：trend_score=87.59 | 语言=Python | 今日星标=188 | 总星标=12962 | forks=1841
-- 看点：claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
+### 1. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+- 热度：trend_score=88.97 | 语言=Python | 今日星标=753 | 总星标=53522 | forks=7707
+- 看点：3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+### 2. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
+- 热度：trend_score=86.83 | 语言=Python | 今日星标=1640 | 总星标=133296 | forks=14985
+- 看点：VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+### 3. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+- 热度：trend_score=86.7 | 语言=JavaScript | 今日星标=616 | 总星标=326367 | forks=47661
+- 看点：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
 ## Hacker News 观察
-### 1. [DeepSeek 20%, Qwen 20%, Kimi 15%, Mistral 15%, Google 8%, OpenAI 8%,Anthropic 4%](https://biomiv.com/lab)
-- 热度：trend_score=57.25 | 热度分=1 | 评论=1 | 来源=hacker-news
-- 看点：80% local models with proprietary hidden-relationship vectors, 20% frontier models. Hidden relationships lead to novel discoveries in biology.
-### 2. [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667)
-- 热度：trend_score=56.74 | 热度分=3 | 评论=0 | 来源=hacker-news
-- 看点：We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.
-
-Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.
-### 3. [Hope everyone put the MIT and NO Claude license on GitHub](https://news.ycombinator.com/item?id=50983722)
-- 热度：trend_score=55.57 | 热度分=1 | 评论=0 | 来源=hacker-news
-- 看点：这条 Hacker News 链接在开发者圈内获得了较高点赞和评论。
+### 1. [Ffmpeg.wasm: FFmpeg for browser, powered by WebAssembly](https://github.com/ffmpegwasm/ffmpeg.wasm)
+- 热度：trend_score=49.27 | 热度分=1 | 评论=0 | 来源=hacker-news
+- 看点：FFmpeg for browser, powered by WebAssembly. Contribute to ffmpegwasm/ffmpeg.wasm development by creating an account on GitHub.
+### 2. [NeuralCPU – A neural network that emulates a CHIP-8](https://github.com/Granite900/NeuralCPU)
+- 热度：trend_score=48.82 | 热度分=1 | 评论=0 | 来源=hacker-news
+- 看点：Contribute to Granite900/NeuralCPU development by creating an account on GitHub.
+### 3. [Show HN: A token Exchange Rate board for AI models](https://tokenrate.shiptiffin.app/)
+- 热度：trend_score=47.39 | 热度分=1 | 评论=0 | 来源=hacker-news
+- 看点：What one AI token is worth in another. Today 1 Astra 6.3 = 0.876 Opus 5.5. Daily exchange rates for 26 models, set by price and use.
 
 ## 新闻头条观察
-### 1. [Local New York governments sue Trump over Lake Ontario name change - Al Jazeera](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOWxPcnBzRGE3WFU4TGFyX3BGLTBTWWItMnNtMkhDNzVYTzFuSzlhdVJNY2RiSHhZLXd2VnpPQXNFLWlWNHBDd3BvX3ZOMFpDZWlSdEpmSHk4bXU5QnlnV0RHVWUzMXNVaVFLUlI4QkNUbXJ0LUhpRU9qanpZWWFCbkZMZnVCbmJnVU8yMGhnLWc0NWNnUTRnbHpkRXlTMzRuX0xBLTJPM2hOYmNt0gGyAUFVX3lxTE1rR0htSFpNbW9jRExRSWotVk1TMEJoa3N4aDd3eHl6cWxMdk9USW1nS1I4Z09hRUlNd0thb3VDVnZDcmJPWlk0eXRNbTAwMWNjMnlpLTNaendCZ0lHNVRIeHpEeHljUW9wdG1IVXVBQzBFWEl1Zl9VUmFaOVNqbHRWVi1GLTFGZUNJVDV2ZGNZbzcycHpuVGhOY1JDQURXYTJ5UFZDZDZvZGFnUGhBd3I4ZHc?oc=5)
-- 热度：trend_score=35.08 | 来源=Al Jazeera
-- 看点：Al Jazeera 头条聚焦该事件，Google News 同时聚合到这些相关表述：Local New York governments sue Trump over Lake Ontario name change；Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique；Upstate New York governments sue Trump over renaming Lake Ontario。
-### 2. [John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming - The New York Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPMi1IYUxsQkJKQmZtZEgwbUZaakRzR3Z2UjMwdUJkYXZGWDB4ZFFQY2taWkVvczA5Zlg3NldnQ3dpSlJ5QkF3UHZHUWI0WUtEVVlXV0hkbXJKN0NnQi1Ma2xGUUdiQWpsYkt0eTNLNUJISEhUTXFjVnNVdHNOT3M1VnFUSjYzMFlhOVFxb01YNUU3Wkx0MFdiYg?oc=5)
-- 热度：trend_score=34.71 | 来源=The New York Times
-- 看点：The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming；Vance calls out hecklers as he's booed at conservative conference；Vance faces boos at TPUSA event, and ‘Dunesday’ has a record-setting open: Weekend Rundown。
-### 3. [Annual defense bill fails for first time in over six decades - CNBC](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaU83d2x1XzZkalE3d0NSOURvS0dUOEwyUGs4c0NLN0ZnSy1TSnVEeW9TZDRSclJOUFVtVWFnMEtIZi1mR0lMWlJmYklhcllUSGF2UVdkQTRmWXV6M0xnSGFTandLWUlOSEtBUWFJVjRzQi1iVUhDblJhb3l0V0ZRWnkyZ3rSAYoBQVVfeXFMTktybmZMdzFCaktyMXhsaFhrYlkxeUYybE1HZktVckRQWTVvMjRsVGJrVjlzNkRMR0RRcUh2SlhCTzhncmR0djhHQTNpb1B0UjRGUDdDMTQwOTJMSEVQLXpic0NqRVF5VTJJQjcxakhjbWYwcnV0Rm9PWTNIUU1zVmpZX2JrQVNHdkRn?oc=5)
-- 热度：trend_score=34.67 | 来源=CNBC
-- 看点：CNBC 头条聚焦该事件，Google News 同时聚合到这些相关表述：Annual defense bill fails for first time in over six decades；Kennedy: Trump ‘did not like the language’ Democrats proposed for the annual defense bill；Sen. Jack Reed says 'critical issues' need to be addressed after Senate fails to approve defense policy bill。
+### 1. [Ex-Olympian arrested at Reflecting Pool prepares to sue Trump administration - The Washington Post](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaGVEdlVWV25RVWc0YWlPd3pRa2Y5eFZLZ3Z3WHlpblFRYzBXNGlBRkwxSnFEaWd5RG5pUEtGN0c0U3ZhU3MtWWtzdV9zVlFyVHF0cHNNT25BamJyMGFMTFVWT0RnYzNmLWJVX2wyOEhSRG93U1F4eFJoUG54TUJMS3dESTJ5ZHdfV3h4ZUpKR1ZoeVo3VExlblliTjAyTEFJZ0k1YTYzM3N1YnJvNGcyenY0YjllMlZ3Z010R19fWW94aU16X2pVdWMwM2pEeE94aTNj?oc=5)
+- 热度：trend_score=40.06 | 来源=The Washington Post
+- 看点：The Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：Ex-Olympian arrested at Reflecting Pool prepares to sue Trump administration；Judge expunges criminal case of woman who removed litter from Reflecting Pool；Olympian seeks more than $3M from Trump administration after failed Reflecting Pool case。
+### 2. [US House approves broad chips export-control legislation, sends bill to Trump - Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5)
+- 热度：trend_score=39.36 | 来源=Reuters
+- 看点：Reuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：US House approves broad chips export-control legislation, sends bill to Trump；House Unanimously Votes to Tighten Chip Export Restrictions；U.S. House approves legislation to tighten AI export controls。
+### 3. [Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs - The New York Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2dMZ18tdS1mLUZOaXJPV1Q2WVl1N2xyVURkRndDdUJaSzZGTF82dTViM3BUYU5tTGVFTlJMZ3RjZDVFazRTU29UaUxsZ3MxQVJRdGZSdnBJeHN5ZG9rXzBrNmpfX1N4OV9zRlQtQ2h1VmxaX2RrZTFuMVRLdE1jNHdEcnlodmtRcnc?oc=5)
+- 热度：trend_score=36.66 | 来源=The New York Times
+- 看点：The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs；Nearly Everything Trump Touched This Year Failed；The Trump presidency could implode。
 
 ## 热榜 Top 10
-1. [google/GNM](https://github.com/google/GNM) | github-trending | trend_score=92.99
-2. [google-research/harness2](https://github.com/google-research/harness2) | github-trending | trend_score=90.48
-3. [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | github-trending | trend_score=87.59
-4. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | github-trending | trend_score=86.84
-5. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | github-trending | trend_score=82.76
-6. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | github-trending | trend_score=81.75
-7. [antirez/ds4](https://github.com/antirez/ds4) | github-trending | trend_score=81.2
-8. [1jehuang/jcode](https://github.com/1jehuang/jcode) | github-trending | trend_score=81.11
-9. [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | github-trending | trend_score=77.97
-10. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | github-trending | trend_score=77.3
+1. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | github-trending | trend_score=88.97
+2. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | github-trending | trend_score=86.83
+3. [affaan-m/ECC](https://github.com/affaan-m/ECC) | github-trending | trend_score=86.7
+4. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | github-trending | trend_score=81.04
+5. [scenario-labs/skills](https://github.com/scenario-labs/skills) | github-trending | trend_score=80.73
+6. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | github-trending | trend_score=80.7
+7. [google/GNM](https://github.com/google/GNM) | github-trending | trend_score=80.66
+8. [NVIDIA/garak](https://github.com/NVIDIA/garak) | github-trending | trend_score=80.38
+9. [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | github-trending | trend_score=79.66
+10. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | github-trending | trend_score=79.51
 
 ## 备注
 - Reddit fetch failed: all subreddit fetches failed: r/technology: 403 Client Error: Blocked for url: https://api.reddit.com/r/technology/hot?limit=20&raw_json=1; r/worldnews: 403 Client Error: Blocked for url: https://api.reddit.com/r/worldnews/hot?limit=20&raw_json=1; r/artificial: 403 Client Error: Blocked for url: https://api.reddit.com/r/artificial/hot?limit=20&raw_json=1
-- AI summary failed: hotspot:google/GNM: Error code: 401 - Token is invalid.; hotspot:google-research/harness2: Error code: 401 - Token is invalid.; hotspot:SnailSploit/Claude-Red: Error code: 401 - Token is invalid.; hotspot:sickn33/agentic-awesome-skills: Error code: 401 - Token is invalid.; hotspot:Leonxlnx/cinetic: Error code: 401 - Token is invalid.; hotspot:fastrepl/anarlog: Error code: 401 - Token is invalid.; hotspot:antirez/ds4: Error code: 401 - Token is invalid.; hotspot:1jehuang/jcode: Error code: 401 - Token is invalid.; source_briefs: Error code: 401 - Token is invalid. (model=deepseek-ai/DeepSeek-V3.2, base_url=https://api.siliconflow.cn/v1)
+- AI summary failed: hotspot:sickn33/agentic-awesome-skills: Error code: 401 - Token is invalid.; hotspot:debpalash/VoiceStudio: Error code: 401 - Token is invalid.; hotspot:affaan-m/ECC: Error code: 401 - Token is invalid.; hotspot:HKUDS/Vibe-Trading: Error code: 401 - Token is invalid.; hotspot:scenario-labs/skills: Error code: 401 - Token is invalid.; hotspot:Leonxlnx/cinetic: Error code: 401 - Token is invalid.; hotspot:google/GNM: Error code: 401 - Token is invalid.; hotspot:NVIDIA/garak: Error code: 401 - Token is invalid.; source_briefs: Error code: 401 - Token is invalid. (model=deepseek-ai/DeepSeek-V3.2, base_url=https://api.siliconflow.cn/v1)
