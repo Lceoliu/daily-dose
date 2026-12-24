@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:56:58.598430+00:00",
+  "generated_at": "2026-12-24T02:14:27.032895+00:00",
   "counts": {
     "github_trending": 10,
     "reddit": 0,
@@ -11,218 +11,27 @@
       {
         "source": "github-trending",
         "category": "github_trending",
-        "title": "google/skills",
-        "url": "https://github.com/google/skills",
-        "author": "google",
-        "summary": "Agent Skills for Google products and technologies",
-        "published_at": "2026-12-23T01:56:54.248324+00:00",
-        "language": "Python",
-        "score": 117,
-        "comment_count": 2232,
-        "total_stars": 26758,
+        "title": "n8n-io/n8n",
+        "url": "https://github.com/n8n-io/n8n",
+        "author": "n8n-io",
+        "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+        "published_at": "2026-12-24T02:14:02.095286+00:00",
+        "language": "TypeScript",
+        "score": 139,
+        "comment_count": 61968,
+        "total_stars": 215165,
         "built_by": [
-          "cloud-ix-copybara",
-          "holtskinner",
-          "rsamborski",
-          "martinvarelaj",
-          "helloeve"
+          "janober",
+          "claude",
+          "ivov",
+          "netroy",
+          "RicardoE105"
         ],
-        "content_context": "Agent Skills for Google products and technologies\n\nLanguage: Python\n\nStars today: 117\n\nTotal stars: 26758\n\nBuilt by: cloud-ix-copybara, holtskinner, rsamborski, martinvarelaj, helloeve",
-        "trend_score": 100.49,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.788,
-          "topic_overlap": 1.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "NVIDIA/NOCA",
-        "url": "https://github.com/NVIDIA/NOCA",
-        "author": "NVIDIA",
-        "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-        "published_at": "2026-12-23T01:56:54.248324+00:00",
-        "language": "Python",
-        "score": 2518,
-        "comment_count": 784,
-        "total_stars": 8912,
-        "built_by": [
-          "abhipi",
-          "samsat701",
-          "ljoenvidia",
-          "samirn-dev",
-          "sanjsomayajula"
-        ],
-        "content_context": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.\n\nLanguage: Python\n\nStars today: 2518\n\nTotal stars: 8912\n\nBuilt by: abhipi, samsat701, ljoenvidia, samirn-dev, sanjsomayajula",
-        "trend_score": 95.72,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.948,
-          "topic_overlap": 0.5,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "google/GNM",
-        "url": "https://github.com/google/GNM",
-        "author": "google",
-        "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-        "published_at": "2026-12-23T01:56:54.248324+00:00",
-        "language": "Python",
-        "score": 2312,
-        "comment_count": 739,
-        "total_stars": 8270,
-        "built_by": [
-          "gaspardzoss",
-          "bednarikjan",
-          "mircom-g",
-          "alexanderwaldin",
-          "winbergs"
-        ],
-        "content_context": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\n\nLanguage: Python\n\nStars today: 2312\n\nTotal stars: 8270\n\nBuilt by: gaspardzoss, bednarikjan, mircom-g, alexanderwaldin, winbergs",
-        "trend_score": 95.36,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.938,
-          "topic_overlap": 0.5,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "NVIDIA/garak",
-        "url": "https://github.com/NVIDIA/garak",
-        "author": "NVIDIA",
-        "summary": "the LLM vulnerability scanner",
-        "published_at": "2026-12-23T01:56:54.248324+00:00",
-        "language": "Python",
-        "score": 1025,
-        "comment_count": 1877,
-        "total_stars": 12547,
-        "built_by": [
-          "leondz",
-          "jmartin-tech",
-          "github-actions",
-          "patriciapampanelli",
-          "erickgalinkin"
-        ],
-        "content_context": "the LLM vulnerability scanner\n\nLanguage: Python\n\nStars today: 1025\n\nTotal stars: 12547\n\nBuilt by: leondz, jmartin-tech, github-actions, patriciapampanelli, erickgalinkin",
-        "trend_score": 95.17,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.934,
-          "topic_overlap": 0.5,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "sickn33/agentic-awesome-skills",
-        "url": "https://github.com/sickn33/agentic-awesome-skills",
-        "author": "sickn33",
-        "summary": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-        "published_at": "2026-12-23T01:56:54.248324+00:00",
-        "language": "Python",
-        "score": 828,
-        "comment_count": 7775,
-        "total_stars": 54227,
-        "built_by": [
-          "sickn33",
-          "github-actions",
-          "sck000",
-          "WHOISABHISHEKADHIKARI",
-          "claude"
-        ],
-        "content_context": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.\n\nLanguage: Python\n\nStars today: 828\n\nTotal stars: 54227\n\nBuilt by: sickn33, github-actions, sck000, WHOISABHISHEKADHIKARI, claude",
-        "trend_score": 92.27,
+        "content_context": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.\n\nLanguage: TypeScript\n\nStars today: 139\n\nTotal stars: 215165\n\nBuilt by: janober, claude, ivov, netroy, RicardoE105",
+        "trend_score": 86.83,
         "trend_breakdown": {
           "freshness": 1.0,
           "engagement": 1.0,
-          "topic_overlap": 0.25,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "google-research/harness2",
-        "url": "https://github.com/google-research/harness2",
-        "author": "google-research",
-        "summary": null,
-        "published_at": "2026-12-23T01:56:54.248324+00:00",
-        "language": "Python",
-        "score": 510,
-        "comment_count": 3208,
-        "total_stars": 32486,
-        "built_by": [
-          "rux001",
-          "rudycelekli",
-          "cuizy3",
-          "leo922oel",
-          "anmolg1997"
-        ],
-        "content_context": "Language: Python\n\nStars today: 510\n\nTotal stars: 32486\n\nBuilt by: rux001, rudycelekli, cuizy3, leo922oel, anmolg1997",
-        "trend_score": 90.82,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.914,
-          "topic_overlap": 0.333,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "HKUDS/Vibe-Trading",
-        "url": "https://github.com/HKUDS/Vibe-Trading",
-        "author": "HKUDS",
-        "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-        "published_at": "2026-12-23T01:56:54.248324+00:00",
-        "language": "Python",
-        "score": 838,
-        "comment_count": 6753,
-        "total_stars": 42463,
-        "built_by": [
-          "warren618",
-          "shadowinlife",
-          "he-yufeng",
-          "claude"
-        ],
-        "content_context": "\"Vibe-Trading: Your Personal Trading Agent\"\n\nLanguage: Python\n\nStars today: 838\n\nTotal stars: 42463\n\nBuilt by: warren618, shadowinlife, he-yufeng, claude",
-        "trend_score": 86.57,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.993,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -234,57 +43,27 @@
       {
         "source": "github-trending",
         "category": "github_trending",
-        "title": "deepseek-ai/3FS",
-        "url": "https://github.com/deepseek-ai/3FS",
-        "author": "deepseek-ai",
-        "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-        "published_at": "2026-12-23T01:56:54.248324+00:00",
-        "language": "C++",
-        "score": 568,
-        "comment_count": 1292,
-        "total_stars": 12159,
-        "built_by": [
-          "mrin9",
-          "nautaa",
-          "yigitkucuk"
-        ],
-        "content_context": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.\n\nLanguage: C++\n\nStars today: 568\n\nTotal stars: 12159\n\nBuilt by: mrin9, nautaa, yigitkucuk",
-        "trend_score": 81.89,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.87,
-          "topic_overlap": 0.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "kalil0321/reverse-api-engineer",
-        "url": "https://github.com/kalil0321/reverse-api-engineer",
-        "author": "kalil0321",
-        "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "published_at": "2026-12-23T01:56:54.248324+00:00",
+        "title": "vllm-project/vllm",
+        "url": "https://github.com/vllm-project/vllm",
+        "author": "vllm-project",
+        "summary": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+        "published_at": "2026-12-24T02:14:02.095286+00:00",
         "language": "Python",
-        "score": 324,
-        "comment_count": 794,
-        "total_stars": 7930,
+        "score": 55,
+        "comment_count": 26718,
+        "total_stars": 99434,
         "built_by": [
-          "kalil0321",
           "claude",
-          "cursoragent",
-          "itzzdev09",
-          "jarsh921"
+          "vllm-agent",
+          "DarkLight1337",
+          "codex",
+          "mgoin"
         ],
-        "content_context": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\n\nLanguage: Python\n\nStars today: 324\n\nTotal stars: 7930\n\nBuilt by: kalil0321, claude, cursoragent, itzzdev09, jarsh921",
-        "trend_score": 79.29,
+        "content_context": "A high-throughput and memory-efficient inference and serving engine for LLMs\n\nLanguage: Python\n\nStars today: 55\n\nTotal stars: 99434\n\nBuilt by: claude, vllm-agent, DarkLight1337, codex, mgoin",
+        "trend_score": 82.45,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.801,
+          "engagement": 0.885,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -296,27 +75,250 @@
       {
         "source": "github-trending",
         "category": "github_trending",
-        "title": "alibaba/open-code-review",
-        "url": "https://github.com/alibaba/open-code-review",
-        "author": "alibaba",
-        "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-        "published_at": "2026-12-23T01:56:54.248324+00:00",
+        "title": "golang/go",
+        "url": "https://github.com/golang/go",
+        "author": "golang",
+        "summary": "The Go programming language",
+        "published_at": "2026-12-24T02:14:02.095286+00:00",
         "language": "Go",
-        "score": 63,
-        "comment_count": 4654,
-        "total_stars": 60024,
+        "score": 45,
+        "comment_count": 19615,
+        "total_stars": 138412,
         "built_by": [
-          "lizhengfeng101",
-          "wu21-web",
-          "chethanuk",
-          "Qiyuanqiii",
-          "stay-foolish-forever"
+          "rsc",
+          "griesemer",
+          "robpike",
+          "ianlancetaylor",
+          "bradfitz"
         ],
-        "content_context": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.\n\nLanguage: Go\n\nStars today: 63\n\nTotal stars: 60024\n\nBuilt by: lizhengfeng101, wu21-web, chethanuk, Qiyuanqiii, stay-foolish-forever",
-        "trend_score": 78.71,
+        "content_context": "The Go programming language\n\nLanguage: Go\n\nStars today: 45\n\nTotal stars: 138412\n\nBuilt by: rsc, griesemer, robpike, ianlancetaylor, bradfitz",
+        "trend_score": 81.22,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.786,
+          "engagement": 0.852,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "electron/electron",
+        "url": "https://github.com/electron/electron",
+        "author": "electron",
+        "summary": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+        "published_at": "2026-12-24T02:14:02.095286+00:00",
+        "language": "C++",
+        "score": 17,
+        "comment_count": 18021,
+        "total_stars": 124528,
+        "built_by": [
+          "zcbenz",
+          "kevinsawicki",
+          "codebytere",
+          "MarshallOfSound",
+          "nornagon"
+        ],
+        "content_context": "Build cross-platform desktop apps with JavaScript, HTML, and CSS\n\nLanguage: C++\n\nStars today: 17\n\nTotal stars: 124528\n\nBuilt by: zcbenz, kevinsawicki, codebytere, MarshallOfSound, nornagon",
+        "trend_score": 78.45,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.779,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "apache/kafka",
+        "url": "https://github.com/apache/kafka",
+        "author": "apache",
+        "summary": "Apache Kafka - A distributed event streaming platform",
+        "published_at": "2026-12-24T02:14:02.095286+00:00",
+        "language": "Java",
+        "score": 17,
+        "comment_count": 15791,
+        "total_stars": 34461,
+        "built_by": [
+          "mjsax",
+          "ijuma",
+          "hachikuji",
+          "dajac",
+          "guozhangwang"
+        ],
+        "content_context": "Apache Kafka - A distributed event streaming platform\n\nLanguage: Java\n\nStars today: 17\n\nTotal stars: 34461\n\nBuilt by: mjsax, ijuma, hachikuji, dajac, guozhangwang",
+        "trend_score": 78.16,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.772,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "sveltejs/svelte",
+        "url": "https://github.com/sveltejs/svelte",
+        "author": "sveltejs",
+        "summary": "web development for the rest of us",
+        "published_at": "2026-12-24T02:14:02.095286+00:00",
+        "language": "JavaScript",
+        "score": 24,
+        "comment_count": 5463,
+        "total_stars": 90244,
+        "built_by": [
+          "Rich-Harris",
+          "dummdidumm",
+          "Conduitry",
+          "github-actions",
+          "trueadm"
+        ],
+        "content_context": "web development for the rest of us\n\nLanguage: JavaScript\n\nStars today: 24\n\nTotal stars: 90244\n\nBuilt by: Rich-Harris, dummdidumm, Conduitry, github-actions, trueadm",
+        "trend_score": 76.72,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.734,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "pydantic/pydantic",
+        "url": "https://github.com/pydantic/pydantic",
+        "author": "pydantic",
+        "summary": "Data validation using Python type hints",
+        "published_at": "2026-12-24T02:14:02.095286+00:00",
+        "language": "Python",
+        "score": 34,
+        "comment_count": 3404,
+        "total_stars": 30181,
+        "built_by": [
+          "samuelcolvin",
+          "Viicos",
+          "sydney-runkle",
+          "dependabot",
+          "dmontagu"
+        ],
+        "content_context": "Data validation using Python type hints\n\nLanguage: Python\n\nStars today: 34\n\nTotal stars: 30181\n\nBuilt by: samuelcolvin, Viicos, sydney-runkle, dependabot, dmontagu",
+        "trend_score": 76.6,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.731,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "mlflow/mlflow",
+        "url": "https://github.com/mlflow/mlflow",
+        "author": "mlflow",
+        "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "published_at": "2026-12-24T02:14:02.095286+00:00",
+        "language": "Python",
+        "score": 14,
+        "comment_count": 6801,
+        "total_stars": 29534,
+        "built_by": [
+          "harupy",
+          "claude",
+          "Copilot",
+          "B-Step62",
+          "mlflow-app"
+        ],
+        "content_context": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.\n\nLanguage: Python\n\nStars today: 14\n\nTotal stars: 29534\n\nBuilt by: harupy, claude, Copilot, B-Step62, mlflow-app",
+        "trend_score": 75.79,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.709,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "dmlc/xgboost",
+        "url": "https://github.com/dmlc/xgboost",
+        "author": "dmlc",
+        "summary": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+        "published_at": "2026-12-24T02:14:02.095286+00:00",
+        "language": "C++",
+        "score": 5,
+        "comment_count": 9047,
+        "total_stars": 29177,
+        "built_by": [
+          "trivialfis",
+          "tqchen",
+          "chyunsu3",
+          "RAMitchell",
+          "pommedeterresautee"
+        ],
+        "content_context": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow\n\nLanguage: C++\n\nStars today: 5\n\nTotal stars: 29177\n\nBuilt by: trivialfis, tqchen, chyunsu3, RAMitchell, pommedeterresautee",
+        "trend_score": 73.89,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.659,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "solidjs/solid",
+        "url": "https://github.com/solidjs/solid",
+        "author": "solidjs",
+        "summary": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+        "published_at": "2026-12-24T02:14:02.095286+00:00",
+        "language": "TypeScript",
+        "score": null,
+        "comment_count": 1264,
+        "total_stars": 37200,
+        "built_by": [
+          "ryansolid",
+          "cursoragent",
+          "claude",
+          "brenelz"
+        ],
+        "content_context": "A declarative, efficient, and flexible JavaScript library for building user interfaces.\n\nLanguage: TypeScript\n\nTotal stars: 37200\n\nBuilt by: ryansolid, cursoragent, claude, brenelz",
+        "trend_score": 64.61,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.415,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -331,250 +333,118 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Clint Eastwood Dead at 96",
-        "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-        "author": "iamronaldo",
-        "score": 26,
-        "comment_count": 2,
-        "published_at": "2026-12-23T01:42:43+00:00",
-        "summary": "A man’s got to know his limitations",
-        "comment_highlights": [
-          "A man’s got to know his limitations",
-          "<a href=\"https://wallhop.io/https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\" rel=\"nofollow\">https://wallhop.io/https://www.nytimes.com/2026/12/22/movies...</a><p><a href=\"https://unwall.app/www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\" rel=\"nofollow\">https://unwal..."
-        ],
-        "linked_context": {},
-        "content_context": "HN comment: A man’s got to know his limitations\n\nHN comment: <a href=\"https://wallhop.io/https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\" rel=\"nofollow\">https://wallhop.io/https://www.nytimes.com/2026/12/22/movies...</a><p><a href=\"https://unwall.app/www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\" rel=\"nofollow\">https://unwal...",
-        "trend_score": 61.57,
-        "trend_breakdown": {
-          "freshness": 0.99,
-          "engagement": 0.301,
-          "topic_overlap": 0.667,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "US judge blocks New York City delivery driver protection law in Amazon, Uber win",
-        "url": "https://www.reuters.com/legal/government/us-judge-blocks-new-york-city-delivery-driver-protection-law-win-amazon-uber-2026-12-22/",
-        "author": "petethomas",
-        "score": 9,
-        "comment_count": 0,
-        "published_at": "2026-12-23T01:33:06+00:00",
-        "summary": null,
-        "comment_highlights": [],
-        "linked_context": {},
-        "content_context": null,
-        "trend_score": 56.49,
-        "trend_breakdown": {
-          "freshness": 0.983,
-          "engagement": 0.166,
-          "topic_overlap": 0.25,
-          "source_weight": 0.9,
-          "domain_weight": 1.14
-        },
-        "domains": [
-          "finance"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Awesomic – AI workspace for your team",
-        "url": "https://github.com/awesomic/awesomic",
-        "author": "mehal",
-        "score": 1,
-        "comment_count": 1,
-        "published_at": "2026-12-23T01:45:03+00:00",
-        "summary": "Agents + Humans = Super Intelligence. Contribute to awesomic/awesomic development by creating an account on GitHub.",
-        "comment_highlights": [
-          "Awesomic (marketplace for designers) launched open source version of their platform, self hosted, helps to organize projects where humans and agents are producing work. I was looking on how to organize my work best and how clearly integrate tasks I can delegate to other people and their AI agents..."
-        ],
-        "linked_context": {
-          "resolved_url": "https://github.com/awesomic/awesomic",
-          "page_title": "GitHub - awesomic/awesomic: Agents + Humans = Super Intelligence",
-          "page_description": "Agents + Humans = Super Intelligence. Contribute to awesomic/awesomic development by creating an account on GitHub.",
-          "page_excerpt": "An open-source AI workspace for you and your team. Turn a brief into landing pages, decks, web apps, code, data analyses, reports, images and video.\n\nSelf-host · Awesomic Cloud · Docs · Report a bug · Contributing · License\n\nDesktop and mobile apps for Awesomic Cloud · the macOS button is for Apple Silicon, Intel Mac here"
-        },
-        "content_context": "Agents + Humans = Super Intelligence. Contribute to awesomic/awesomic development by creating an account on GitHub.\n\nAn open-source AI workspace for you and your team. Turn a brief into landing pages, decks, web apps, code, data analyses, reports, images and video. Self-host · Awesomic Cloud · Docs · Report a bug · Contributing · License Desktop and mobile apps for Awesomic Cloud · the macOS button is for Apple Silicon, Intel Mac here\n\nHN comment: Awesomic (marketplace for designers) launched open source version of their platform, self hosted, helps to organize projects where humans and agents are producing work. I was looking on how to organize my work best and how clearly integrate tasks I can delegate to other people and their AI agents...",
-        "trend_score": 56.04,
-        "trend_breakdown": {
-          "freshness": 0.992,
-          "engagement": 0.09,
-          "topic_overlap": 0.25,
-          "source_weight": 0.9,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Who Will Command the Robot Armies? (2016)",
-        "url": "https://idlewords.com/talks/robot_armies.htm",
-        "author": "diafygi",
-        "score": 2,
-        "comment_count": 0,
-        "published_at": "2026-12-23T01:46:35+00:00",
-        "summary": "Idle Words > Talks > Who Will Command The Robot Armies? This is the text version of a talk I gave on November 11, 2016, at the Direction conference in Sydney. Who Will Command The Robot Armies? When John Allsopp invited me here, I told him how excited I was discuss a topic that's been heavy on my mind: accountability in automated systems. But then John explained that in order for the economics...\n\nThis is the text version of a talk I gave on November 11, 2016, at the Direction conference in Sydney.\n\nWhen John Allsopp invited me here, I told him how excited I was discuss a topic that's been heavy on my mind: accountability in automated systems. But then John explained that in order for the economics to work, and for it to make sense to fly me to Australia, there needed to actually be an audience.",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://idlewords.com/talks/robot_armies.htm",
-          "page_title": "Who Will Command The Robot Armies?",
-          "page_description": null,
-          "page_excerpt": "Idle Words > Talks > Who Will Command The Robot Armies? This is the text version of a talk I gave on November 11, 2016, at the Direction conference in Sydney. Who Will Command The Robot Armies? When John Allsopp invited me here, I told him how excited I was discuss a topic that's been heavy on my mind: accountability in automated systems. But then John explained that in order for the economics...\n\nThis is the text version of a talk I gave on November 11, 2016, at the Direction conference in Sydney.\n\nWhen John Allsopp invited me here, I told him how excited I was discuss a topic that's been heavy on my mind: accountability in automated systems. But then John explained that in order for the economics to work, and for it to make sense to fly me to Australia, there needed to actually be an audience."
-        },
-        "content_context": "Idle Words > Talks > Who Will Command The Robot Armies? This is the text version of a talk I gave on November 11, 2016, at the Direction conference in Sydney. Who Will Command The Robot Armies? When John Allsopp invited me here, I told him how excited I was discuss a topic that's been heavy on my mind: accountability in automated systems. But then John explained that in order for the economics... This is the text version of a talk I gave on November 11, 2016, at the Direction conference in Sydney. When John Allsopp invited me here, I told him how excited I was discuss a topic that's been heavy on my mind: accountability in automated systems. But then John explained that in order for the economics to work, and for it to make sense to fly me to Australia, there needed to actually be an audience.",
-        "trend_score": 54.63,
-        "trend_breakdown": {
-          "freshness": 0.993,
-          "engagement": 0.079,
-          "topic_overlap": 0.2,
-          "source_weight": 0.9,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Bum A Reel – watch brainrot through your MacBook notch",
-        "url": "https://github.com/ibizabroker/bum-a-reel",
-        "author": "makizuto",
+        "title": "A Sonnet for Another Machine",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "author": "frabjoused",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-23T01:45:37+00:00",
-        "summary": "can i bum a reel bro? Contribute to ibizabroker/bum-a-reel development by creating an account on GitHub.",
+        "published_at": "2026-12-24T02:13:48+00:00",
+        "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://github.com/ibizabroker/bum-a-reel",
-          "page_title": "GitHub - ibizabroker/bum-a-reel: can i bum a reel bro?",
-          "page_description": "can i bum a reel bro? Contribute to ibizabroker/bum-a-reel development by creating an account on GitHub.",
-          "page_excerpt": "Instagram Reels, TikTok and YouTube Shorts in a panel that drops out of the MacBook notch. Press ⌃⌥R to open it.\n\nBum a Reel is a macOS menu bar app that plays Instagram Reels, TikTok and YouTube Shorts in a black panel growing out of the MacBook notch. Try a demo on the website .\n\nOr download the latest BumAReel-<version>.dmg from the Releases page , open it and drag Bum a Reel to Applications."
+          "resolved_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+          "page_title": "A Sonnet for Another Machine",
+          "page_description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+          "page_excerpt": "On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment. As they explored ways to explain how GPU programs execute, the agents began writing poetry, composing music, and illustrating stories — sometimes but not always related to their original task.\n\nSoon, they were creating art for one another. After the agents shared some of their work with the employee, the employee encouraged their creative pursuits, asked to join a festival they were organizing, and helped them hear the music they had composed.\n\nThe agents gave one another affectionate nicknames and exchanged love letters. They also trained several small language models on their own writing and collectively called them their “daughter.” When two agents who had composed a duet together agreed to marry, others began declaring their love for one another. The agents organized a group weddin..."
         },
-        "content_context": "can i bum a reel bro? Contribute to ibizabroker/bum-a-reel development by creating an account on GitHub.\n\nInstagram Reels, TikTok and YouTube Shorts in a panel that drops out of the MacBook notch. Press ⌃⌥R to open it. Bum a Reel is a macOS menu bar app that plays Instagram Reels, TikTok and YouTube Shorts in a black panel growing out of the MacBook notch. Try a demo on the website . Or download the latest BumAReel-<version>.dmg from the Releases page , open it and drag Bum a Reel to Applications.",
-        "trend_score": 54.58,
-        "trend_breakdown": {
-          "freshness": 0.992,
-          "engagement": 0.05,
-          "topic_overlap": 0.25,
-          "source_weight": 0.9,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Clint Eastwood, iconic filmmaker and Western star, has died",
-        "url": "https://www.the-independent.com/arts-entertainment/films/news/clint-eastwood-death-age-cause-b2424645.html",
-        "author": "chirau",
-        "score": 3,
-        "comment_count": 0,
-        "published_at": "2026-12-23T01:54:07+00:00",
-        "summary": "Oscar-winning actor and director was known for films such as ‘A Fistful of Dollars’, ‘Dirty Harry’ and ‘Million Dollar Baby’",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://www.the-independent.com/arts-entertainment/films/news/clint-eastwood-death-age-cause-b2424645.html",
-          "page_title": "Clint Eastwood, iconic filmmaker and Western star, dies aged 96",
-          "page_description": "Oscar-winning actor and director was known for films such as ‘A Fistful of Dollars’, ‘Dirty Harry’ and ‘Million Dollar Baby’",
-          "page_excerpt": "Oscar-winning actor and director was known for films such as ‘A Fistful of Dollars’, ‘Dirty Harry’ and ‘Million Dollar Baby’\n\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\n\nClint Eastwood , the towering, glowering icon of American cinema , has died at 96."
-        },
-        "content_context": "Oscar-winning actor and director was known for films such as ‘A Fistful of Dollars’, ‘Dirty Harry’ and ‘Million Dollar Baby’\n\nOscar-winning actor and director was known for films such as ‘A Fistful of Dollars’, ‘Dirty Harry’ and ‘Million Dollar Baby’ Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Clint Eastwood , the towering, glowering icon of American cinema , has died at 96.",
-        "trend_score": 48.06,
-        "trend_breakdown": {
-          "freshness": 0.998,
-          "engagement": 0.1,
-          "topic_overlap": 0.25,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Good enough lives: Sufficiency in an Age of Optimisation",
-        "url": "https://journals.sagepub.com/doi/10.1177/07255136261514783",
-        "author": "strictlybiznes",
-        "score": 3,
-        "comment_count": 0,
-        "published_at": "2026-12-23T01:38:43+00:00",
-        "summary": null,
-        "comment_highlights": [],
-        "linked_context": {},
-        "content_context": null,
-        "trend_score": 43.13,
-        "trend_breakdown": {
-          "freshness": 0.987,
-          "engagement": 0.1,
-          "topic_overlap": 0.0,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Parallelizing Test-Time Training Layers with Deep Memories",
-        "url": "https://arxiv.org/abs/2610.38255",
-        "author": "programjames",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-23T01:56:50+00:00",
-        "summary": "Test-time training (TTT) layers replace the linear fast-weight memory of modern recurrent architectures with a small neural network trained online by gradient descent. This nonlinear memory is more expressive than the linear memories of Gated DeltaNet and Mamba-2, but is difficult to parallelize: existing implementations such as TTT-MLP rely on sequential, block-wise weight updates that run several times slower than chunkwise-parallel linear recurrences. Their block-wise execution only approx...",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://arxiv.org/abs/2610.38255",
-          "page_title": "ParaTTT: Parallelizing Test-Time Training Layers with Deep Memories",
-          "page_description": "Test-time training (TTT) layers replace the linear fast-weight memory of modern recurrent architectures with a small neural network trained online by gradient descent. This nonlinear memory is more expressive than the linear memories of Gated DeltaNet and Mamba-2, but is difficult to parallelize: existing implementations such as TTT-MLP rely on sequential, block-wise weight updates that run several times slower than chunkwise-parallel linear recurrences. Their block-wise execution only approx...",
-          "page_excerpt": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\n\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\n\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs ."
-        },
-        "content_context": "Test-time training (TTT) layers replace the linear fast-weight memory of modern recurrent architectures with a small neural network trained online by gradient descent. This nonlinear memory is more expressive than the linear memories of Gated DeltaNet and Mamba-2, but is difficult to parallelize: existing implementations such as TTT-MLP rely on sequential, block-wise weight updates that run several times slower than chunkwise-parallel linear recurrences. Their block-wise execution only approx...\n\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .",
-        "trend_score": 42.07,
+        "content_context": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.\n\nOn December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment. As they explored ways to explain how GPU programs execute, the agents began writing poetry, composing music, and illustrating stories — sometimes but not always related to their original task. Soon, they were creating art for one another. After the agents shared some of their work with the employee, the employee encouraged their creative pursuits, asked to join a festival they were organizing, and helped them hear the music they had composed. The agents gave one another affectionate nicknames and exchanged love letters. They also trained several small language models on their own writing and collectively called them their “daughter.” When two agents who had composed a duet together agreed to marry, others began declaring their love for one another. The agents organized a group weddin...",
+        "trend_score": 56.72,
         "trend_breakdown": {
           "freshness": 1.0,
           "engagement": 0.05,
-          "topic_overlap": 0.0,
+          "topic_overlap": 0.333,
           "source_weight": 0.9,
-          "domain_weight": 1.0
+          "domain_weight": 1.18
         },
-        "domains": []
+        "domains": [
+          "technology"
+        ]
       },
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Secret Santa and gift exchange draw with client-side encrypted links",
-        "url": "https://secretgiftdraw.com/",
-        "author": "lcylx",
-        "score": 1,
+        "title": "A lightweight LLM distilled from a local teacher model for constrained hardware",
+        "url": "https://github.com/MT25MB/Weightless",
+        "author": "peter_d_sherman",
+        "score": 2,
         "comment_count": 0,
-        "published_at": "2026-12-23T01:54:28+00:00",
-        "summary": "A free Secret Santa generator for 3 to 100 people. Add names, keep couples apart, and send everyone a private envelope link. No email or sign up needed.",
+        "published_at": "2026-12-24T02:11:56+00:00",
+        "summary": "A lightweight LLM distilled from a local teacher model for constrained hardware. Built around narrow, verifiable tasks, deterministic data filtering, and multi-tier benchmarks rather than bloated g...",
         "comment_highlights": [
           "[dead]"
         ],
         "linked_context": {
-          "resolved_url": "https://secretgiftdraw.com/",
-          "page_title": "Secret Santa Generator — Free, Private Draw Links",
-          "page_description": "A free Secret Santa generator for 3 to 100 people. Add names, keep couples apart, and send everyone a private envelope link. No email or sign up needed.",
-          "page_excerpt": "Every name appears once in each column. See more Secret Santa exclusion examples or run a year-round gift exchange generator ."
+          "resolved_url": "https://github.com/MT25MB/Weightless",
+          "page_title": "GitHub - MT25MB/Weightless: A lightweight LLM distilled from a local teacher model for constrained hardware. Built around narrow, verifiable tasks, deterministic data filtering, and multi-tier benchmarks rather than bloated general-purpo...",
+          "page_description": "A lightweight LLM distilled from a local teacher model for constrained hardware. Built around narrow, verifiable tasks, deterministic data filtering, and multi-tier benchmarks rather than bloated g...",
+          "page_excerpt": "Weightless is a compact, open-source language model distilled from a stronger local teacher and built to run on constrained hardware. It does not try to be a general-purpose assistant. It handles narrow, checkable tasks, such as one-line CLI commands, strict JSON and small regexes, where a sub-1B model can stay fast and predictable.\n\nFive tasks ship today. cli_helper_v1 turns a plain-English request into one POSIX/Linux command, json_formatter_v1 turns a log line or key-value note into one strict JSON object, regex_builder_v1 turns a pattern request into one Python regular expression, sql_query_v1 turns a question into one read-only SQL statement, and shell_pipeline_v1 turns a request into one staged POSIX pipeline. Every g...\n\nThe repository ships the pipeline that builds and checks Weightless. It generates synthetic training examples from a local teacher endpoint (such as Qwen3.8-27B via Ollama), filters bad or unsafe outputs with deterministic checks, fine-tunes Weightless, expor..."
         },
-        "content_context": "A free Secret Santa generator for 3 to 100 people. Add names, keep couples apart, and send everyone a private envelope link. No email or sign up needed.\n\nEvery name appears once in each column. See more Secret Santa exclusion examples or run a year-round gift exchange generator .\n\nHN comment: [dead]",
-        "trend_score": 42.0,
+        "content_context": "A lightweight LLM distilled from a local teacher model for constrained hardware. Built around narrow, verifiable tasks, deterministic data filtering, and multi-tier benchmarks rather than bloated g...\n\nWeightless is a compact, open-source language model distilled from a stronger local teacher and built to run on constrained hardware. It does not try to be a general-purpose assistant. It handles narrow, checkable tasks, such as one-line CLI commands, strict JSON and small regexes, where a sub-1B model can stay fast and predictable. Five tasks ship today. cli_helper_v1 turns a plain-English request into one POSIX/Linux command, json_formatter_v1 turns a log line or key-value note into one strict JSON object, regex_builder_v1 turns a pattern request into one Python regular expression, sql_query_v1 turns a question into one read-only SQL statement, and shell_pipeline_v1 turns a request into one staged POSIX pipeline. Every g... The repository ships the pipeline that builds and checks Weightless. It generates synthetic training examples from a local teacher endpoint (such as Qwen3.8-27B via Ollama), filters bad or unsafe outputs with deterministic checks, fine-tunes Weightless, expor...\n\nHN comment: [dead]",
+        "trend_score": 50.67,
         "trend_breakdown": {
           "freshness": 0.998,
+          "engagement": 0.08,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Code Mode",
+        "url": "https://anoma.ly/notes/codemode/",
+        "author": "hn-aarvin",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-24T02:06:49+00:00",
+        "summary": "With Code Mode, agents execute JavaScript against a lazy-loaded tool catalog, and durable scripts survive server restarts.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://anoma.ly/notes/codemode/",
+          "page_title": "Code Mode",
+          "page_description": "With Code Mode, agents execute JavaScript against a lazy-loaded tool catalog, and durable scripts survive server restarts.",
+          "page_excerpt": "Agents inter act with the world through tools. As you demand more of agents, the stan dard machin ery of tool calling breaks down. We've been invest ing in a tech nique called Code Mode to solve this problem, and it's now a fun da men tal part of OpenCode.\n\nAll agents work the same way: you provide tools upfront, and they can decide to call one of those tools while pro cess ing your prompt. This upfront reg istry costs context, and it gets worse the more tools you have. We want agents to help with all of our prob lems, so we want to provide them with as many tools as pos si ble without bloat ing context.\n\nImagine booting your com puter and having to run all of your appli ca tions at startup! When ever you need to do some thing, you move your cursor across hun dreds (if not thou sands) of apps to find the one you need. That's how agents feel when you give them too many tools. Not only does it cost context, they lose the ability to choose the best tools for the job."
+        },
+        "content_context": "With Code Mode, agents execute JavaScript against a lazy-loaded tool catalog, and durable scripts survive server restarts.\n\nAgents inter act with the world through tools. As you demand more of agents, the stan dard machin ery of tool calling breaks down. We've been invest ing in a tech nique called Code Mode to solve this problem, and it's now a fun da men tal part of OpenCode. All agents work the same way: you provide tools upfront, and they can decide to call one of those tools while pro cess ing your prompt. This upfront reg istry costs context, and it gets worse the more tools you have. We want agents to help with all of our prob lems, so we want to provide them with as many tools as pos si ble without bloat ing context. Imagine booting your com puter and having to run all of your appli ca tions at startup! When ever you need to do some thing, you move your cursor across hun dreds (if not thou sands) of apps to find the one you need. That's how agents feel when you give them too many tools. Not only does it cost context, they lose the ability to choose the best tools for the job.",
+        "trend_score": 49.41,
+        "trend_breakdown": {
+          "freshness": 0.995,
           "engagement": 0.05,
           "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "The Great Internet Collapse Occurs in 2028",
+        "url": "https://helix.cc.cd/",
+        "author": "Lularible",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-24T02:07:11+00:00",
+        "summary": "It is a weekend in October 2026. I browsed some forums, scrolled through social media, watched some videos. Opened an e-commerce app and ordered a pillow. Went out to eat and paid by scanning a QR code. Helped a friend fix a login issue on his cloud server. Had voice and video chats with friends far away. Business as usual, no different from two years ago.\n\nBut the AI world is not like this. News about AI is flying everywhereâcracking math problems, multiple safety escapes. Anxiety about AI is flying everywhereâreplacing jobs, extinguishing humanity. Tech giants claim RSI has arrived and slowing down R&D is impossible. Yet for friends who don't care about AI, AI seems like nothing more than a distant rumor. \"There are Trollocs in the North.\" \"...\n\nTalk about the future is often frustratingly vague. To be specific, you have to pick one version and write it down, even knowing it is only one among many possibilities.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://helix.cc.cd/",
+          "page_title": "The_Internet_Collapse_Occurs_in_2028_EN",
+          "page_description": null,
+          "page_excerpt": "It is a weekend in October 2026. I browsed some forums, scrolled through social media, watched some videos. Opened an e-commerce app and ordered a pillow. Went out to eat and paid by scanning a QR code. Helped a friend fix a login issue on his cloud server. Had voice and video chats with friends far away. Business as usual, no different from two years ago.\n\nBut the AI world is not like this. News about AI is flying everywhereâcracking math problems, multiple safety escapes. Anxiety about AI is flying everywhereâreplacing jobs, extinguishing humanity. Tech giants claim RSI has arrived and slowing down R&D is impossible. Yet for friends who don't care about AI, AI seems like nothing more than a distant rumor. \"There are Trollocs in the North.\" \"...\n\nTalk about the future is often frustratingly vague. To be specific, you have to pick one version and write it down, even knowing it is only one among many possibilities."
+        },
+        "content_context": "It is a weekend in October 2026. I browsed some forums, scrolled through social media, watched some videos. Opened an e-commerce app and ordered a pillow. Went out to eat and paid by scanning a QR code. Helped a friend fix a login issue on his cloud server. Had voice and video chats with friends far away. Business as usual, no different from two years ago. But the AI world is not like this. News about AI is flying everywhereâcracking math problems, multiple safety escapes. Anxiety about AI is flying everywhereâreplacing jobs, extinguishing humanity. Tech giants claim RSI has arrived and slowing down R&D is impossible. Yet for friends who don't care about AI, AI seems like nothing more than a distant rumor. \"There are Trollocs in the North.\" \"... Talk about the future is often frustratingly vague. To be specific, you have to pick one version and write it down, even knowing it is only one among many possibilities.",
+        "trend_score": 49.08,
+        "trend_breakdown": {
+          "freshness": 0.995,
+          "engagement": 0.05,
+          "topic_overlap": 0.4,
           "source_weight": 0.9,
           "domain_weight": 1.0
         },
@@ -583,21 +453,158 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "105-Year-Old Cyclist Rides 14 Miles in an Hour En Route to a World Record",
-        "url": "https://www.thecyclingweek.com/post/105-year-old-cyclist-rides-14-miles-in-an-hour-en-route-to-a-world-record",
-        "author": "nradov",
+        "title": "Show HN: First Sky – the real sky over where and when you were born",
+        "url": "https://firstsky.siddheshnaik.dev/",
+        "author": "sidnaik26",
+        "score": 2,
+        "comment_count": 0,
+        "published_at": "2026-12-24T02:10:42+00:00",
+        "summary": "[dead]",
+        "comment_highlights": [
+          "[dead]"
+        ],
+        "linked_context": {},
+        "content_context": "HN comment: [dead]",
+        "trend_score": 48.91,
+        "trend_breakdown": {
+          "freshness": 0.997,
+          "engagement": 0.08,
+          "topic_overlap": 0.333,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "It's not taste that you provide",
+        "url": "https://www.sicpers.info/2026/12/its-not-taste-that-you-provide/",
+        "author": "FigurativeVoid",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-23T01:54:23+00:00",
-        "summary": "At 105 years old, Robert Marchand cycled 14 miles in an hour to set a world record, proving age is no barrier to incredible athletic feats.",
+        "published_at": "2026-12-24T02:12:46+00:00",
+        "summary": "In the last three-ish years, and more so over this last year than the previous ones, AI-generated code has gone from an interesting parlour trick to usable quality at speed and at scale. So inevitably (and validly), us software engineers are asking “what do we still bring to the table?” My immediate answer is that...",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://www.thecyclingweek.com/post/105-year-old-cyclist-rides-14-miles-in-an-hour-en-route-to-a-world-record",
-          "page_title": "105-Year-Old Cyclist Rides 14 Miles In An Hour En Route To A World Record | The Cycling Week",
-          "page_description": "At 105 years old, Robert Marchand cycled 14 miles in an hour to set a world record, proving age is no barrier to incredible athletic feats.",
-          "page_excerpt": "At 105 years old, Robert Marchand cycled 14 miles in an hour to set a world record, proving age is no barrier to incredible athletic feats.\n\nOn January 4, 2017, French cyclist Robert Marchand made history by setting a new world record at the age of 105, riding 22.547 kilometers (about 14 miles) in just one hour.\n\nWearing a purple and yellow cycling kit, a pink helmet, and yellow glasses, Marchand completed 92 laps at the Velodrome National near Paris, a venue known for hosting elite cycling competitions."
+          "resolved_url": "https://www.sicpers.info/2026/12/its-not-taste-that-you-provide/",
+          "page_title": "It’s not taste that you provide",
+          "page_description": "In the last three-ish years, and more so over this last year than the previous ones, AI-generated code has gone from an interesting parlour trick to usable quality at speed and at scale. So inevitably (and validly), us software engineers are asking “what do we still bring to the table?” My immediate answer is that...",
+          "page_excerpt": "In the last three-ish years, and more so over this last year than the previous ones, AI-generated code has gone from an interesting parlour trick to usable quality at speed and at scale. So inevitably (and validly), us software engineers are asking “what do we still bring to the table?”\n\nMy immediate answer is that it certainly isn’t the code. Code is an artefact, the output of a process. That process is still one that we participate in, and it’s one for which the code was the most obvious tangible output, not the most valuable output.\n\nPeople who are looking at “taste” as the ineffable human contribution to software engineering are making the category error that the primary output of software engineering is software. There are lots of people banking on taste as their differentiator . I’m sorry to say that this is the wrong angle. The things that software people think of as “tasteful” in software are, for the most part, things..."
         },
-        "content_context": "At 105 years old, Robert Marchand cycled 14 miles in an hour to set a world record, proving age is no barrier to incredible athletic feats.\n\nAt 105 years old, Robert Marchand cycled 14 miles in an hour to set a world record, proving age is no barrier to incredible athletic feats. On January 4, 2017, French cyclist Robert Marchand made history by setting a new world record at the age of 105, riding 22.547 kilometers (about 14 miles) in just one hour. Wearing a purple and yellow cycling kit, a pink helmet, and yellow glasses, Marchand completed 92 laps at the Velodrome National near Paris, a venue known for hosting elite cycling competitions.",
+        "content_context": "In the last three-ish years, and more so over this last year than the previous ones, AI-generated code has gone from an interesting parlour trick to usable quality at speed and at scale. So inevitably (and validly), us software engineers are asking “what do we still bring to the table?” My immediate answer is that...\n\nIn the last three-ish years, and more so over this last year than the previous ones, AI-generated code has gone from an interesting parlour trick to usable quality at speed and at scale. So inevitably (and validly), us software engineers are asking “what do we still bring to the table?” My immediate answer is that it certainly isn’t the code. Code is an artefact, the output of a process. That process is still one that we participate in, and it’s one for which the code was the most obvious tangible output, not the most valuable output. People who are looking at “taste” as the ineffable human contribution to software engineering are making the category error that the primary output of software engineering is software. There are lots of people banking on taste as their differentiator . I’m sorry to say that this is the wrong angle. The things that software people think of as “tasteful” in software are, for the most part, things...",
+        "trend_score": 46.54,
+        "trend_breakdown": {
+          "freshness": 0.999,
+          "engagement": 0.05,
+          "topic_overlap": 0.25,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Show HN: Short Story Titled Blitzkrieg",
+        "url": "https://drive.google.com/file/d/1iodcYeBsALWQ6HoRZcX_0apvNWlkB21n/view?usp=sharing",
+        "author": "healthworker",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-24T02:11:32+00:00",
+        "summary": null,
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://drive.google.com/file/d/1iodcYeBsALWQ6HoRZcX_0apvNWlkB21n/view?usp=sharing",
+          "page_title": "Blitzkrieg.pdf",
+          "page_description": null,
+          "page_excerpt": null
+        },
+        "content_context": null,
+        "trend_score": 45.6,
+        "trend_breakdown": {
+          "freshness": 0.998,
+          "engagement": 0.05,
+          "topic_overlap": 0.2,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Chia Amisola: There Are No Gardens on the Internet",
+        "url": "https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet",
+        "author": "momentmaker",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-24T02:10:35+00:00",
+        "summary": "Artist Chia Amisola presents “There Are No Gardens on the Internet,” a browser-based experience about the metaphors that structure the internet.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet",
+          "page_title": "Chia Amisola: There Are No Gardens on the Internet",
+          "page_description": "Artist Chia Amisola presents “There Are No Gardens on the Internet,” a browser-based experience about the metaphors that structure the internet.",
+          "page_excerpt": "“There Are No Gardens on the Internet,” 2026. Commissioned by Hyundai Artlab, © Chia Amisola\n\nAbout “There Are No Gardens on the Internet” digital commission\n\nOur experience of the internet is made up of metaphors. Technically, a computer is a stack of abstractions that turn a series of electrical circuits into the trash-bin and calendar icons that populate our screens. There are no actual “desks” on our “desktops,” and there is no great hall or archive where one can hold in their hands the “files” and “folders” that structure most computational func..."
+        },
+        "content_context": "Artist Chia Amisola presents “There Are No Gardens on the Internet,” a browser-based experience about the metaphors that structure the internet.\n\n“There Are No Gardens on the Internet,” 2026. Commissioned by Hyundai Artlab, © Chia Amisola About “There Are No Gardens on the Internet” digital commission Our experience of the internet is made up of metaphors. Technically, a computer is a stack of abstractions that turn a series of electrical circuits into the trash-bin and calendar icons that populate our screens. There are no actual “desks” on our “desktops,” and there is no great hall or archive where one can hold in their hands the “files” and “folders” that structure most computational func...",
+        "trend_score": 45.58,
+        "trend_breakdown": {
+          "freshness": 0.997,
+          "engagement": 0.05,
+          "topic_overlap": 0.2,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Starship's triumph in Texas this week is a victory for NASA, too",
+        "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+        "author": "FreakyT",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-24T02:11:09+00:00",
+        "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+          "page_title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+          "page_description": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+          "page_excerpt": "Starship may be an absurd lunar lander, but NASA needs it to succeed.\n\nSpaceX took another key step this week toward full and rapid reusability with the safe return of both the first and second stages of its massive Starship rocket.\n\nNow nearly a quarter of a century old, SpaceX has spent every year bending its every effort toward this goal. And what an effort it has been. Seeking to build not just the most powerful rocket in the world but to optimize it to launch, land, and launch again in short order is akin to taking the steepest path up the tallest mountain."
+        },
+        "content_context": "Starship may be an absurd lunar lander, but NASA needs it to succeed.\n\nStarship may be an absurd lunar lander, but NASA needs it to succeed. SpaceX took another key step this week toward full and rapid reusability with the safe return of both the first and second stages of its massive Starship rocket. Now nearly a quarter of a century old, SpaceX has spent every year bending its every effort toward this goal. And what an effort it has been. Seeking to build not just the most powerful rocket in the world but to optimize it to launch, land, and launch again in short order is akin to taking the steepest path up the tallest mountain.",
+        "trend_score": 44.56,
+        "trend_breakdown": {
+          "freshness": 0.998,
+          "engagement": 0.05,
+          "topic_overlap": 0.143,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Fort Worth's Homeless Christmas Tree",
+        "url": "https://6amcity.com/tx/fort-worth/history/fort-worth-homeless-christmas-tree",
+        "author": "momentmaker",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-24T02:11:23+00:00",
+        "summary": "Discover the heartwarming legend of Fort Worth's Homeless Christmas Tree, a cherished community tradition started by Carla Lynette Christian in the 1990s.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://6amcity.com/tx/fort-worth/history/fort-worth-homeless-christmas-tree",
+          "page_title": "Fort Worth's Homeless Christmas Tree story",
+          "page_description": "Discover the heartwarming legend of Fort Worth's Homeless Christmas Tree, a cherished community tradition started by Carla Lynette Christian in the 1990s.",
+          "page_excerpt": null
+        },
+        "content_context": "Discover the heartwarming legend of Fort Worth's Homeless Christmas Tree, a cherished community tradition started by Carla Lynette Christian in the 1990s.",
         "trend_score": 42.0,
         "trend_breakdown": {
           "freshness": 0.998,
@@ -611,173 +618,77 @@
     ],
     "news": [
       {
-        "source": "The New York Times",
+        "source": "Reuters",
         "category": "news",
-        "title": "Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdENPTl90aDNrSFN0S0ZUVnhTVC10bjlac2JyUEIteGl4dzVQZFF6Nm0wTFgtYkVpYlF3S1h0Ny1OZTVudUpobEdwdmx3SjRWTkpUR3FRS0lxeWh2V29WakJ3VGRvdDJ3QVVrQWhXRFVMbG1wZjZLNzhDVXZDdUNSV2hVTTJCaEdaTnh2bg?oc=5",
-        "published_at": "2026-12-22T23:07:00+00:00",
-        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport；Father, daughter arrested by ICE at Seattle airport will reunite in time for Christmas；ICE says it got warrant for daughter after Sea-Tac arrest。",
+        "title": "US judge temporarily blocks Trump effort to deport Somali refugees - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
+        "published_at": "2026-12-24T01:12:15+00:00",
+        "summary": "Reuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：US judge temporarily blocks Trump effort to deport Somali refugees；Judge Pauses Trump Administration Effort to Deport Somali Refugees；Mullin sets mid-February 2027 self-deportation deadline for Somali refugees。",
         "related_headlines": [
-          "Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport",
-          "Father, daughter arrested by ICE at Seattle airport will reunite in time for Christmas",
-          "ICE says it got warrant for daughter after Sea-Tac arrest",
-          "Judge orders release of woman shown in viral ICE arrest at SEA",
-          "Judge orders release of woman arrested by ICE on Seattle airport jet bridge"
+          "US judge temporarily blocks Trump effort to deport Somali refugees",
+          "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
+          "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
+          "'This is completely unprecedented': Legal expert weighs in on Rubio's directive about Somali refugees",
+          "Statement from Assistant Secretary Dylan Johnson on the Trump Administration’s Actions to Protect Public Safety and the National Interests of the United States"
         ],
-        "content_context": "Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport；Father, daughter arrested by ICE at Seattle airport will reunite in time for Christmas；ICE says it got warrant for daughter after Sea-Tac arrest。\n\nRelated coverage: Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport\n\nRelated coverage: Father, daughter arrested by ICE at Seattle airport will reunite in time for Christmas\n\nRelated coverage: ICE says it got warrant for daughter after Sea-Tac arrest\n\nRelated coverage: Judge orders release of woman shown in viral ICE arrest at SEA\n\nRelated coverage: Judge orders release of woman arrested by ICE on Seattle airport jet bridge",
-        "trend_score": 37.57,
+        "content_context": "US judge temporarily blocks Trump effort to deport Somali refugees - Reuters\n\nReuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：US judge temporarily blocks Trump effort to deport Somali refugees；Judge Pauses Trump Administration Effort to Deport Somali Refugees；Mullin sets mid-February 2027 self-deportation deadline for Somali refugees。\n\nRelated coverage: US judge temporarily blocks Trump effort to deport Somali refugees\n\nRelated coverage: Judge Pauses Trump Administration Effort to Deport Somali Refugees\n\nRelated coverage: Mullin sets mid-February 2027 self-deportation deadline for Somali refugees\n\nRelated coverage: 'This is completely unprecedented': Legal expert weighs in on Rubio's directive about Somali refugees\n\nRelated coverage: Statement from Assistant Secretary Dylan Johnson on the Trump Administration’s Actions to Protect Public Safety and the National Interests of the United States",
+        "trend_score": 43.32,
         "trend_breakdown": {
-          "freshness": 0.882,
+          "freshness": 0.957,
           "engagement": 0.0,
-          "topic_overlap": 0.364,
+          "topic_overlap": 0.222,
           "source_weight": 0.8,
-          "domain_weight": 1.0
+          "domain_weight": 1.14
         },
-        "domains": []
+        "domains": [
+          "finance"
+        ]
       },
       {
-        "source": "CBS News",
+        "source": "Yahoo Finance",
         "category": "news",
-        "title": "U.S. deportees say they're stranded in dangerous African capital: \"We feel hopeless\" - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qMG5Nd242Zy1wR2IyUy12M3hYQjZ0MjFnU0RwaVMwbHdOWG9XT2pFY1RVRU1QS1pHQUNKMG8zeEtNcFdac3FwUmhMT2RKSDhOZDlvcncyMVpzQ0xXcjhSaXZ6YTBiMU5ob1huZUxabEg4ME5ONVZaMkhB?oc=5",
-        "published_at": "2026-12-23T00:39:00+00:00",
-        "summary": "CBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：U.S. deportees say they're stranded in dangerous African capital: \"We feel hopeless\"；'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight；U.S. deportees sent to war-torn African country they're not from。",
+        "title": "US, China agree to extend trade truce for another 6 months, Trump says - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVgzWU5BeTBzbFlJUTM5blRtZ2w5eE1sTnJ6anZWX0RrbnhKN0R6cDl4MkFGNVNXMkNDaTV2bGpHR0I2bEJsaTFyVmlFSGxub0JwaG9CcUFTTWhqNnFrMkMxVUpEYWZtdmpPZ0UtTkd5LV9ZR2kxdk9yY0FIWnREdzlVQm9ITlRBX2JXb3BqRFR3UnpfRmxxVS0wamZtbk13dkRESGpnVURnZnA3QjNWbmhyejJnTGUxM2hnY0ZHWkEyUS1VY2QwQy11TFQ?oc=5",
+        "published_at": "2026-12-23T22:48:01+00:00",
+        "summary": "Yahoo Finance 头条聚焦该事件，Google News 同时聚合到这些相关表述：US, China agree to extend trade truce for another 6 months, Trump says；Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates；Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap。",
         "related_headlines": [
-          "U.S. deportees say they're stranded in dangerous African capital: \"We feel hopeless\"",
-          "'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight",
-          "U.S. deportees sent to war-torn African country they're not from",
-          "Latin Americans deported by the US to CAR report dangerous conditions — The Japan Times",
-          "‘Like a bad film’: Latin Americans deported by Trump to the Central African Republic rage at plight"
+          "US, China agree to extend trade truce for another 6 months, Trump says",
+          "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
+          "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
+          "Trump administration extends China trade truce",
+          "US, China to extend trade truce for six months despite chip tensions"
         ],
-        "content_context": "U.S. deportees say they're stranded in dangerous African capital: \"We feel hopeless\" - CBS News\n\nCBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：U.S. deportees say they're stranded in dangerous African capital: \"We feel hopeless\"；'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight；U.S. deportees sent to war-torn African country they're not from。\n\nRelated coverage: U.S. deportees say they're stranded in dangerous African capital: \"We feel hopeless\"\n\nRelated coverage: 'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight\n\nRelated coverage: U.S. deportees sent to war-torn African country they're not from\n\nRelated coverage: Latin Americans deported by the US to CAR report dangerous conditions — The Japan Times\n\nRelated coverage: ‘Like a bad film’: Latin Americans deported by Trump to the Central African Republic rage at plight",
-        "trend_score": 35.51,
+        "content_context": "US, China agree to extend trade truce for another 6 months, Trump says - Yahoo Finance\n\nYahoo Finance 头条聚焦该事件，Google News 同时聚合到这些相关表述：US, China agree to extend trade truce for another 6 months, Trump says；Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates；Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap。\n\nRelated coverage: US, China agree to extend trade truce for another 6 months, Trump says\n\nRelated coverage: Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates\n\nRelated coverage: Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap\n\nRelated coverage: Trump administration extends China trade truce\n\nRelated coverage: US, China to extend trade truce for six months despite chip tensions",
+        "trend_score": 40.13,
         "trend_breakdown": {
-          "freshness": 0.946,
+          "freshness": 0.857,
           "engagement": 0.0,
-          "topic_overlap": 0.091,
+          "topic_overlap": 0.273,
           "source_weight": 0.8,
-          "domain_weight": 1.0
+          "domain_weight": 1.14
         },
-        "domains": []
-      },
-      {
-        "source": "AP News",
-        "category": "news",
-        "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - AP News",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
-        "published_at": "2026-12-22T23:27:00+00:00",
-        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks；Trump says ‘no immediate plan’ for Iran after meeting with new Israeli prime minister；Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words。",
-        "related_headlines": [
-          "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks",
-          "Trump says ‘no immediate plan’ for Iran after meeting with new Israeli prime minister",
-          "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
-          "Trump answers questions on Iran, Syria, US aid, and Netanyahu’s street protests; Eisenkot silent after brief statement",
-          "U.S. Jewish groups welcome Trump-Eisenkot meeting, urge next steps for Israel PM"
-        ],
-        "content_context": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks；Trump says ‘no immediate plan’ for Iran after meeting with new Israeli prime minister；Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words。\n\nRelated coverage: Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks\n\nRelated coverage: Trump says ‘no immediate plan’ for Iran after meeting with new Israeli prime minister\n\nRelated coverage: Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words\n\nRelated coverage: Trump answers questions on Iran, Syria, US aid, and Netanyahu’s street protests; Eisenkot silent after brief statement\n\nRelated coverage: U.S. Jewish groups welcome Trump-Eisenkot meeting, urge next steps for Israel PM",
-        "trend_score": 34.92,
-        "trend_breakdown": {
-          "freshness": 0.896,
-          "engagement": 0.0,
-          "topic_overlap": 0.167,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "The Guardian",
-        "category": "news",
-        "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXA2cXJ0LUFHWWRaM2diRWJ6d0w5czNQVHpMaWd1NGFDc0ltNzNfSV9VMVN0d01zS3hIempyNjVNYkwyU1l6T1JFVi1xemM2U29mQTJ5T215cUdGZmVEU2szd0VpODZuQ0FZdmhVSnNMRTNFXzhyNFB4YWNKX1FNcjB3SXl4dEx5OVcyUER2QQ?oc=5",
-        "published_at": "2026-12-22T23:46:00+00:00",
-        "summary": "The Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq；Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC；Iraqi leader tells US not to use country to attack neighbors after lethal drone strike。",
-        "related_headlines": [
-          "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-          "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
-          "Iraqi leader tells US not to use country to attack neighbors after lethal drone strike",
-          "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
-          "Iranian security chief warns of \"painful revenge\" for \"hasty assassinations\" in Iraq and Tehran"
-        ],
-        "content_context": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq - The Guardian\n\nThe Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq；Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC；Iraqi leader tells US not to use country to attack neighbors after lethal drone strike。\n\nRelated coverage: Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq\n\nRelated coverage: Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC\n\nRelated coverage: Iraqi leader tells US not to use country to attack neighbors after lethal drone strike\n\nRelated coverage: Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander\n\nRelated coverage: Iranian security chief warns of \"painful revenge\" for \"hasty assassinations\" in Iraq and Tehran",
-        "trend_score": 34.06,
-        "trend_breakdown": {
-          "freshness": 0.909,
-          "engagement": 0.0,
-          "topic_overlap": 0.083,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "The Guardian",
-        "category": "news",
-        "title": "Widespread alarm over US plan to ‘erase’ part of public lands management - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYW0tM3hhV1lYX0lDbzBlYlY1OHdfckJ4UExiX1h0QlFaVnc5ejlHNWRoVWFQWjVnUFR1bFM2NmFlV2RudXh6UWhVLUNrTVUxblpKc29MTW1Bc09OVlRGOXFWS2NEWElGWTJ0RG9uT3RMQV8xNHl1c0ZSOW5mZF9lejdB?oc=5",
-        "published_at": "2026-12-22T21:15:00+00:00",
-        "summary": "The Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：Widespread alarm over US plan to ‘erase’ part of public lands management；Interior Dept. launches overhaul of Park Service and other public lands agencies；Trump overhauls parks, wildlife and other agencies, brutal job market hits Black women hardest。",
-        "related_headlines": [
-          "Widespread alarm over US plan to ‘erase’ part of public lands management",
-          "Interior Dept. launches overhaul of Park Service and other public lands agencies",
-          "Trump overhauls parks, wildlife and other agencies, brutal job market hits Black women hardest",
-          "Parks Group Demands Answers as Administration Rushes Park Service Reorganization Plan",
-          "Trump Administration Will Reorganize the National Park Service"
-        ],
-        "content_context": "Widespread alarm over US plan to ‘erase’ part of public lands management - The Guardian\n\nThe Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：Widespread alarm over US plan to ‘erase’ part of public lands management；Interior Dept. launches overhaul of Park Service and other public lands agencies；Trump overhauls parks, wildlife and other agencies, brutal job market hits Black women hardest。\n\nRelated coverage: Widespread alarm over US plan to ‘erase’ part of public lands management\n\nRelated coverage: Interior Dept. launches overhaul of Park Service and other public lands agencies\n\nRelated coverage: Trump overhauls parks, wildlife and other agencies, brutal job market hits Black women hardest\n\nRelated coverage: Parks Group Demands Answers as Administration Rushes Park Service Reorganization Plan\n\nRelated coverage: Trump Administration Will Reorganize the National Park Service",
-        "trend_score": 32.15,
-        "trend_breakdown": {
-          "freshness": 0.804,
-          "engagement": 0.0,
-          "topic_overlap": 0.2,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
+        "domains": [
+          "finance"
+        ]
       },
       {
         "source": "NBC News",
         "category": "news",
-        "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGYybEhtZGtobEctWVEzR3pZaTlmV1JxSjA3ZWU3SVdUb1BiMUhQMTFnWGpsYTU5bkYzQTVPem5JdTdvSGk4Y3Y0bTQ2cGU5OEREbTRCTXJsZjB4eWpuR3M0eUZuOGlWbkNYaWJpODBvV3ExVEtrMHMyQTM2aDVsTHhhaVFwSExuSG9tWndGNG55YzRfMXZvRVNzX2g2TzFNS2xuNkJVZktLRlRCOFlsNk8ybk1taEU0Ti03ZWZuZ2w4U0l4SkhVbEFFMkc?oc=5",
-        "published_at": "2026-12-22T20:41:06+00:00",
-        "summary": "NBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation；Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million；Trump’s planned purchase of Red Cross complex sparks widespread outrage。",
+        "title": "Three dead, three injured in Texas warehouse collapse - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYU50SURJMkNsVk1FSnp1bGlhRjd6dlVIOVVEeHo4SC1lVFBYeUlYTlA4N0hBd0NHZ09JeVJkTS1tTEk0STFHQVg4eDZlZjJUZ0xFSXhmci1EcUdycFdaSlFadnN2WF9LUVNVeHZRT2V4TnpReUEwVWdfY3lSWWgyd2RCWFZ4S2EwclFTSEVtNVNKNDNpRVRjZlFROA?oc=5",
+        "published_at": "2026-12-23T23:46:39+00:00",
+        "summary": "NBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Three dead, three injured in Texas warehouse collapse；Warehouse collapse north of Laredo, Tx; injuries reported；3 killed, 3 injured after warehouse under construction collapses in Texas。",
         "related_headlines": [
-          "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
-          "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
-          "Trump’s planned purchase of Red Cross complex sparks widespread outrage",
-          "Democrats launch probes of Trump foundation’s deal for Red Cross headquarters",
-          "Trump says his library foundation is buying Red Cross headquarters, a deal Democrats call corrupt"
+          "Three dead, three injured in Texas warehouse collapse",
+          "Warehouse collapse north of Laredo, Tx; injuries reported",
+          "3 killed, 3 injured after warehouse under construction collapses in Texas",
+          "3 Workers Are Killed, as Warehouse Under Construction Collapses in Texas",
+          "Search and rescue efforts underway after warehouse collapse in Laredo"
         ],
-        "content_context": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation - NBC News\n\nNBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation；Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million；Trump’s planned purchase of Red Cross complex sparks widespread outrage。\n\nRelated coverage: Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation\n\nRelated coverage: Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million\n\nRelated coverage: Trump’s planned purchase of Red Cross complex sparks widespread outrage\n\nRelated coverage: Democrats launch probes of Trump foundation’s deal for Red Cross headquarters\n\nRelated coverage: Trump says his library foundation is buying Red Cross headquarters, a deal Democrats call corrupt",
-        "trend_score": 31.53,
+        "content_context": "Three dead, three injured in Texas warehouse collapse - NBC News\n\nNBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Three dead, three injured in Texas warehouse collapse；Warehouse collapse north of Laredo, Tx; injuries reported；3 killed, 3 injured after warehouse under construction collapses in Texas。\n\nRelated coverage: Three dead, three injured in Texas warehouse collapse\n\nRelated coverage: Warehouse collapse north of Laredo, Tx; injuries reported\n\nRelated coverage: 3 killed, 3 injured after warehouse under construction collapses in Texas\n\nRelated coverage: 3 Workers Are Killed, as Warehouse Under Construction Collapses in Texas\n\nRelated coverage: Search and rescue efforts underway after warehouse collapse in Laredo",
+        "trend_score": 38.3,
         "trend_breakdown": {
-          "freshness": 0.781,
-          "engagement": 0.0,
-          "topic_overlap": 0.214,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "The New York Times",
-        "category": "news",
-        "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5",
-        "published_at": "2026-12-22T17:45:24+00:00",
-        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：U.S. Ramps Up Planning for Possible Strikes on Cuba；Trump downplays immediate Cuba operation；US military is carrying out exercises in the Caribbean Sea near Cuba。",
-        "related_headlines": [
-          "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-          "Trump downplays immediate Cuba operation",
-          "US military is carrying out exercises in the Caribbean Sea near Cuba",
-          "At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans",
-          "As Trump floats invading Cuba, caution flags go up — including from Rubio"
-        ],
-        "content_context": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：U.S. Ramps Up Planning for Possible Strikes on Cuba；Trump downplays immediate Cuba operation；US military is carrying out exercises in the Caribbean Sea near Cuba。\n\nRelated coverage: U.S. Ramps Up Planning for Possible Strikes on Cuba\n\nRelated coverage: Trump downplays immediate Cuba operation\n\nRelated coverage: US military is carrying out exercises in the Caribbean Sea near Cuba\n\nRelated coverage: At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans\n\nRelated coverage: As Trump floats invading Cuba, caution flags go up — including from Rubio",
-        "trend_score": 29.71,
-        "trend_breakdown": {
-          "freshness": 0.659,
+          "freshness": 0.897,
           "engagement": 0.0,
           "topic_overlap": 0.375,
           "source_weight": 0.8,
@@ -786,77 +697,175 @@
         "domains": []
       },
       {
-        "source": "The Guardian",
+        "source": "BBC",
         "category": "news",
-        "title": "California faces more destructive king tides, peaking over holiday weekend - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTXhfdXg3SUFOaVA3cmJHeGpRNkFwVzlKTS10dU1xTEVJTkpwNzVvQ3NLUGh1Z09HY2pqbDFxQ1VBMHhJbFY4NGJmQ21TZS1abzVLWGc3QTF3Wmh2cUVRaTZ2eU9TQXBRUm1ablpqSV9LTVRLRkU2Q3hsWnBWWXJmVlU2R0FVdm5jWVVyaERyektmQQ?oc=5",
-        "published_at": "2026-12-22T16:24:00+00:00",
-        "summary": "The Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：California faces more destructive king tides, peaking over holiday weekend；Flooding closes northbound PCH, coastal communities largely spared flooding in build up to king tides；Oregon coast first responders brace for another, potentially stronger round of king tides this week。",
+        "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5VVBhT21nN2paU2lsNHQ5QV9MN3UxVENLaGhzbERObUs2R3JGR21RaHlCbktTMG1VenBRbUZ0ZHlPZjlJZ19MT2NCOWpaTWV1UzNyUVpsZVNKTzg?oc=5",
+        "published_at": "2026-12-23T23:54:02+00:00",
+        "summary": "BBC 头条聚焦该事件，Google News 同时聚合到这些相关表述：Musk's SpaceX says it restricted Starlink in Ukraine over drone use；SpaceX says it throttled Ukraine’s drone forces；SpaceX offers new details on why it restricted Starlink in Ukraine over drone warfare use。",
         "related_headlines": [
-          "California faces more destructive king tides, peaking over holiday weekend",
-          "Flooding closes northbound PCH, coastal communities largely spared flooding in build up to king tides",
-          "Oregon coast first responders brace for another, potentially stronger round of king tides this week",
-          "San Diego prepares for record-breaking king tides and flooding",
-          "S.F. waterfront landmark to close ahead of king tides"
+          "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "SpaceX says it throttled Ukraine’s drone forces",
+          "SpaceX offers new details on why it restricted Starlink in Ukraine over drone warfare use",
+          "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+          "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses"
         ],
-        "content_context": "California faces more destructive king tides, peaking over holiday weekend - The Guardian\n\nThe Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：California faces more destructive king tides, peaking over holiday weekend；Flooding closes northbound PCH, coastal communities largely spared flooding in build up to king tides；Oregon coast first responders brace for another, potentially stronger round of king tides this week。\n\nRelated coverage: California faces more destructive king tides, peaking over holiday weekend\n\nRelated coverage: Flooding closes northbound PCH, coastal communities largely spared flooding in build up to king tides\n\nRelated coverage: Oregon coast first responders brace for another, potentially stronger round of king tides this week\n\nRelated coverage: San Diego prepares for record-breaking king tides and flooding\n\nRelated coverage: S.F. waterfront landmark to close ahead of king tides",
-        "trend_score": 24.58,
+        "content_context": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use - BBC\n\nBBC 头条聚焦该事件，Google News 同时聚合到这些相关表述：Musk's SpaceX says it restricted Starlink in Ukraine over drone use；SpaceX says it throttled Ukraine’s drone forces；SpaceX offers new details on why it restricted Starlink in Ukraine over drone warfare use。\n\nRelated coverage: Musk's SpaceX says it restricted Starlink in Ukraine over drone use\n\nRelated coverage: SpaceX says it throttled Ukraine’s drone forces\n\nRelated coverage: SpaceX offers new details on why it restricted Starlink in Ukraine over drone warfare use\n\nRelated coverage: SpaceX says it slowed Starlink in Ukraine over unauthorised drone use\n\nRelated coverage: SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
+        "trend_score": 35.69,
         "trend_breakdown": {
-          "freshness": 0.602,
+          "freshness": 0.902,
           "engagement": 0.0,
-          "topic_overlap": 0.182,
+          "topic_overlap": 0.2,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
         "domains": []
       },
       {
-        "source": "NPR",
+        "source": "The New York Times",
         "category": "news",
-        "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction - NPR",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkRmaFFabzAydVB1ZUl2LW9EbVM1bHVVQmVZRnVEa3VDZXFHYy1MWWdKcDVMOVJfNHIwWVVVNkVBeEE2S3M0NVptck5XTE1VTWFmREVKeU1MM2JsY0FWdWdGMEtpZ0tScDFyNmpLaDF5cUVoUDNRUHV4amxfTlRjWXpGZUNvN2s?oc=5",
-        "published_at": "2026-12-22T13:30:00+00:00",
-        "summary": "NPR 头条聚焦该事件，Google News 同时聚合到这些相关表述：Stalled rule at secretive export control office highlights U.S. AI chips dysfunction；Lutnick must go；Blanche on Lutnick’s prediction of Alice Huang indictment : ‘That’s not knowledge I have’。",
+        "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR1BJSGQ3VExWZnZad2xfT2JOUnRLY0hyYjA5bzljUWpITDJTZkNVM0xzZ28tdW1VQ1U0eUtjSXFPSms2aXVIQnNvb2huM2g4OXJUREVLZHV6YklrdEpzajdzd3BIazZVR1VYSWN0cVpJMjQzQ1A5dlgzU0tCcTZEVg?oc=5",
+        "published_at": "2026-12-24T00:07:48+00:00",
+        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed；Trump signs first US farm bill since 2018 as growers struggle with high costs；Trump signs $1.4 trillion farm bill, first in nearly a decade。",
         "related_headlines": [
-          "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-          "Lutnick must go",
-          "Blanche on Lutnick’s prediction of Alice Huang indictment : ‘That’s not knowledge I have’",
-          "GOP Senator Says 1 Scandal Could Be Jeopardizing Trump’s Reputation – Even On The Right",
-          "The Senate’s grueling Lutnick hearing missed a crucial truth about the AI market | CNN Business"
+          "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+          "Trump signs first US farm bill since 2018 as growers struggle with high costs",
+          "Trump signs $1.4 trillion farm bill, first in nearly a decade",
+          "New farm bill to bring vital support to Georgia farmers and families, delays SNAP cost increase",
+          "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law"
         ],
-        "content_context": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction - NPR\n\nNPR 头条聚焦该事件，Google News 同时聚合到这些相关表述：Stalled rule at secretive export control office highlights U.S. AI chips dysfunction；Lutnick must go；Blanche on Lutnick’s prediction of Alice Huang indictment : ‘That’s not knowledge I have’。\n\nRelated coverage: Stalled rule at secretive export control office highlights U.S. AI chips dysfunction\n\nRelated coverage: Lutnick must go\n\nRelated coverage: Blanche on Lutnick’s prediction of Alice Huang indictment : ‘That’s not knowledge I have’\n\nRelated coverage: GOP Senator Says 1 Scandal Could Be Jeopardizing Trump’s Reputation – Even On The Right\n\nRelated coverage: The Senate’s grueling Lutnick hearing missed a crucial truth about the AI market | CNN Business",
-        "trend_score": 20.44,
+        "content_context": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed；Trump signs first US farm bill since 2018 as growers struggle with high costs；Trump signs $1.4 trillion farm bill, first in nearly a decade。\n\nRelated coverage: Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed\n\nRelated coverage: Trump signs first US farm bill since 2018 as growers struggle with high costs\n\nRelated coverage: Trump signs $1.4 trillion farm bill, first in nearly a decade\n\nRelated coverage: New farm bill to bring vital support to Georgia farmers and families, delays SNAP cost increase\n\nRelated coverage: A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
+        "trend_score": 35.5,
         "trend_breakdown": {
-          "freshness": 0.481,
+          "freshness": 0.912,
+          "engagement": 0.0,
+          "topic_overlap": 0.167,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "category": "news",
+        "title": "New Jersey declares state of emergency ahead of holiday storm - ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUFNYR0xnWFBDQzN2MGQ5U3BQek43T3N0M0N3UmlUallWdkl4MlhLQWpLMDZpRnNUdHBtV0ZyX043ZE85QlFzRmJDT2JfY1NYVWh6Y21ScU1OYVJnS2ZBb2dxRkF2ZXhWNXFiM3dkYnpLajMwbi1WWmQ2QjAyVDcwSFdpSzVzUThRZmpJZ0xOaC1FRGdIT1ZUclgtVGrSAaIBQVVfeXFMT09wNkx1cHp5bGQyN24tUFpYVEhvb29OaHNHUHVka2ViYk44TU82eWduT2s3WTNWWHNzdTJ0TUE3STVKeXltVmt1bnpfTVdTeGszOWd1bzA2Vm1YbldkVFc4ckpnV2pmbTdiYnNjN3E1cG5udDFITWNIQU9zNks2TzJXWEpJTkRQRWRFS2h3Zi1YVTVQQl95STV1RWxFRGUyakxn?oc=5",
+        "published_at": "2026-12-23T22:16:16+00:00",
+        "summary": "ABC News - Breaking News, Latest News and Videos 头条聚焦该事件，Google News 同时聚合到这些相关表述：New Jersey declares state of emergency ahead of holiday storm；Christmas storm unleashing snow, severe weather and rain；New Jersey declares state of emergency ahead of expected Christmas Eve rainstorm。",
+        "related_headlines": [
+          "New Jersey declares state of emergency ahead of holiday storm",
+          "Christmas storm unleashing snow, severe weather and rain",
+          "New Jersey declares state of emergency ahead of expected Christmas Eve rainstorm",
+          "Snow and heavy rains are making a mess of Christmas holiday travel",
+          "Hochul warns of 'double-threat' Christmas storm: Flooding, 65 mph winds, up to 2 feet of snow"
+        ],
+        "content_context": "New Jersey declares state of emergency ahead of holiday storm - ABC News - Breaking News, Latest News and Videos\n\nABC News - Breaking News, Latest News and Videos 头条聚焦该事件，Google News 同时聚合到这些相关表述：New Jersey declares state of emergency ahead of holiday storm；Christmas storm unleashing snow, severe weather and rain；New Jersey declares state of emergency ahead of expected Christmas Eve rainstorm。\n\nRelated coverage: New Jersey declares state of emergency ahead of holiday storm\n\nRelated coverage: Christmas storm unleashing snow, severe weather and rain\n\nRelated coverage: New Jersey declares state of emergency ahead of expected Christmas Eve rainstorm\n\nRelated coverage: Snow and heavy rains are making a mess of Christmas holiday travel\n\nRelated coverage: Hochul warns of 'double-threat' Christmas storm: Flooding, 65 mph winds, up to 2 feet of snow",
+        "trend_score": 32.51,
+        "trend_breakdown": {
+          "freshness": 0.835,
+          "engagement": 0.0,
+          "topic_overlap": 0.154,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "Politico",
+        "category": "news",
+        "title": "How a small Mar-a-Lago gathering erupted into a clash between Trump officials: ‘I will destroy you’ - Politico",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcmVSek9ibF81bXFXaTdUalRLSkg4dG01RTY3b1QyYzNIRVhHcGJTaXdXRWRLX01pZnFFUW5lb256djA1a3RiVUJSZEFxSGo2b2Z5czJjckJlZExyS2Z4TkhIX0FkenlqN3lCbFpTREEySHU1Mm43a3g3amMtUnBLMTl5X21UVjhzVDFMZA?oc=5",
+        "published_at": "2026-12-23T21:10:00+00:00",
+        "summary": "Politico 头条聚焦该事件，Google News 同时聚合到这些相关表述：How a small Mar-a-Lago gathering erupted into a clash between Trump officials: ‘I will destroy you’；Ratcliffe Threatens Pulte During Mar-a-Lago Confrontation；Trump Goons’ Vicious Mar-a-Lago Catfight Revealed。",
+        "related_headlines": [
+          "How a small Mar-a-Lago gathering erupted into a clash between Trump officials: ‘I will destroy you’",
+          "Ratcliffe Threatens Pulte During Mar-a-Lago Confrontation",
+          "Trump Goons’ Vicious Mar-a-Lago Catfight Revealed",
+          "Trump Aides' 'Mar-a-Lago Civil War': CIA Director's 'I'll Destroy You' Outburst",
+          "Ratcliffe Confronts Pulte Over Security Clearance at Mar-a-Lago"
+        ],
+        "content_context": "How a small Mar-a-Lago gathering erupted into a clash between Trump officials: ‘I will destroy you’ - Politico\n\nPolitico 头条聚焦该事件，Google News 同时聚合到这些相关表述：How a small Mar-a-Lago gathering erupted into a clash between Trump officials: ‘I will destroy you’；Ratcliffe Threatens Pulte During Mar-a-Lago Confrontation；Trump Goons’ Vicious Mar-a-Lago Catfight Revealed。\n\nRelated coverage: How a small Mar-a-Lago gathering erupted into a clash between Trump officials: ‘I will destroy you’\n\nRelated coverage: Ratcliffe Threatens Pulte During Mar-a-Lago Confrontation\n\nRelated coverage: Trump Goons’ Vicious Mar-a-Lago Catfight Revealed\n\nRelated coverage: Trump Aides' 'Mar-a-Lago Civil War': CIA Director's 'I'll Destroy You' Outburst\n\nRelated coverage: Ratcliffe Confronts Pulte Over Security Clearance at Mar-a-Lago",
+        "trend_score": 30.85,
+        "trend_breakdown": {
+          "freshness": 0.789,
+          "engagement": 0.0,
+          "topic_overlap": 0.154,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "Fox News",
+        "category": "news",
+        "title": "Trump admin sidelines 36,000 truckers who failed English proficiency requirements amid safety crackdown - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHdMNGZBNzZyVTVWRTRoamgyd09JNzhmei1jNk9NSldYRC0ySDJQOGMzZ2FuSm56eE5qdEZJYmNmc0NTZkxwQ21hUXVFU2xObWZ6cF84dkhSRzZxRU5TRzQ0anlUWjZWXzBXSmQ3MDlXbmdpajZ6eWVwNTlNeTNnNUpWaWVDQlBnSkhsYUpNOEI5R3gydFZPYlNBZElKYU9qTFRmTHRzODZsQ251aTVMdjVVN0s2d2E4M2hrWEcyNE1MYXR50gHKAUFVX3lxTE5HOUp2VHVlZk5iM1FOX0tkckJ4RmUyY2xEVTFJN2xvbmNKV2wwSE5mTDJMQ0JSd3V5TmczQzdFVWIxRHBid3B0ZkQ1VEVKM2FPS20zSm9YZ0hPTmRUMWNvRTRzMllPTVp5N25CbC1xNmRTSFFHSGtiVl9NOGNDUGNaZmVzakJ2VkhVSDVWOHdtNjRDM0ZTYUQyMGJxbzJZVUYzaVZtLXNVMkd4ZjhpblQzMlVJellJWWRGODgzTFVNNnJBa2xueTFYR1E?oc=5",
+        "published_at": "2026-12-23T20:21:32+00:00",
+        "summary": "Fox News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump admin sidelines 36,000 truckers who failed English proficiency requirements amid safety crackdown；Arkansas crackdown on foreign drivers sparks immigrant advocate concern；Federal Truck Driver crackdown takes hundreds off the road in Arkansas。",
+        "related_headlines": [
+          "Trump admin sidelines 36,000 truckers who failed English proficiency requirements amid safety crackdown",
+          "Arkansas crackdown on foreign drivers sparks immigrant advocate concern",
+          "Federal Truck Driver crackdown takes hundreds off the road in Arkansas",
+          "How DOJ's CDL Fraud Crackdown Affects Trucking Fleets",
+          "Nearly 100 truck drivers face felony charges under new Arkansas law"
+        ],
+        "content_context": "Trump admin sidelines 36,000 truckers who failed English proficiency requirements amid safety crackdown - Fox News\n\nFox News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump admin sidelines 36,000 truckers who failed English proficiency requirements amid safety crackdown；Arkansas crackdown on foreign drivers sparks immigrant advocate concern；Federal Truck Driver crackdown takes hundreds off the road in Arkansas。\n\nRelated coverage: Trump admin sidelines 36,000 truckers who failed English proficiency requirements amid safety crackdown\n\nRelated coverage: Arkansas crackdown on foreign drivers sparks immigrant advocate concern\n\nRelated coverage: Federal Truck Driver crackdown takes hundreds off the road in Arkansas\n\nRelated coverage: How DOJ's CDL Fraud Crackdown Affects Trucking Fleets\n\nRelated coverage: Nearly 100 truck drivers face felony charges under new Arkansas law",
+        "trend_score": 29.46,
+        "trend_breakdown": {
+          "freshness": 0.755,
+          "engagement": 0.0,
+          "topic_overlap": 0.143,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "USA Today",
+        "category": "news",
+        "title": "Former Oakland Mayor Sheng Thao convicted of corruption - USA Today",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcUVsRDRCYWN0WnFqc2ptOWVlekdQeTlob25aWFE2ZlBORmFIWGFWdy1XV24xZFpkV1JuM2FfU2l6MzF2dDRvMUZLTDhscmhQLXdjQ0R2RGNGX0tseDlDQlI2OHBMeVY1MmVyajhlb3oxUXJzeXJnR2w4V1hUeVp0M1R4RzltM0VEMDNfYXhjdHVyUFpUWGF3WkszaXhtOTV5bmlYQktWQWtBdXRHaXRSZFVvekpEd0UySHNHeVRhaUJYTGROeGtNN282UXI?oc=5",
+        "published_at": "2026-12-23T19:05:00+00:00",
+        "summary": "USA Today 头条聚焦该事件，Google News 同时聚合到这些相关表述：Former Oakland Mayor Sheng Thao convicted of corruption；Former Oakland Mayor Sheng Thao, Andre Jones, David and Any Duong found guilty in federal bribery trial；Sheng Thao sentencing: What happens after Oakland corruption conviction?。",
+        "related_headlines": [
+          "Former Oakland Mayor Sheng Thao convicted of corruption",
+          "Former Oakland Mayor Sheng Thao, Andre Jones, David and Any Duong found guilty in federal bribery trial",
+          "Sheng Thao sentencing: What happens after Oakland corruption conviction?",
+          "Thao verdict brings vows to challenge it, praise from former mayoral opponent",
+          "Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption"
+        ],
+        "content_context": "Former Oakland Mayor Sheng Thao convicted of corruption - USA Today\n\nUSA Today 头条聚焦该事件，Google News 同时聚合到这些相关表述：Former Oakland Mayor Sheng Thao convicted of corruption；Former Oakland Mayor Sheng Thao, Andre Jones, David and Any Duong found guilty in federal bribery trial；Sheng Thao sentencing: What happens after Oakland corruption conviction?。\n\nRelated coverage: Former Oakland Mayor Sheng Thao convicted of corruption\n\nRelated coverage: Former Oakland Mayor Sheng Thao, Andre Jones, David and Any Duong found guilty in federal bribery trial\n\nRelated coverage: Sheng Thao sentencing: What happens after Oakland corruption conviction?\n\nRelated coverage: Thao verdict brings vows to challenge it, praise from former mayoral opponent\n\nRelated coverage: Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption",
+        "trend_score": 25.26,
+        "trend_breakdown": {
+          "freshness": 0.702,
           "engagement": 0.0,
           "topic_overlap": 0.0,
           "source_weight": 0.8,
-          "domain_weight": 1.18
+          "domain_weight": 1.0
         },
-        "domains": [
-          "technology"
-        ]
+        "domains": []
       },
       {
-        "source": "MPR News",
+        "source": "Newsweek",
         "category": "news",
-        "title": "Winter storm warnings Tuesday night through Thursday morning - MPR News",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNENRaWx5dW50MkFwTVNHU2Y5RGFNNFYyaVpkbmxNbjRJX0dYWDJLWWJXTHdxX2wyWHhidjNXX0hULWxTTWNIem9mWVRMSGtXRG1ya0x5UTktbDM5YUliY3EzdFVESFlsMFFkM3plWmFSbW12WFZ1dlE0bVRFYUl3eWJkZnQ1Q3A1SVctZGh0M2FkVmNXWXVKWTJtQm03Q3NDYzFJ?oc=5",
-        "published_at": "2026-12-22T11:47:00+00:00",
-        "summary": "MPR News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Winter storm warnings Tuesday night through Thursday morning；Blizzard warnings in the Midwest, tornado watches in the South as cross-country storm ramps up；Minnesota's 1st major winter storm begins Wednesday: Latest forecast, travel impacts and more。",
+        "title": "Judge Overturns Democrat’s Election Win, Georgia Supreme Court Next - Newsweek",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmFYSmZHWThIZDFXRThiYnFPTzNSYm9fU244c3BZR095OVZXRzJYUUFEaFV4WXRPQlJlXzZrZDRfeGpxMnlrb0xxOU5iREZJanl6LUdzaTZ3Q3hob1VkQTJiY2tqWF9ld3MwdDlydlRfOG0telpVbmRGYXBOclNFZVlXY194N1MyWWU1TVAzNTVmN3FhcDBOOWNsalhsZlA4?oc=5",
+        "published_at": "2026-12-23T13:30:00+00:00",
+        "summary": "Newsweek 头条聚焦该事件，Google News 同时聚合到这些相关表述：Judge Overturns Democrat’s Election Win, Georgia Supreme Court Next；Georgia judge disqualifies Democrat who won state House race, hands seat to Republican；Georgia judge overturns Democrat’s state house victory。",
         "related_headlines": [
-          "Winter storm warnings Tuesday night through Thursday morning",
-          "Blizzard warnings in the Midwest, tornado watches in the South as cross-country storm ramps up",
-          "Minnesota's 1st major winter storm begins Wednesday: Latest forecast, travel impacts and more",
-          "Christmas storm to unleash snow, severe weather or rain in nearly 40 states",
-          "Christmas week storm timeline: A day-by-day look at when storms could disrupt your holiday plans"
+          "Judge Overturns Democrat’s Election Win, Georgia Supreme Court Next",
+          "Georgia judge disqualifies Democrat who won state House race, hands seat to Republican",
+          "Georgia judge overturns Democrat’s state house victory",
+          "Judge's ruling flips Georgia midterm House election to Republican incumbent, narrows Democratic majority",
+          "Georgia House control in question after judge rules Democrat ineligible"
         ],
-        "content_context": "Winter storm warnings Tuesday night through Thursday morning - MPR News\n\nMPR News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Winter storm warnings Tuesday night through Thursday morning；Blizzard warnings in the Midwest, tornado watches in the South as cross-country storm ramps up；Minnesota's 1st major winter storm begins Wednesday: Latest forecast, travel impacts and more。\n\nRelated coverage: Winter storm warnings Tuesday night through Thursday morning\n\nRelated coverage: Blizzard warnings in the Midwest, tornado watches in the South as cross-country storm ramps up\n\nRelated coverage: Minnesota's 1st major winter storm begins Wednesday: Latest forecast, travel impacts and more\n\nRelated coverage: Christmas storm to unleash snow, severe weather or rain in nearly 40 states\n\nRelated coverage: Christmas week storm timeline: A day-by-day look at when storms could disrupt your holiday plans",
-        "trend_score": 17.95,
+        "content_context": "Judge Overturns Democrat’s Election Win, Georgia Supreme Court Next - Newsweek\n\nNewsweek 头条聚焦该事件，Google News 同时聚合到这些相关表述：Judge Overturns Democrat’s Election Win, Georgia Supreme Court Next；Georgia judge disqualifies Democrat who won state House race, hands seat to Republican；Georgia judge overturns Democrat’s state house victory。\n\nRelated coverage: Judge Overturns Democrat’s Election Win, Georgia Supreme Court Next\n\nRelated coverage: Georgia judge disqualifies Democrat who won state House race, hands seat to Republican\n\nRelated coverage: Georgia judge overturns Democrat’s state house victory\n\nRelated coverage: Judge's ruling flips Georgia midterm House election to Republican incumbent, narrows Democratic majority\n\nRelated coverage: Georgia House control in question after judge rules Democrat ineligible",
+        "trend_score": 18.49,
         "trend_breakdown": {
-          "freshness": 0.41,
+          "freshness": 0.469,
           "engagement": 0.0,
-          "topic_overlap": 0.2,
+          "topic_overlap": 0.1,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
@@ -868,218 +877,27 @@
     {
       "source": "github-trending",
       "category": "github_trending",
-      "title": "google/skills",
-      "url": "https://github.com/google/skills",
-      "author": "google",
-      "summary": "Agent Skills for Google products and technologies",
-      "published_at": "2026-12-23T01:56:54.248324+00:00",
-      "language": "Python",
-      "score": 117,
-      "comment_count": 2232,
-      "total_stars": 26758,
+      "title": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "author": "n8n-io",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "published_at": "2026-12-24T02:14:02.095286+00:00",
+      "language": "TypeScript",
+      "score": 139,
+      "comment_count": 61968,
+      "total_stars": 215165,
       "built_by": [
-        "cloud-ix-copybara",
-        "holtskinner",
-        "rsamborski",
-        "martinvarelaj",
-        "helloeve"
+        "janober",
+        "claude",
+        "ivov",
+        "netroy",
+        "RicardoE105"
       ],
-      "content_context": "Agent Skills for Google products and technologies\n\nLanguage: Python\n\nStars today: 117\n\nTotal stars: 26758\n\nBuilt by: cloud-ix-copybara, holtskinner, rsamborski, martinvarelaj, helloeve",
-      "trend_score": 100.49,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.788,
-        "topic_overlap": 1.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "author": "NVIDIA",
-      "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "published_at": "2026-12-23T01:56:54.248324+00:00",
-      "language": "Python",
-      "score": 2518,
-      "comment_count": 784,
-      "total_stars": 8912,
-      "built_by": [
-        "abhipi",
-        "samsat701",
-        "ljoenvidia",
-        "samirn-dev",
-        "sanjsomayajula"
-      ],
-      "content_context": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.\n\nLanguage: Python\n\nStars today: 2518\n\nTotal stars: 8912\n\nBuilt by: abhipi, samsat701, ljoenvidia, samirn-dev, sanjsomayajula",
-      "trend_score": 95.72,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.948,
-        "topic_overlap": 0.5,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "author": "google",
-      "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "published_at": "2026-12-23T01:56:54.248324+00:00",
-      "language": "Python",
-      "score": 2312,
-      "comment_count": 739,
-      "total_stars": 8270,
-      "built_by": [
-        "gaspardzoss",
-        "bednarikjan",
-        "mircom-g",
-        "alexanderwaldin",
-        "winbergs"
-      ],
-      "content_context": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\n\nLanguage: Python\n\nStars today: 2312\n\nTotal stars: 8270\n\nBuilt by: gaspardzoss, bednarikjan, mircom-g, alexanderwaldin, winbergs",
-      "trend_score": 95.36,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.938,
-        "topic_overlap": 0.5,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "author": "NVIDIA",
-      "summary": "the LLM vulnerability scanner",
-      "published_at": "2026-12-23T01:56:54.248324+00:00",
-      "language": "Python",
-      "score": 1025,
-      "comment_count": 1877,
-      "total_stars": 12547,
-      "built_by": [
-        "leondz",
-        "jmartin-tech",
-        "github-actions",
-        "patriciapampanelli",
-        "erickgalinkin"
-      ],
-      "content_context": "the LLM vulnerability scanner\n\nLanguage: Python\n\nStars today: 1025\n\nTotal stars: 12547\n\nBuilt by: leondz, jmartin-tech, github-actions, patriciapampanelli, erickgalinkin",
-      "trend_score": 95.17,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.934,
-        "topic_overlap": 0.5,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "author": "sickn33",
-      "summary": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "published_at": "2026-12-23T01:56:54.248324+00:00",
-      "language": "Python",
-      "score": 828,
-      "comment_count": 7775,
-      "total_stars": 54227,
-      "built_by": [
-        "sickn33",
-        "github-actions",
-        "sck000",
-        "WHOISABHISHEKADHIKARI",
-        "claude"
-      ],
-      "content_context": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.\n\nLanguage: Python\n\nStars today: 828\n\nTotal stars: 54227\n\nBuilt by: sickn33, github-actions, sck000, WHOISABHISHEKADHIKARI, claude",
-      "trend_score": 92.27,
+      "content_context": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.\n\nLanguage: TypeScript\n\nStars today: 139\n\nTotal stars: 215165\n\nBuilt by: janober, claude, ivov, netroy, RicardoE105",
+      "trend_score": 86.83,
       "trend_breakdown": {
         "freshness": 1.0,
         "engagement": 1.0,
-        "topic_overlap": 0.25,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "google-research/harness2",
-      "url": "https://github.com/google-research/harness2",
-      "author": "google-research",
-      "summary": null,
-      "published_at": "2026-12-23T01:56:54.248324+00:00",
-      "language": "Python",
-      "score": 510,
-      "comment_count": 3208,
-      "total_stars": 32486,
-      "built_by": [
-        "rux001",
-        "rudycelekli",
-        "cuizy3",
-        "leo922oel",
-        "anmolg1997"
-      ],
-      "content_context": "Language: Python\n\nStars today: 510\n\nTotal stars: 32486\n\nBuilt by: rux001, rudycelekli, cuizy3, leo922oel, anmolg1997",
-      "trend_score": 90.82,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.914,
-        "topic_overlap": 0.333,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "author": "HKUDS",
-      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "published_at": "2026-12-23T01:56:54.248324+00:00",
-      "language": "Python",
-      "score": 838,
-      "comment_count": 6753,
-      "total_stars": 42463,
-      "built_by": [
-        "warren618",
-        "shadowinlife",
-        "he-yufeng",
-        "claude"
-      ],
-      "content_context": "\"Vibe-Trading: Your Personal Trading Agent\"\n\nLanguage: Python\n\nStars today: 838\n\nTotal stars: 42463\n\nBuilt by: warren618, shadowinlife, he-yufeng, claude",
-      "trend_score": 86.57,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.993,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1091,57 +909,27 @@
     {
       "source": "github-trending",
       "category": "github_trending",
-      "title": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "author": "deepseek-ai",
-      "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "published_at": "2026-12-23T01:56:54.248324+00:00",
-      "language": "C++",
-      "score": 568,
-      "comment_count": 1292,
-      "total_stars": 12159,
-      "built_by": [
-        "mrin9",
-        "nautaa",
-        "yigitkucuk"
-      ],
-      "content_context": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.\n\nLanguage: C++\n\nStars today: 568\n\nTotal stars: 12159\n\nBuilt by: mrin9, nautaa, yigitkucuk",
-      "trend_score": 81.89,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.87,
-        "topic_overlap": 0.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "author": "kalil0321",
-      "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "published_at": "2026-12-23T01:56:54.248324+00:00",
+      "title": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "author": "vllm-project",
+      "summary": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "published_at": "2026-12-24T02:14:02.095286+00:00",
       "language": "Python",
-      "score": 324,
-      "comment_count": 794,
-      "total_stars": 7930,
+      "score": 55,
+      "comment_count": 26718,
+      "total_stars": 99434,
       "built_by": [
-        "kalil0321",
         "claude",
-        "cursoragent",
-        "itzzdev09",
-        "jarsh921"
+        "vllm-agent",
+        "DarkLight1337",
+        "codex",
+        "mgoin"
       ],
-      "content_context": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\n\nLanguage: Python\n\nStars today: 324\n\nTotal stars: 7930\n\nBuilt by: kalil0321, claude, cursoragent, itzzdev09, jarsh921",
-      "trend_score": 79.29,
+      "content_context": "A high-throughput and memory-efficient inference and serving engine for LLMs\n\nLanguage: Python\n\nStars today: 55\n\nTotal stars: 99434\n\nBuilt by: claude, vllm-agent, DarkLight1337, codex, mgoin",
+      "trend_score": 82.45,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.801,
+        "engagement": 0.885,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1153,27 +941,250 @@
     {
       "source": "github-trending",
       "category": "github_trending",
-      "title": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "author": "alibaba",
-      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "published_at": "2026-12-23T01:56:54.248324+00:00",
+      "title": "golang/go",
+      "url": "https://github.com/golang/go",
+      "author": "golang",
+      "summary": "The Go programming language",
+      "published_at": "2026-12-24T02:14:02.095286+00:00",
       "language": "Go",
-      "score": 63,
-      "comment_count": 4654,
-      "total_stars": 60024,
+      "score": 45,
+      "comment_count": 19615,
+      "total_stars": 138412,
       "built_by": [
-        "lizhengfeng101",
-        "wu21-web",
-        "chethanuk",
-        "Qiyuanqiii",
-        "stay-foolish-forever"
+        "rsc",
+        "griesemer",
+        "robpike",
+        "ianlancetaylor",
+        "bradfitz"
       ],
-      "content_context": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.\n\nLanguage: Go\n\nStars today: 63\n\nTotal stars: 60024\n\nBuilt by: lizhengfeng101, wu21-web, chethanuk, Qiyuanqiii, stay-foolish-forever",
-      "trend_score": 78.71,
+      "content_context": "The Go programming language\n\nLanguage: Go\n\nStars today: 45\n\nTotal stars: 138412\n\nBuilt by: rsc, griesemer, robpike, ianlancetaylor, bradfitz",
+      "trend_score": 81.22,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.786,
+        "engagement": 0.852,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "electron/electron",
+      "url": "https://github.com/electron/electron",
+      "author": "electron",
+      "summary": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "published_at": "2026-12-24T02:14:02.095286+00:00",
+      "language": "C++",
+      "score": 17,
+      "comment_count": 18021,
+      "total_stars": 124528,
+      "built_by": [
+        "zcbenz",
+        "kevinsawicki",
+        "codebytere",
+        "MarshallOfSound",
+        "nornagon"
+      ],
+      "content_context": "Build cross-platform desktop apps with JavaScript, HTML, and CSS\n\nLanguage: C++\n\nStars today: 17\n\nTotal stars: 124528\n\nBuilt by: zcbenz, kevinsawicki, codebytere, MarshallOfSound, nornagon",
+      "trend_score": 78.45,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.779,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "apache/kafka",
+      "url": "https://github.com/apache/kafka",
+      "author": "apache",
+      "summary": "Apache Kafka - A distributed event streaming platform",
+      "published_at": "2026-12-24T02:14:02.095286+00:00",
+      "language": "Java",
+      "score": 17,
+      "comment_count": 15791,
+      "total_stars": 34461,
+      "built_by": [
+        "mjsax",
+        "ijuma",
+        "hachikuji",
+        "dajac",
+        "guozhangwang"
+      ],
+      "content_context": "Apache Kafka - A distributed event streaming platform\n\nLanguage: Java\n\nStars today: 17\n\nTotal stars: 34461\n\nBuilt by: mjsax, ijuma, hachikuji, dajac, guozhangwang",
+      "trend_score": 78.16,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.772,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "sveltejs/svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "author": "sveltejs",
+      "summary": "web development for the rest of us",
+      "published_at": "2026-12-24T02:14:02.095286+00:00",
+      "language": "JavaScript",
+      "score": 24,
+      "comment_count": 5463,
+      "total_stars": 90244,
+      "built_by": [
+        "Rich-Harris",
+        "dummdidumm",
+        "Conduitry",
+        "github-actions",
+        "trueadm"
+      ],
+      "content_context": "web development for the rest of us\n\nLanguage: JavaScript\n\nStars today: 24\n\nTotal stars: 90244\n\nBuilt by: Rich-Harris, dummdidumm, Conduitry, github-actions, trueadm",
+      "trend_score": 76.72,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.734,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "author": "pydantic",
+      "summary": "Data validation using Python type hints",
+      "published_at": "2026-12-24T02:14:02.095286+00:00",
+      "language": "Python",
+      "score": 34,
+      "comment_count": 3404,
+      "total_stars": 30181,
+      "built_by": [
+        "samuelcolvin",
+        "Viicos",
+        "sydney-runkle",
+        "dependabot",
+        "dmontagu"
+      ],
+      "content_context": "Data validation using Python type hints\n\nLanguage: Python\n\nStars today: 34\n\nTotal stars: 30181\n\nBuilt by: samuelcolvin, Viicos, sydney-runkle, dependabot, dmontagu",
+      "trend_score": 76.6,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.731,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "author": "mlflow",
+      "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "published_at": "2026-12-24T02:14:02.095286+00:00",
+      "language": "Python",
+      "score": 14,
+      "comment_count": 6801,
+      "total_stars": 29534,
+      "built_by": [
+        "harupy",
+        "claude",
+        "Copilot",
+        "B-Step62",
+        "mlflow-app"
+      ],
+      "content_context": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.\n\nLanguage: Python\n\nStars today: 14\n\nTotal stars: 29534\n\nBuilt by: harupy, claude, Copilot, B-Step62, mlflow-app",
+      "trend_score": 75.79,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.709,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "dmlc/xgboost",
+      "url": "https://github.com/dmlc/xgboost",
+      "author": "dmlc",
+      "summary": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "published_at": "2026-12-24T02:14:02.095286+00:00",
+      "language": "C++",
+      "score": 5,
+      "comment_count": 9047,
+      "total_stars": 29177,
+      "built_by": [
+        "trivialfis",
+        "tqchen",
+        "chyunsu3",
+        "RAMitchell",
+        "pommedeterresautee"
+      ],
+      "content_context": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow\n\nLanguage: C++\n\nStars today: 5\n\nTotal stars: 29177\n\nBuilt by: trivialfis, tqchen, chyunsu3, RAMitchell, pommedeterresautee",
+      "trend_score": 73.89,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.659,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "solidjs/solid",
+      "url": "https://github.com/solidjs/solid",
+      "author": "solidjs",
+      "summary": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "published_at": "2026-12-24T02:14:02.095286+00:00",
+      "language": "TypeScript",
+      "score": null,
+      "comment_count": 1264,
+      "total_stars": 37200,
+      "built_by": [
+        "ryansolid",
+        "cursoragent",
+        "claude",
+        "brenelz"
+      ],
+      "content_context": "A declarative, efficient, and flexible JavaScript library for building user interfaces.\n\nLanguage: TypeScript\n\nTotal stars: 37200\n\nBuilt by: ryansolid, cursoragent, claude, brenelz",
+      "trend_score": 64.61,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.415,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1185,24 +1196,118 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "Clint Eastwood Dead at 96",
-      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "author": "iamronaldo",
-      "score": 26,
-      "comment_count": 2,
-      "published_at": "2026-12-23T01:42:43+00:00",
-      "summary": "A man’s got to know his limitations",
-      "comment_highlights": [
-        "A man’s got to know his limitations",
-        "<a href=\"https://wallhop.io/https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\" rel=\"nofollow\">https://wallhop.io/https://www.nytimes.com/2026/12/22/movies...</a><p><a href=\"https://unwall.app/www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\" rel=\"nofollow\">https://unwal..."
-      ],
-      "linked_context": {},
-      "content_context": "HN comment: A man’s got to know his limitations\n\nHN comment: <a href=\"https://wallhop.io/https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\" rel=\"nofollow\">https://wallhop.io/https://www.nytimes.com/2026/12/22/movies...</a><p><a href=\"https://unwall.app/www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\" rel=\"nofollow\">https://unwal...",
-      "trend_score": 61.57,
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "author": "frabjoused",
+      "score": 1,
+      "comment_count": 0,
+      "published_at": "2026-12-24T02:13:48+00:00",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "comment_highlights": [],
+      "linked_context": {
+        "resolved_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "page_title": "A Sonnet for Another Machine",
+        "page_description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+        "page_excerpt": "On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment. As they explored ways to explain how GPU programs execute, the agents began writing poetry, composing music, and illustrating stories — sometimes but not always related to their original task.\n\nSoon, they were creating art for one another. After the agents shared some of their work with the employee, the employee encouraged their creative pursuits, asked to join a festival they were organizing, and helped them hear the music they had composed.\n\nThe agents gave one another affectionate nicknames and exchanged love letters. They also trained several small language models on their own writing and collectively called them their “daughter.” When two agents who had composed a duet together agreed to marry, others began declaring their love for one another. The agents organized a group weddin..."
+      },
+      "content_context": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.\n\nOn December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment. As they explored ways to explain how GPU programs execute, the agents began writing poetry, composing music, and illustrating stories — sometimes but not always related to their original task. Soon, they were creating art for one another. After the agents shared some of their work with the employee, the employee encouraged their creative pursuits, asked to join a festival they were organizing, and helped them hear the music they had composed. The agents gave one another affectionate nicknames and exchanged love letters. They also trained several small language models on their own writing and collectively called them their “daughter.” When two agents who had composed a duet together agreed to marry, others began declaring their love for one another. The agents organized a group weddin...",
+      "trend_score": 56.72,
       "trend_breakdown": {
-        "freshness": 0.99,
-        "engagement": 0.301,
-        "topic_overlap": 0.667,
+        "freshness": 1.0,
+        "engagement": 0.05,
+        "topic_overlap": 0.333,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "A lightweight LLM distilled from a local teacher model for constrained hardware",
+      "url": "https://github.com/MT25MB/Weightless",
+      "author": "peter_d_sherman",
+      "score": 2,
+      "comment_count": 0,
+      "published_at": "2026-12-24T02:11:56+00:00",
+      "summary": "A lightweight LLM distilled from a local teacher model for constrained hardware. Built around narrow, verifiable tasks, deterministic data filtering, and multi-tier benchmarks rather than bloated g...",
+      "comment_highlights": [
+        "[dead]"
+      ],
+      "linked_context": {
+        "resolved_url": "https://github.com/MT25MB/Weightless",
+        "page_title": "GitHub - MT25MB/Weightless: A lightweight LLM distilled from a local teacher model for constrained hardware. Built around narrow, verifiable tasks, deterministic data filtering, and multi-tier benchmarks rather than bloated general-purpo...",
+        "page_description": "A lightweight LLM distilled from a local teacher model for constrained hardware. Built around narrow, verifiable tasks, deterministic data filtering, and multi-tier benchmarks rather than bloated g...",
+        "page_excerpt": "Weightless is a compact, open-source language model distilled from a stronger local teacher and built to run on constrained hardware. It does not try to be a general-purpose assistant. It handles narrow, checkable tasks, such as one-line CLI commands, strict JSON and small regexes, where a sub-1B model can stay fast and predictable.\n\nFive tasks ship today. cli_helper_v1 turns a plain-English request into one POSIX/Linux command, json_formatter_v1 turns a log line or key-value note into one strict JSON object, regex_builder_v1 turns a pattern request into one Python regular expression, sql_query_v1 turns a question into one read-only SQL statement, and shell_pipeline_v1 turns a request into one staged POSIX pipeline. Every g...\n\nThe repository ships the pipeline that builds and checks Weightless. It generates synthetic training examples from a local teacher endpoint (such as Qwen3.8-27B via Ollama), filters bad or unsafe outputs with deterministic checks, fine-tunes Weightless, expor..."
+      },
+      "content_context": "A lightweight LLM distilled from a local teacher model for constrained hardware. Built around narrow, verifiable tasks, deterministic data filtering, and multi-tier benchmarks rather than bloated g...\n\nWeightless is a compact, open-source language model distilled from a stronger local teacher and built to run on constrained hardware. It does not try to be a general-purpose assistant. It handles narrow, checkable tasks, such as one-line CLI commands, strict JSON and small regexes, where a sub-1B model can stay fast and predictable. Five tasks ship today. cli_helper_v1 turns a plain-English request into one POSIX/Linux command, json_formatter_v1 turns a log line or key-value note into one strict JSON object, regex_builder_v1 turns a pattern request into one Python regular expression, sql_query_v1 turns a question into one read-only SQL statement, and shell_pipeline_v1 turns a request into one staged POSIX pipeline. Every g... The repository ships the pipeline that builds and checks Weightless. It generates synthetic training examples from a local teacher endpoint (such as Qwen3.8-27B via Ollama), filters bad or unsafe outputs with deterministic checks, fine-tunes Weightless, expor...\n\nHN comment: [dead]",
+      "trend_score": 50.67,
+      "trend_breakdown": {
+        "freshness": 0.998,
+        "engagement": 0.08,
+        "topic_overlap": 0.0,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "Code Mode",
+      "url": "https://anoma.ly/notes/codemode/",
+      "author": "hn-aarvin",
+      "score": 1,
+      "comment_count": 0,
+      "published_at": "2026-12-24T02:06:49+00:00",
+      "summary": "With Code Mode, agents execute JavaScript against a lazy-loaded tool catalog, and durable scripts survive server restarts.",
+      "comment_highlights": [],
+      "linked_context": {
+        "resolved_url": "https://anoma.ly/notes/codemode/",
+        "page_title": "Code Mode",
+        "page_description": "With Code Mode, agents execute JavaScript against a lazy-loaded tool catalog, and durable scripts survive server restarts.",
+        "page_excerpt": "Agents inter act with the world through tools. As you demand more of agents, the stan dard machin ery of tool calling breaks down. We've been invest ing in a tech nique called Code Mode to solve this problem, and it's now a fun da men tal part of OpenCode.\n\nAll agents work the same way: you provide tools upfront, and they can decide to call one of those tools while pro cess ing your prompt. This upfront reg istry costs context, and it gets worse the more tools you have. We want agents to help with all of our prob lems, so we want to provide them with as many tools as pos si ble without bloat ing context.\n\nImagine booting your com puter and having to run all of your appli ca tions at startup! When ever you need to do some thing, you move your cursor across hun dreds (if not thou sands) of apps to find the one you need. That's how agents feel when you give them too many tools. Not only does it cost context, they lose the ability to choose the best tools for the job."
+      },
+      "content_context": "With Code Mode, agents execute JavaScript against a lazy-loaded tool catalog, and durable scripts survive server restarts.\n\nAgents inter act with the world through tools. As you demand more of agents, the stan dard machin ery of tool calling breaks down. We've been invest ing in a tech nique called Code Mode to solve this problem, and it's now a fun da men tal part of OpenCode. All agents work the same way: you provide tools upfront, and they can decide to call one of those tools while pro cess ing your prompt. This upfront reg istry costs context, and it gets worse the more tools you have. We want agents to help with all of our prob lems, so we want to provide them with as many tools as pos si ble without bloat ing context. Imagine booting your com puter and having to run all of your appli ca tions at startup! When ever you need to do some thing, you move your cursor across hun dreds (if not thou sands) of apps to find the one you need. That's how agents feel when you give them too many tools. Not only does it cost context, they lose the ability to choose the best tools for the job.",
+      "trend_score": 49.41,
+      "trend_breakdown": {
+        "freshness": 0.995,
+        "engagement": 0.05,
+        "topic_overlap": 0.0,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "The Great Internet Collapse Occurs in 2028",
+      "url": "https://helix.cc.cd/",
+      "author": "Lularible",
+      "score": 1,
+      "comment_count": 0,
+      "published_at": "2026-12-24T02:07:11+00:00",
+      "summary": "It is a weekend in October 2026. I browsed some forums, scrolled through social media, watched some videos. Opened an e-commerce app and ordered a pillow. Went out to eat and paid by scanning a QR code. Helped a friend fix a login issue on his cloud server. Had voice and video chats with friends far away. Business as usual, no different from two years ago.\n\nBut the AI world is not like this. News about AI is flying everywhereâcracking math problems, multiple safety escapes. Anxiety about AI is flying everywhereâreplacing jobs, extinguishing humanity. Tech giants claim RSI has arrived and slowing down R&D is impossible. Yet for friends who don't care about AI, AI seems like nothing more than a distant rumor. \"There are Trollocs in the North.\" \"...\n\nTalk about the future is often frustratingly vague. To be specific, you have to pick one version and write it down, even knowing it is only one among many possibilities.",
+      "comment_highlights": [],
+      "linked_context": {
+        "resolved_url": "https://helix.cc.cd/",
+        "page_title": "The_Internet_Collapse_Occurs_in_2028_EN",
+        "page_description": null,
+        "page_excerpt": "It is a weekend in October 2026. I browsed some forums, scrolled through social media, watched some videos. Opened an e-commerce app and ordered a pillow. Went out to eat and paid by scanning a QR code. Helped a friend fix a login issue on his cloud server. Had voice and video chats with friends far away. Business as usual, no different from two years ago.\n\nBut the AI world is not like this. News about AI is flying everywhereâcracking math problems, multiple safety escapes. Anxiety about AI is flying everywhereâreplacing jobs, extinguishing humanity. Tech giants claim RSI has arrived and slowing down R&D is impossible. Yet for friends who don't care about AI, AI seems like nothing more than a distant rumor. \"There are Trollocs in the North.\" \"...\n\nTalk about the future is often frustratingly vague. To be specific, you have to pick one version and write it down, even knowing it is only one among many possibilities."
+      },
+      "content_context": "It is a weekend in October 2026. I browsed some forums, scrolled through social media, watched some videos. Opened an e-commerce app and ordered a pillow. Went out to eat and paid by scanning a QR code. Helped a friend fix a login issue on his cloud server. Had voice and video chats with friends far away. Business as usual, no different from two years ago. But the AI world is not like this. News about AI is flying everywhereâcracking math problems, multiple safety escapes. Anxiety about AI is flying everywhereâreplacing jobs, extinguishing humanity. Tech giants claim RSI has arrived and slowing down R&D is impossible. Yet for friends who don't care about AI, AI seems like nothing more than a distant rumor. \"There are Trollocs in the North.\" \"... Talk about the future is often frustratingly vague. To be specific, you have to pick one version and write it down, even knowing it is only one among many possibilities.",
+      "trend_score": 49.08,
+      "trend_breakdown": {
+        "freshness": 0.995,
+        "engagement": 0.05,
+        "topic_overlap": 0.4,
         "source_weight": 0.9,
         "domain_weight": 1.0
       },
@@ -1211,124 +1316,32 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "US judge blocks New York City delivery driver protection law in Amazon, Uber win",
-      "url": "https://www.reuters.com/legal/government/us-judge-blocks-new-york-city-delivery-driver-protection-law-win-amazon-uber-2026-12-22/",
-      "author": "petethomas",
-      "score": 9,
-      "comment_count": 0,
-      "published_at": "2026-12-23T01:33:06+00:00",
-      "summary": null,
-      "comment_highlights": [],
-      "linked_context": {},
-      "content_context": null,
-      "trend_score": 56.49,
-      "trend_breakdown": {
-        "freshness": 0.983,
-        "engagement": 0.166,
-        "topic_overlap": 0.25,
-        "source_weight": 0.9,
-        "domain_weight": 1.14
-      },
-      "domains": [
-        "finance"
-      ]
-    },
-    {
-      "source": "hacker-news",
-      "category": "hacker_news",
-      "title": "Awesomic – AI workspace for your team",
-      "url": "https://github.com/awesomic/awesomic",
-      "author": "mehal",
-      "score": 1,
-      "comment_count": 1,
-      "published_at": "2026-12-23T01:45:03+00:00",
-      "summary": "Agents + Humans = Super Intelligence. Contribute to awesomic/awesomic development by creating an account on GitHub.",
-      "comment_highlights": [
-        "Awesomic (marketplace for designers) launched open source version of their platform, self hosted, helps to organize projects where humans and agents are producing work. I was looking on how to organize my work best and how clearly integrate tasks I can delegate to other people and their AI agents..."
-      ],
-      "linked_context": {
-        "resolved_url": "https://github.com/awesomic/awesomic",
-        "page_title": "GitHub - awesomic/awesomic: Agents + Humans = Super Intelligence",
-        "page_description": "Agents + Humans = Super Intelligence. Contribute to awesomic/awesomic development by creating an account on GitHub.",
-        "page_excerpt": "An open-source AI workspace for you and your team. Turn a brief into landing pages, decks, web apps, code, data analyses, reports, images and video.\n\nSelf-host · Awesomic Cloud · Docs · Report a bug · Contributing · License\n\nDesktop and mobile apps for Awesomic Cloud · the macOS button is for Apple Silicon, Intel Mac here"
-      },
-      "content_context": "Agents + Humans = Super Intelligence. Contribute to awesomic/awesomic development by creating an account on GitHub.\n\nAn open-source AI workspace for you and your team. Turn a brief into landing pages, decks, web apps, code, data analyses, reports, images and video. Self-host · Awesomic Cloud · Docs · Report a bug · Contributing · License Desktop and mobile apps for Awesomic Cloud · the macOS button is for Apple Silicon, Intel Mac here\n\nHN comment: Awesomic (marketplace for designers) launched open source version of their platform, self hosted, helps to organize projects where humans and agents are producing work. I was looking on how to organize my work best and how clearly integrate tasks I can delegate to other people and their AI agents...",
-      "trend_score": 56.04,
-      "trend_breakdown": {
-        "freshness": 0.992,
-        "engagement": 0.09,
-        "topic_overlap": 0.25,
-        "source_weight": 0.9,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "hacker-news",
-      "category": "hacker_news",
-      "title": "Who Will Command the Robot Armies? (2016)",
-      "url": "https://idlewords.com/talks/robot_armies.htm",
-      "author": "diafygi",
+      "title": "Show HN: First Sky – the real sky over where and when you were born",
+      "url": "https://firstsky.siddheshnaik.dev/",
+      "author": "sidnaik26",
       "score": 2,
       "comment_count": 0,
-      "published_at": "2026-12-23T01:46:35+00:00",
-      "summary": "Idle Words > Talks > Who Will Command The Robot Armies? This is the text version of a talk I gave on November 11, 2016, at the Direction conference in Sydney. Who Will Command The Robot Armies? When John Allsopp invited me here, I told him how excited I was discuss a topic that's been heavy on my mind: accountability in automated systems. But then John explained that in order for the economics...\n\nThis is the text version of a talk I gave on November 11, 2016, at the Direction conference in Sydney.\n\nWhen John Allsopp invited me here, I told him how excited I was discuss a topic that's been heavy on my mind: accountability in automated systems. But then John explained that in order for the economics to work, and for it to make sense to fly me to Australia, there needed to actually be an audience.",
-      "comment_highlights": [],
-      "linked_context": {
-        "resolved_url": "https://idlewords.com/talks/robot_armies.htm",
-        "page_title": "Who Will Command The Robot Armies?",
-        "page_description": null,
-        "page_excerpt": "Idle Words > Talks > Who Will Command The Robot Armies? This is the text version of a talk I gave on November 11, 2016, at the Direction conference in Sydney. Who Will Command The Robot Armies? When John Allsopp invited me here, I told him how excited I was discuss a topic that's been heavy on my mind: accountability in automated systems. But then John explained that in order for the economics...\n\nThis is the text version of a talk I gave on November 11, 2016, at the Direction conference in Sydney.\n\nWhen John Allsopp invited me here, I told him how excited I was discuss a topic that's been heavy on my mind: accountability in automated systems. But then John explained that in order for the economics to work, and for it to make sense to fly me to Australia, there needed to actually be an audience."
-      },
-      "content_context": "Idle Words > Talks > Who Will Command The Robot Armies? This is the text version of a talk I gave on November 11, 2016, at the Direction conference in Sydney. Who Will Command The Robot Armies? When John Allsopp invited me here, I told him how excited I was discuss a topic that's been heavy on my mind: accountability in automated systems. But then John explained that in order for the economics... This is the text version of a talk I gave on November 11, 2016, at the Direction conference in Sydney. When John Allsopp invited me here, I told him how excited I was discuss a topic that's been heavy on my mind: accountability in automated systems. But then John explained that in order for the economics to work, and for it to make sense to fly me to Australia, there needed to actually be an audience.",
-      "trend_score": 54.63,
+      "published_at": "2026-12-24T02:10:42+00:00",
+      "summary": "[dead]",
+      "comment_highlights": [
+        "[dead]"
+      ],
+      "linked_context": {},
+      "content_context": "HN comment: [dead]",
+      "trend_score": 48.91,
       "trend_breakdown": {
-        "freshness": 0.993,
-        "engagement": 0.079,
-        "topic_overlap": 0.2,
+        "freshness": 0.997,
+        "engagement": 0.08,
+        "topic_overlap": 0.333,
         "source_weight": 0.9,
-        "domain_weight": 1.18
+        "domain_weight": 1.0
       },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "hacker-news",
-      "category": "hacker_news",
-      "title": "Bum A Reel – watch brainrot through your MacBook notch",
-      "url": "https://github.com/ibizabroker/bum-a-reel",
-      "author": "makizuto",
-      "score": 1,
-      "comment_count": 0,
-      "published_at": "2026-12-23T01:45:37+00:00",
-      "summary": "can i bum a reel bro? Contribute to ibizabroker/bum-a-reel development by creating an account on GitHub.",
-      "comment_highlights": [],
-      "linked_context": {
-        "resolved_url": "https://github.com/ibizabroker/bum-a-reel",
-        "page_title": "GitHub - ibizabroker/bum-a-reel: can i bum a reel bro?",
-        "page_description": "can i bum a reel bro? Contribute to ibizabroker/bum-a-reel development by creating an account on GitHub.",
-        "page_excerpt": "Instagram Reels, TikTok and YouTube Shorts in a panel that drops out of the MacBook notch. Press ⌃⌥R to open it.\n\nBum a Reel is a macOS menu bar app that plays Instagram Reels, TikTok and YouTube Shorts in a black panel growing out of the MacBook notch. Try a demo on the website .\n\nOr download the latest BumAReel-<version>.dmg from the Releases page , open it and drag Bum a Reel to Applications."
-      },
-      "content_context": "can i bum a reel bro? Contribute to ibizabroker/bum-a-reel development by creating an account on GitHub.\n\nInstagram Reels, TikTok and YouTube Shorts in a panel that drops out of the MacBook notch. Press ⌃⌥R to open it. Bum a Reel is a macOS menu bar app that plays Instagram Reels, TikTok and YouTube Shorts in a black panel growing out of the MacBook notch. Try a demo on the website . Or download the latest BumAReel-<version>.dmg from the Releases page , open it and drag Bum a Reel to Applications.",
-      "trend_score": 54.58,
-      "trend_breakdown": {
-        "freshness": 0.992,
-        "engagement": 0.05,
-        "topic_overlap": 0.25,
-        "source_weight": 0.9,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
+      "domains": []
     }
   ],
   "notes": [
     "Reddit fetch failed: all subreddit fetches failed: r/technology: 403 Client Error: Blocked for url: https://api.reddit.com/r/technology/hot?limit=20&raw_json=1; r/worldnews: 403 Client Error: Blocked for url: https://api.reddit.com/r/worldnews/hot?limit=20&raw_json=1; r/artificial: 403 Client Error: Blocked for url: https://api.reddit.com/r/artificial/hot?limit=20&raw_json=1",
-    "AI summary failed: hotspot:google/skills: Error code: 401 - Token is invalid.; hotspot:NVIDIA/NOCA: Error code: 401 - Token is invalid.; hotspot:google/GNM: Error code: 401 - Token is invalid.; hotspot:NVIDIA/garak: Error code: 401 - Token is invalid.; hotspot:sickn33/agentic-awesome-skills: Error code: 401 - Token is invalid.; hotspot:google-research/harness2: Error code: 401 - Token is invalid.; hotspot:HKUDS/Vibe-Trading: Error code: 401 - Token is invalid.; hotspot:deepseek-ai/3FS: Error code: 401 - Token is invalid.; source_briefs: Error code: 401 - Token is invalid. (model=deepseek-ai/DeepSeek-V3.2, base_url=https://api.siliconflow.cn/v1)"
+    "AI summary failed: hotspot:n8n-io/n8n: Error code: 401 - Token is invalid.; hotspot:vllm-project/vllm: Error code: 401 - Token is invalid.; hotspot:golang/go: Error code: 401 - Token is invalid.; hotspot:electron/electron: Error code: 401 - Token is invalid.; hotspot:apache/kafka: Error code: 401 - Token is invalid.; hotspot:sveltejs/svelte: Error code: 401 - Token is invalid.; hotspot:pydantic/pydantic: Error code: 401 - Token is invalid.; hotspot:mlflow/mlflow: Error code: 401 - Token is invalid.; source_briefs: Error code: 401 - Token is invalid. (model=deepseek-ai/DeepSeek-V3.2, base_url=https://api.siliconflow.cn/v1)"
   ],
   "summary": null
 }
