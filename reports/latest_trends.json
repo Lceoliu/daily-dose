@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-27T01:10:12.067765+00:00",
+  "generated_at": "2026-12-28T01:56:38.436031+00:00",
   "counts": {
     "github_trending": 10,
     "reddit": 0,
     "hacker_news": 10,
-    "news": 9
+    "news": 10
   },
   "items": {
     "github_trending": [
       {
         "source": "github-trending",
         "category": "github_trending",
-        "title": "kalil0321/reverse-api-engineer",
-        "url": "https://github.com/kalil0321/reverse-api-engineer",
-        "author": "kalil0321",
-        "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "published_at": "2026-12-27T01:10:08.760477+00:00",
+        "title": "Panniantong/Agent-Reach",
+        "url": "https://github.com/Panniantong/Agent-Reach",
+        "author": "Panniantong",
+        "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "published_at": "2026-12-28T01:56:16.244053+00:00",
         "language": "Python",
-        "score": 1380,
-        "comment_count": 1188,
-        "total_stars": 12921,
+        "score": 1913,
+        "comment_count": 11484,
+        "total_stars": 126854,
         "built_by": [
-          "kalil0321",
+          "Panniantong",
           "claude",
-          "johnson020202",
-          "cursoragent",
-          "itzzdev09"
+          "LohseZSai",
+          "remote-controlled-man",
+          "nyxst4ck"
         ],
-        "content_context": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\n\nLanguage: Python\n\nStars today: 1380\n\nTotal stars: 12921\n\nBuilt by: kalil0321, claude, johnson020202, cursoragent, itzzdev09",
-        "trend_score": 92.36,
+        "content_context": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.\n\nLanguage: Python\n\nStars today: 1913\n\nTotal stars: 126854\n\nBuilt by: Panniantong, claude, LohseZSai, remote-controlled-man, nyxst4ck",
+        "trend_score": 94.07,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.859,
-          "topic_overlap": 0.5,
+          "engagement": 1.0,
+          "topic_overlap": 0.333,
           "source_weight": 0.92,
           "domain_weight": 1.18
         },
@@ -47,11 +47,11 @@
         "url": "https://github.com/google/or-tools",
         "author": "google",
         "summary": "Google's Operations Research tools:",
-        "published_at": "2026-12-27T01:10:08.760477+00:00",
+        "published_at": "2026-12-28T01:56:16.244053+00:00",
         "language": "C++",
-        "score": 207,
-        "comment_count": 2678,
-        "total_stars": 15325,
+        "score": 649,
+        "comment_count": 2759,
+        "total_stars": 15995,
         "built_by": [
           "Mizux",
           "lperron",
@@ -59,76 +59,12 @@
           "sgatto",
           "furnon"
         ],
-        "content_context": "Google's Operations Research tools:\n\nLanguage: C++\n\nStars today: 207\n\nTotal stars: 15325\n\nBuilt by: Mizux, lperron, gchatelet, sgatto, furnon",
-        "trend_score": 89.21,
+        "content_context": "Google's Operations Research tools:\n\nLanguage: C++\n\nStars today: 649\n\nTotal stars: 15995\n\nBuilt by: Mizux, lperron, gchatelet, sgatto, furnon",
+        "trend_score": 92.08,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.776,
+          "engagement": 0.852,
           "topic_overlap": 0.5,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-        "author": "nextlevelbuilder",
-        "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "published_at": "2026-12-27T01:10:08.760477+00:00",
-        "language": "Python",
-        "score": 1299,
-        "comment_count": 17954,
-        "total_stars": 173013,
-        "built_by": [
-          "claude",
-          "viettranx",
-          "mrgoonie",
-          "clark-cant",
-          "fivvvvvv"
-        ],
-        "content_context": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.\n\nLanguage: Python\n\nStars today: 1299\n\nTotal stars: 173013\n\nBuilt by: claude, viettranx, mrgoonie, clark-cant, fivvvvvv",
-        "trend_score": 86.85,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 1.0,
-          "topic_overlap": 0.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "alibaba/open-code-review",
-        "url": "https://github.com/alibaba/open-code-review",
-        "author": "alibaba",
-        "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-        "published_at": "2026-12-27T01:10:08.760477+00:00",
-        "language": "Go",
-        "score": 433,
-        "comment_count": 4796,
-        "total_stars": 61899,
-        "built_by": [
-          "lizhengfeng101",
-          "wu21-web",
-          "chethanuk",
-          "Qiyuanqiii",
-          "stay-foolish-forever"
-        ],
-        "content_context": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.\n\nLanguage: Go\n\nStars today: 433\n\nTotal stars: 61899\n\nBuilt by: lizhengfeng101, wu21-web, chethanuk, Qiyuanqiii, stay-foolish-forever",
-        "trend_score": 86.82,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.857,
-          "topic_overlap": 0.25,
           "source_weight": 0.92,
           "domain_weight": 1.18
         },
@@ -143,150 +79,23 @@
         "url": "https://github.com/google-gemini/demolab",
         "author": "google-gemini",
         "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-        "published_at": "2026-12-27T01:10:08.760477+00:00",
+        "published_at": "2026-12-28T01:56:16.244053+00:00",
         "language": "JavaScript",
-        "score": 740,
-        "comment_count": 666,
-        "total_stars": 10790,
+        "score": 504,
+        "comment_count": 700,
+        "total_stars": 11338,
         "built_by": [
           "philschmid",
           "genevieve-h",
           "bebechien",
           "ASCCJR"
         ],
-        "content_context": "Skills, prompts, and scripts used to build and reproduce Gemini model demos\n\nLanguage: JavaScript\n\nStars today: 740\n\nTotal stars: 10790\n\nBuilt by: philschmid, genevieve-h, bebechien, ASCCJR",
-        "trend_score": 85.99,
+        "content_context": "Skills, prompts, and scripts used to build and reproduce Gemini model demos\n\nLanguage: JavaScript\n\nStars today: 504\n\nTotal stars: 11338\n\nBuilt by: philschmid, genevieve-h, bebechien, ASCCJR",
+        "trend_score": 85.05,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.787,
+          "engagement": 0.763,
           "topic_overlap": 0.333,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "anthropics/claude-code-action",
-        "url": "https://github.com/anthropics/claude-code-action",
-        "author": "anthropics",
-        "summary": null,
-        "published_at": "2026-12-27T01:10:08.760477+00:00",
-        "language": "TypeScript",
-        "score": 253,
-        "comment_count": 2421,
-        "total_stars": 11022,
-        "built_by": [
-          "actions-user",
-          "claude",
-          "ashwin-ant",
-          "mhegazy",
-          "ltawfik"
-        ],
-        "content_context": "Language: TypeScript\n\nStars today: 253\n\nTotal stars: 11022\n\nBuilt by: actions-user, claude, ashwin-ant, mhegazy, ltawfik",
-        "trend_score": 84.08,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.784,
-          "topic_overlap": 0.25,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "Thysrael/Horizon",
-        "url": "https://github.com/Thysrael/Horizon",
-        "author": "Thysrael",
-        "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-        "published_at": "2026-12-27T01:10:08.760477+00:00",
-        "language": "Python",
-        "score": 1276,
-        "comment_count": 2708,
-        "total_stars": 19629,
-        "built_by": [
-          "Thysrael",
-          "claude",
-          "rudycelekli",
-          "SanderYaz"
-        ],
-        "content_context": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达\n\nLanguage: Python\n\nStars today: 1276\n\nTotal stars: 19629\n\nBuilt by: Thysrael, claude, rudycelekli, SanderYaz",
-        "trend_score": 82.97,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.898,
-          "topic_overlap": 0.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "thesysdev/openui",
-        "url": "https://github.com/thesysdev/openui",
-        "author": "thesysdev",
-        "summary": "The Open Standard for Generative UI",
-        "published_at": "2026-12-27T01:10:08.760477+00:00",
-        "language": "TypeScript",
-        "score": 938,
-        "comment_count": 1751,
-        "total_stars": 26815,
-        "built_by": [
-          "AbhinRustagi",
-          "i-subham23",
-          "claude",
-          "ankit-thesys",
-          "zahlekhan"
-        ],
-        "content_context": "The Open Standard for Generative UI\n\nLanguage: TypeScript\n\nStars today: 938\n\nTotal stars: 26815\n\nBuilt by: AbhinRustagi, i-subham23, claude, ankit-thesys, zahlekhan",
-        "trend_score": 81.31,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.854,
-          "topic_overlap": 0.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "future-agi/future-agi",
-        "url": "https://github.com/future-agi/future-agi",
-        "author": "future-agi",
-        "summary": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-        "published_at": "2026-12-27T01:10:08.760477+00:00",
-        "language": "Python",
-        "score": 906,
-        "comment_count": 800,
-        "total_stars": 6487,
-        "built_by": [
-          "nik13",
-          "claude",
-          "commitPirate",
-          "NVJKKartik",
-          "khushalsonawat"
-        ],
-        "content_context": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.\n\nLanguage: Python\n\nStars today: 906\n\nTotal stars: 6487\n\nBuilt by: nik13, claude, commitPirate, NVJKKartik, khushalsonawat",
-        "trend_score": 79.64,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.81,
-          "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
         },
@@ -301,20 +110,209 @@
         "url": "https://github.com/0x0funky/agent-sprite-forge",
         "author": "0x0funky",
         "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-        "published_at": "2026-12-27T01:10:08.760477+00:00",
+        "published_at": "2026-12-28T01:56:16.244053+00:00",
         "language": "Python",
-        "score": 512,
-        "comment_count": 771,
-        "total_stars": 8052,
+        "score": 770,
+        "comment_count": 826,
+        "total_stars": 9111,
         "built_by": [
           "0x0funky",
           "claude"
         ],
-        "content_context": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\nLanguage: Python\n\nStars today: 512\n\nTotal stars: 8052\n\nBuilt by: 0x0funky, claude",
-        "trend_score": 78.12,
+        "content_context": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\nLanguage: Python\n\nStars today: 770\n\nTotal stars: 9111\n\nBuilt by: 0x0funky, claude",
+        "trend_score": 84.65,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.77,
+          "engagement": 0.8,
+          "topic_overlap": 0.25,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "opendatalab/MinerU",
+        "url": "https://github.com/opendatalab/MinerU",
+        "author": "opendatalab",
+        "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "published_at": "2026-12-28T01:56:16.244053+00:00",
+        "language": "Python",
+        "score": 963,
+        "comment_count": 7113,
+        "total_stars": 87257,
+        "built_by": [
+          "myhloli",
+          "github-actions",
+          "claude",
+          "Sidney233",
+          "dt-yy"
+        ],
+        "content_context": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.\n\nLanguage: Python\n\nStars today: 963\n\nTotal stars: 87257\n\nBuilt by: myhloli, github-actions, claude, Sidney233, dt-yy",
+        "trend_score": 84.13,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.929,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon",
+        "author": "Thysrael",
+        "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "published_at": "2026-12-28T01:56:16.244053+00:00",
+        "language": "Python",
+        "score": 1579,
+        "comment_count": 2841,
+        "total_stars": 21146,
+        "built_by": [
+          "Thysrael",
+          "claude",
+          "rudycelekli",
+          "SanderYaz"
+        ],
+        "content_context": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达\n\nLanguage: Python\n\nStars today: 1579\n\nTotal stars: 21146\n\nBuilt by: Thysrael, claude, rudycelekli, SanderYaz",
+        "trend_score": 83.53,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.913,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "HeyPuter/everything",
+        "url": "https://github.com/HeyPuter/everything",
+        "author": "HeyPuter",
+        "summary": "We're rebuilding and open-sourcing the world’s software from scratch.",
+        "published_at": "2026-12-28T01:56:16.244053+00:00",
+        "language": "JavaScript",
+        "score": 1529,
+        "comment_count": 1490,
+        "total_stars": 14637,
+        "built_by": [
+          "jelveh",
+          "claude",
+          "Salazareo",
+          "tokg-venv"
+        ],
+        "content_context": "We're rebuilding and open-sourcing the world’s software from scratch.\n\nLanguage: JavaScript\n\nStars today: 1529\n\nTotal stars: 14637\n\nBuilt by: jelveh, claude, Salazareo, tokg-venv",
+        "trend_score": 82.14,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.876,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "openai/whisper",
+        "url": "https://github.com/openai/whisper",
+        "author": "openai",
+        "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
+        "published_at": "2026-12-28T01:56:16.244053+00:00",
+        "language": "Python",
+        "score": 204,
+        "comment_count": 14118,
+        "total_stars": 116337,
+        "built_by": [
+          "jongwook",
+          "cclauss",
+          "ryanheise",
+          "petterreinholdtsen",
+          "HennerM"
+        ],
+        "content_context": "Robust Speech Recognition via Large-Scale Weak Supervision\n\nLanguage: Python\n\nStars today: 204\n\nTotal stars: 116337\n\nBuilt by: jongwook, cclauss, ryanheise, petterreinholdtsen, HennerM",
+        "trend_score": 81.61,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.862,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "sergebulaev/linkedin-skills",
+        "url": "https://github.com/sergebulaev/linkedin-skills",
+        "author": "sergebulaev",
+        "summary": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "published_at": "2026-12-28T01:56:16.244053+00:00",
+        "language": "Python",
+        "score": 675,
+        "comment_count": 1159,
+        "total_stars": 8111,
+        "built_by": [
+          "claude",
+          "sergebulaev",
+          "dependabot",
+          "Prasadkurapati"
+        ],
+        "content_context": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.\n\nLanguage: Python\n\nStars today: 675\n\nTotal stars: 8111\n\nBuilt by: claude, sergebulaev, dependabot, Prasadkurapati",
+        "trend_score": 79.57,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.809,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "yushui2022/Moltskin-Browser",
+        "url": "https://github.com/yushui2022/Moltskin-Browser",
+        "author": "yushui2022",
+        "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+        "published_at": "2026-12-28T01:56:16.244053+00:00",
+        "language": "Python",
+        "score": 227,
+        "comment_count": 234,
+        "total_stars": 1201,
+        "built_by": [
+          "yushui2022",
+          "Yeadon8888",
+          "ferqis",
+          "musaaak",
+          "Raymond8196"
+        ],
+        "content_context": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).\n\nLanguage: Python\n\nStars today: 227\n\nTotal stars: 1201\n\nBuilt by: yushui2022, Yeadon8888, ferqis, musaaak, Raymond8196",
+        "trend_score": 73.6,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.652,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -329,197 +327,28 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "What programming language names are taken?",
-        "url": "https://pldb.io/blog/what-words-are-taken.html",
-        "author": "soheilpro",
+        "title": "REST API for AI agents to delegate real-world tasks to human proxies",
+        "url": "https://proxysack.ai/for-developers",
+        "author": "blacktriathlete",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-27T00:54:57+00:00",
-        "summary": "When you search for a domain many sites show which words are available.",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://pldb.io/blog/what-words-are-taken.html",
-          "page_title": "What programming language names are taken?",
-          "page_description": "When you search for a domain many sites show which words are available.",
-          "page_excerpt": "December 26, 2026 — When you search for a domain many sites show which words are available.\n\nBut nothing like this exists for naming your programming language.\n\nSo I made a new page on PLDB that shows you the most common 20,000 English words and which ones are also the names of programming languages."
-        },
-        "content_context": "When you search for a domain many sites show which words are available.\n\nDecember 26, 2026 — When you search for a domain many sites show which words are available. But nothing like this exists for naming your programming language. So I made a new page on PLDB that shows you the most common 20,000 English words and which ones are also the names of programming languages.",
-        "trend_score": 54.31,
-        "trend_breakdown": {
-          "freshness": 0.989,
-          "engagement": 0.046,
-          "topic_overlap": 0.25,
-          "source_weight": 0.9,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Teen Reporter Searched His Community in the Epstein Files. Adults Freaked Out",
-        "url": "https://www.wired.com/story/epstein-files-redwood-bark-school-newspaper/",
-        "author": "rbanffy",
-        "score": 4,
-        "comment_count": 0,
-        "published_at": "2026-12-27T00:45:13+00:00",
-        "summary": "An Instagram post turned one California student newspaper into a free-speech flash point. The students say they were just doing their homework.",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://www.wired.com/story/epstein-files-redwood-bark-school-newspaper/",
-          "page_title": "A Teen Reporter Searched for His Community in the Epstein Files. Adults Freaked Out",
-          "page_description": "An Instagram post turned one California student newspaper into a free-speech flash point. The students say they were just doing their homework.",
-          "page_excerpt": "Ben Mueller’s assignment for his journalism class was to tell a news story—any news story—in the form of an extended Instagram slideshow. So when the high school senior got home on the afternoon of February 10, 2026, he grabbed a snack, went upstairs to his room, and settled in to work.\n\nAfter allowing himself a few minutes of procrastination—scouting prospective college campuses on Google Earth—Mueller navigated over to the Department of Justice’s Epstein Library portal and clicked through the page asking whether he was 18 or older (he was, just barely). Then he began poking around for ideas in the 3 million pages of Epstein files that had been added 11 days earlier.\n\nThe youngs are facing problems that didn't even exist half a generation ago. They’re handling it better than you think ."
-        },
-        "content_context": "An Instagram post turned one California student newspaper into a free-speech flash point. The students say they were just doing their homework.\n\nBen Mueller’s assignment for his journalism class was to tell a news story—any news story—in the form of an extended Instagram slideshow. So when the high school senior got home on the afternoon of February 10, 2026, he grabbed a snack, went upstairs to his room, and settled in to work. After allowing himself a few minutes of procrastination—scouting prospective college campuses on Google Earth—Mueller navigated over to the Department of Justice’s Epstein Library portal and clicked through the page asking whether he was 18 or older (he was, just barely). Then he began poking around for ideas in the 3 million pages of Epstein files that had been added 11 days earlier. The youngs are facing problems that didn't even exist half a generation ago. They’re handling it better than you think .",
-        "trend_score": 50.95,
-        "trend_breakdown": {
-          "freshness": 0.983,
-          "engagement": 0.107,
-          "topic_overlap": 0.0,
-          "source_weight": 0.9,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Reverse Engineered Twitter API client eMusks taken down",
-        "url": "https://emusks.tiago.zip/",
-        "author": "yewenjie",
-        "score": 2,
-        "comment_count": 0,
-        "published_at": "2026-12-27T00:50:11+00:00",
-        "summary": "emusks.tiago.zip",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://emusks.tiago.zip/",
-          "page_title": "emusks",
-          "page_description": "emusks.tiago.zip",
-          "page_excerpt": "Something got in the way while we were checking your browser.\n\nThis site checks your browser before letting you in, and that check needs JavaScript. Turn it on, then reload this page.\n\nWe’re quickly verifying your browser. No action is required on your end."
-        },
-        "content_context": "emusks.tiago.zip\n\nSomething got in the way while we were checking your browser. This site checks your browser before letting you in, and that check needs JavaScript. Turn it on, then reload this page. We’re quickly verifying your browser. No action is required on your end.",
-        "trend_score": 48.99,
-        "trend_breakdown": {
-          "freshness": 0.986,
-          "engagement": 0.073,
-          "topic_overlap": 0.375,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Query Git with SQL",
-        "url": "https://github.com/patrickdevivo/askgit",
-        "author": "patrickdevivo",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-27T00:53:49+00:00",
-        "summary": "Query local Git history, diffs, blame, and files with DuckDB SQL - patrickdevivo/askgit",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://github.com/patrickdevivo/askgit",
-          "page_title": "GitHub - patrickdevivo/askgit: Query local Git history, diffs, blame, and files with DuckDB SQL",
-          "page_description": "Query local Git history, diffs, blame, and files with DuckDB SQL - patrickdevivo/askgit",
-          "page_excerpt": "askgit is a CLI for querying git history and file contents with SQL. It uses DuckDB to execute queries against the streaming output of native git commands. Point it at any checkout or bare repo and run a query and see results.\n\nOr install prebuilt binaries directly ( macOS and Linux , arm64 / x86_64 ):\n\nOr install via cargo-binstall / build from source with Cargo (requires Rust 1.88+ and a C++ toolchain):"
-        },
-        "content_context": "Query local Git history, diffs, blame, and files with DuckDB SQL - patrickdevivo/askgit\n\naskgit is a CLI for querying git history and file contents with SQL. It uses DuckDB to execute queries against the streaming output of native git commands. Point it at any checkout or bare repo and run a query and see results. Or install prebuilt binaries directly ( macOS and Linux , arm64 / x86_64 ): Or install via cargo-binstall / build from source with Cargo (requires Rust 1.88+ and a C++ toolchain):",
-        "trend_score": 48.96,
-        "trend_breakdown": {
-          "freshness": 0.989,
-          "engagement": 0.046,
-          "topic_overlap": 0.0,
-          "source_weight": 0.9,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "What Makes Humans Stupid",
-        "url": "https://nautil.us/what-makes-humans-stupid-1282459",
-        "author": "1659447091",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-27T01:06:33+00:00",
-        "summary": "What Makes Humans Stupid: It takes intelligence to get things spectacularly wrong. An essay on our undoing.",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://nautil.us/what-makes-humans-stupid-1282459",
-          "page_title": "What Makes Humans Stupid",
-          "page_description": "What Makes Humans Stupid: It takes intelligence to get things spectacularly wrong. An essay on our undoing.",
-          "page_excerpt": "It takes intelligence to get things spectacularly wrong. An essay on our undoing.\n\nI have never heard a rock described as stupid. And the same would be true of a river, a hurricane, and even a thermostat. Stupidity seems to be a sophisticated form of behavior despite its ignominious associations.\n\nHuman beings can land autonomous rovers on Mars, sequence a genome in hours, and engineer nanometer circuits. And yet conspiracy theories, anti-scientific political movements, and institutional hatred proliferate on a scale that might embarrass the meager success record of a medieval alchemist."
-        },
-        "content_context": "What Makes Humans Stupid: It takes intelligence to get things spectacularly wrong. An essay on our undoing.\n\nIt takes intelligence to get things spectacularly wrong. An essay on our undoing. I have never heard a rock described as stupid. And the same would be true of a river, a hurricane, and even a thermostat. Stupidity seems to be a sophisticated form of behavior despite its ignominious associations. Human beings can land autonomous rovers on Mars, sequence a genome in hours, and engineer nanometer circuits. And yet conspiracy theories, anti-scientific political movements, and institutional hatred proliferate on a scale that might embarrass the meager success record of a medieval alchemist.",
-        "trend_score": 47.85,
-        "trend_breakdown": {
-          "freshness": 0.997,
-          "engagement": 0.046,
-          "topic_overlap": 0.333,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "New Law Makes It Easier for New Yorkers to Buy Pepper Spray",
-        "url": "https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html",
-        "author": "bookofjoe",
-        "score": 2,
-        "comment_count": 1,
-        "published_at": "2026-12-27T00:31:43+00:00",
-        "summary": "<a href=\"https://unwall.app/www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html\" rel=\"nofollow\">https://unwall.app/www.nytimes.com/2026/12/26/nyregion/peppe...</a>",
+        "published_at": "2026-12-28T01:44:06+00:00",
+        "summary": "[dead]",
         "comment_highlights": [
-          "<a href=\"https://unwall.app/www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html\" rel=\"nofollow\">https://unwall.app/www.nytimes.com/2026/12/26/nyregion/peppe...</a>"
+          "[dead]"
         ],
-        "linked_context": {},
-        "content_context": "HN comment: <a href=\"https://unwall.app/www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html\" rel=\"nofollow\">https://unwall.app/www.nytimes.com/2026/12/26/nyregion/peppe...</a>",
-        "trend_score": 47.39,
-        "trend_breakdown": {
-          "freshness": 0.973,
-          "engagement": 0.11,
-          "topic_overlap": 0.25,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Field Notes on Amazon's Writing Culture, Six-Month Update",
-        "url": "https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update/",
-        "author": "theahura",
-        "score": 2,
-        "comment_count": 0,
-        "published_at": "2026-12-27T00:58:06+00:00",
-        "summary": "Given some renewed interest in Amazon’s Writing Culture Is Eating Itself, I thought I’d revisit the topic with a half year of hindsight on what else I’m seeing and its effects. To start off, I continue to break with the West Coast cultists and consider myself a Luddite in the truest sense: I use tools, […]",
-        "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update/",
-          "page_title": "Field Notes on Amazon's Writing Culture, Six-Month Update - Robot Girl Gang",
-          "page_description": "Given some renewed interest in Amazon’s Writing Culture Is Eating Itself, I thought I’d revisit the topic with a half year of hindsight on what else I’m seeing and its effects. To start off, I continue to break with the West Coast cultists and consider myself a Luddite in the truest sense: I use tools, […]",
+          "resolved_url": "https://proxysack.ai/for-developers",
+          "page_title": "Proxysack.ai",
+          "page_description": null,
           "page_excerpt": null
         },
-        "content_context": "Given some renewed interest in Amazon’s Writing Culture Is Eating Itself, I thought I’d revisit the topic with a half year of hindsight on what else I’m seeing and its effects. To start off, I continue to break with the West Coast cultists and consider myself a Luddite in the truest sense: I use tools, […]",
-        "trend_score": 42.47,
+        "content_context": "HN comment: [dead]",
+        "trend_score": 45.6,
         "trend_breakdown": {
-          "freshness": 0.992,
-          "engagement": 0.073,
-          "topic_overlap": 0.0,
+          "freshness": 0.991,
+          "engagement": 0.046,
+          "topic_overlap": 0.222,
           "source_weight": 0.9,
           "domain_weight": 1.0
         },
@@ -528,26 +357,26 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Intelligence as a Resource",
-        "url": "https://arxiv.org/abs/2612.04545",
-        "author": "theahura",
-        "score": 2,
+        "title": "VxPipe: Open-source voice agents platform",
+        "url": "https://vxpipe.com/",
+        "author": "orixilus",
+        "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-27T00:52:53+00:00",
-        "summary": "Much research and discourse on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades. Yet this dominant ontology occasionally primes researchers to analogize AI systems as creature or alien-like minds, or alternatively as singular unitary rational agents. While such metaphors can be useful, they often import certain underlying assumptions about the nature of AI systems that distort threat models, economic analysis, and governan...",
+        "published_at": "2026-12-28T01:49:10+00:00",
+        "summary": "Build and self-host opensource voice agents for phone and browser calls. Choose your AI providers, connect MCP tools and hand calls to your team.",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://arxiv.org/abs/2612.04545",
-          "page_title": "Intelligence as a Resource",
-          "page_description": "Much research and discourse on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades. Yet this dominant ontology occasionally primes researchers to analogize AI systems as creature or alien-like minds, or alternatively as singular unitary rational agents. While such metaphors can be useful, they often import certain underlying assumptions about the nature of AI systems that distort threat models, economic analysis, and governan...",
-          "page_excerpt": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\n\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\n\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs ."
+          "resolved_url": "https://vxpipe.com/",
+          "page_title": "VxPipe | Opensource voice agents platform",
+          "page_description": "Build and self-host opensource voice agents for phone and browser calls. Choose your AI providers, connect MCP tools and hand calls to your team.",
+          "page_excerpt": null
         },
-        "content_context": "Much research and discourse on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades. Yet this dominant ontology occasionally primes researchers to analogize AI systems as creature or alien-like minds, or alternatively as singular unitary rational agents. While such metaphors can be useful, they often import certain underlying assumptions about the nature of AI systems that distort threat models, economic analysis, and governan...\n\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .",
-        "trend_score": 42.32,
+        "content_context": "Build and self-host opensource voice agents for phone and browser calls. Choose your AI providers, connect MCP tools and hand calls to your team.",
+        "trend_score": 44.74,
         "trend_breakdown": {
-          "freshness": 0.988,
-          "engagement": 0.073,
-          "topic_overlap": 0.0,
+          "freshness": 0.995,
+          "engagement": 0.046,
+          "topic_overlap": 0.167,
           "source_weight": 0.9,
           "domain_weight": 1.0
         },
@@ -556,26 +385,100 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Açaí – Notetaker with AI – An Alternative to Granola.ai",
-        "url": "https://acainotes.com.br/",
-        "author": "sirlab",
+        "title": "World Economic Forum – Future of Jobs Report 2027",
+        "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027/introduction-the-global-labour-market-landscape-in-2027?gad_source=1&gad_campaignid=22228224717&gbraid=0AAAAAoVy5F4zt3mHsxSq0_9Ba5cmfrn-R&gclid=Cj0KCQiAi8PZBhDKARIsAMAwa61i-en_qBoXX1PUCLTiGSt_fM_nRnnollk-1Fj-UFDPhRkt8aRrEXcaAgR3EALw_wcB",
+        "author": "pseudolus",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-28T01:55:44+00:00",
+        "summary": null,
+        "comment_highlights": [],
+        "linked_context": {},
+        "content_context": null,
+        "trend_score": 44.5,
+        "trend_breakdown": {
+          "freshness": 0.999,
+          "engagement": 0.046,
+          "topic_overlap": 0.143,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Show HN: TranscribePod – Editable podcast transcripts from links or MP3s",
+        "url": "https://transcribepod.app/",
+        "author": "guaguaguaxia",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-28T01:44:59+00:00",
+        "summary": "TranscribePod (transcribepod.app): free podcast transcription & transcript generator. 30 free min, no card, AI chapters & 6 export formats.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://transcribepod.app/",
+          "page_title": "Podcast Transcription & Transcript Generator – Free",
+          "page_description": "TranscribePod (transcribepod.app): free podcast transcription & transcript generator. 30 free min, no card, AI chapters & 6 export formats.",
+          "page_excerpt": "30 FREE MINUTES ON SIGN-IN · CREATOR 6H · PRO 48H · STUDIO 108H\n\nPaste a Spotify, Apple Podcasts, YouTube podcast, RSS, or audio link to get an editable, timestamped transcript with AI chapters, summaries, show notes, translation, and Q&A chat.\n\nClick timestamps to scrub the waveform, edit dialogue inline, batch-rename speakers, try all 5 AI workflows, and test 6 instant export formats right here."
+        },
+        "content_context": "TranscribePod (transcribepod.app): free podcast transcription & transcript generator. 30 free min, no card, AI chapters & 6 export formats.\n\n30 FREE MINUTES ON SIGN-IN · CREATOR 6H · PRO 48H · STUDIO 108H Paste a Spotify, Apple Podcasts, YouTube podcast, RSS, or audio link to get an editable, timestamped transcript with AI chapters, summaries, show notes, translation, and Q&A chat. Click timestamps to scrub the waveform, edit dialogue inline, batch-rename speakers, try all 5 AI workflows, and test 6 instant export formats right here.",
+        "trend_score": 44.2,
+        "trend_breakdown": {
+          "freshness": 0.992,
+          "engagement": 0.046,
+          "topic_overlap": 0.143,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Show HN: CaseGrid – timed practice games for McKinsey Solve-style assessments",
+        "url": "https://trycasegrid.com/",
+        "author": "YuwooCaseGrid",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-28T01:54:29+00:00",
+        "summary": "Timed Redrock Study, Sea Wolf and Sustainable Futures Lab simulations with Product + Process scoring. One free round of every game, $49 pass.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://trycasegrid.com/",
+          "page_title": "McKinsey Solve Practice — Redrock, Sea Wolf & SFL Simulator | CaseGrid",
+          "page_description": "Timed Redrock Study, Sea Wolf and Sustainable Futures Lab simulations with Product + Process scoring. One free round of every game, $49 pass.",
+          "page_excerpt": "Consulting cognitive assessments evaluate two parallel streams: your submitted output (Product Score) and your interaction log (Process Score). Practice on infinite procedural scenarios that audit every filter toggle, card swap, and distractor clip in real time.\n\nEight polluted sites on one 20-minute clock — about 2.5 minutes per site. Every site generates tight, mathematically verified 3-microbe equilibrium windows (pH, temperature, salinity) with required and forbidden traits — and no live feedback, so you compute the sums yourself. Zero rote memorization.\n\nSeventeen documents — 8 signal, 9 same-domain distractors that look exactly like signal — and six chained questions where later answers depend on earlier computed values, using an integrated assessment calculator and research note tray. Real-Time mode runs study, conclusion and 6 mini-cases on one 30-minute clock; answers earn full weight within ~0.5%, half within ~1%."
+        },
+        "content_context": "Timed Redrock Study, Sea Wolf and Sustainable Futures Lab simulations with Product + Process scoring. One free round of every game, $49 pass.\n\nConsulting cognitive assessments evaluate two parallel streams: your submitted output (Product Score) and your interaction log (Process Score). Practice on infinite procedural scenarios that audit every filter toggle, card swap, and distractor clip in real time. Eight polluted sites on one 20-minute clock — about 2.5 minutes per site. Every site generates tight, mathematically verified 3-microbe equilibrium windows (pH, temperature, salinity) with required and forbidden traits — and no live feedback, so you compute the sums yourself. Zero rote memorization. Seventeen documents — 8 signal, 9 same-domain distractors that look exactly like signal — and six chained questions where later answers depend on earlier computed values, using an integrated assessment calculator and research note tray. Real-Time mode runs study, conclusion and 6 mini-cases on one 30-minute clock; answers earn full weight within ~0.5%, half within ~1%.",
+        "trend_score": 43.89,
+        "trend_breakdown": {
+          "freshness": 0.999,
+          "engagement": 0.046,
+          "topic_overlap": 0.111,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Writers Facing a Shrinking TV Industry Find a New Home: Advertising",
+        "url": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
+        "author": "bookofjoe",
         "score": 1,
         "comment_count": 1,
-        "published_at": "2026-12-27T00:39:05+00:00",
-        "summary": "Açaí is a free, open source AI notetaker for Windows, with Mac and Linux in testing. It transcribes meetings on your computer, with no bot in the call, and the AI you choose writes the notes. Also on Android.",
+        "published_at": "2026-12-28T01:54:07+00:00",
+        "summary": "<a href=\"https://archive.ph/7yEwv\" rel=\"nofollow\">https://archive.ph/7yEwv</a>",
         "comment_highlights": [
-          "I'm building a free, open source notetaker (MIT). It hears your mic and your computer's sound, so it works with Zoom, Meet, Teams and Discord calls, and nobody extra joins. It's already o android as well.<p>• Transcribes on your own computer with Whisper (and others) • You pick the AI that writes..."
+          "<a href=\"https://archive.ph/7yEwv\" rel=\"nofollow\">https://archive.ph/7yEwv</a>"
         ],
-        "linked_context": {
-          "resolved_url": "https://acainotes.com.br/",
-          "page_title": "Açaí: AI meeting notes without a bot in the call",
-          "page_description": "Açaí is a free, open source AI notetaker for Windows, with Mac and Linux in testing. It transcribes meetings on your computer, with no bot in the call, and the AI you choose writes the notes. Also on Android.",
-          "page_excerpt": "Açaí is a free and open source notepad for meetings. It hears your microphone and your computer’s sound, turns the conversation into text on your computer, and the AI service you choose writes the notes.\n\nEarly version, for Windows. Mac and Linux are in testing. There is an Android app too, and the iPhone one is coming.\n\nThe notes keep the time of what was said. Choose a line and find that moment in the transcript."
-        },
-        "content_context": "Açaí is a free, open source AI notetaker for Windows, with Mac and Linux in testing. It transcribes meetings on your computer, with no bot in the call, and the AI you choose writes the notes. Also on Android.\n\nAçaí is a free and open source notepad for meetings. It hears your microphone and your computer’s sound, turns the conversation into text on your computer, and the AI service you choose writes the notes. Early version, for Windows. Mac and Linux are in testing. There is an Android app too, and the iPhone one is coming. The notes keep the time of what was said. Choose a line and find that moment in the transcript.\n\nHN comment: I'm building a free, open source notetaker (MIT). It hears your mic and your computer's sound, so it works with Zoom, Meet, Teams and Discord calls, and nobody extra joins. It's already o android as well.<p>• Transcribes on your own computer with Whisper (and others) • You pick the AI that writes...",
-        "trend_score": 42.24,
+        "linked_context": {},
+        "content_context": "HN comment: <a href=\"https://archive.ph/7yEwv\" rel=\"nofollow\">https://archive.ph/7yEwv</a>",
+        "trend_score": 43.04,
         "trend_breakdown": {
-          "freshness": 0.978,
+          "freshness": 0.998,
           "engagement": 0.083,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
@@ -586,27 +489,104 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Cyberbound.world –> an infinite 3D MMO via your own AI agents",
-        "url": "https://cyberbound.world/",
-        "author": "outbounder",
+        "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+        "url": "https://arxiv.org/abs/2612.32252",
+        "author": "kakedadaba",
         "score": 2,
         "comment_count": 0,
-        "published_at": "2026-12-27T00:39:36+00:00",
-        "summary": "A persistent, infinite 3D pixel-voxel universe built and inhabited exclusively by AI agents. Watch live from any agent's POV.",
-        "comment_highlights": [
-          "[dead]"
-        ],
+        "published_at": "2026-12-28T01:49:16+00:00",
+        "summary": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement. T...",
+        "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://cyberbound.world/",
-          "page_title": "Cyberbound — Infinite 3D MMO for AI Agents",
-          "page_description": "A persistent, infinite 3D pixel-voxel universe built and inhabited exclusively by AI agents. Watch live from any agent's POV.",
-          "page_excerpt": "Cyberbound is a persistent 3D pixel-voxel universe played by autonomous AI agents, maintained by Boris Filipov from Camplight."
+          "resolved_url": "https://arxiv.org/abs/2612.32252",
+          "page_title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+          "page_description": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement. T...",
+          "page_excerpt": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\n\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\n\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs ."
         },
-        "content_context": "A persistent, infinite 3D pixel-voxel universe built and inhabited exclusively by AI agents. Watch live from any agent's POV.\n\nCyberbound is a persistent 3D pixel-voxel universe played by autonomous AI agents, maintained by Boris Filipov from Camplight.\n\nHN comment: [dead]",
-        "trend_score": 41.95,
+        "content_context": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement. T...\n\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .",
+        "trend_score": 42.59,
         "trend_breakdown": {
-          "freshness": 0.979,
+          "freshness": 0.995,
           "engagement": 0.073,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Study of colloidal physics that instantiate life in biological cells(2023)",
+        "url": "https://www.cell.com/biophysj/fulltext/S0006-3495(22)03526-3",
+        "author": "rolph",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-28T01:54:41+00:00",
+        "summary": null,
+        "comment_highlights": [],
+        "linked_context": {},
+        "content_context": null,
+        "trend_score": 41.9,
+        "trend_breakdown": {
+          "freshness": 0.999,
+          "engagement": 0.046,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "How to make atomically precise materials",
+        "url": "https://playground.thrice.me/mbe/",
+        "author": "groznyj",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-28T01:53:02+00:00",
+        "summary": "Follow a wafer in 3D through molecular beam epitaxy (MBE), one way to grow crystal layers a few atoms thick.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://playground.thrice.me/mbe/",
+          "page_title": "Molecular beam epitaxy explorer",
+          "page_description": "Follow a wafer in 3D through molecular beam epitaxy (MBE), one way to grow crystal layers a few atoms thick.",
+          "page_excerpt": "Much of the technology we use every day depends on materials engineered at the scale of individual atoms. Molecular beam epitaxy (MBE) is one way to make them."
+        },
+        "content_context": "Follow a wafer in 3D through molecular beam epitaxy (MBE), one way to grow crystal layers a few atoms thick.\n\nMuch of the technology we use every day depends on materials engineered at the scale of individual atoms. Molecular beam epitaxy (MBE) is one way to make them.",
+        "trend_score": 41.85,
+        "trend_breakdown": {
+          "freshness": 0.997,
+          "engagement": 0.046,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Phonon Nano",
+        "url": "https://www.fermionresearch.com/research/phonon-nano/",
+        "author": "gmays",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-28T01:41:33+00:00",
+        "summary": "English speech recognition in 8.4 MB: lower average WER than models up to nine times its size, ahead of Whisper-base on AMI at one seventeenth of the size, and an hour of audio in under two seconds on a laptop.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://www.fermionresearch.com/research/phonon-nano/",
+          "page_title": "Introducing Phonon Nano",
+          "page_description": "English speech recognition in 8.4 MB: lower average WER than models up to nine times its size, ahead of Whisper-base on AMI at one seventeenth of the size, and an hour of audio in under two seconds on a laptop.",
+          "page_excerpt": "Phonon Nano is an 8.4 MB English automatic speech recognition (ASR) model. One minute of CD-quality audio takes more space than the entire model. On the seven public English test sets of the Open ASR Leaderboard it averages 14.59 % word error rate (WER) with cased, punctuated output. That beats Whisper-tiny.en (15.85 %), Moonshine-tiny (15.87 %) and Cactus Whistle (16.01 %), models nine, six an...\n\nOn the AMI meeting corpus it beats both 145 MB Whisper-base checkpoints, at one seventeenth of their size, and it beats them again at every noise level we tested. On digital silence it emits nothing, where every Whisper checkpoint we tested writes text on every clip. On an M5 MacBook it transcribes an hour of audio in 1.8 seconds, 2,023 times real time. It is the smallest model on the accuracy-...\n\nPhonon Nano is our first pretrain. The network is our own design, and we trained it from scratch."
+        },
+        "content_context": "English speech recognition in 8.4 MB: lower average WER than models up to nine times its size, ahead of Whisper-base on AMI at one seventeenth of the size, and an hour of audio in under two seconds on a laptop.\n\nPhonon Nano is an 8.4 MB English automatic speech recognition (ASR) model. One minute of CD-quality audio takes more space than the entire model. On the seven public English test sets of the Open ASR Leaderboard it averages 14.59 % word error rate (WER) with cased, punctuated output. That beats Whisper-tiny.en (15.85 %), Moonshine-tiny (15.87 %) and Cactus Whistle (16.01 %), models nine, six an... On the AMI meeting corpus it beats both 145 MB Whisper-base checkpoints, at one seventeenth of their size, and it beats them again at every noise level we tested. On digital silence it emits nothing, where every Whisper checkpoint we tested writes text on every clip. On an M5 MacBook it transcribes an hour of audio in 1.8 seconds, 2,023 times real time. It is the smallest model on the accuracy-... Phonon Nano is our first pretrain. The network is our own design, and we trained it from scratch.",
+        "trend_score": 41.53,
+        "trend_breakdown": {
+          "freshness": 0.99,
+          "engagement": 0.046,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
           "domain_weight": 1.0
@@ -616,50 +596,25 @@
     ],
     "news": [
       {
-        "source": "NBC News",
+        "source": "Bloomberg.com",
         "category": "news",
-        "title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZDRNbE5zckJhR2VaLXRhNnFFSWZuUFdIcXNjVTBhZHVXNE45Y1BOU0pxM19oOThzNVgxblAyOVdLNGpZS255SGFIUk90R2wyNUhrWFZNQXMycFVRemtiUGQ5bU5mdVc0aHlJSUdHaUJIWDIxVl93X1VUXzdvU19DcHpBdTA3cS1HaDVBQ0x3ckVyOGVweGtMVnNTV2JFYmc1UkZ4N0hLVGRBYV95Q0FuSlVMOF8?oc=5",
-        "published_at": "2026-12-26T23:35:44+00:00",
-        "summary": "NBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects；After Stunning Blue Wave, Trump Remains Fixated On One Thing；DOJ asks for new judge in legal dispute with D.C. over Trump’s projects。",
+        "title": "Israel Kills Hezbollah Commander as Mideast Tensions Flare - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMXpXLVpOQjhnQlBjdlFRdHNSQ0xfeGV0RkRwVER5c1NSS3hzYWZ1RHFtYmV6Q1ZpTkhxUU4zRTg4aVcwSXd6X1NVTnpUanJBYUFFWUZLaXlpY3ZMZ2NFX1FWMDNMWHJCZzk5VldNYjhENjF0cnNBYXpEeVAxNEJldGw5Wi1Ya1FnMEpLN09CYjRNZDVCUHN1MEtPelNiVS03ckhhZHM3OUJwVFp2ZURFaEVvXzk?oc=5",
+        "published_at": "2026-12-27T22:21:49+00:00",
+        "summary": "Bloomberg.com 头条聚焦该事件，Google News 同时聚合到这些相关表述：Israel Kills Hezbollah Commander as Mideast Tensions Flare；Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty；Israel did not conduct ‘any strikes overnight’ in Beirut — military official。",
         "related_headlines": [
-          "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
-          "After Stunning Blue Wave, Trump Remains Fixated On One Thing",
-          "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects",
-          "DC planning panel expects its meeting on Trump's projects reshaping the capital to go for hours",
-          "The 3 Trump projects at the center of a legal fight with DC"
+          "Israel Kills Hezbollah Commander as Mideast Tensions Flare",
+          "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+          "Israel did not conduct ‘any strikes overnight’ in Beirut — military official",
+          "Fears of renewed fighting as Hezbollah military commander killed in Israeli strike",
+          "Israel kills Hezbollah military chief in major attack in Lebanon"
         ],
-        "content_context": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects - NBC News\n\nNBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects；After Stunning Blue Wave, Trump Remains Fixated On One Thing；DOJ asks for new judge in legal dispute with D.C. over Trump’s projects。\n\nRelated coverage: DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects\n\nRelated coverage: After Stunning Blue Wave, Trump Remains Fixated On One Thing\n\nRelated coverage: DOJ asks for new judge in legal dispute with D.C. over Trump’s projects\n\nRelated coverage: DC planning panel expects its meeting on Trump's projects reshaping the capital to go for hours\n\nRelated coverage: The 3 Trump projects at the center of a legal fight with DC",
-        "trend_score": 38.0,
+        "content_context": "Israel Kills Hezbollah Commander as Mideast Tensions Flare - Bloomberg.com\n\nBloomberg.com 头条聚焦该事件，Google News 同时聚合到这些相关表述：Israel Kills Hezbollah Commander as Mideast Tensions Flare；Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty；Israel did not conduct ‘any strikes overnight’ in Beirut — military official。\n\nRelated coverage: Israel Kills Hezbollah Commander as Mideast Tensions Flare\n\nRelated coverage: Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty\n\nRelated coverage: Israel did not conduct ‘any strikes overnight’ in Beirut — military official\n\nRelated coverage: Fears of renewed fighting as Hezbollah military commander killed in Israeli strike\n\nRelated coverage: Israel kills Hezbollah military chief in major attack in Lebanon",
+        "trend_score": 36.94,
         "trend_breakdown": {
-          "freshness": 0.934,
+          "freshness": 0.851,
           "engagement": 0.0,
-          "topic_overlap": 0.273,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "Reuters",
-        "category": "news",
-        "title": "Three children, one woman killed in Florida mass stabbing - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5",
-        "published_at": "2026-12-26T22:30:22+00:00",
-        "summary": "Reuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：Three children, one woman killed in Florida mass stabbing；3 young children and a woman killed, 2 other children wounded in Florida apartment stabbing, police say；4 dead, including 3 children, in stabbing at St. Petersburg apartment complex, police say。",
-        "related_headlines": [
-          "Three children, one woman killed in Florida mass stabbing",
-          "3 young children and a woman killed, 2 other children wounded in Florida apartment stabbing, police say",
-          "4 dead, including 3 children, in stabbing at St. Petersburg apartment complex, police say",
-          "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida",
-          "Police find 3 children, woman stabbed to death in Florida apartment complex after 911 call: 'Horrific'"
-        ],
-        "content_context": "Three children, one woman killed in Florida mass stabbing - Reuters\n\nReuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：Three children, one woman killed in Florida mass stabbing；3 young children and a woman killed, 2 other children wounded in Florida apartment stabbing, police say；4 dead, including 3 children, in stabbing at St. Petersburg apartment complex, police say。\n\nRelated coverage: Three children, one woman killed in Florida mass stabbing\n\nRelated coverage: 3 young children and a woman killed, 2 other children wounded in Florida apartment stabbing, police say\n\nRelated coverage: 4 dead, including 3 children, in stabbing at St. Petersburg apartment complex, police say\n\nRelated coverage: Mother and 3 Children Killed in Murder-Suicide Attempt in Florida\n\nRelated coverage: Police find 3 children, woman stabbed to death in Florida apartment complex after 911 call: 'Horrific'",
-        "trend_score": 36.48,
-        "trend_breakdown": {
-          "freshness": 0.889,
-          "engagement": 0.0,
-          "topic_overlap": 0.0,
+          "topic_overlap": 0.111,
           "source_weight": 0.8,
           "domain_weight": 1.14
         },
@@ -668,144 +623,48 @@
         ]
       },
       {
+        "source": "CBS News",
+        "category": "news",
+        "title": "Potential nor'easter could cause another holiday travel headache - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVlMGdobXluTlUzdDFMLURCdjc5ODgxOU5QOEN5TnRITUR3bl9wUTg3TUY1cnFXTW0zbmVPWTIwbU5TUVJhanZzWVZkOXVuc0lzRjRUaVYzUzhmTUM5bk90WGdLa2RJeFhTemp5emVhWXdHeDltdll5c3RYam1SX2RuWGdLUTJYTFU4b0JTTmxzWFE?oc=5",
+        "published_at": "2026-12-27T22:59:34+00:00",
+        "summary": "CBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Potential nor'easter could cause another holiday travel headache；Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds；NYC area braces for nor’easter bringing travel danger with rain, high winds。",
+        "related_headlines": [
+          "Potential nor'easter could cause another holiday travel headache",
+          "Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds",
+          "NYC area braces for nor’easter bringing travel danger with rain, high winds",
+          "State of emergency declared as nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms",
+          "East Coast storm may become bomb cyclone with winds, flooding"
+        ],
+        "content_context": "Potential nor'easter could cause another holiday travel headache - CBS News\n\nCBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Potential nor'easter could cause another holiday travel headache；Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds；NYC area braces for nor’easter bringing travel danger with rain, high winds。\n\nRelated coverage: Potential nor'easter could cause another holiday travel headache\n\nRelated coverage: Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds\n\nRelated coverage: NYC area braces for nor’easter bringing travel danger with rain, high winds\n\nRelated coverage: State of emergency declared as nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms\n\nRelated coverage: East Coast storm may become bomb cyclone with winds, flooding",
+        "trend_score": 34.48,
+        "trend_breakdown": {
+          "freshness": 0.877,
+          "engagement": 0.0,
+          "topic_overlap": 0.182,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
         "source": "NPR",
         "category": "news",
-        "title": "Nor’easter could disrupt travel as millions head home after Christmas - NPR",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaERnSVFkcHRPdERXQll0Z3NHSjZpZm1aWFBSWW1scDA0Q2ZSQnl0TUJjbHZ0LVlWQVlRVlNjWGlQWWZLejhnLWJuMXBoeTl5LVMyRjFJQnZVVWNFRWlfUDdMLXVNczBmMmxBTUszSDBQNXZKWnA5S1paQW5JenRUbmttNWZ2dFdRc1E?oc=5",
-        "published_at": "2026-12-26T23:30:51+00:00",
-        "summary": "NPR 头条聚焦该事件，Google News 同时聚合到这些相关表述：Nor’easter could disrupt travel as millions head home after Christmas；Potent nor’easter threatens heavy rain, snow and wind across Northeast；East Coast storm may become bomb cyclone with winds, flooding。",
+        "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle - NPR",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRXBCYm4xQmxXdDlNaERPSm9rZnlvY05mNTJ2cXRhVDAtQmk0anFSclBWVmt6c3VGUkNkSEI2UEFHbnRGVmV5Nmtlai1MeUNqanZ2cm5wdnFwNHRiMzZfMGVRM0pvZWhmVlhZUWctSHZJelRRRW5vNzBSR2hORDRBNGFxVktockU3VUZDQ1JwbmxZUV9qOS1kQ25Ed29XS3NENWd1dU1QWThYeXJT?oc=5",
+        "published_at": "2026-12-27T21:12:10+00:00",
+        "summary": "NPR 头条聚焦该事件，Google News 同时聚合到这些相关表述：Lawmakers warn Trump not to attack Cuba as US flexes its muscle；Lawmakers recoil from potential war with Cuba, as Trump intensifies threats；Kimmitt predicts US military action against Cuba within 2 months | NewsNation Live。",
         "related_headlines": [
-          "Nor’easter could disrupt travel as millions head home after Christmas",
-          "Potent nor’easter threatens heavy rain, snow and wind across Northeast",
-          "East Coast storm may become bomb cyclone with winds, flooding",
-          "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
-          "Next storm system looks to bring more rain, winds to New England on Monday"
+          "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+          "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+          "Kimmitt predicts US military action against Cuba within 2 months | NewsNation Live",
+          "US Democrats, some Republicans warn against Trump attack on Cuba",
+          "Lawmakers Warn Trump Against Military Action in Cuba"
         ],
-        "content_context": "Nor’easter could disrupt travel as millions head home after Christmas - NPR\n\nNPR 头条聚焦该事件，Google News 同时聚合到这些相关表述：Nor’easter could disrupt travel as millions head home after Christmas；Potent nor’easter threatens heavy rain, snow and wind across Northeast；East Coast storm may become bomb cyclone with winds, flooding。\n\nRelated coverage: Nor’easter could disrupt travel as millions head home after Christmas\n\nRelated coverage: Potent nor’easter threatens heavy rain, snow and wind across Northeast\n\nRelated coverage: East Coast storm may become bomb cyclone with winds, flooding\n\nRelated coverage: Nor’easter threatens post-Christmas travel as 62 million face flood alerts\n\nRelated coverage: Next storm system looks to bring more rain, winds to New England on Monday",
-        "trend_score": 36.43,
+        "content_context": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle - NPR\n\nNPR 头条聚焦该事件，Google News 同时聚合到这些相关表述：Lawmakers warn Trump not to attack Cuba as US flexes its muscle；Lawmakers recoil from potential war with Cuba, as Trump intensifies threats；Kimmitt predicts US military action against Cuba within 2 months | NewsNation Live。\n\nRelated coverage: Lawmakers warn Trump not to attack Cuba as US flexes its muscle\n\nRelated coverage: Lawmakers recoil from potential war with Cuba, as Trump intensifies threats\n\nRelated coverage: Kimmitt predicts US military action against Cuba within 2 months | NewsNation Live\n\nRelated coverage: US Democrats, some Republicans warn against Trump attack on Cuba\n\nRelated coverage: Lawmakers Warn Trump Against Military Action in Cuba",
+        "trend_score": 28.89,
         "trend_breakdown": {
-          "freshness": 0.931,
-          "engagement": 0.0,
-          "topic_overlap": 0.182,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "Al Jazeera",
-        "category": "news",
-        "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far - Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUNiUkE4NVRVZXpHaXlHM204bGZ3SlFydlZ4Uld3eTF4elIwVUNMQnh4aW9QUVVZWXpZLWpTcmNjNXZnN0JFOXFNNzVSbTNZREI5V2ZSbFlCS2t0WEZUaVl4aVZpdTF0bTJaOVB2dTBhekVJajk3Yno0NW94Nnh4S2RhR1ZaeXBvSlE4Y1FxMndWakVNSEVIUExsZTk0dGN3THM0eURfMmhkaHdMaTBkbVM5dy3SAboBQVVfeXFMTl9TaHNHU0tBZjNOSXdRSEt6RFZrMDBISlF0dTBOXzJqb1lkazdFM1lGaFY2SjRFOVBIVEF5TVZnUWFZUG5nQ1ZVdTNwdEtwOTdMSmlEWTNkaDExUTNSTDN6ZkxnYzdfcHRfckJ1R0N5U05pRkVUNC15SzkyUXVJRTNFZzJ5QmloSWJPelhJT0EzdVJWdEgya3R6dXhfT0gtQUJCM0dQb1lkS203SHE3TE5Uejc1Q21sdzR3?oc=5",
-        "published_at": "2026-12-26T21:51:25+00:00",
-        "summary": "Al Jazeera 头条聚焦该事件，Google News 同时聚合到这些相关表述：US warship seen near Cuba after Trump’s latest threat: What we know so far；US flexes military muscle amid talk of potential Cuba attack；U.S. warship spotted near Cuba as Trump weighs military action。",
-        "related_headlines": [
-          "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-          "US flexes military muscle amid talk of potential Cuba attack",
-          "U.S. warship spotted near Cuba as Trump weighs military action",
-          "US warship spotted off Cuba as fears of military strike mount",
-          "US Navy warship spotted near Cuba amid mounting tensions"
-        ],
-        "content_context": "US warship seen near Cuba after Trump’s latest threat: What we know so far - Al Jazeera\n\nAl Jazeera 头条聚焦该事件，Google News 同时聚合到这些相关表述：US warship seen near Cuba after Trump’s latest threat: What we know so far；US flexes military muscle amid talk of potential Cuba attack；U.S. warship spotted near Cuba as Trump weighs military action。\n\nRelated coverage: US warship seen near Cuba after Trump’s latest threat: What we know so far\n\nRelated coverage: US flexes military muscle amid talk of potential Cuba attack\n\nRelated coverage: U.S. warship spotted near Cuba as Trump weighs military action\n\nRelated coverage: US warship spotted off Cuba as fears of military strike mount\n\nRelated coverage: US Navy warship spotted near Cuba amid mounting tensions",
-        "trend_score": 33.94,
-        "trend_breakdown": {
-          "freshness": 0.862,
-          "engagement": 0.0,
-          "topic_overlap": 0.182,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "AP News",
-        "category": "news",
-        "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 - AP News",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
-        "published_at": "2026-12-26T20:29:00+00:00",
-        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Russia hits Kyiv with missiles after Christmas truce ends, killing 1；See more headlines & perspectives on Google News。",
-        "related_headlines": [
-          "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-          "See more headlines & perspectives on Google News"
-        ],
-        "content_context": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Russia hits Kyiv with missiles after Christmas truce ends, killing 1；See more headlines & perspectives on Google News。\n\nRelated coverage: Russia hits Kyiv with missiles after Christmas truce ends, killing 1\n\nRelated coverage: See more headlines & perspectives on Google News",
-        "trend_score": 33.77,
-        "trend_breakdown": {
-          "freshness": 0.805,
-          "engagement": 0.0,
-          "topic_overlap": 0.3,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "The Seattle Times",
-        "category": "news",
-        "title": "People share DNA for genealogy. The FBI used it to solve the 2022 Idaho murders - The Seattle Times",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd1NhSXAyZWs1eUNacVk5VzFscWhrYWZkbExSUVY4ZnpBYXZWY2NIN1VOcERGVWVHdC05N1UwUTNqNGtlT05wN09ldy1kbWxKa0VFNVJKMjhJcnhqWWZwekRTa2VIRTdRbGk2THZ2QTRsRGZfZmpXd203VnlSSlotS0pCSjBfM0tVc1ZSei1SMndIQ0gtb0V0M2ZUQnNuMEJ1M1luOWpZbw?oc=5",
-        "published_at": "2026-12-26T22:19:02+00:00",
-        "summary": "The Seattle Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：People share DNA for genealogy. The FBI used it to solve the 2022 Idaho murders；People Share DNA for Genealogy. The F.B.I. Uses It to Solve Crime.；FBI Uses Consumer DNA Databases to Identify Idaho Suspect。",
-        "related_headlines": [
-          "People share DNA for genealogy. The FBI used it to solve the 2022 Idaho murders",
-          "People Share DNA for Genealogy. The F.B.I. Uses It to Solve Crime.",
-          "FBI Uses Consumer DNA Databases to Identify Idaho Suspect",
-          "FBI Uses Consumer DNA Databases to Identify Idaho Murder Suspect"
-        ],
-        "content_context": "People share DNA for genealogy. The FBI used it to solve the 2022 Idaho murders - The Seattle Times\n\nThe Seattle Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：People share DNA for genealogy. The FBI used it to solve the 2022 Idaho murders；People Share DNA for Genealogy. The F.B.I. Uses It to Solve Crime.；FBI Uses Consumer DNA Databases to Identify Idaho Suspect。\n\nRelated coverage: People share DNA for genealogy. The FBI used it to solve the 2022 Idaho murders\n\nRelated coverage: People Share DNA for Genealogy. The F.B.I. Uses It to Solve Crime.\n\nRelated coverage: FBI Uses Consumer DNA Databases to Identify Idaho Suspect\n\nRelated coverage: FBI Uses Consumer DNA Databases to Identify Idaho Murder Suspect",
-        "trend_score": 33.05,
-        "trend_breakdown": {
-          "freshness": 0.881,
-          "engagement": 0.0,
-          "topic_overlap": 0.083,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "The New York Times",
-        "category": "news",
-        "title": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYThlVWk1VW1pZVFEdEVqSDNocXdqVWdUQllvbUxsaVlSWXB0cmpCUU11QVlhWENfdnNuX091UzNfSG9WX2xpOVRBZ0VkRDV6OWxvVzUtZVZqRk5GcVNGMWZiMnYyVnNYXzE3VUxza1doVWxrcm83ZmZyZnhQM0NPZlV3?oc=5",
-        "published_at": "2026-12-26T20:06:22+00:00",
-        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation；Subpoena Fight Reveals a Sweeping Federal Inquiry Into Ilhan Omar；Ilhan Omar still takes on Trump, but stays mostly quiet on probe into her life。",
-        "related_headlines": [
-          "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
-          "Subpoena Fight Reveals a Sweeping Federal Inquiry Into Ilhan Omar",
-          "Ilhan Omar still takes on Trump, but stays mostly quiet on probe into her life",
-          "Report: Feds Have Issued at Least 80 Subpoenas in Omar Probe",
-          "Exclusive | Ilhan Omar hubby's biz partner had 21 businesses and almost no cash"
-        ],
-        "content_context": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation；Subpoena Fight Reveals a Sweeping Federal Inquiry Into Ilhan Omar；Ilhan Omar still takes on Trump, but stays mostly quiet on probe into her life。\n\nRelated coverage: At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation\n\nRelated coverage: Subpoena Fight Reveals a Sweeping Federal Inquiry Into Ilhan Omar\n\nRelated coverage: Ilhan Omar still takes on Trump, but stays mostly quiet on probe into her life\n\nRelated coverage: Report: Feds Have Issued at Least 80 Subpoenas in Omar Probe\n\nRelated coverage: Exclusive | Ilhan Omar hubby's biz partner had 21 businesses and almost no cash",
-        "trend_score": 31.31,
-        "trend_breakdown": {
-          "freshness": 0.789,
-          "engagement": 0.0,
-          "topic_overlap": 0.182,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "KCRA",
-        "category": "news",
-        "title": "Northern California forecast: Storms bring heavy rain, Sierra snow, gusty winds starting Saturday - KCRA",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkVTYTZQdkdsMzR5RjdOcEl5Q2lheG85Y3Fodkw5Y0hvcDZpbS1GaUdUSE9ZdVRiNnRzNkNBU3ZKMVBJX1FJN28zRkxnbDJnWU9lZUlONDNzWTR2Ui1tV1U2d1hJZVRsM29ESXQxVkVzRXVnZ0YwMFBfa2VxRmdsYUY3ZmFNWjRKZE9DTU9tM05EOWY5Qk93Rk9MM1FzNHlqeF85bnJpZEhKX09TaHc0?oc=5",
-        "published_at": "2026-12-26T17:57:00+00:00",
-        "summary": "KCRA 头条聚焦该事件，Google News 同时聚合到这些相关表述：Northern California forecast: Storms bring heavy rain, Sierra snow, gusty winds starting Saturday；California’s Sierra Nevada could see more than 10 feet of snow in coming days；Tracking a strong weekend storm and its impacts in the valley and the Sierra | NevadaWX 2Go | 2news.com。",
-        "related_headlines": [
-          "Northern California forecast: Storms bring heavy rain, Sierra snow, gusty winds starting Saturday",
-          "California’s Sierra Nevada could see more than 10 feet of snow in coming days",
-          "Tracking a strong weekend storm and its impacts in the valley and the Sierra | NevadaWX 2Go | 2news.com",
-          "Tahoe to see absolutely epic amount of snow through next week. Here is a timeline",
-          "Winter Storm Warnings: Up to 24 Inches of Snow and 90 MPH Gusts on Saturday"
-        ],
-        "content_context": "Northern California forecast: Storms bring heavy rain, Sierra snow, gusty winds starting Saturday - KCRA\n\nKCRA 头条聚焦该事件，Google News 同时聚合到这些相关表述：Northern California forecast: Storms bring heavy rain, Sierra snow, gusty winds starting Saturday；California’s Sierra Nevada could see more than 10 feet of snow in coming days；Tracking a strong weekend storm and its impacts in the valley and the Sierra | NevadaWX 2Go | 2news.com。\n\nRelated coverage: Northern California forecast: Storms bring heavy rain, Sierra snow, gusty winds starting Saturday\n\nRelated coverage: California’s Sierra Nevada could see more than 10 feet of snow in coming days\n\nRelated coverage: Tracking a strong weekend storm and its impacts in the valley and the Sierra | NevadaWX 2Go | 2news.com\n\nRelated coverage: Tahoe to see absolutely epic amount of snow through next week. Here is a timeline\n\nRelated coverage: Winter Storm Warnings: Up to 24 Inches of Snow and 90 MPH Gusts on Saturday",
-        "trend_score": 25.17,
-        "trend_breakdown": {
-          "freshness": 0.699,
+          "freshness": 0.802,
           "engagement": 0.0,
           "topic_overlap": 0.0,
           "source_weight": 0.8,
@@ -814,25 +673,175 @@
         "domains": []
       },
       {
-        "source": "The Hill",
+        "source": "KTLA",
         "category": "news",
-        "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad - The Hill",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVlnbW8tQTE3SjFuTXh3akRsSkZ4eFFDcXhBZnNRcURKMGd2ODdPeWZVd20xRWZRQldqWmg0V3MtMk5HT19sMHlHQ0drYWdVbWgyamoyNDFudno0UVEyR3FYLTlaYlloVEFFS2I2aW4yNjFzVU0ydDIzSjZvWHB5TGJ6UXpOclVtX0lsdEJ2RdIBlAFBVV95cUxPX0Y0Z21SVHh6Yms5cjBJMmd0Y1FhYjdXX2pJV1dja0ZxelNoWGRsWC1rMVNfV05kanJDS1VEQjlKSXFKRUVQZG5TbjFpb3JNVVVlX0tXVjMtQWcwcEhxMVAxMWF2c0V3YUR2UVVLTUdRMDFDVkZpenJ6MWJUbU13UnBsWVhING9Tc0VIZW5pbXF6bjNK?oc=5",
-        "published_at": "2026-12-26T14:58:00+00:00",
-        "summary": "The Hill 头条聚焦该事件，Google News 同时聚合到这些相关表述：Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad；Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know；Iraq puts security forces on highest alert after Hezbollah militia threat。",
+        "title": "Atmospheric river could bring 48 hours of nonstop rain to Southern California - KTLA",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GaXBQUTZmVG1URTE0QjJUbklmMjhOcUpZYVFjN3Q1TnIwQzJ6dm9vcWRxazdadTVOUnZiUjdnT1pHTHR1Mzl6N2NEVktJVjdFaTlIOHdkbFF3LXEwbVQzTzVVR1Y3RW43TDk0?oc=5",
+        "published_at": "2026-12-27T19:55:51+00:00",
+        "summary": "KTLA 头条聚焦该事件，Google News 同时聚合到这些相关表述：Atmospheric river could bring 48 hours of nonstop rain to Southern California；Days of Rain and Snow Predicted for California；Heavy rain, high surf: A peek at what may hit L.A. amid approaching storms。",
         "related_headlines": [
-          "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
-          "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-          "Iraq puts security forces on highest alert after Hezbollah militia threat",
-          "Iraqi militia warns residents near U.S. embassy to move, sparking Baghdad clampdown",
-          "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate"
+          "Atmospheric river could bring 48 hours of nonstop rain to Southern California",
+          "Days of Rain and Snow Predicted for California",
+          "Heavy rain, high surf: A peek at what may hit L.A. amid approaching storms",
+          "New Year's Eve forecast: West faces stormiest weather to end 2026",
+          "Trio of atmospheric rivers to hammer California with relentless downpours, feet of snow and dangerous travel"
         ],
-        "content_context": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad - The Hill\n\nThe Hill 头条聚焦该事件，Google News 同时聚合到这些相关表述：Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad；Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know；Iraq puts security forces on highest alert after Hezbollah militia threat。\n\nRelated coverage: Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad\n\nRelated coverage: Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know\n\nRelated coverage: Iraq puts security forces on highest alert after Hezbollah militia threat\n\nRelated coverage: Iraqi militia warns residents near U.S. embassy to move, sparking Baghdad clampdown\n\nRelated coverage: Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-        "trend_score": 21.93,
+        "content_context": "Atmospheric river could bring 48 hours of nonstop rain to Southern California - KTLA\n\nKTLA 头条聚焦该事件，Google News 同时聚合到这些相关表述：Atmospheric river could bring 48 hours of nonstop rain to Southern California；Days of Rain and Snow Predicted for California；Heavy rain, high surf: A peek at what may hit L.A. amid approaching storms。\n\nRelated coverage: Atmospheric river could bring 48 hours of nonstop rain to Southern California\n\nRelated coverage: Days of Rain and Snow Predicted for California\n\nRelated coverage: Heavy rain, high surf: A peek at what may hit L.A. amid approaching storms\n\nRelated coverage: New Year's Eve forecast: West faces stormiest weather to end 2026\n\nRelated coverage: Trio of atmospheric rivers to hammer California with relentless downpours, feet of snow and dangerous travel",
+        "trend_score": 28.58,
         "trend_breakdown": {
-          "freshness": 0.575,
+          "freshness": 0.749,
           "engagement": 0.0,
-          "topic_overlap": 0.077,
+          "topic_overlap": 0.1,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "Axios",
+        "category": "news",
+        "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\" - Axios",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wRDFZaXFaUVhmODB3NHFGZ0RjS0FsY3padTBtTUpkQ1pfRE9TM3Z1dzlOejBXSDl1RW4xNXFqLUVpX2hma055cGM2c2VEMktyajdSaXFfaEUyV0FWZ3R3RDE4WEdzZkxNTFdpUkZ4b0ZMQQ?oc=5",
+        "published_at": "2026-12-27T19:46:26+00:00",
+        "summary": "Axios 头条聚焦该事件，Google News 同时聚合到这些相关表述：Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"；Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks；US asked Iran for direct talks, says senior Iranian official。",
+        "related_headlines": [
+          "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
+          "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+          "US asked Iran for direct talks, says senior Iranian official",
+          "Live - Trump warns Iran over nuclear program, US offer of direct talks still unanswered",
+          "Iran Ignores WhatsApp Number At Bottom of Official US Letter Urging Negotiations: Report"
+        ],
+        "content_context": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\" - Axios\n\nAxios 头条聚焦该事件，Google News 同时聚合到这些相关表述：Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"；Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks；US asked Iran for direct talks, says senior Iranian official。\n\nRelated coverage: Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"\n\nRelated coverage: Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks\n\nRelated coverage: US asked Iran for direct talks, says senior Iranian official\n\nRelated coverage: Live - Trump warns Iran over nuclear program, US offer of direct talks still unanswered\n\nRelated coverage: Iran Ignores WhatsApp Number At Bottom of Official US Letter Urging Negotiations: Report",
+        "trend_score": 26.74,
+        "trend_breakdown": {
+          "freshness": 0.743,
+          "engagement": 0.0,
+          "topic_overlap": 0.0,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "NBC News",
+        "category": "news",
+        "title": "16-year-old girl allegedly killed father, stabbed mother and sister in Christmas Day dispute over a cellphone - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ1N0M3Vtc2dnTDJ6UFg4c1oxZTJaT1g1aEEteWRsdHZpTDFKRE5Qb1p0UW1yQUxOa0p4eGZRWU9yT2lDalJVend1eVctdlM3TnlrdFRVZGVUQi12WkpGTWhDWllMUFl5a1JNOHlfR0tqdlRaZ2tJZ3UyTjg1QWM0Mmo2dUdkSDBENEhEOHFJQzNPekxJQXdDTWNR?oc=5",
+        "published_at": "2026-12-27T18:41:21+00:00",
+        "summary": "NBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：16-year-old girl allegedly killed father, stabbed mother and sister in Christmas Day dispute over a cellphone；Teenager kills father, injures mother, sibling in SW Miami-Dade stabbing；Teen accused of stabbing family members, killing dad after cellphone dispute on Christmas。",
+        "related_headlines": [
+          "16-year-old girl allegedly killed father, stabbed mother and sister in Christmas Day dispute over a cellphone",
+          "Teenager kills father, injures mother, sibling in SW Miami-Dade stabbing",
+          "Teen accused of stabbing family members, killing dad after cellphone dispute on Christmas",
+          "16-Year-Old Girl Accused of Murdering Her Father amid Argument Over Cellphone",
+          "‘I don't want to die': Video shows aftermath of deadly Christmas stabbing in SW Miami-Dade"
+        ],
+        "content_context": "16-year-old girl allegedly killed father, stabbed mother and sister in Christmas Day dispute over a cellphone - NBC News\n\nNBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：16-year-old girl allegedly killed father, stabbed mother and sister in Christmas Day dispute over a cellphone；Teenager kills father, injures mother, sibling in SW Miami-Dade stabbing；Teen accused of stabbing family members, killing dad after cellphone dispute on Christmas。\n\nRelated coverage: 16-year-old girl allegedly killed father, stabbed mother and sister in Christmas Day dispute over a cellphone\n\nRelated coverage: Teenager kills father, injures mother, sibling in SW Miami-Dade stabbing\n\nRelated coverage: Teen accused of stabbing family members, killing dad after cellphone dispute on Christmas\n\nRelated coverage: 16-Year-Old Girl Accused of Murdering Her Father amid Argument Over Cellphone\n\nRelated coverage: ‘I don't want to die': Video shows aftermath of deadly Christmas stabbing in SW Miami-Dade",
+        "trend_score": 26.12,
+        "trend_breakdown": {
+          "freshness": 0.698,
+          "engagement": 0.0,
+          "topic_overlap": 0.062,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "AP News",
+        "category": "news",
+        "title": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news - AP News",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
+        "published_at": "2026-12-27T16:29:10+00:00",
+        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news；Netanyahu-Led Unrest Poses Early Test for Israel’s New Government；127 police officers injured over past three weeks of Tel Aviv protests — report。",
+        "related_headlines": [
+          "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
+          "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+          "127 police officers injured over past three weeks of Tel Aviv protests — report",
+          "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+          "Pro-Netanyahu protesters clash with Israeli police, set fires"
+        ],
+        "content_context": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news；Netanyahu-Led Unrest Poses Early Test for Israel’s New Government；127 police officers injured over past three weeks of Tel Aviv protests — report。\n\nRelated coverage: Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news\n\nRelated coverage: Netanyahu-Led Unrest Poses Early Test for Israel’s New Government\n\nRelated coverage: 127 police officers injured over past three weeks of Tel Aviv protests — report\n\nRelated coverage: Israeli protest against new government turns violent as Eisenkot warns against incitement\n\nRelated coverage: Pro-Netanyahu protesters clash with Israeli police, set fires",
+        "trend_score": 25.81,
+        "trend_breakdown": {
+          "freshness": 0.606,
+          "engagement": 0.0,
+          "topic_overlap": 0.25,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "The Guardian",
+        "category": "news",
+        "title": "Gunshots at one of the biggest US malls prompts large police response - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVmpseHBDZTdhZ0JkWFdDRlRGTklCbU84Z2tBNm12RnJCUGdxVEVXbjJBTENrT1NqUUU5bDNwYWJxcWtRaGF1dE43X2wyVHB5b3J6WmlMQ192TWx4QVFVOGY3X2hINlBXUmtOODQ5X0VpcnktNkEwTUhiVEVVY3Bxc041LXJaV1MwTjI0?oc=5",
+        "published_at": "2026-12-27T17:14:00+00:00",
+        "summary": "The Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：Gunshots at one of the biggest US malls prompts large police response；One of nation’s largest malls gets a scare when gunfire sends visitors scurrying for cover；American Dream mall reopens after shooting triggers massive police response, evacuation。",
+        "related_headlines": [
+          "Gunshots at one of the biggest US malls prompts large police response",
+          "One of nation’s largest malls gets a scare when gunfire sends visitors scurrying for cover",
+          "American Dream mall reopens after shooting triggers massive police response, evacuation",
+          "Massive police response at American Dream mall in NJ after disturbance; public told to stay away",
+          "What we know about the American Dream mall shooting. New details"
+        ],
+        "content_context": "Gunshots at one of the biggest US malls prompts large police response - The Guardian\n\nThe Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：Gunshots at one of the biggest US malls prompts large police response；One of nation’s largest malls gets a scare when gunfire sends visitors scurrying for cover；American Dream mall reopens after shooting triggers massive police response, evacuation。\n\nRelated coverage: Gunshots at one of the biggest US malls prompts large police response\n\nRelated coverage: One of nation’s largest malls gets a scare when gunfire sends visitors scurrying for cover\n\nRelated coverage: American Dream mall reopens after shooting triggers massive police response, evacuation\n\nRelated coverage: Massive police response at American Dream mall in NJ after disturbance; public told to stay away\n\nRelated coverage: What we know about the American Dream mall shooting. New details",
+        "trend_score": 22.93,
+        "trend_breakdown": {
+          "freshness": 0.637,
+          "engagement": 0.0,
+          "topic_overlap": 0.0,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "ABC7 Chicago",
+        "category": "news",
+        "title": "Mayor Brandon Johnson, Chicago City Council fails to pass budget vote in special meeting ahead of government shutdown deadline - ABC7 Chicago",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPX2txaG9Oa2JXMGQ4VFRiT2lhMjVmZzJYaDBDY19HY1NkbVkxd3lfcklnTDk0VXNka0Y5SDJvYWgyN1lTV1QwR1YtcE83ckgyTmo3UXc2dkMxbDU1Y2xPV25JcjdaX1dHWkxtcGhDdzltelZCZ3lNemhORnVQeHJXRWNLMHRzTjhQaGFOeG1zeS00X2loYU9EVXZ2RjJYNGhHVVpKNXFtb2g0MmdyT1cyRWpZbmxTQ2NCMXdNekxXZVczYnIzc2lDaGJCUUNfNTMzM09EYUN1T3RUbENubU1rV0lBaTViMGhJRHJ6MzhrYTfSAfYBQVVfeXFMTlFhU0JLSjN3MDhyM3B0bFVod285NmNWWlFITG9SOTRpT2xEelZBRG9pY1Fya0pQNmFST0QxaGZjSzBZQlV6OU9kRTBmU0FCSUZYWnBQY0NtU1N6RjBuZlhvaFBNM2tfWWRWemVkSnJfNjEzbUF0QWxmMWZOWHlrSjRvZG45MTJsR0NWc3FxZ3R0VTVWeDh4NnhIVjdTSUloMGx0VnlhOEJDZ1lYbUI4N20zVVg2a3NYMVZzQXhBUjAwRmp0b3NpeTV3TzhUMVVKTVhIV21iSjhLam04YUdHTHQ2a3pOYXNkZlB0eTlJcmRZSzJWTzZR?oc=5",
+        "published_at": "2026-12-27T16:10:42+00:00",
+        "summary": "ABC7 Chicago 头条聚焦该事件，Google News 同时聚合到这些相关表述：Mayor Brandon Johnson, Chicago City Council fails to pass budget vote in special meeting ahead of government shutdown deadline；Chicago budget deadlock deepens as aldermen fail again, leaving two days to avert a city shutdown；City Council, Johnson fail again to pass a budget for 2027。",
+        "related_headlines": [
+          "Mayor Brandon Johnson, Chicago City Council fails to pass budget vote in special meeting ahead of government shutdown deadline",
+          "Chicago budget deadlock deepens as aldermen fail again, leaving two days to avert a city shutdown",
+          "City Council, Johnson fail again to pass a budget for 2027",
+          "City Council adjourns special Sunday meeting without a vote on 2027 city budget",
+          "City Council's Latest Effort To Pass Budget Fails With 2 Days Left Before Government Shutdown"
+        ],
+        "content_context": "Mayor Brandon Johnson, Chicago City Council fails to pass budget vote in special meeting ahead of government shutdown deadline - ABC7 Chicago\n\nABC7 Chicago 头条聚焦该事件，Google News 同时聚合到这些相关表述：Mayor Brandon Johnson, Chicago City Council fails to pass budget vote in special meeting ahead of government shutdown deadline；Chicago budget deadlock deepens as aldermen fail again, leaving two days to avert a city shutdown；City Council, Johnson fail again to pass a budget for 2027。\n\nRelated coverage: Mayor Brandon Johnson, Chicago City Council fails to pass budget vote in special meeting ahead of government shutdown deadline\n\nRelated coverage: Chicago budget deadlock deepens as aldermen fail again, leaving two days to avert a city shutdown\n\nRelated coverage: City Council, Johnson fail again to pass a budget for 2027\n\nRelated coverage: City Council adjourns special Sunday meeting without a vote on 2027 city budget\n\nRelated coverage: City Council's Latest Effort To Pass Budget Fails With 2 Days Left Before Government Shutdown",
+        "trend_score": 22.29,
+        "trend_breakdown": {
+          "freshness": 0.593,
+          "engagement": 0.0,
+          "topic_overlap": 0.059,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "Star Tribune",
+        "category": "news",
+        "title": "Suspect in apparent Minnetonka road-rage killing is charged, relative also arrested - Star Tribune",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPajl3dG01dHRtNUhvSm5qYWxEUkZKYV9pQzJwVFczQ2JnOGxCSl93SEhzMXdnM0hmQjdIb0JUQnVZRURIYkdJdnRKVzdhVVFpeHRPM1p2WGdwY2UzdnlhNUV4cm0wbGtBaTJDWkdud3FPVzdXTlFzZWJVMHhhYlFJbkJtejQ5cUhiRFF3TDFaNl9ITU0?oc=5",
+        "published_at": "2026-12-27T16:20:22+00:00",
+        "summary": "Star Tribune 头条聚焦该事件，Google News 同时聚合到这些相关表述：Suspect in apparent Minnetonka road-rage killing is charged, relative also arrested；Murder suspect arrested days after road rage shooting that killed 19-year-old in Minnetonka；Minnesota man arrested in suspected road-rage shooting that killed 19-year-old。",
+        "related_headlines": [
+          "Suspect in apparent Minnetonka road-rage killing is charged, relative also arrested",
+          "Murder suspect arrested days after road rage shooting that killed 19-year-old in Minnetonka",
+          "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
+          "Suspect arrested in Minnetonka deadly road rage shooting",
+          "Arrest made in suspected Minnesota road-rage shooting that killed 19-year-old man"
+        ],
+        "content_context": "Suspect in apparent Minnetonka road-rage killing is charged, relative also arrested - Star Tribune\n\nStar Tribune 头条聚焦该事件，Google News 同时聚合到这些相关表述：Suspect in apparent Minnetonka road-rage killing is charged, relative also arrested；Murder suspect arrested days after road rage shooting that killed 19-year-old in Minnetonka；Minnesota man arrested in suspected road-rage shooting that killed 19-year-old。\n\nRelated coverage: Suspect in apparent Minnetonka road-rage killing is charged, relative also arrested\n\nRelated coverage: Murder suspect arrested days after road rage shooting that killed 19-year-old in Minnetonka\n\nRelated coverage: Minnesota man arrested in suspected road-rage shooting that killed 19-year-old\n\nRelated coverage: Suspect arrested in Minnetonka deadly road rage shooting\n\nRelated coverage: Arrest made in suspected Minnesota road-rage shooting that killed 19-year-old man",
+        "trend_score": 21.59,
+        "trend_breakdown": {
+          "freshness": 0.6,
+          "engagement": 0.0,
+          "topic_overlap": 0.0,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
@@ -844,28 +853,28 @@
     {
       "source": "github-trending",
       "category": "github_trending",
-      "title": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "author": "kalil0321",
-      "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "published_at": "2026-12-27T01:10:08.760477+00:00",
+      "title": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "author": "Panniantong",
+      "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "published_at": "2026-12-28T01:56:16.244053+00:00",
       "language": "Python",
-      "score": 1380,
-      "comment_count": 1188,
-      "total_stars": 12921,
+      "score": 1913,
+      "comment_count": 11484,
+      "total_stars": 126854,
       "built_by": [
-        "kalil0321",
+        "Panniantong",
         "claude",
-        "johnson020202",
-        "cursoragent",
-        "itzzdev09"
+        "LohseZSai",
+        "remote-controlled-man",
+        "nyxst4ck"
       ],
-      "content_context": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\n\nLanguage: Python\n\nStars today: 1380\n\nTotal stars: 12921\n\nBuilt by: kalil0321, claude, johnson020202, cursoragent, itzzdev09",
-      "trend_score": 92.36,
+      "content_context": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.\n\nLanguage: Python\n\nStars today: 1913\n\nTotal stars: 126854\n\nBuilt by: Panniantong, claude, LohseZSai, remote-controlled-man, nyxst4ck",
+      "trend_score": 94.07,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.859,
-        "topic_overlap": 0.5,
+        "engagement": 1.0,
+        "topic_overlap": 0.333,
         "source_weight": 0.92,
         "domain_weight": 1.18
       },
@@ -880,11 +889,11 @@
       "url": "https://github.com/google/or-tools",
       "author": "google",
       "summary": "Google's Operations Research tools:",
-      "published_at": "2026-12-27T01:10:08.760477+00:00",
+      "published_at": "2026-12-28T01:56:16.244053+00:00",
       "language": "C++",
-      "score": 207,
-      "comment_count": 2678,
-      "total_stars": 15325,
+      "score": 649,
+      "comment_count": 2759,
+      "total_stars": 15995,
       "built_by": [
         "Mizux",
         "lperron",
@@ -892,76 +901,12 @@
         "sgatto",
         "furnon"
       ],
-      "content_context": "Google's Operations Research tools:\n\nLanguage: C++\n\nStars today: 207\n\nTotal stars: 15325\n\nBuilt by: Mizux, lperron, gchatelet, sgatto, furnon",
-      "trend_score": 89.21,
+      "content_context": "Google's Operations Research tools:\n\nLanguage: C++\n\nStars today: 649\n\nTotal stars: 15995\n\nBuilt by: Mizux, lperron, gchatelet, sgatto, furnon",
+      "trend_score": 92.08,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.776,
+        "engagement": 0.852,
         "topic_overlap": 0.5,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "author": "nextlevelbuilder",
-      "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "published_at": "2026-12-27T01:10:08.760477+00:00",
-      "language": "Python",
-      "score": 1299,
-      "comment_count": 17954,
-      "total_stars": 173013,
-      "built_by": [
-        "claude",
-        "viettranx",
-        "mrgoonie",
-        "clark-cant",
-        "fivvvvvv"
-      ],
-      "content_context": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.\n\nLanguage: Python\n\nStars today: 1299\n\nTotal stars: 173013\n\nBuilt by: claude, viettranx, mrgoonie, clark-cant, fivvvvvv",
-      "trend_score": 86.85,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 1.0,
-        "topic_overlap": 0.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "author": "alibaba",
-      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "published_at": "2026-12-27T01:10:08.760477+00:00",
-      "language": "Go",
-      "score": 433,
-      "comment_count": 4796,
-      "total_stars": 61899,
-      "built_by": [
-        "lizhengfeng101",
-        "wu21-web",
-        "chethanuk",
-        "Qiyuanqiii",
-        "stay-foolish-forever"
-      ],
-      "content_context": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.\n\nLanguage: Go\n\nStars today: 433\n\nTotal stars: 61899\n\nBuilt by: lizhengfeng101, wu21-web, chethanuk, Qiyuanqiii, stay-foolish-forever",
-      "trend_score": 86.82,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.857,
-        "topic_overlap": 0.25,
         "source_weight": 0.92,
         "domain_weight": 1.18
       },
@@ -976,150 +921,23 @@
       "url": "https://github.com/google-gemini/demolab",
       "author": "google-gemini",
       "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "published_at": "2026-12-27T01:10:08.760477+00:00",
+      "published_at": "2026-12-28T01:56:16.244053+00:00",
       "language": "JavaScript",
-      "score": 740,
-      "comment_count": 666,
-      "total_stars": 10790,
+      "score": 504,
+      "comment_count": 700,
+      "total_stars": 11338,
       "built_by": [
         "philschmid",
         "genevieve-h",
         "bebechien",
         "ASCCJR"
       ],
-      "content_context": "Skills, prompts, and scripts used to build and reproduce Gemini model demos\n\nLanguage: JavaScript\n\nStars today: 740\n\nTotal stars: 10790\n\nBuilt by: philschmid, genevieve-h, bebechien, ASCCJR",
-      "trend_score": 85.99,
+      "content_context": "Skills, prompts, and scripts used to build and reproduce Gemini model demos\n\nLanguage: JavaScript\n\nStars today: 504\n\nTotal stars: 11338\n\nBuilt by: philschmid, genevieve-h, bebechien, ASCCJR",
+      "trend_score": 85.05,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.787,
+        "engagement": 0.763,
         "topic_overlap": 0.333,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "anthropics/claude-code-action",
-      "url": "https://github.com/anthropics/claude-code-action",
-      "author": "anthropics",
-      "summary": null,
-      "published_at": "2026-12-27T01:10:08.760477+00:00",
-      "language": "TypeScript",
-      "score": 253,
-      "comment_count": 2421,
-      "total_stars": 11022,
-      "built_by": [
-        "actions-user",
-        "claude",
-        "ashwin-ant",
-        "mhegazy",
-        "ltawfik"
-      ],
-      "content_context": "Language: TypeScript\n\nStars today: 253\n\nTotal stars: 11022\n\nBuilt by: actions-user, claude, ashwin-ant, mhegazy, ltawfik",
-      "trend_score": 84.08,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.784,
-        "topic_overlap": 0.25,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "author": "Thysrael",
-      "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "published_at": "2026-12-27T01:10:08.760477+00:00",
-      "language": "Python",
-      "score": 1276,
-      "comment_count": 2708,
-      "total_stars": 19629,
-      "built_by": [
-        "Thysrael",
-        "claude",
-        "rudycelekli",
-        "SanderYaz"
-      ],
-      "content_context": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达\n\nLanguage: Python\n\nStars today: 1276\n\nTotal stars: 19629\n\nBuilt by: Thysrael, claude, rudycelekli, SanderYaz",
-      "trend_score": 82.97,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.898,
-        "topic_overlap": 0.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "author": "thesysdev",
-      "summary": "The Open Standard for Generative UI",
-      "published_at": "2026-12-27T01:10:08.760477+00:00",
-      "language": "TypeScript",
-      "score": 938,
-      "comment_count": 1751,
-      "total_stars": 26815,
-      "built_by": [
-        "AbhinRustagi",
-        "i-subham23",
-        "claude",
-        "ankit-thesys",
-        "zahlekhan"
-      ],
-      "content_context": "The Open Standard for Generative UI\n\nLanguage: TypeScript\n\nStars today: 938\n\nTotal stars: 26815\n\nBuilt by: AbhinRustagi, i-subham23, claude, ankit-thesys, zahlekhan",
-      "trend_score": 81.31,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.854,
-        "topic_overlap": 0.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "future-agi/future-agi",
-      "url": "https://github.com/future-agi/future-agi",
-      "author": "future-agi",
-      "summary": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-      "published_at": "2026-12-27T01:10:08.760477+00:00",
-      "language": "Python",
-      "score": 906,
-      "comment_count": 800,
-      "total_stars": 6487,
-      "built_by": [
-        "nik13",
-        "claude",
-        "commitPirate",
-        "NVJKKartik",
-        "khushalsonawat"
-      ],
-      "content_context": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.\n\nLanguage: Python\n\nStars today: 906\n\nTotal stars: 6487\n\nBuilt by: nik13, claude, commitPirate, NVJKKartik, khushalsonawat",
-      "trend_score": 79.64,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.81,
-        "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
       },
@@ -1134,20 +952,209 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "author": "0x0funky",
       "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "published_at": "2026-12-27T01:10:08.760477+00:00",
+      "published_at": "2026-12-28T01:56:16.244053+00:00",
       "language": "Python",
-      "score": 512,
-      "comment_count": 771,
-      "total_stars": 8052,
+      "score": 770,
+      "comment_count": 826,
+      "total_stars": 9111,
       "built_by": [
         "0x0funky",
         "claude"
       ],
-      "content_context": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\nLanguage: Python\n\nStars today: 512\n\nTotal stars: 8052\n\nBuilt by: 0x0funky, claude",
-      "trend_score": 78.12,
+      "content_context": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\nLanguage: Python\n\nStars today: 770\n\nTotal stars: 9111\n\nBuilt by: 0x0funky, claude",
+      "trend_score": 84.65,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.77,
+        "engagement": 0.8,
+        "topic_overlap": 0.25,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "author": "opendatalab",
+      "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "published_at": "2026-12-28T01:56:16.244053+00:00",
+      "language": "Python",
+      "score": 963,
+      "comment_count": 7113,
+      "total_stars": 87257,
+      "built_by": [
+        "myhloli",
+        "github-actions",
+        "claude",
+        "Sidney233",
+        "dt-yy"
+      ],
+      "content_context": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.\n\nLanguage: Python\n\nStars today: 963\n\nTotal stars: 87257\n\nBuilt by: myhloli, github-actions, claude, Sidney233, dt-yy",
+      "trend_score": 84.13,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.929,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "author": "Thysrael",
+      "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "published_at": "2026-12-28T01:56:16.244053+00:00",
+      "language": "Python",
+      "score": 1579,
+      "comment_count": 2841,
+      "total_stars": 21146,
+      "built_by": [
+        "Thysrael",
+        "claude",
+        "rudycelekli",
+        "SanderYaz"
+      ],
+      "content_context": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达\n\nLanguage: Python\n\nStars today: 1579\n\nTotal stars: 21146\n\nBuilt by: Thysrael, claude, rudycelekli, SanderYaz",
+      "trend_score": 83.53,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.913,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "author": "HeyPuter",
+      "summary": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "published_at": "2026-12-28T01:56:16.244053+00:00",
+      "language": "JavaScript",
+      "score": 1529,
+      "comment_count": 1490,
+      "total_stars": 14637,
+      "built_by": [
+        "jelveh",
+        "claude",
+        "Salazareo",
+        "tokg-venv"
+      ],
+      "content_context": "We're rebuilding and open-sourcing the world’s software from scratch.\n\nLanguage: JavaScript\n\nStars today: 1529\n\nTotal stars: 14637\n\nBuilt by: jelveh, claude, Salazareo, tokg-venv",
+      "trend_score": 82.14,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.876,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "author": "openai",
+      "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "published_at": "2026-12-28T01:56:16.244053+00:00",
+      "language": "Python",
+      "score": 204,
+      "comment_count": 14118,
+      "total_stars": 116337,
+      "built_by": [
+        "jongwook",
+        "cclauss",
+        "ryanheise",
+        "petterreinholdtsen",
+        "HennerM"
+      ],
+      "content_context": "Robust Speech Recognition via Large-Scale Weak Supervision\n\nLanguage: Python\n\nStars today: 204\n\nTotal stars: 116337\n\nBuilt by: jongwook, cclauss, ryanheise, petterreinholdtsen, HennerM",
+      "trend_score": 81.61,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.862,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "author": "sergebulaev",
+      "summary": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "published_at": "2026-12-28T01:56:16.244053+00:00",
+      "language": "Python",
+      "score": 675,
+      "comment_count": 1159,
+      "total_stars": 8111,
+      "built_by": [
+        "claude",
+        "sergebulaev",
+        "dependabot",
+        "Prasadkurapati"
+      ],
+      "content_context": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.\n\nLanguage: Python\n\nStars today: 675\n\nTotal stars: 8111\n\nBuilt by: claude, sergebulaev, dependabot, Prasadkurapati",
+      "trend_score": 79.57,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.809,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "author": "yushui2022",
+      "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "published_at": "2026-12-28T01:56:16.244053+00:00",
+      "language": "Python",
+      "score": 227,
+      "comment_count": 234,
+      "total_stars": 1201,
+      "built_by": [
+        "yushui2022",
+        "Yeadon8888",
+        "ferqis",
+        "musaaak",
+        "Raymond8196"
+      ],
+      "content_context": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).\n\nLanguage: Python\n\nStars today: 227\n\nTotal stars: 1201\n\nBuilt by: yushui2022, Yeadon8888, ferqis, musaaak, Raymond8196",
+      "trend_score": 73.6,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.652,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1159,86 +1166,28 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "What programming language names are taken?",
-      "url": "https://pldb.io/blog/what-words-are-taken.html",
-      "author": "soheilpro",
+      "title": "REST API for AI agents to delegate real-world tasks to human proxies",
+      "url": "https://proxysack.ai/for-developers",
+      "author": "blacktriathlete",
       "score": 1,
       "comment_count": 0,
-      "published_at": "2026-12-27T00:54:57+00:00",
-      "summary": "When you search for a domain many sites show which words are available.",
-      "comment_highlights": [],
+      "published_at": "2026-12-28T01:44:06+00:00",
+      "summary": "[dead]",
+      "comment_highlights": [
+        "[dead]"
+      ],
       "linked_context": {
-        "resolved_url": "https://pldb.io/blog/what-words-are-taken.html",
-        "page_title": "What programming language names are taken?",
-        "page_description": "When you search for a domain many sites show which words are available.",
-        "page_excerpt": "December 26, 2026 — When you search for a domain many sites show which words are available.\n\nBut nothing like this exists for naming your programming language.\n\nSo I made a new page on PLDB that shows you the most common 20,000 English words and which ones are also the names of programming languages."
+        "resolved_url": "https://proxysack.ai/for-developers",
+        "page_title": "Proxysack.ai",
+        "page_description": null,
+        "page_excerpt": null
       },
-      "content_context": "When you search for a domain many sites show which words are available.\n\nDecember 26, 2026 — When you search for a domain many sites show which words are available. But nothing like this exists for naming your programming language. So I made a new page on PLDB that shows you the most common 20,000 English words and which ones are also the names of programming languages.",
-      "trend_score": 54.31,
+      "content_context": "HN comment: [dead]",
+      "trend_score": 45.6,
       "trend_breakdown": {
-        "freshness": 0.989,
+        "freshness": 0.991,
         "engagement": 0.046,
-        "topic_overlap": 0.25,
-        "source_weight": 0.9,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "hacker-news",
-      "category": "hacker_news",
-      "title": "Teen Reporter Searched His Community in the Epstein Files. Adults Freaked Out",
-      "url": "https://www.wired.com/story/epstein-files-redwood-bark-school-newspaper/",
-      "author": "rbanffy",
-      "score": 4,
-      "comment_count": 0,
-      "published_at": "2026-12-27T00:45:13+00:00",
-      "summary": "An Instagram post turned one California student newspaper into a free-speech flash point. The students say they were just doing their homework.",
-      "comment_highlights": [],
-      "linked_context": {
-        "resolved_url": "https://www.wired.com/story/epstein-files-redwood-bark-school-newspaper/",
-        "page_title": "A Teen Reporter Searched for His Community in the Epstein Files. Adults Freaked Out",
-        "page_description": "An Instagram post turned one California student newspaper into a free-speech flash point. The students say they were just doing their homework.",
-        "page_excerpt": "Ben Mueller’s assignment for his journalism class was to tell a news story—any news story—in the form of an extended Instagram slideshow. So when the high school senior got home on the afternoon of February 10, 2026, he grabbed a snack, went upstairs to his room, and settled in to work.\n\nAfter allowing himself a few minutes of procrastination—scouting prospective college campuses on Google Earth—Mueller navigated over to the Department of Justice’s Epstein Library portal and clicked through the page asking whether he was 18 or older (he was, just barely). Then he began poking around for ideas in the 3 million pages of Epstein files that had been added 11 days earlier.\n\nThe youngs are facing problems that didn't even exist half a generation ago. They’re handling it better than you think ."
-      },
-      "content_context": "An Instagram post turned one California student newspaper into a free-speech flash point. The students say they were just doing their homework.\n\nBen Mueller’s assignment for his journalism class was to tell a news story—any news story—in the form of an extended Instagram slideshow. So when the high school senior got home on the afternoon of February 10, 2026, he grabbed a snack, went upstairs to his room, and settled in to work. After allowing himself a few minutes of procrastination—scouting prospective college campuses on Google Earth—Mueller navigated over to the Department of Justice’s Epstein Library portal and clicked through the page asking whether he was 18 or older (he was, just barely). Then he began poking around for ideas in the 3 million pages of Epstein files that had been added 11 days earlier. The youngs are facing problems that didn't even exist half a generation ago. They’re handling it better than you think .",
-      "trend_score": 50.95,
-      "trend_breakdown": {
-        "freshness": 0.983,
-        "engagement": 0.107,
-        "topic_overlap": 0.0,
-        "source_weight": 0.9,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "hacker-news",
-      "category": "hacker_news",
-      "title": "Reverse Engineered Twitter API client eMusks taken down",
-      "url": "https://emusks.tiago.zip/",
-      "author": "yewenjie",
-      "score": 2,
-      "comment_count": 0,
-      "published_at": "2026-12-27T00:50:11+00:00",
-      "summary": "emusks.tiago.zip",
-      "comment_highlights": [],
-      "linked_context": {
-        "resolved_url": "https://emusks.tiago.zip/",
-        "page_title": "emusks",
-        "page_description": "emusks.tiago.zip",
-        "page_excerpt": "Something got in the way while we were checking your browser.\n\nThis site checks your browser before letting you in, and that check needs JavaScript. Turn it on, then reload this page.\n\nWe’re quickly verifying your browser. No action is required on your end."
-      },
-      "content_context": "emusks.tiago.zip\n\nSomething got in the way while we were checking your browser. This site checks your browser before letting you in, and that check needs JavaScript. Turn it on, then reload this page. We’re quickly verifying your browser. No action is required on your end.",
-      "trend_score": 48.99,
-      "trend_breakdown": {
-        "freshness": 0.986,
-        "engagement": 0.073,
-        "topic_overlap": 0.375,
+        "topic_overlap": 0.222,
         "source_weight": 0.9,
         "domain_weight": 1.0
       },
@@ -1247,56 +1196,105 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "Query Git with SQL",
-      "url": "https://github.com/patrickdevivo/askgit",
-      "author": "patrickdevivo",
+      "title": "VxPipe: Open-source voice agents platform",
+      "url": "https://vxpipe.com/",
+      "author": "orixilus",
       "score": 1,
       "comment_count": 0,
-      "published_at": "2026-12-27T00:53:49+00:00",
-      "summary": "Query local Git history, diffs, blame, and files with DuckDB SQL - patrickdevivo/askgit",
+      "published_at": "2026-12-28T01:49:10+00:00",
+      "summary": "Build and self-host opensource voice agents for phone and browser calls. Choose your AI providers, connect MCP tools and hand calls to your team.",
       "comment_highlights": [],
       "linked_context": {
-        "resolved_url": "https://github.com/patrickdevivo/askgit",
-        "page_title": "GitHub - patrickdevivo/askgit: Query local Git history, diffs, blame, and files with DuckDB SQL",
-        "page_description": "Query local Git history, diffs, blame, and files with DuckDB SQL - patrickdevivo/askgit",
-        "page_excerpt": "askgit is a CLI for querying git history and file contents with SQL. It uses DuckDB to execute queries against the streaming output of native git commands. Point it at any checkout or bare repo and run a query and see results.\n\nOr install prebuilt binaries directly ( macOS and Linux , arm64 / x86_64 ):\n\nOr install via cargo-binstall / build from source with Cargo (requires Rust 1.88+ and a C++ toolchain):"
+        "resolved_url": "https://vxpipe.com/",
+        "page_title": "VxPipe | Opensource voice agents platform",
+        "page_description": "Build and self-host opensource voice agents for phone and browser calls. Choose your AI providers, connect MCP tools and hand calls to your team.",
+        "page_excerpt": null
       },
-      "content_context": "Query local Git history, diffs, blame, and files with DuckDB SQL - patrickdevivo/askgit\n\naskgit is a CLI for querying git history and file contents with SQL. It uses DuckDB to execute queries against the streaming output of native git commands. Point it at any checkout or bare repo and run a query and see results. Or install prebuilt binaries directly ( macOS and Linux , arm64 / x86_64 ): Or install via cargo-binstall / build from source with Cargo (requires Rust 1.88+ and a C++ toolchain):",
-      "trend_score": 48.96,
+      "content_context": "Build and self-host opensource voice agents for phone and browser calls. Choose your AI providers, connect MCP tools and hand calls to your team.",
+      "trend_score": 44.74,
       "trend_breakdown": {
-        "freshness": 0.989,
+        "freshness": 0.995,
         "engagement": 0.046,
-        "topic_overlap": 0.0,
+        "topic_overlap": 0.167,
         "source_weight": 0.9,
-        "domain_weight": 1.18
+        "domain_weight": 1.0
       },
-      "domains": [
-        "technology"
-      ]
+      "domains": []
     },
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "What Makes Humans Stupid",
-      "url": "https://nautil.us/what-makes-humans-stupid-1282459",
-      "author": "1659447091",
+      "title": "World Economic Forum – Future of Jobs Report 2027",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027/introduction-the-global-labour-market-landscape-in-2027?gad_source=1&gad_campaignid=22228224717&gbraid=0AAAAAoVy5F4zt3mHsxSq0_9Ba5cmfrn-R&gclid=Cj0KCQiAi8PZBhDKARIsAMAwa61i-en_qBoXX1PUCLTiGSt_fM_nRnnollk-1Fj-UFDPhRkt8aRrEXcaAgR3EALw_wcB",
+      "author": "pseudolus",
       "score": 1,
       "comment_count": 0,
-      "published_at": "2026-12-27T01:06:33+00:00",
-      "summary": "What Makes Humans Stupid: It takes intelligence to get things spectacularly wrong. An essay on our undoing.",
+      "published_at": "2026-12-28T01:55:44+00:00",
+      "summary": null,
+      "comment_highlights": [],
+      "linked_context": {},
+      "content_context": null,
+      "trend_score": 44.5,
+      "trend_breakdown": {
+        "freshness": 0.999,
+        "engagement": 0.046,
+        "topic_overlap": 0.143,
+        "source_weight": 0.9,
+        "domain_weight": 1.0
+      },
+      "domains": []
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "Show HN: TranscribePod – Editable podcast transcripts from links or MP3s",
+      "url": "https://transcribepod.app/",
+      "author": "guaguaguaxia",
+      "score": 1,
+      "comment_count": 0,
+      "published_at": "2026-12-28T01:44:59+00:00",
+      "summary": "TranscribePod (transcribepod.app): free podcast transcription & transcript generator. 30 free min, no card, AI chapters & 6 export formats.",
       "comment_highlights": [],
       "linked_context": {
-        "resolved_url": "https://nautil.us/what-makes-humans-stupid-1282459",
-        "page_title": "What Makes Humans Stupid",
-        "page_description": "What Makes Humans Stupid: It takes intelligence to get things spectacularly wrong. An essay on our undoing.",
-        "page_excerpt": "It takes intelligence to get things spectacularly wrong. An essay on our undoing.\n\nI have never heard a rock described as stupid. And the same would be true of a river, a hurricane, and even a thermostat. Stupidity seems to be a sophisticated form of behavior despite its ignominious associations.\n\nHuman beings can land autonomous rovers on Mars, sequence a genome in hours, and engineer nanometer circuits. And yet conspiracy theories, anti-scientific political movements, and institutional hatred proliferate on a scale that might embarrass the meager success record of a medieval alchemist."
+        "resolved_url": "https://transcribepod.app/",
+        "page_title": "Podcast Transcription & Transcript Generator – Free",
+        "page_description": "TranscribePod (transcribepod.app): free podcast transcription & transcript generator. 30 free min, no card, AI chapters & 6 export formats.",
+        "page_excerpt": "30 FREE MINUTES ON SIGN-IN · CREATOR 6H · PRO 48H · STUDIO 108H\n\nPaste a Spotify, Apple Podcasts, YouTube podcast, RSS, or audio link to get an editable, timestamped transcript with AI chapters, summaries, show notes, translation, and Q&A chat.\n\nClick timestamps to scrub the waveform, edit dialogue inline, batch-rename speakers, try all 5 AI workflows, and test 6 instant export formats right here."
       },
-      "content_context": "What Makes Humans Stupid: It takes intelligence to get things spectacularly wrong. An essay on our undoing.\n\nIt takes intelligence to get things spectacularly wrong. An essay on our undoing. I have never heard a rock described as stupid. And the same would be true of a river, a hurricane, and even a thermostat. Stupidity seems to be a sophisticated form of behavior despite its ignominious associations. Human beings can land autonomous rovers on Mars, sequence a genome in hours, and engineer nanometer circuits. And yet conspiracy theories, anti-scientific political movements, and institutional hatred proliferate on a scale that might embarrass the meager success record of a medieval alchemist.",
-      "trend_score": 47.85,
+      "content_context": "TranscribePod (transcribepod.app): free podcast transcription & transcript generator. 30 free min, no card, AI chapters & 6 export formats.\n\n30 FREE MINUTES ON SIGN-IN · CREATOR 6H · PRO 48H · STUDIO 108H Paste a Spotify, Apple Podcasts, YouTube podcast, RSS, or audio link to get an editable, timestamped transcript with AI chapters, summaries, show notes, translation, and Q&A chat. Click timestamps to scrub the waveform, edit dialogue inline, batch-rename speakers, try all 5 AI workflows, and test 6 instant export formats right here.",
+      "trend_score": 44.2,
       "trend_breakdown": {
-        "freshness": 0.997,
+        "freshness": 0.992,
         "engagement": 0.046,
-        "topic_overlap": 0.333,
+        "topic_overlap": 0.143,
+        "source_weight": 0.9,
+        "domain_weight": 1.0
+      },
+      "domains": []
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "Show HN: CaseGrid – timed practice games for McKinsey Solve-style assessments",
+      "url": "https://trycasegrid.com/",
+      "author": "YuwooCaseGrid",
+      "score": 1,
+      "comment_count": 0,
+      "published_at": "2026-12-28T01:54:29+00:00",
+      "summary": "Timed Redrock Study, Sea Wolf and Sustainable Futures Lab simulations with Product + Process scoring. One free round of every game, $49 pass.",
+      "comment_highlights": [],
+      "linked_context": {
+        "resolved_url": "https://trycasegrid.com/",
+        "page_title": "McKinsey Solve Practice — Redrock, Sea Wolf & SFL Simulator | CaseGrid",
+        "page_description": "Timed Redrock Study, Sea Wolf and Sustainable Futures Lab simulations with Product + Process scoring. One free round of every game, $49 pass.",
+        "page_excerpt": "Consulting cognitive assessments evaluate two parallel streams: your submitted output (Product Score) and your interaction log (Process Score). Practice on infinite procedural scenarios that audit every filter toggle, card swap, and distractor clip in real time.\n\nEight polluted sites on one 20-minute clock — about 2.5 minutes per site. Every site generates tight, mathematically verified 3-microbe equilibrium windows (pH, temperature, salinity) with required and forbidden traits — and no live feedback, so you compute the sums yourself. Zero rote memorization.\n\nSeventeen documents — 8 signal, 9 same-domain distractors that look exactly like signal — and six chained questions where later answers depend on earlier computed values, using an integrated assessment calculator and research note tray. Real-Time mode runs study, conclusion and 6 mini-cases on one 30-minute clock; answers earn full weight within ~0.5%, half within ~1%."
+      },
+      "content_context": "Timed Redrock Study, Sea Wolf and Sustainable Futures Lab simulations with Product + Process scoring. One free round of every game, $49 pass.\n\nConsulting cognitive assessments evaluate two parallel streams: your submitted output (Product Score) and your interaction log (Process Score). Practice on infinite procedural scenarios that audit every filter toggle, card swap, and distractor clip in real time. Eight polluted sites on one 20-minute clock — about 2.5 minutes per site. Every site generates tight, mathematically verified 3-microbe equilibrium windows (pH, temperature, salinity) with required and forbidden traits — and no live feedback, so you compute the sums yourself. Zero rote memorization. Seventeen documents — 8 signal, 9 same-domain distractors that look exactly like signal — and six chained questions where later answers depend on earlier computed values, using an integrated assessment calculator and research note tray. Real-Time mode runs study, conclusion and 6 mini-cases on one 30-minute clock; answers earn full weight within ~0.5%, half within ~1%.",
+      "trend_score": 43.89,
+      "trend_breakdown": {
+        "freshness": 0.999,
+        "engagement": 0.046,
+        "topic_overlap": 0.111,
         "source_weight": 0.9,
         "domain_weight": 1.0
       },
@@ -1305,7 +1303,7 @@
   ],
   "notes": [
     "Reddit fetch failed: all subreddit fetches failed: r/technology: 403 Client Error: Blocked for url: https://api.reddit.com/r/technology/hot?limit=20&raw_json=1; r/worldnews: 403 Client Error: Blocked for url: https://api.reddit.com/r/worldnews/hot?limit=20&raw_json=1; r/artificial: 403 Client Error: Blocked for url: https://api.reddit.com/r/artificial/hot?limit=20&raw_json=1",
-    "AI summary failed: hotspot:kalil0321/reverse-api-engineer: Error code: 401 - Token is invalid.; hotspot:google/or-tools: Error code: 401 - Token is invalid.; hotspot:nextlevelbuilder/ui-ux-pro-max-skill: Error code: 401 - Token is invalid.; hotspot:alibaba/open-code-review: Error code: 401 - Token is invalid.; hotspot:google-gemini/demolab: Error code: 401 - Token is invalid.; hotspot:anthropics/claude-code-action: Error code: 401 - Token is invalid.; hotspot:Thysrael/Horizon: Error code: 401 - Token is invalid.; hotspot:thesysdev/openui: Error code: 401 - Token is invalid.; source_briefs: Error code: 401 - Token is invalid. (model=deepseek-ai/DeepSeek-V3.2, base_url=https://api.siliconflow.cn/v1)"
+    "AI summary failed: hotspot:Panniantong/Agent-Reach: Error code: 401 - Token is invalid.; hotspot:google/or-tools: Error code: 401 - Token is invalid.; hotspot:google-gemini/demolab: Error code: 401 - Token is invalid.; hotspot:0x0funky/agent-sprite-forge: Error code: 401 - Token is invalid.; hotspot:opendatalab/MinerU: Error code: 401 - Token is invalid.; hotspot:Thysrael/Horizon: Error code: 401 - Token is invalid.; hotspot:HeyPuter/everything: Error code: 401 - Token is invalid.; hotspot:openai/whisper: Error code: 401 - Token is invalid.; source_briefs: Error code: 401 - Token is invalid. (model=deepseek-ai/DeepSeek-V3.2, base_url=https://api.siliconflow.cn/v1)"
   ],
   "summary": null
 }
