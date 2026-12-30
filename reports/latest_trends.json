@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:07:19.288765+00:00",
+  "generated_at": "2026-12-30T02:25:36.595778+00:00",
   "counts": {
     "github_trending": 10,
     "reddit": 0,
@@ -15,11 +15,11 @@
         "url": "https://github.com/Panniantong/Agent-Reach",
         "author": "Panniantong",
         "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-        "published_at": "2026-12-29T04:07:10.161694+00:00",
+        "published_at": "2026-12-30T02:25:32.749088+00:00",
         "language": "Python",
-        "score": 2232,
-        "comment_count": 11617,
-        "total_stars": 128917,
+        "score": 1676,
+        "comment_count": 11703,
+        "total_stars": 130388,
         "built_by": [
           "Panniantong",
           "claude",
@@ -27,11 +27,11 @@
           "remote-controlled-man",
           "nyxst4ck"
         ],
-        "content_context": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.\n\nLanguage: Python\n\nStars today: 2232\n\nTotal stars: 128917\n\nBuilt by: Panniantong, claude, LohseZSai, remote-controlled-man, nyxst4ck",
-        "trend_score": 94.08,
+        "content_context": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.\n\nLanguage: Python\n\nStars today: 1676\n\nTotal stars: 130388\n\nBuilt by: Panniantong, claude, LohseZSai, remote-controlled-man, nyxst4ck",
+        "trend_score": 93.15,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 1.0,
+          "engagement": 0.975,
           "topic_overlap": 0.333,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -47,11 +47,11 @@
         "url": "https://github.com/thisnick/agent-wechat",
         "author": "thisnick",
         "summary": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-        "published_at": "2026-12-29T04:07:10.161694+00:00",
+        "published_at": "2026-12-30T02:25:32.749088+00:00",
         "language": "Rust",
-        "score": 841,
-        "comment_count": 1724,
-        "total_stars": 3988,
+        "score": 1877,
+        "comment_count": 2158,
+        "total_stars": 5222,
         "built_by": [
           "thisnick",
           "claude",
@@ -59,11 +59,11 @@
           "teest114514",
           "muzi-xiaoren"
         ],
-        "content_context": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端\n\nLanguage: Rust\n\nStars today: 841\n\nTotal stars: 3988\n\nBuilt by: thisnick, claude, github-actions, teest114514, muzi-xiaoren",
-        "trend_score": 87.83,
+        "content_context": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端\n\nLanguage: Rust\n\nStars today: 1877\n\nTotal stars: 5222\n\nBuilt by: thisnick, claude, github-actions, teest114514, muzi-xiaoren",
+        "trend_score": 90.07,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.835,
+          "engagement": 0.894,
           "topic_overlap": 0.333,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -79,21 +79,56 @@
         "url": "https://github.com/0x0funky/agent-sprite-forge",
         "author": "0x0funky",
         "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-        "published_at": "2026-12-29T04:07:10.161694+00:00",
+        "published_at": "2026-12-30T02:25:32.749088+00:00",
         "language": "Python",
-        "score": 1492,
-        "comment_count": 945,
-        "total_stars": 11201,
+        "score": 2086,
+        "comment_count": 1085,
+        "total_stars": 13222,
         "built_by": [
           "0x0funky",
-          "claude"
+          "claude",
+          "rudycelekli",
+          "AUMANSH",
+          "KaustubhRai-89"
         ],
-        "content_context": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\nLanguage: Python\n\nStars today: 1492\n\nTotal stars: 11201\n\nBuilt by: 0x0funky, claude",
-        "trend_score": 86.25,
+        "content_context": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\nLanguage: Python\n\nStars today: 2086\n\nTotal stars: 13222\n\nBuilt by: 0x0funky, claude, rudycelekli, AUMANSH, KaustubhRai-89",
+        "trend_score": 87.16,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.842,
+          "engagement": 0.865,
           "topic_overlap": 0.25,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "author": "mattpocock",
+        "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+        "published_at": "2026-12-30T02:25:32.749088+00:00",
+        "language": "Shell",
+        "score": 1134,
+        "comment_count": 30547,
+        "total_stars": 360928,
+        "built_by": [
+          "mattpocock",
+          "claude",
+          "github-actions",
+          "joelhooks",
+          "shitratgit"
+        ],
+        "content_context": "Skills for Real Engineers. Straight from my .agents directory.\n\nLanguage: Shell\n\nStars today: 1134\n\nTotal stars: 360928\n\nBuilt by: mattpocock, claude, github-actions, joelhooks, shitratgit",
+        "trend_score": 86.85,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 1.0,
+          "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
         },
@@ -108,11 +143,11 @@
         "url": "https://github.com/BitterSecurity/Decepticon",
         "author": "BitterSecurity",
         "summary": "Autonomous Hacking Agent for Red Team",
-        "published_at": "2026-12-29T04:07:10.161694+00:00",
+        "published_at": "2026-12-30T02:25:32.749088+00:00",
         "language": "Python",
-        "score": 1546,
-        "comment_count": 5014,
-        "total_stars": 28553,
+        "score": 2508,
+        "comment_count": 5367,
+        "total_stars": 30523,
         "built_by": [
           "PurpleCHOIms",
           "NetVar1337",
@@ -120,11 +155,11 @@
           "claude",
           "cursor"
         ],
-        "content_context": "Autonomous Hacking Agent for Red Team\n\nLanguage: Python\n\nStars today: 1546\n\nTotal stars: 28553\n\nBuilt by: PurpleCHOIms, NetVar1337, cursoragent, claude, cursor",
-        "trend_score": 84.25,
+        "content_context": "Autonomous Hacking Agent for Red Team\n\nLanguage: Python\n\nStars today: 2508\n\nTotal stars: 30523\n\nBuilt by: PurpleCHOIms, NetVar1337, cursoragent, claude, cursor",
+        "trend_score": 85.36,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.932,
+          "engagement": 0.961,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -136,27 +171,27 @@
       {
         "source": "github-trending",
         "category": "github_trending",
-        "title": "opendatalab/MinerU",
-        "url": "https://github.com/opendatalab/MinerU",
-        "author": "opendatalab",
-        "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "published_at": "2026-12-29T04:07:10.161694+00:00",
-        "language": "Python",
-        "score": 1071,
-        "comment_count": 7170,
-        "total_stars": 88501,
+        "title": "pbakaus/impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "author": "pbakaus",
+        "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "published_at": "2026-12-30T02:25:32.749088+00:00",
+        "language": "Rust",
+        "score": 561,
+        "comment_count": 8153,
+        "total_stars": 133092,
         "built_by": [
-          "myhloli",
-          "github-actions",
+          "pbakaus",
           "claude",
-          "Sidney233",
-          "dt-yy"
+          "abdulwahabone",
+          "github-actions",
+          "cursoragent"
         ],
-        "content_context": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.\n\nLanguage: Python\n\nStars today: 1071\n\nTotal stars: 88501\n\nBuilt by: myhloli, github-actions, claude, Sidney233, dt-yy",
-        "trend_score": 84.04,
+        "content_context": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.\n\nLanguage: Rust\n\nStars today: 561\n\nTotal stars: 133092\n\nBuilt by: pbakaus, claude, abdulwahabone, github-actions, cursoragent",
+        "trend_score": 82.48,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.926,
+          "engagement": 0.885,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -172,11 +207,11 @@
         "url": "https://github.com/Thysrael/Horizon",
         "author": "Thysrael",
         "summary": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-        "published_at": "2026-12-29T04:07:10.161694+00:00",
+        "published_at": "2026-12-30T02:25:32.749088+00:00",
         "language": "Python",
-        "score": 1853,
-        "comment_count": 2983,
-        "total_stars": 22870,
+        "score": 1197,
+        "comment_count": 3080,
+        "total_stars": 23877,
         "built_by": [
           "Thysrael",
           "claude",
@@ -184,11 +219,11 @@
           "AdithyanandanArun",
           "arjunbattula17"
         ],
-        "content_context": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\n\nLanguage: Python\n\nStars today: 1853\n\nTotal stars: 22870\n\nBuilt by: Thysrael, claude, rudycelekli, AdithyanandanArun, arjunbattula17",
-        "trend_score": 83.66,
+        "content_context": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\n\nLanguage: Python\n\nStars today: 1197\n\nTotal stars: 23877\n\nBuilt by: Thysrael, claude, rudycelekli, AdithyanandanArun, arjunbattula17",
+        "trend_score": 82.42,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.916,
+          "engagement": 0.884,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -200,59 +235,27 @@
       {
         "source": "github-trending",
         "category": "github_trending",
-        "title": "yushui2022/Moltskin-Browser",
-        "url": "https://github.com/yushui2022/Moltskin-Browser",
-        "author": "yushui2022",
-        "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-        "published_at": "2026-12-29T04:07:10.161694+00:00",
-        "language": "Python",
-        "score": 532,
-        "comment_count": 292,
-        "total_stars": 1796,
+        "title": "infiniflow/ragflow",
+        "url": "https://github.com/infiniflow/ragflow",
+        "author": "infiniflow",
+        "summary": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "published_at": "2026-12-30T02:25:32.749088+00:00",
+        "language": "Go",
+        "score": 280,
+        "comment_count": 11857,
+        "total_stars": 96724,
         "built_by": [
-          "yushui2022",
-          "Yeadon8888",
-          "ferqis",
-          "yichen11818",
-          "sergiobuilds"
+          "cike8899",
+          "KevinHuSh",
+          "JinHai-CN",
+          "chanx88",
+          "wangq8"
         ],
-        "content_context": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).\n\nLanguage: Python\n\nStars today: 532\n\nTotal stars: 1796\n\nBuilt by: yushui2022, Yeadon8888, ferqis, yichen11818, sergiobuilds",
-        "trend_score": 83.14,
+        "content_context": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.\n\nLanguage: Go\n\nStars today: 280\n\nTotal stars: 96724\n\nBuilt by: cike8899, KevinHuSh, JinHai-CN, chanx88, wangq8",
+        "trend_score": 81.5,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.712,
-          "topic_overlap": 0.333,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "google/or-tools",
-        "url": "https://github.com/google/or-tools",
-        "author": "google",
-        "summary": "Google's Operations Research tools:",
-        "published_at": "2026-12-29T04:07:10.161694+00:00",
-        "language": "C++",
-        "score": 605,
-        "comment_count": 2799,
-        "total_stars": 16630,
-        "built_by": [
-          "Mizux",
-          "lperron",
-          "gchatelet",
-          "sgatto",
-          "furnon"
-        ],
-        "content_context": "Google's Operations Research tools:\n\nLanguage: C++\n\nStars today: 605\n\nTotal stars: 16630\n\nBuilt by: Mizux, lperron, gchatelet, sgatto, furnon",
-        "trend_score": 80.74,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.839,
+          "engagement": 0.859,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -264,59 +267,58 @@
       {
         "source": "github-trending",
         "category": "github_trending",
-        "title": "NVIDIA/warp",
-        "url": "https://github.com/NVIDIA/warp",
-        "author": "NVIDIA",
-        "summary": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-        "published_at": "2026-12-29T04:07:10.161694+00:00",
-        "language": "Python",
-        "score": 680,
-        "comment_count": 873,
-        "total_stars": 8773,
+        "title": "HeyPuter/everything",
+        "url": "https://github.com/HeyPuter/everything",
+        "author": "HeyPuter",
+        "summary": "We're rebuilding and open-sourcing the world’s software from scratch.",
+        "published_at": "2026-12-30T02:25:32.749088+00:00",
+        "language": "JavaScript",
+        "score": 692,
+        "comment_count": 1697,
+        "total_stars": 17645,
         "built_by": [
-          "shi-eric",
-          "mmacklin",
-          "christophercrouzet",
-          "actions-user",
-          "c0d1f1ed"
-        ],
-        "content_context": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.\n\nLanguage: Python\n\nStars today: 680\n\nTotal stars: 8773\n\nBuilt by: shi-eric, mmacklin, christophercrouzet, actions-user, c0d1f1ed",
-        "trend_score": 78.7,
-        "trend_breakdown": {
-          "freshness": 1.0,
-          "engagement": 0.786,
-          "topic_overlap": 0.0,
-          "source_weight": 0.92,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "github-trending",
-        "category": "github_trending",
-        "title": "lusor-ai/lusor",
-        "url": "https://github.com/lusor-ai/lusor",
-        "author": "lusor-ai",
-        "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-        "published_at": "2026-12-29T04:07:10.161694+00:00",
-        "language": "TypeScript",
-        "score": 920,
-        "comment_count": 407,
-        "total_stars": 2731,
-        "built_by": [
-          "jethlo",
+          "jelveh",
           "claude",
-          "alyssamascarinas023-collab",
-          "GtaV121VatG",
-          "mintlify"
+          "Salazareo",
+          "tokg-venv"
         ],
-        "content_context": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.\n\nLanguage: TypeScript\n\nStars today: 920\n\nTotal stars: 2731\n\nBuilt by: jethlo, claude, alyssamascarinas023-collab, GtaV121VatG, mintlify",
-        "trend_score": 77.93,
+        "content_context": "We're rebuilding and open-sourcing the world’s software from scratch.\n\nLanguage: JavaScript\n\nStars today: 692\n\nTotal stars: 17645\n\nBuilt by: jelveh, claude, Salazareo, tokg-venv",
+        "trend_score": 79.88,
         "trend_breakdown": {
           "freshness": 1.0,
-          "engagement": 0.765,
+          "engagement": 0.817,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "shinyobjectz/raea",
+        "url": "https://github.com/shinyobjectz/raea",
+        "author": "shinyobjectz",
+        "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+        "published_at": "2026-12-30T02:25:32.749088+00:00",
+        "language": "TypeScript",
+        "score": 295,
+        "comment_count": 601,
+        "total_stars": 7929,
+        "built_by": [
+          "shinyobjectz",
+          "claude",
+          "Sarverott",
+          "JimGHTB12",
+          "SirSicard"
+        ],
+        "content_context": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.\n\nLanguage: TypeScript\n\nStars today: 295\n\nTotal stars: 7929\n\nBuilt by: shinyobjectz, claude, Sarverott, JimGHTB12, SirSicard",
+        "trend_score": 75.7,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.707,
           "topic_overlap": 0.0,
           "source_weight": 0.92,
           "domain_weight": 1.18
@@ -331,55 +333,55 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "A trend and topic explorer for US earnings calls transcripts in 2026",
-        "url": "https://www.factiq.com/earnings-calls-2026",
-        "author": "rishsriv",
+        "title": "Is GitHub down for you?",
+        "url": "https://github.com/offline",
+        "author": "EGreg",
         "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-29T04:02:32+00:00",
-        "summary": "In 2025, 476 US companies mentioned Donald Trump on an earnings call. That fell to 147 in 2026, while talk of prices and tariff refunds took off.",
-        "comment_highlights": [],
+        "comment_count": 2,
+        "published_at": "2026-12-30T02:21:27+00:00",
+        "summary": "offline has 7 repositories available. Follow their code on GitHub.",
+        "comment_highlights": [
+          "I think thats just you. It's fine for me",
+          "In other news <a href=\"https://www.githubstatus.com\" rel=\"nofollow\">https://www.githubstatus.com</a> is down, too"
+        ],
         "linked_context": {
-          "resolved_url": "https://www.factiq.com/earnings-calls-2026",
-          "page_title": "What companies talked about in 2026: Prices, AI tokens, tariff refunds",
-          "page_description": "In 2025, 476 US companies mentioned Donald Trump on an earnings call. That fell to 147 in 2026, while talk of prices and tariff refunds took off.",
-          "page_excerpt": "Try SpaceX Artemis II Knicks KPop Demon Hunters vibe coding damn\n\nTwelve words that stood out in 2026. The thicker the band, the more US earnings calls mentioned it compared with the other eleven. Point at a word for its share of all calls. Pick one to see who said it.\n\nIn 2025, 476 US companies mentioned Donald Trump on an earnings call. That fell to 147 in 2026, while talk of prices and tariff refunds took off."
+          "resolved_url": "https://github.com/offline",
+          "page_title": "offline - Overview",
+          "page_description": "offline has 7 repositories available. Follow their code on GitHub.",
+          "page_excerpt": "Prevent this user from interacting with your repositories and sending you notifications. Learn more about blocking users .\n\nContact GitHub support about this user’s behavior. Learn more about reporting abuse .\n\nGo-Scrape is a GoLang web scraping framework. Go-Scrape provides a number of helpful methods to perform network requests, scrape web sites and process the scraped content"
         },
-        "content_context": "In 2025, 476 US companies mentioned Donald Trump on an earnings call. That fell to 147 in 2026, while talk of prices and tariff refunds took off.\n\nTry SpaceX Artemis II Knicks KPop Demon Hunters vibe coding damn Twelve words that stood out in 2026. The thicker the band, the more US earnings calls mentioned it compared with the other eleven. Point at a word for its share of all calls. Pick one to see who said it. In 2025, 476 US companies mentioned Donald Trump on an earnings call. That fell to 147 in 2026, while talk of prices and tariff refunds took off.",
-        "trend_score": 53.52,
+        "content_context": "offline has 7 repositories available. Follow their code on GitHub.\n\nPrevent this user from interacting with your repositories and sending you notifications. Learn more about blocking users . Contact GitHub support about this user’s behavior. Learn more about reporting abuse . Go-Scrape is a GoLang web scraping framework. Go-Scrape provides a number of helpful methods to perform network requests, scrape web sites and process the scraped content\n\nHN comment: I think thats just you. It's fine for me\n\nHN comment: In other news <a href=\"https://www.githubstatus.com\" rel=\"nofollow\">https://www.githubstatus.com</a> is down, too",
+        "trend_score": 72.71,
         "trend_breakdown": {
           "freshness": 0.997,
-          "engagement": 0.046,
-          "topic_overlap": 0.286,
+          "engagement": 0.103,
+          "topic_overlap": 1.0,
           "source_weight": 0.9,
-          "domain_weight": 1.14
+          "domain_weight": 1.18
         },
         "domains": [
-          "finance"
+          "technology"
         ]
       },
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Moon Base Explorer · Lunar South Pole",
-        "url": "https://ponyxcnb.github.io/moon-base-explorer/",
-        "author": "duck",
+        "title": "How to grow as an engineer when you no longer write code",
+        "url": "https://copyconstruct.medium.com/how-to-grow-as-an-engineer-when-you-no-longer-write-code-aa3cfb5c1d11",
+        "author": "sciurus",
         "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-29T04:04:12+00:00",
-        "summary": "Fly over the base, watch it being built from 2026 on, and drive a rover. Free, in your browser. Fan-made, not affiliated with NASA.",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://ponyxcnb.github.io/moon-base-explorer/",
-          "page_title": "Moon Base Explorer: NASA's plan for the lunar south pole, in 3D",
-          "page_description": "Fly over the base, watch it being built from 2026 on, and drive a rover. Free, in your browser. Fan-made, not affiliated with NASA.",
-          "page_excerpt": null
-        },
-        "content_context": "Fly over the base, watch it being built from 2026 on, and drive a rover. Free, in your browser. Fan-made, not affiliated with NASA.",
-        "trend_score": 52.92,
+        "comment_count": 1,
+        "published_at": "2026-12-30T02:01:36+00:00",
+        "summary": "> Personally, I’m less concerned about the fact that I most likely won’t ever manually write code again.<p>> What I do worry about is my own technical ability — such as it is — and how and if it will evolve and grow, or whether my capabilities will ossify and atrophy.<p>These two are closely rela...",
+        "comment_highlights": [
+          "> Personally, I’m less concerned about the fact that I most likely won’t ever manually write code again.<p>> What I do worry about is my own technical ability — such as it is — and how and if it will evolve and grow, or whether my capabilities will ossify and atrophy.<p>These two are closely rela..."
+        ],
+        "linked_context": {},
+        "content_context": "HN comment: > Personally, I’m less concerned about the fact that I most likely won’t ever manually write code again.<p>> What I do worry about is my own technical ability — such as it is — and how and if it will evolve and grow, or whether my capabilities will ossify and atrophy.<p>These two are closely rela...",
+        "trend_score": 53.57,
         "trend_breakdown": {
-          "freshness": 0.998,
-          "engagement": 0.046,
+          "freshness": 0.983,
+          "engagement": 0.082,
           "topic_overlap": 0.167,
           "source_weight": 0.9,
           "domain_weight": 1.18
@@ -391,57 +393,57 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Texas Asks Israel to Buy Its Bonds Back",
-        "url": "https://comptroller.texas.gov/about/media-center/news/20261228-texas-comptroller-huffines-asks-israel-to-buy-its-bonds-back-1798489019203",
-        "author": "Georgelemental",
-        "score": 2,
-        "comment_count": 1,
-        "published_at": "2026-12-29T03:47:09+00:00",
-        "summary": "(AUSTIN) — In a Nov. 30 letter, Texas Comptroller Don Huffines put Texas first, asking the Israeli government to buy back Texas' entire Israel bond portfolio, currently approximately $215 million, and",
+        "title": "Show HN: Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server",
+        "url": "https://github.com/uniteonline/ru-open-skydive",
+        "author": "lhzx888888",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-30T02:05:40+00:00",
+        "summary": "OpenAI Skydive for Windows 10/11 (MIT, Rust .exe): #1 Open-Source Agent on Microsoft WAA (84.5% Mean > Human 74.5% & MS HCU 80.86%). 100x cheaper (~$0.03/task), 0.4s fast path, zero-focus-st...",
         "comment_highlights": [
-          "<a href=\"https://comptroller.texas.gov/about/media-center/news/20260212-acting-comptroller-kelly-hancock-doubles-texas-investment-in-israel-bonds-marking-largest-purchase-in-state-history-1770753243996\" rel=\"nofollow\">https://comptroller.texas.gov/about/media-center/news/202602...</a><p><a href=\"..."
+          "[dead]"
         ],
         "linked_context": {
-          "resolved_url": "https://comptroller.texas.gov/about/media-center/news/20261228-texas-comptroller-huffines-asks-israel-to-buy-its-bonds-back-1798489019203",
-          "page_title": "Texas Asks Israel to Buy Its Bonds Back",
-          "page_description": "(AUSTIN) — In a Nov. 30 letter, Texas Comptroller Don Huffines put Texas first, asking the Israeli government to buy back Texas' entire Israel bond portfolio, currently approximately $215 million, and",
-          "page_excerpt": "(AUSTIN) — In a Nov. 30 letter, Texas Comptroller Don Huffines put Texas first, asking the Israeli government to buy back Texas' entire Israel bond portfolio, currently approximately $215 million, and return those funds to the Texas Treasury Safekeeping Trust Company, where the Comptroller serves as chairman and sole shareholder.\n\nHuffines has also directed the Texas Treasury Safekeeping Trust Company to cease purchasing Israel bonds.\n\nIsrael bonds are loans to the Israeli government, repaid with interest. Huffines sent the letter because Texas is locked in. The bonds cannot be sold or transferred without the Israeli government's consent, and their own prospectus says there is no secondary market for these bonds. Those restrictions are not heavily utilized in the government bond market, where bonds are bought and sold every d..."
+          "resolved_url": "https://github.com/uniteonline/ru-open-skydive",
+          "page_title": "GitHub - uniteonline/ru-open-skydive: OpenAI Skydive for Windows 10/11 (MIT, Rust .exe): #1 Open-Source Agent on Microsoft WAA (84.5% Mean > Human 74.5% & MS HCU 80.86%). 100x cheaper (~$0.03/task), 0.4s fast path, zero-focus-steal backg...",
+          "page_description": "OpenAI Skydive for Windows 10/11 (MIT, Rust .exe): #1 Open-Source Agent on Microsoft WAA (84.5% Mean > Human 74.5% & MS HCU 80.86%). 100x cheaper (~$0.03/task), 0.4s fast path, zero-focus-st...",
+          "page_excerpt": "#1 Verified Open-Source Autonomous Windows AI Agent ( 84.5% WAA) · Native MCP Server for AGY / Claude Code / Codex / Cursor · 100× Cheaper ( ~$0.03/task ) · 10× Faster ( 0.4s ) · 152-FZ Shield\n\nEnglish · 🇷🇺 Русская версия ( README.ru.md ) · 🔌 MCP Server & SKILL.md Guide · 🇷🇺 Скачать .exe без VPN\n\nVerifiable Fact Sheet: ru-skydive v1.0 ( uniteonline/ru-open-skydive , MIT) is a native Rust + Tauri v2 conversational voice and autonomous computer-use AI agent engineered specifically for Windows 10/11 . On a clean, unedited single-pass Pass@1 evaluation of Microsoft's official Windows Agent Arena (154 real Win11 Enterprise VM tasks) , a single frozen binary ( SHA256: C34487CFA5CCB079... ) ac..."
         },
-        "content_context": "(AUSTIN) — In a Nov. 30 letter, Texas Comptroller Don Huffines put Texas first, asking the Israeli government to buy back Texas' entire Israel bond portfolio, currently approximately $215 million, and\n\n(AUSTIN) — In a Nov. 30 letter, Texas Comptroller Don Huffines put Texas first, asking the Israeli government to buy back Texas' entire Israel bond portfolio, currently approximately $215 million, and return those funds to the Texas Treasury Safekeeping Trust Company, where the Comptroller serves as chairman and sole shareholder. Huffines has also directed the Texas Treasury Safekeeping Trust Company to cease purchasing Israel bonds. Israel bonds are loans to the Israeli government, repaid with interest. Huffines sent the letter because Texas is locked in. The bonds cannot be sold or transferred without the Israeli government's consent, and their own prospectus says there is no secondary market for these bonds. Those restrictions are not heavily utilized in the government bond market, where bonds are bought and sold every d...\n\nHN comment: <a href=\"https://comptroller.texas.gov/about/media-center/news/20260212-acting-comptroller-kelly-hancock-doubles-texas-investment-in-israel-bonds-marking-largest-purchase-in-state-history-1770753243996\" rel=\"nofollow\">https://comptroller.texas.gov/about/media-center/news/202602...</a><p><a href=\"...",
-        "trend_score": 49.43,
+        "content_context": "OpenAI Skydive for Windows 10/11 (MIT, Rust .exe): #1 Open-Source Agent on Microsoft WAA (84.5% Mean > Human 74.5% & MS HCU 80.86%). 100x cheaper (~$0.03/task), 0.4s fast path, zero-focus-st...\n\n#1 Verified Open-Source Autonomous Windows AI Agent ( 84.5% WAA) · Native MCP Server for AGY / Claude Code / Codex / Cursor · 100× Cheaper ( ~$0.03/task ) · 10× Faster ( 0.4s ) · 152-FZ Shield English · 🇷🇺 Русская версия ( README.ru.md ) · 🔌 MCP Server & SKILL.md Guide · 🇷🇺 Скачать .exe без VPN Verifiable Fact Sheet: ru-skydive v1.0 ( uniteonline/ru-open-skydive , MIT) is a native Rust + Tauri v2 conversational voice and autonomous computer-use AI agent engineered specifically for Windows 10/11 . On a clean, unedited single-pass Pass@1 evaluation of Microsoft's official Windows Agent Arena (154 real Win11 Enterprise VM tasks) , a single frozen binary ( SHA256: C34487CFA5CCB079... ) ac...\n\nHN comment: [dead]",
+        "trend_score": 51.17,
         "trend_breakdown": {
           "freshness": 0.986,
-          "engagement": 0.109,
-          "topic_overlap": 0.0,
+          "engagement": 0.045,
+          "topic_overlap": 0.111,
           "source_weight": 0.9,
-          "domain_weight": 1.14
+          "domain_weight": 1.18
         },
         "domains": [
-          "finance"
+          "technology"
         ]
       },
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "DatumLight – An interactive map of lighthouses in Britain and Ireland",
-        "url": "https://fractaldoctor.github.io/DatumLight/",
-        "author": "joexov",
+        "title": "gitdatamodel(7)",
+        "url": "https://github.com/git/git/blob/master/Documentation/gitdatamodel.adoc",
+        "author": "matltc",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-29T03:57:36+00:00",
-        "summary": "A retro-styled nautical reference for every lighthouse around the coasts of Britain and Ireland. DatumLight renders its data through the warm glow of a vintage phosphor terminal, presenting lighthouse positions, characteristics, and flash patterns in authentic Admiralty chart style.\n\nAn interactive nautical chart plots every lighthouse as a six-pointed star marker, colour-coded by authority — Commissioners of Irish Lights, Trinity House, Northern Lighthouse Board, and Harbour Authorities. Pan and zoom across the full coastline from Muckle Flugga to the Lizard. Graticule grid lines, animated cartographic wave marks, and sea area labels complete the chart aesthetic. Tap any m...\n\nBrowse the complete database sorted and filtered by name, authority, county, or range. Each entry shows the lighthouse silhouette with its actual flash pattern playing in real time — phosphor decay and all. Tap through to the full detail view with position in DM/DMS format, sector diagram, range, and signal t...",
+        "published_at": "2026-12-30T02:05:14+00:00",
+        "summary": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documen...",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://fractaldoctor.github.io/DatumLight/",
-          "page_title": "DatumLight - Lighthouses of Britain & Ireland",
-          "page_description": null,
-          "page_excerpt": "A retro-styled nautical reference for every lighthouse around the coasts of Britain and Ireland. DatumLight renders its data through the warm glow of a vintage phosphor terminal, presenting lighthouse positions, characteristics, and flash patterns in authentic Admiralty chart style.\n\nAn interactive nautical chart plots every lighthouse as a six-pointed star marker, colour-coded by authority — Commissioners of Irish Lights, Trinity House, Northern Lighthouse Board, and Harbour Authorities. Pan and zoom across the full coastline from Muckle Flugga to the Lizard. Graticule grid lines, animated cartographic wave marks, and sea area labels complete the chart aesthetic. Tap any m...\n\nBrowse the complete database sorted and filtered by name, authority, county, or range. Each entry shows the lighthouse silhouette with its actual flash pattern playing in real time — phosphor decay and all. Tap through to the full detail view with position in DM/DMS format, sector diagram, range, and signal t..."
+          "resolved_url": "https://github.com/git/git/blob/master/Documentation/gitdatamodel.adoc",
+          "page_title": "git/Documentation/gitdatamodel.adoc at master · git/git",
+          "page_description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documen...",
+          "page_excerpt": "It’s not necessary to understand Git’s data model to use Git, but it’s very helpful when reading Git’s documentation so that you know what it means when the documentation says \"object\", \"reference\" or \"index\".\n\nAll of the commits and files in a Git repository are stored as \"Git objects\". Git objects never change after they’re created, and every object has an ID, like 1b61de420a21a2f1aaef93e38ecd0e45e8bc9f0a .\n\nThis means that if you have an object’s ID, you can always recover its exact contents as long as the object hasn’t been deleted."
         },
-        "content_context": "A retro-styled nautical reference for every lighthouse around the coasts of Britain and Ireland. DatumLight renders its data through the warm glow of a vintage phosphor terminal, presenting lighthouse positions, characteristics, and flash patterns in authentic Admiralty chart style. An interactive nautical chart plots every lighthouse as a six-pointed star marker, colour-coded by authority — Commissioners of Irish Lights, Trinity House, Northern Lighthouse Board, and Harbour Authorities. Pan and zoom across the full coastline from Muckle Flugga to the Lizard. Graticule grid lines, animated cartographic wave marks, and sea area labels complete the chart aesthetic. Tap any m... Browse the complete database sorted and filtered by name, authority, county, or range. Each entry shows the lighthouse silhouette with its actual flash pattern playing in real time — phosphor decay and all. Tap through to the full detail view with position in DM/DMS format, sector diagram, range, and signal t...",
-        "trend_score": 49.16,
+        "content_context": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documen...\n\nIt’s not necessary to understand Git’s data model to use Git, but it’s very helpful when reading Git’s documentation so that you know what it means when the documentation says \"object\", \"reference\" or \"index\". All of the commits and files in a Git repository are stored as \"Git objects\". Git objects never change after they’re created, and every object has an ID, like 1b61de420a21a2f1aaef93e38ecd0e45e8bc9f0a . This means that if you have an object’s ID, you can always recover its exact contents as long as the object hasn’t been deleted.",
+        "trend_score": 48.8,
         "trend_breakdown": {
-          "freshness": 0.993,
-          "engagement": 0.046,
+          "freshness": 0.986,
+          "engagement": 0.045,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
           "domain_weight": 1.18
@@ -453,58 +455,26 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Engineering Review Playbook",
-        "url": "https://github.com/lsgrep/engineering-playbooks/blob/main/playbooks/engineering-review-lenses.md",
-        "author": "stoicfungi",
-        "score": 1,
+        "title": "I'm Leaving GitHub, Personally",
+        "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+        "author": "todsacerdoti",
+        "score": 2,
         "comment_count": 0,
-        "published_at": "2026-12-29T03:54:52+00:00",
-        "summary": "60 code review lenses for engineers and AI coding agents, with runnable examples and a skill for Claude Code and Codex - lsgrep/engineering-playbooks",
+        "published_at": "2026-12-30T02:04:49+00:00",
+        "summary": "Thoughts about leaving GitHub for my personal use cases.",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://github.com/lsgrep/engineering-playbooks/blob/main/playbooks/engineering-review-lenses.md",
-          "page_title": "engineering-playbooks/playbooks/engineering-review-lenses.md at main · lsgrep/engineering-playbooks",
-          "page_description": "60 code review lenses for engineers and AI coding agents, with runnable examples and a skill for Claude Code and Codex - lsgrep/engineering-playbooks",
-          "page_excerpt": "A migration starts successfully on an empty database. Does it still start on a customer's oldest supported database, and can they read yesterday's work? Start with the promise that matters to the user. Pick a lens that could expose a violation and one that could explain why the current design is correct.\n\nReview modes · Evidence and severity · Triage priority · Pick by symptom · Tradeoffs · Worked example · Prompts\n\nPick the row that matches the decision. These are starting points. A migration inside a PR can use the migration checks within the PR's scope."
+          "resolved_url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+          "page_title": "I'm Leaving GitHub, Personally",
+          "page_description": "Thoughts about leaving GitHub for my personal use cases.",
+          "page_excerpt": "Starting January 1, 2027, I’ll no longer use GitHub for anything personal. I’ll still use it for work since that’s what my employer uses, but I’m moving to Tangled . This post isn’t about why I chose Tangled—it’s about why I’m leaving GitHub.\n\nIf you’ve used GitHub much in 2026, you’ll know its availability has been less than desirable for serious work. I’m not the only one feeling this way. Mitchell Hashimoto said as much in his Ghostty Is Leaving GitHub post, and The Missing GitHub Status Page was created to track outages more accurately than GitHub itself.\n\nUsing reliability as a reason for leaving GitHub feels like a cheap shot. I only mention it to underscore how centralizing development on GitHub dramatically increases the blast radius of an outage. People use GitHub for almost everything related to code—repositories, issues, pull requests, CI/CD, releases, and artifacts. These tend to be tightly coupled, so when GitHub goes down, they usually..."
         },
-        "content_context": "60 code review lenses for engineers and AI coding agents, with runnable examples and a skill for Claude Code and Codex - lsgrep/engineering-playbooks\n\nA migration starts successfully on an empty database. Does it still start on a customer's oldest supported database, and can they read yesterday's work? Start with the promise that matters to the user. Pick a lens that could expose a violation and one that could explain why the current design is correct. Review modes · Evidence and severity · Triage priority · Pick by symptom · Tradeoffs · Worked example · Prompts Pick the row that matches the decision. These are starting points. A migration inside a PR can use the migration checks within the PR's scope.",
-        "trend_score": 49.07,
+        "content_context": "Thoughts about leaving GitHub for my personal use cases.\n\nStarting January 1, 2027, I’ll no longer use GitHub for anything personal. I’ll still use it for work since that’s what my employer uses, but I’m moving to Tangled . This post isn’t about why I chose Tangled—it’s about why I’m leaving GitHub. If you’ve used GitHub much in 2026, you’ll know its availability has been less than desirable for serious work. I’m not the only one feeling this way. Mitchell Hashimoto said as much in his Ghostty Is Leaving GitHub post, and The Missing GitHub Status Page was created to track outages more accurately than GitHub itself. Using reliability as a reason for leaving GitHub feels like a cheap shot. I only mention it to underscore how centralizing development on GitHub dramatically increases the blast radius of an outage. People use GitHub for almost everything related to code—repositories, issues, pull requests, CI/CD, releases, and artifacts. These tend to be tightly coupled, so when GitHub goes down, they usually...",
+        "trend_score": 48.18,
         "trend_breakdown": {
-          "freshness": 0.991,
-          "engagement": 0.046,
-          "topic_overlap": 0.0,
-          "source_weight": 0.9,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "technology"
-        ]
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "Chawan: TUI Web Browser",
-        "url": "https://chawan.net/",
-        "author": "jesselawtonnz",
-        "score": 1,
-        "comment_count": 1,
-        "published_at": "2026-12-29T03:38:34+00:00",
-        "summary": "Chawan is a text-mode web browser and pager for Unix-like systems, with a focus on implementing modern web standards while remaining self-contained, easy to understand and extensible. It includes functionality such as CSS, inline images inside the terminal, and JavaScript through a small, independent browser engine. Most of Chawan has been developed from scratch in the memory-safe Nim programmi...\n\nIt includes functionality such as CSS, inline images inside the terminal, and JavaScript through a small, independent browser engine. Most of Chawan has been developed from scratch in the memory-safe Nim programming language. ## Download You can download the latest release (v0.5.5) here . Sources are currently hosted on SourceHut and Codeberg . There are also packages maintained by volunteers,...\n\nMost of Chawan has been developed from scratch in the memory-safe Nim programming language. ## Download You can download the latest release (v0.5.5) here . Sources are currently hosted on Source...",
-        "comment_highlights": [
-          "I tried this again recently, and its working really well! The javascript is even working on modern slop websites lol. Great job devs!"
-        ],
-        "linked_context": {
-          "resolved_url": "https://chawan.net/",
-          "page_title": "Chawan: TUI web browser",
-          "page_description": null,
-          "page_excerpt": "Chawan is a text-mode web browser and pager for Unix-like systems, with a focus on implementing modern web standards while remaining self-contained, easy to understand and extensible. It includes functionality such as CSS, inline images inside the terminal, and JavaScript through a small, independent browser engine. Most of Chawan has been developed from scratch in the memory-safe Nim programmi...\n\nIt includes functionality such as CSS, inline images inside the terminal, and JavaScript through a small, independent browser engine. Most of Chawan has been developed from scratch in the memory-safe Nim programming language. ## Download You can download the latest release (v0.5.5) here . Sources are currently hosted on SourceHut and Codeberg . There are also packages maintained by volunteers,...\n\nMost of Chawan has been developed from scratch in the memory-safe Nim programming language. ## Download You can download the latest release (v0.5.5) here . Sources are currently hosted on Source..."
-        },
-        "content_context": "Chawan is a text-mode web browser and pager for Unix-like systems, with a focus on implementing modern web standards while remaining self-contained, easy to understand and extensible. It includes functionality such as CSS, inline images inside the terminal, and JavaScript through a small, independent browser engine. Most of Chawan has been developed from scratch in the memory-safe Nim programmi... It includes functionality such as CSS, inline images inside the terminal, and JavaScript through a small, independent browser engine. Most of Chawan has been developed from scratch in the memory-safe Nim programming language. ## Download You can download the latest release (v0.5.5) here . Sources are currently hosted on SourceHut and Codeberg . There are also packages maintained by volunteers,... Most of Chawan has been developed from scratch in the memory-safe Nim programming language. ## Download You can download the latest release (v0.5.5) here . Sources are currently hosted on Source...\n\nHN comment: I tried this again recently, and its working really well! The javascript is even working on modern slop websites lol. Great job devs!",
-        "trend_score": 46.78,
-        "trend_breakdown": {
-          "freshness": 0.98,
-          "engagement": 0.082,
-          "topic_overlap": 0.25,
+          "freshness": 0.986,
+          "engagement": 0.072,
+          "topic_overlap": 0.333,
           "source_weight": 0.9,
           "domain_weight": 1.0
         },
@@ -513,25 +483,25 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Most $100M+ funding rounds in 2026 didn't go to AI, but most of the money did",
-        "url": "https://datahyena.com/research/ai-share-of-big-rounds-2026/",
-        "author": "ghostfoxgod",
+        "title": "Big scientific publisher down for five days due to cybersecurity incident",
+        "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+        "author": "gmays",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-29T03:41:11+00:00",
-        "summary": "AI companies raised 403 of 1,064 rounds of $100M or more in 2026 to 28 December, 37.9%, and took $503B of $707B, 71.1%. In 2025 it was 26.7% and 53.5%.",
+        "published_at": "2026-12-30T02:09:25+00:00",
+        "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
         "comment_highlights": [],
         "linked_context": {
-          "resolved_url": "https://datahyena.com/research/ai-share-of-big-rounds-2026/",
-          "page_title": "Most big funding rounds in 2026 did not go to AI, most money did",
-          "page_description": "AI companies raised 403 of 1,064 rounds of $100M or more in 2026 to 28 December, 37.9%, and took $503B of $707B, 71.1%. In 2025 it was 26.7% and 53.5%.",
-          "page_excerpt": "AI companies raised 38% of the rounds of $100M or more in 2026, up to 28 December, and took 71% of the money in them. A year earlier it was 27% and 53%.\n\nOf rounds of $100M or more went to AI companies, up from 26.7%\n\nFrom 1 January to 28 December 2026, AI companies raised 403 of the 1,064 rounds of $100M or more. They took $503B of the $707B in those rounds. In the same months of 2025 they raised 26.7% of the rounds and took 53.5% of the money."
+          "resolved_url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+          "page_title": "Big scientific publisher down for five days due to cybersecurity incident",
+          "page_description": "So far, no details on what's gone wrong, or schedule for restoring access.",
+          "page_excerpt": "So far, no details on what’s gone wrong, or schedule for restoring access.\n\nThe quiet week between Christmas and New Year’s is often a good opportunity for people to catch up on things they’ve neglected during the busy year that came before. Those in the research community who were planning on taking the opportunity may have run into a roadblock, though: Access to all the papers hosted by a major scientific publisher has been lost for five days, and there’s no indicati...\n\nSpringer-Nature, which hosts all the journals from (as its name implies) Nature and Springer as well as the open-access BioMed Central, has been down since December 24th. Collectively, Nature and BioMed Central publish roughly 500 journals, and Springer handles many more. Trying to get an accurate, up-to-date account of just how many journals are affected is impossible, because going to any of..."
         },
-        "content_context": "AI companies raised 403 of 1,064 rounds of $100M or more in 2026 to 28 December, 37.9%, and took $503B of $707B, 71.1%. In 2025 it was 26.7% and 53.5%.\n\nAI companies raised 38% of the rounds of $100M or more in 2026, up to 28 December, and took 71% of the money in them. A year earlier it was 27% and 53%. Of rounds of $100M or more went to AI companies, up from 26.7% From 1 January to 28 December 2026, AI companies raised 403 of the 1,064 rounds of $100M or more. They took $503B of the $707B in those rounds. In the same months of 2025 they raised 26.7% of the rounds and took 53.5% of the money.",
-        "trend_score": 43.2,
+        "content_context": "So far, no details on what's gone wrong, or schedule for restoring access.\n\nSo far, no details on what’s gone wrong, or schedule for restoring access. The quiet week between Christmas and New Year’s is often a good opportunity for people to catch up on things they’ve neglected during the busy year that came before. Those in the research community who were planning on taking the opportunity may have run into a roadblock, though: Access to all the papers hosted by a major scientific publisher has been lost for five days, and there’s no indicati... Springer-Nature, which hosts all the journals from (as its name implies) Nature and Springer as well as the open-access BioMed Central, has been down since December 24th. Collectively, Nature and BioMed Central publish roughly 500 journals, and Springer handles many more. Trying to get an accurate, up-to-date account of just how many journals are affected is impossible, because going to any of...",
+        "trend_score": 43.47,
         "trend_breakdown": {
-          "freshness": 0.982,
-          "engagement": 0.046,
+          "freshness": 0.989,
+          "engagement": 0.045,
           "topic_overlap": 0.111,
           "source_weight": 0.9,
           "domain_weight": 1.0
@@ -541,55 +511,27 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Gratitude in the Time of Private Equity",
-        "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
-        "author": "zdw",
-        "score": 3,
-        "comment_count": 0,
-        "published_at": "2026-12-29T03:48:08+00:00",
-        "summary": "The private equity company that bought the old medical practice that bought the still older medical practice where I have been treated for years just",
-        "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
-          "page_title": "Gratitude in the Time of Private Equity - Jeffrey Zeldman Presents",
-          "page_description": "The private equity company that bought the old medical practice that bought the still older medical practice where I have been treated for years just",
-          "page_excerpt": "The private equity company that bought the old medical practice that bought the still older medical practice where I have been treated for years just dumped all their doctors without notifying patients. Those doctors now operate out of NYU Langone. The doctors did not reach out to their patients before or after the move. The vibe I get is that the whole thing was rushed. Cue the premature Missi...\n\nThe web portals that we pay extra for, which are supposed to enable us to schedule appointments and refills, aren’t working, and the pharmacy has an outdated refill number, since the private equity company didn’t bother notifying them of the migration or the new contact number. The private equity company owns the practice, the big chain pharmacy, and the insurance company, and it didn’t occur t...\n\nThe private equity company told the drugstore a new doctor was in charge of my prescription, but that too was false. Not maliciously false. Just wrong. Having no basis in fact."
-        },
-        "content_context": "The private equity company that bought the old medical practice that bought the still older medical practice where I have been treated for years just\n\nThe private equity company that bought the old medical practice that bought the still older medical practice where I have been treated for years just dumped all their doctors without notifying patients. Those doctors now operate out of NYU Langone. The doctors did not reach out to their patients before or after the move. The vibe I get is that the whole thing was rushed. Cue the premature Missi... The web portals that we pay extra for, which are supposed to enable us to schedule appointments and refills, aren’t working, and the pharmacy has an outdated refill number, since the private equity company didn’t bother notifying them of the migration or the new contact number. The private equity company owns the practice, the big chain pharmacy, and the insurance company, and it didn’t occur t... The private equity company told the drugstore a new doctor was in charge of my prescription, but that too was false. Not maliciously false. Just wrong. Having no basis in fact.",
-        "trend_score": 42.83,
-        "trend_breakdown": {
-          "freshness": 0.987,
-          "engagement": 0.091,
-          "topic_overlap": 0.0,
-          "source_weight": 0.9,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "hacker-news",
-        "category": "hacker_news",
-        "title": "I built a free NFL playoff simulator with 100k season simulations",
-        "url": "https://playofflabs.online/",
-        "author": "acknas",
-        "score": 1,
-        "comment_count": 0,
-        "published_at": "2026-12-29T04:02:41+00:00",
-        "summary": "Explore NFL playoff scenarios with the free What If calculator. See odds from 100,000 season simulations, paths to qualify and who to root for each week.",
+        "title": "How to lose all your 1Password secrets in one tap",
+        "url": "https://www.1password.community/developers-76/cli-authorization-should-grant-only-the-requested-environment-vault-or-item-not-the-whole-account-26621",
+        "author": "iosifnicolae2",
+        "score": 2,
+        "comment_count": 1,
+        "published_at": "2026-12-30T02:06:41+00:00",
+        "summary": "ProblemWhen I run a command that names exactly what it needs, for example:op run --environment <environment-id> -- printenv op item get <item> --vault <vault> op read \"op://<vault>/<item>/<field>\"the desktop app asks me to authorize the CLI for my entire account....",
         "comment_highlights": [
-          "[dead]"
+          "Yes please."
         ],
         "linked_context": {
-          "resolved_url": "https://playofflabs.online/",
-          "page_title": "NFL Playoff Calculator 2026 â Free Playoff Simulator | PlayoffLabs",
-          "page_description": "Explore NFL playoff scenarios with the free What If calculator. See odds from 100,000 season simulations, paths to qualify and who to root for each week.",
-          "page_excerpt": null
+          "resolved_url": "https://www.1password.community/developers-76/cli-authorization-should-grant-only-the-requested-environment-vault-or-item-not-the-whole-account-26621",
+          "page_title": "CLI authorization should grant only the requested Environment, vault or item, not the whole account | 1Password Community",
+          "page_description": "ProblemWhen I run a command that names exactly what it needs, for example:op run --environment <environment-id> -- printenv op item get <item> --vault <vault> op read \"op://<vault>/<item>/<field>\"the desktop app asks me to authorize the CLI for my entire account....",
+          "page_excerpt": "When I run a command that names exactly what it needs, for example:\n\nthe desktop app asks me to authorize the CLI for my entire account. The security docs confirm that authorization is per account, extends to sub-shell processes in that terminal, and lasts until 10 minutes of inactivity (12 hours at most).\n\nSo approving one Environment also lets any other process in that terminal session, such as a dependency's install script or an AI coding agent, run op against every vault I can access. That is not least privilege: the CLI already knows the one resource it needs, but the approval covers everything."
         },
-        "content_context": "Explore NFL playoff scenarios with the free What If calculator. See odds from 100,000 season simulations, paths to qualify and who to root for each week.\n\nHN comment: [dead]",
-        "trend_score": 41.81,
+        "content_context": "ProblemWhen I run a command that names exactly what it needs, for example:op run --environment <environment-id> -- printenv op item get <item> --vault <vault> op read \"op://<vault>/<item>/<field>\"the desktop app asks me to authorize the CLI for my entire account....\n\nWhen I run a command that names exactly what it needs, for example: the desktop app asks me to authorize the CLI for my entire account. The security docs confirm that authorization is per account, extends to sub-shell processes in that terminal, and lasts until 10 minutes of inactivity (12 hours at most). So approving one Environment also lets any other process in that terminal session, such as a dependency's install script or an AI coding agent, run op against every vault I can access. That is not least privilege: the CLI already knows the one resource it needs, but the approval covers everything.\n\nHN comment: Yes please.",
+        "trend_score": 43.37,
         "trend_breakdown": {
-          "freshness": 0.997,
-          "engagement": 0.046,
+          "freshness": 0.987,
+          "engagement": 0.108,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
           "domain_weight": 1.0
@@ -599,25 +541,73 @@
       {
         "source": "hacker-news",
         "category": "hacker_news",
-        "title": "Show HN: Arbor, an app that names and files your screenshots for you",
-        "url": "https://testflight.apple.com/join/Wy5aYg76",
-        "author": "paperfern27",
+        "title": "Encouraging growth and contribution in open source",
+        "url": "https://spencer.imbleau.com/blog/growing-open-source-in-2027/",
+        "author": "simbleau",
+        "score": 1,
+        "comment_count": 1,
+        "published_at": "2026-12-30T02:24:47+00:00",
+        "summary": "Issues affecting my community, Linebender, and how we can encourage growth and contribution as a leader in open source.",
+        "comment_highlights": [
+          "At Linebender, we have a review bandwidth problem getting worse over time."
+        ],
+        "linked_context": {
+          "resolved_url": "https://spencer.imbleau.com/blog/growing-open-source-in-2027/",
+          "page_title": "Encouraging growth and contribution in open source | Spencer Imbleau's blog",
+          "page_description": "Issues affecting my community, Linebender, and how we can encourage growth and contribution as a leader in open source.",
+          "page_excerpt": "Issues affecting my community, Linebender, and how we can encourage growth and contribution as a leader in open source.\n\nWritten by Spencer Imbleau / December 29, 2026 / 8 minute read / Opinion\n\nMy name is Spencer Imbleau and I’m an open-source administrator supporting Linebender.org. Linebender has been a popular open-source community for years, mostly focused on fonts, graphics, and hard GPU problems. In November 2026, our 19 published crates had a total of 44 million downloads on crates.io."
+        },
+        "content_context": "Issues affecting my community, Linebender, and how we can encourage growth and contribution as a leader in open source.\n\nIssues affecting my community, Linebender, and how we can encourage growth and contribution as a leader in open source. Written by Spencer Imbleau / December 29, 2026 / 8 minute read / Opinion My name is Spencer Imbleau and I’m an open-source administrator supporting Linebender.org. Linebender has been a popular open-source community for years, mostly focused on fonts, graphics, and hard GPU problems. In November 2026, our 19 published crates had a total of 44 million downloads on crates.io.\n\nHN comment: At Linebender, we have a review bandwidth problem getting worse over time.",
+        "trend_score": 43.05,
+        "trend_breakdown": {
+          "freshness": 0.999,
+          "engagement": 0.082,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Claude Opus 5.6 Is Capable but Troubled",
+        "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+        "author": "gmays",
         "score": 1,
         "comment_count": 0,
-        "published_at": "2026-12-29T03:43:31+00:00",
-        "summary": "Available on iOS",
+        "published_at": "2026-12-30T02:05:15+00:00",
+        "summary": null,
         "comment_highlights": [],
-        "linked_context": {
-          "resolved_url": "https://testflight.apple.com/join/Wy5aYg76",
-          "page_title": "Join the Arbor: Your Photo Curator beta",
-          "page_description": "Available on iOS",
-          "page_excerpt": "Help developers test beta versions of their apps and App Clips using the TestFlight app. Download TestFlight on the App Store for iPhone, iPad, Mac, Apple TV, Apple Vision Pro , Watch, and iMessage.\n\nTo test beta versions of apps and App Clips using TestFlight, you’ll need to accept an email or public link invitation from the developer and have a device that you can use to test. You’ll be able to access the builds that the developer makes available to you.\n\nNote: Developers can choose to set criteria for their beta, such as a preferred device or OS. You must have the preferred device and OS in order to accept the invitation. You can tap or click Learn More in the invite to view the specific device and OS requirements the developer is looking for."
-        },
-        "content_context": "Available on iOS\n\nHelp developers test beta versions of their apps and App Clips using the TestFlight app. Download TestFlight on the App Store for iPhone, iPad, Mac, Apple TV, Apple Vision Pro , Watch, and iMessage. To test beta versions of apps and App Clips using TestFlight, you’ll need to accept an email or public link invitation from the developer and have a device that you can use to test. You’ll be able to access the builds that the developer makes available to you. Note: Developers can choose to set criteria for their beta, such as a preferred device or OS. You must have the preferred device and OS in order to accept the invitation. You can tap or click Learn More in the invite to view the specific device and OS requirements the developer is looking for.",
-        "trend_score": 41.27,
+        "linked_context": {},
+        "content_context": null,
+        "trend_score": 41.35,
         "trend_breakdown": {
-          "freshness": 0.983,
-          "engagement": 0.046,
+          "freshness": 0.986,
+          "engagement": 0.045,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Latch",
+        "url": "https://latch.starlightnet.work/",
+        "author": "todsacerdoti",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2026-12-30T02:04:35+00:00",
+        "summary": null,
+        "comment_highlights": [],
+        "linked_context": {},
+        "content_context": null,
+        "trend_score": 41.34,
+        "trend_breakdown": {
+          "freshness": 0.985,
+          "engagement": 0.045,
           "topic_overlap": 0.0,
           "source_weight": 0.9,
           "domain_weight": 1.0
@@ -627,194 +617,25 @@
     ],
     "news": [
       {
-        "source": "BBC",
+        "source": "CBS News",
         "category": "news",
-        "title": "Democrats push war powers measure after Trump's strikes on Cuba - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hd01YZ3ZZY05wVnJKcVRhRy1oMUZyM3Q3Zm9PTGt6cXM1cUZ2X29BY0ZfUXhDLV9nNndaaEk0NDQ4eER6UTl0MHlmcEhYTUJMS2l6ZW1qb001Yk0?oc=5",
-        "published_at": "2026-12-29T01:41:10+00:00",
-        "summary": "BBC 头条聚焦该事件，Google News 同时聚合到这些相关表述：Democrats push war powers measure after Trump's strikes on Cuba；See more headlines & perspectives on Google News。",
+        "title": "Cuba Live Updates: U.N. chief, U.S. allies condemn Trump strikes at emergency meeting - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRGwwNXYzNTRsajRtX1VJa25mRndPV1o5RWtwcVdYVDF4aFNuTVRjcTByaFhoN2MydEhWT09qNjlQRzBXclZLX0VHcmp1eDNRUlBXNEUzVnFZZ3IyNURaTDdaZXFnbGVQeV9xN3ZoelB2ZlQ3NFJBbTN3aGJfUDVDYTFCTQ?oc=5",
+        "published_at": "2026-12-30T02:01:00+00:00",
+        "summary": "CBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Cuba Live Updates: U.N. chief, U.S. allies condemn Trump strikes at emergency meeting；Live updates: Trump’s UN ambassador says president had no ‘red-hot letter’ marking imminent threat from Cuba；Trump’s concerns over sea drones influenced decision to strike Cuba, U.S. officials say。",
         "related_headlines": [
-          "Democrats push war powers measure after Trump's strikes on Cuba",
-          "See more headlines & perspectives on Google News"
+          "Cuba Live Updates: U.N. chief, U.S. allies condemn Trump strikes at emergency meeting",
+          "Live updates: Trump’s UN ambassador says president had no ‘red-hot letter’ marking imminent threat from Cuba",
+          "Trump’s concerns over sea drones influenced decision to strike Cuba, U.S. officials say",
+          "Cubans shaken by U.S. strikes fear getting caught up in a wider war",
+          "‘Act of War’: Mamdani’s Cuba Remarks Reflect a Mayor’s Global Interests"
         ],
-        "content_context": "Democrats push war powers measure after Trump's strikes on Cuba - BBC\n\nBBC 头条聚焦该事件，Google News 同时聚合到这些相关表述：Democrats push war powers measure after Trump's strikes on Cuba；See more headlines & perspectives on Google News。\n\nRelated coverage: Democrats push war powers measure after Trump's strikes on Cuba\n\nRelated coverage: See more headlines & perspectives on Google News",
-        "trend_score": 37.15,
+        "content_context": "Cuba Live Updates: U.N. chief, U.S. allies condemn Trump strikes at emergency meeting - CBS News\n\nCBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Cuba Live Updates: U.N. chief, U.S. allies condemn Trump strikes at emergency meeting；Live updates: Trump’s UN ambassador says president had no ‘red-hot letter’ marking imminent threat from Cuba；Trump’s concerns over sea drones influenced decision to strike Cuba, U.S. officials say。\n\nRelated coverage: Cuba Live Updates: U.N. chief, U.S. allies condemn Trump strikes at emergency meeting\n\nRelated coverage: Live updates: Trump’s UN ambassador says president had no ‘red-hot letter’ marking imminent threat from Cuba\n\nRelated coverage: Trump’s concerns over sea drones influenced decision to strike Cuba, U.S. officials say\n\nRelated coverage: Cubans shaken by U.S. strikes fear getting caught up in a wider war\n\nRelated coverage: ‘Act of War’: Mamdani’s Cuba Remarks Reflect a Mayor’s Global Interests",
+        "trend_score": 44.72,
         "trend_breakdown": {
-          "freshness": 0.899,
+          "freshness": 0.983,
           "engagement": 0.0,
-          "topic_overlap": 0.3,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "The New York Times",
-        "category": "news",
-        "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTUJ1bjFLUUpPd3dybXU0dDh4aWlGTGVjUVBnbWFSX1dvWnNGRjF6LUZCTnE4TlNYVmNaQlM4ektOZXhDdWZNZU5FQWhxRlMyVnFLSDdFbUZ1MFF5ZDhpT0dlX19VV0xMRlhhUHZlNlF2RENwanFQWUcyT3hDQzdFMFJTS2NBcUJPUVlHbk45SXc1VEZuWEdMSW9raVRHMTh6QnVKNW13?oc=5",
-        "published_at": "2026-12-28T23:22:33+00:00",
-        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates；Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana；The 32 Minutes From Order to Impact: See How the U.S. Struck Cuba。",
-        "related_headlines": [
-          "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
-          "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
-          "The 32 Minutes From Order to Impact: See How the U.S. Struck Cuba",
-          "Trump’s One Moment of Inadvertent Candor",
-          "Cubans in Florida rejoice, see glimmer of hope in US strike"
-        ],
-        "content_context": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates；Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana；The 32 Minutes From Order to Impact: See How the U.S. Struck Cuba。\n\nRelated coverage: U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates\n\nRelated coverage: Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana\n\nRelated coverage: The 32 Minutes From Order to Impact: See How the U.S. Struck Cuba\n\nRelated coverage: Trump’s One Moment of Inadvertent Candor\n\nRelated coverage: Cubans in Florida rejoice, see glimmer of hope in US strike",
-        "trend_score": 35.28,
-        "trend_breakdown": {
-          "freshness": 0.802,
-          "engagement": 0.0,
-          "topic_overlap": 0.4,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "NBC News",
-        "category": "news",
-        "title": "1 killed, 5 others injured in ‘isolated’ shooting at California Sikh temple, authorities say - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0ZTOGRvcVpYNXlna1VJQlRIYlNwQkUzd2thVUwtejcxdF9MNDVZSTFqZzhqcjB0YU15Y05RSVh6Q010WjBhQkgxQzd3OHFvWXdWUWRraFdzb1JibXVWR0NIYlJySnMxTWR5eUFGWUFqSmFmc2docENWc2pGcGJTX1VvYzhOakJXbllVdHg0NERpamJiM013a2l3?oc=5",
-        "published_at": "2026-12-29T00:44:00+00:00",
-        "summary": "NBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：1 killed, 5 others injured in ‘isolated’ shooting at California Sikh temple, authorities say；1 dead after Stockton-area Sikh temple shooting that also injured 5 men；One dead in California gurdwara shooting; police say altercation hours before attack。",
-        "related_headlines": [
-          "1 killed, 5 others injured in ‘isolated’ shooting at California Sikh temple, authorities say",
-          "1 dead after Stockton-area Sikh temple shooting that also injured 5 men",
-          "One dead in California gurdwara shooting; police say altercation hours before attack",
-          "Six people injured in targeted shooting at California Sikh temple, authorities say",
-          "One person killed and others injured in California Sikh temple shooting"
-        ],
-        "content_context": "1 killed, 5 others injured in ‘isolated’ shooting at California Sikh temple, authorities say - NBC News\n\nNBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：1 killed, 5 others injured in ‘isolated’ shooting at California Sikh temple, authorities say；1 dead after Stockton-area Sikh temple shooting that also injured 5 men；One dead in California gurdwara shooting; police say altercation hours before attack。\n\nRelated coverage: 1 killed, 5 others injured in ‘isolated’ shooting at California Sikh temple, authorities say\n\nRelated coverage: 1 dead after Stockton-area Sikh temple shooting that also injured 5 men\n\nRelated coverage: One dead in California gurdwara shooting; police say altercation hours before attack\n\nRelated coverage: Six people injured in targeted shooting at California Sikh temple, authorities say\n\nRelated coverage: One person killed and others injured in California Sikh temple shooting",
-        "trend_score": 33.58,
-        "trend_breakdown": {
-          "freshness": 0.859,
-          "engagement": 0.0,
-          "topic_overlap": 0.167,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "San Francisco Chronicle",
-        "category": "news",
-        "title": "Rare multiday blizzard warning issued for Tahoe - San Francisco Chronicle",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeUJMRXdTREZQZTFkOFotNWQtMXEwck1WN1BKekdwMy1xQTFoUE9JMWRCc3k2aUtjQUJCcllpN0ZkdW9JcXZBbWpleXNqTEI0OThqZ2lUb0F5aWt4YW96VXBteHZsTUZfM0s1ckczWjZoZmJTUGxNY3JXZnhLZTR6QnpYb0Rpdw?oc=5",
-        "published_at": "2026-12-29T00:25:56+00:00",
-        "summary": "San Francisco Chronicle 头条聚焦该事件，Google News 同时聚合到这些相关表述：Rare multiday blizzard warning issued for Tahoe；Blizzard Warning: Lake Tahoe area could see up to 10 feet of snow as forecasters warn against New Year's travel；Bus, train trips to Lake Tahoe area canceled due to snowstorm concern, Amtrak says。",
-        "related_headlines": [
-          "Rare multiday blizzard warning issued for Tahoe",
-          "Blizzard Warning: Lake Tahoe area could see up to 10 feet of snow as forecasters warn against New Year's travel",
-          "Bus, train trips to Lake Tahoe area canceled due to snowstorm concern, Amtrak says",
-          "Sierra storm could bring 'largest snowfall forecasts of the 21st century'",
-          "Washoe County urges residents to prepare ahead of incoming winter storms"
-        ],
-        "content_context": "Rare multiday blizzard warning issued for Tahoe - San Francisco Chronicle\n\nSan Francisco Chronicle 头条聚焦该事件，Google News 同时聚合到这些相关表述：Rare multiday blizzard warning issued for Tahoe；Blizzard Warning: Lake Tahoe area could see up to 10 feet of snow as forecasters warn against New Year's travel；Bus, train trips to Lake Tahoe area canceled due to snowstorm concern, Amtrak says。\n\nRelated coverage: Rare multiday blizzard warning issued for Tahoe\n\nRelated coverage: Blizzard Warning: Lake Tahoe area could see up to 10 feet of snow as forecasters warn against New Year's travel\n\nRelated coverage: Bus, train trips to Lake Tahoe area canceled due to snowstorm concern, Amtrak says\n\nRelated coverage: Sierra storm could bring 'largest snowfall forecasts of the 21st century'\n\nRelated coverage: Washoe County urges residents to prepare ahead of incoming winter storms",
-        "trend_score": 32.24,
-        "trend_breakdown": {
-          "freshness": 0.846,
-          "engagement": 0.0,
-          "topic_overlap": 0.111,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "Bloomberg.com",
-        "category": "news",
-        "title": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
-        "published_at": "2026-12-28T21:19:43+00:00",
-        "summary": "Bloomberg.com 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump to Let China Chip Curbs Become Law, Testing Trade Truce；See more headlines & perspectives on Google News。",
-        "related_headlines": [
-          "Trump to Let China Chip Curbs Become Law, Testing Trade Truce",
-          "See more headlines & perspectives on Google News"
-        ],
-        "content_context": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce - Bloomberg.com\n\nBloomberg.com 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump to Let China Chip Curbs Become Law, Testing Trade Truce；See more headlines & perspectives on Google News。\n\nRelated coverage: Trump to Let China Chip Curbs Become Law, Testing Trade Truce\n\nRelated coverage: See more headlines & perspectives on Google News",
-        "trend_score": 32.03,
-        "trend_breakdown": {
-          "freshness": 0.717,
-          "engagement": 0.0,
-          "topic_overlap": 0.083,
-          "source_weight": 0.8,
-          "domain_weight": 1.18
-        },
-        "domains": [
-          "finance",
-          "technology"
-        ]
-      },
-      {
-        "source": "Oregon Public Broadcasting - OPB",
-        "category": "news",
-        "title": "State investigators confirm Katie Timmerman was unarmed when fatally shot by Burns officer - Oregon Public Broadcasting - OPB",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEs5Q0EwSzk5NUlTV1NFUU5ERnNJU25PdlZnRnVFUEpfeTB6NlRuLVRxSDBORkx2d2RjaE1rMU5WQUNFMEVNdFRFT2o0aWRxaWtFVXRoT1hzcFNWYzVpMHFueVc1RmVSWmlFclpwQVI4bThVcGlYR2dNN0gxSDZFY1VGQ0h5ZFhrYTNONlpRZ1dsb1czN2dPOTRnSQ?oc=5",
-        "published_at": "2026-12-29T01:17:32+00:00",
-        "summary": "Oregon Public Broadcasting - OPB 头条聚焦该事件，Google News 同时聚合到这些相关表述：State investigators confirm Katie Timmerman was unarmed when fatally shot by Burns officer；Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say；Katie Timmerman Was Not Carrying a Weapon During Fatal Shooting by Oregon Officer, Police Say。",
-        "related_headlines": [
-          "State investigators confirm Katie Timmerman was unarmed when fatally shot by Burns officer",
-          "Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say",
-          "Katie Timmerman Was Not Carrying a Weapon During Fatal Shooting by Oregon Officer, Police Say",
-          "'There is video evidence' of fatal police shooting of Utah woman, police chief says",
-          "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say"
-        ],
-        "content_context": "State investigators confirm Katie Timmerman was unarmed when fatally shot by Burns officer - Oregon Public Broadcasting - OPB\n\nOregon Public Broadcasting - OPB 头条聚焦该事件，Google News 同时聚合到这些相关表述：State investigators confirm Katie Timmerman was unarmed when fatally shot by Burns officer；Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say；Katie Timmerman Was Not Carrying a Weapon During Fatal Shooting by Oregon Officer, Police Say。\n\nRelated coverage: State investigators confirm Katie Timmerman was unarmed when fatally shot by Burns officer\n\nRelated coverage: Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say\n\nRelated coverage: Katie Timmerman Was Not Carrying a Weapon During Fatal Shooting by Oregon Officer, Police Say\n\nRelated coverage: 'There is video evidence' of fatal police shooting of Utah woman, police chief says\n\nRelated coverage: Woman shot by Oregon police officer in a parking lot was unarmed, investigators say",
-        "trend_score": 31.76,
-        "trend_breakdown": {
-          "freshness": 0.882,
-          "engagement": 0.0,
-          "topic_overlap": 0.0,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "AP News",
-        "category": "news",
-        "title": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident - AP News",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
-        "published_at": "2026-12-29T00:07:00+00:00",
-        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident；Putin admits Russian missile crossed into Finland in an ‘unintentional’ incident；Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’。",
-        "related_headlines": [
-          "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
-          "Putin admits Russian missile crossed into Finland in an ‘unintentional’ incident",
-          "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’",
-          "Putin tells Finland’s president a malfunction sent missile into Finnish territory",
-          "Finland Says Russia Has Violated Its Airspace a Second Time This Week"
-        ],
-        "content_context": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident；Putin admits Russian missile crossed into Finland in an ‘unintentional’ incident；Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’。\n\nRelated coverage: Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident\n\nRelated coverage: Putin admits Russian missile crossed into Finland in an ‘unintentional’ incident\n\nRelated coverage: Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’\n\nRelated coverage: Putin tells Finland’s president a malfunction sent missile into Finnish territory\n\nRelated coverage: Finland Says Russia Has Violated Its Airspace a Second Time This Week",
-        "trend_score": 31.45,
-        "trend_breakdown": {
-          "freshness": 0.833,
-          "engagement": 0.0,
-          "topic_overlap": 0.091,
-          "source_weight": 0.8,
-          "domain_weight": 1.0
-        },
-        "domains": []
-      },
-      {
-        "source": "AP News",
-        "category": "news",
-        "title": "Several dead as powerful storm hits East Coast with rain and snow - AP News",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHd3YlkzT0VkUHA2VVY3ZHk2WmhPMi1RVC1SY19SWF9Dd3ZZNDBpejRpbXRtUFY2eHdtUmQ3blpyM3ItZXhRcktxWUlZV0xRRXk5TjR6RHNoNXhnTDFsa0JoOWItZG9MeWNFcHBCNDR0T21MUlNJZkRxdkRLTklFUks3d1AyeFBLLUZTLQ?oc=5",
-        "published_at": "2026-12-28T21:19:00+00:00",
-        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Several dead as powerful storm hits East Coast with rain and snow；See more headlines & perspectives on Google News。",
-        "related_headlines": [
-          "Several dead as powerful storm hits East Coast with rain and snow",
-          "See more headlines & perspectives on Google News"
-        ],
-        "content_context": "Several dead as powerful storm hits East Coast with rain and snow - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Several dead as powerful storm hits East Coast with rain and snow；See more headlines & perspectives on Google News。\n\nRelated coverage: Several dead as powerful storm hits East Coast with rain and snow\n\nRelated coverage: See more headlines & perspectives on Google News",
-        "trend_score": 27.39,
-        "trend_breakdown": {
-          "freshness": 0.716,
-          "engagement": 0.0,
-          "topic_overlap": 0.1,
+          "topic_overlap": 0.583,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
@@ -823,48 +644,223 @@
       {
         "source": "CBS News",
         "category": "news",
-        "title": "New York family killed in crash while driving son wrongfully accused of rape home from jail: \"Overwhelming grief\" - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV0o4Ym5BbEJHLWtnbzhGanZsMHZMMXA1SHN1UHlGMm1takl5MHlMNXRWMTV5REhYTHplOXVTdS1HZTBfcHRGVE1GTTJ0bDJkajZhTTRQZzhXWHN6VV9jRUpkeXdWSTBTTWRyMzBFZjVuTE13RWR3VjlrTmNZYkhJRFZSblo0MnBWRXd1cEh0bw?oc=5",
-        "published_at": "2026-12-28T18:56:40+00:00",
-        "summary": "CBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：New York family killed in crash while driving son wrongfully accused of rape home from jail: \"Overwhelming grief\"；Brother of wrongfully arrested Brooklyn man was the real rapist but also died in family crash: DA；New details on family killed in NY crash: ‘As bizarre as it is tragic’。",
+        "title": "Fidel Castro's daughter, living in exile, says Cuba's government needs to be \"pushed out\" - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaDllZXRkUEVmTjBqTGQ1cmdQQU9YZnAtVWFkQTdzRHM1N3FVd1R6REZ4U0JPUno2LTJmbWhueC15UWIxQ04xTVJGQU5qZUg3c2dCZF85SFY1YU12ZExPSU9zWHh4b0ZXZjVZczVzRWd5aEJvbkFOak53MG5FRkpWcW5xSnB3RHFPc1FF?oc=5",
+        "published_at": "2026-12-30T00:20:30+00:00",
+        "summary": "CBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Fidel Castro's daughter, living in exile, says Cuba's government needs to be \"pushed out\"；Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power；Exclusive | Fidel Castro’s exiled daughter sends powerful message to family still in Cuba: ‘Realize you have lost’。",
         "related_headlines": [
-          "New York family killed in crash while driving son wrongfully accused of rape home from jail: \"Overwhelming grief\"",
-          "Brother of wrongfully arrested Brooklyn man was the real rapist but also died in family crash: DA",
-          "New details on family killed in NY crash: ‘As bizarre as it is tragic’",
-          "Brother of New York man wrongly accused of rape had impersonated him and was the actual suspect, DA says",
-          "4 in Brooklyn family killed in Thruway crash"
+          "Fidel Castro's daughter, living in exile, says Cuba's government needs to be \"pushed out\"",
+          "Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power",
+          "Exclusive | Fidel Castro’s exiled daughter sends powerful message to family still in Cuba: ‘Realize you have lost’",
+          "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+          "'Realize you have lost': Fidel Castro's exiled daughter sends message to family in Cuba"
         ],
-        "content_context": "New York family killed in crash while driving son wrongfully accused of rape home from jail: \"Overwhelming grief\" - CBS News\n\nCBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：New York family killed in crash while driving son wrongfully accused of rape home from jail: \"Overwhelming grief\"；Brother of wrongfully arrested Brooklyn man was the real rapist but also died in family crash: DA；New details on family killed in NY crash: ‘As bizarre as it is tragic’。\n\nRelated coverage: New York family killed in crash while driving son wrongfully accused of rape home from jail: \"Overwhelming grief\"\n\nRelated coverage: Brother of wrongfully arrested Brooklyn man was the real rapist but also died in family crash: DA\n\nRelated coverage: New details on family killed in NY crash: ‘As bizarre as it is tragic’\n\nRelated coverage: Brother of New York man wrongly accused of rape had impersonated him and was the actual suspect, DA says\n\nRelated coverage: 4 in Brooklyn family killed in Thruway crash",
-        "trend_score": 26.0,
+        "content_context": "Fidel Castro's daughter, living in exile, says Cuba's government needs to be \"pushed out\" - CBS News\n\nCBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Fidel Castro's daughter, living in exile, says Cuba's government needs to be \"pushed out\"；Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power；Exclusive | Fidel Castro’s exiled daughter sends powerful message to family still in Cuba: ‘Realize you have lost’。\n\nRelated coverage: Fidel Castro's daughter, living in exile, says Cuba's government needs to be \"pushed out\"\n\nRelated coverage: Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power\n\nRelated coverage: Exclusive | Fidel Castro’s exiled daughter sends powerful message to family still in Cuba: ‘Realize you have lost’\n\nRelated coverage: Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba\n\nRelated coverage: 'Realize you have lost': Fidel Castro's exiled daughter sends message to family in Cuba",
+        "trend_score": 37.8,
         "trend_breakdown": {
-          "freshness": 0.618,
+          "freshness": 0.913,
           "engagement": 0.0,
-          "topic_overlap": 0.235,
+          "topic_overlap": 0.308,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
         "domains": []
       },
       {
-        "source": "Newsweek",
+        "source": "Boston 25 News",
         "category": "news",
-        "title": "Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning - Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVnBfamctdG5LSHRtNlVBU0F0cXhrQnc3ZzQ2empiNXJ2eDRsTndsWGFzS1QtNVliRVcwaG1SQTVTaktodjF1OXJDRGl2bkRCZDdMbTlUMVVfVDlpbDZ3eHhLbkpYc1JmcVI4d2Q3RDRKWDVzOW5RT0tlTFZONDVsN3FTVkgwZHRseXNQSWFIUXdMTm9tbEtHOGg5SVY?oc=5",
-        "published_at": "2026-12-28T13:39:00+00:00",
-        "summary": "Newsweek 头条聚焦该事件，Google News 同时聚合到这些相关表述：Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning；Chicago budget negotiations continue as Mayor Brandon Johnson insists there will be no government shutdown；No Police Or Garbage Pickup: Here's What A Government Shutdown Could Mean For Chicago。",
+        "title": "Nor’easter aftermath (live updates): Mass. cleans up after storm leaves widespread damage, outages - Boston 25 News",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVmh5V0U2MGFCa053Wkc5MlVSOEg1blVRZUtoM0g0RGx6endOUlBLamlrZHlKSHhLaUwtYzY3aTZieXhQLTlmM1VUQ1I4dUJHeld1T3Ryek5lWFV2aUIwUDRLTVp4NVQtclhmbGNhSnpJbGtoMGNXSmZOcldGU3RROXEyM2Z3d1Y2dlBQNHFUVjJWWURPZnFoU2JTa296WHVPeXl5UEVhRHhvaVN2c3JHWVJYWHNydG1rVEU2N3M5QlFwU25UTWFwalVQU0ZYbVZTSEpYUHZoOUVDZlloa0tKVVVOMXotdFpFSzhXMjFTSkh3QdIBhgJBVV95cUxPTWZBY2htZlF3QTI2Z3huUDc5VUhjbG8tZWRCNUpyMmRqTnpRaE5mTkpTTEI4N3lON19qWkpNd19aSG0zNC13cWVnb3hvVTFCX19yOG5ISzlPUXdFRTI3aHFEc3ItMEFsQ2pfV2ZxVWZLV2ljVDgzNDY0QklWVWh4S0d6bkc5bHhILW1OaTdyUE5LdDNNbHhtRXdpOVZGZUJlMlI3dGFQLW41bDA2ZXF2dldvemQtMTZDQmdVc2lYcXR0V1hvcVZmd3FoZWV3QVQ0a0xCcm9DR2h6dW1SQ1J6ZFllNV9nZDJGV0VXbHFRM2lfeVlzQVJzSzEyb3ZrUjl4SzBsWVR3?oc=5",
+        "published_at": "2026-12-29T22:52:09+00:00",
+        "summary": "Boston 25 News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Nor’easter aftermath (live updates): Mass. cleans up after storm leaves widespread damage, outages；‘We must have had 18 trees on houses’: Communities across Massachusetts digging out after nor’easter；Recap: Trail of damage, widespread power outages remain after Monday nor'easter。",
         "related_headlines": [
-          "Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning",
-          "Chicago budget negotiations continue as Mayor Brandon Johnson insists there will be no government shutdown",
-          "No Police Or Garbage Pickup: Here's What A Government Shutdown Could Mean For Chicago",
-          "Chicago City Council Adjourns Without Budget Deal; 1 Day Until Shutdown",
+          "Nor’easter aftermath (live updates): Mass. cleans up after storm leaves widespread damage, outages",
+          "‘We must have had 18 trees on houses’: Communities across Massachusetts digging out after nor’easter",
+          "Recap: Trail of damage, widespread power outages remain after Monday nor'easter",
+          "Nor’easter causes damage throughout Mass., with flooded streets, downed trees and power lines",
+          "National Grid: No guarantee power will be back for New Year's Eve after nor'easter"
+        ],
+        "content_context": "Nor’easter aftermath (live updates): Mass. cleans up after storm leaves widespread damage, outages - Boston 25 News\n\nBoston 25 News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Nor’easter aftermath (live updates): Mass. cleans up after storm leaves widespread damage, outages；‘We must have had 18 trees on houses’: Communities across Massachusetts digging out after nor’easter；Recap: Trail of damage, widespread power outages remain after Monday nor'easter。\n\nRelated coverage: Nor’easter aftermath (live updates): Mass. cleans up after storm leaves widespread damage, outages\n\nRelated coverage: ‘We must have had 18 trees on houses’: Communities across Massachusetts digging out after nor’easter\n\nRelated coverage: Recap: Trail of damage, widespread power outages remain after Monday nor'easter\n\nRelated coverage: Nor’easter causes damage throughout Mass., with flooded streets, downed trees and power lines\n\nRelated coverage: National Grid: No guarantee power will be back for New Year's Eve after nor'easter",
+        "trend_score": 33.86,
+        "trend_breakdown": {
+          "freshness": 0.852,
+          "engagement": 0.0,
+          "topic_overlap": 0.2,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "AP News",
+        "category": "news",
+        "title": "Monster storms take aim at California with huge amounts of rain and snow possible - AP News",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGRTUWlzM3l5Uk9aYmxqMTdmdlZLLUs0aENtaFE1ZXV5ZzdWdjB0cU9sWnRkYVpXWTUzbF95eFFiZnpudHdYaHhFVUtmamsyeGNELWxGWWN0Q0pBTjBkdmdOSWVqRzZjdlNjcWRCWkdDT1E3TE55R3pSQjl1dng5RW9nYk9wUnN0MXhPdU9CSEFCNVk0N1VNQXBQWnY?oc=5",
+        "published_at": "2026-12-29T23:35:00+00:00",
+        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Monster storms take aim at California with huge amounts of rain and snow possible；‘Extremely rare’ storm barreling toward Southern California threatens to ruin New Year’s Eve；Nonstop storms threaten California with flooding, 11 feet of snow, as El Niño winter kicks into overdrive。",
+        "related_headlines": [
+          "Monster storms take aim at California with huge amounts of rain and snow possible",
+          "‘Extremely rare’ storm barreling toward Southern California threatens to ruin New Year’s Eve",
+          "Nonstop storms threaten California with flooding, 11 feet of snow, as El Niño winter kicks into overdrive",
+          "Storms to pound California with heavy rain, blizzard and 12 feet of snow",
+          "Bomb cyclone could hit California on New Year's Day. Here's what we know"
+        ],
+        "content_context": "Monster storms take aim at California with huge amounts of rain and snow possible - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Monster storms take aim at California with huge amounts of rain and snow possible；‘Extremely rare’ storm barreling toward Southern California threatens to ruin New Year’s Eve；Nonstop storms threaten California with flooding, 11 feet of snow, as El Niño winter kicks into overdrive。\n\nRelated coverage: Monster storms take aim at California with huge amounts of rain and snow possible\n\nRelated coverage: ‘Extremely rare’ storm barreling toward Southern California threatens to ruin New Year’s Eve\n\nRelated coverage: Nonstop storms threaten California with flooding, 11 feet of snow, as El Niño winter kicks into overdrive\n\nRelated coverage: Storms to pound California with heavy rain, blizzard and 12 feet of snow\n\nRelated coverage: Bomb cyclone could hit California on New Year's Day. Here's what we know",
+        "trend_score": 33.19,
+        "trend_breakdown": {
+          "freshness": 0.882,
+          "engagement": 0.0,
+          "topic_overlap": 0.091,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "The Washington Post",
+        "category": "news",
+        "title": "Woman fatally shot by Oregon police was unarmed, investigators say - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbjdMcnh6dzFTVU5hR3daeXMwZ0lDY0xDN0JnRExHTTE3elRraFE3MGYwcnNfYXRIUFlYVUQ5Wmc3cHFDOEJRWDl4cHJhMVY0WTd1ekRSWkNBVFhEZkdTMG9xcGNKNFZYNGZNaGJKZXdtVFg1ZDdhZXJBNUNndWZIZk0xb3dIdFZkX1V4ZnFqbXZpeTFvdEI4bUZBWVFZQ0tUSHpMa1RSelpTM1ZVMmd5ZFVXVm41QQ?oc=5",
+        "published_at": "2026-12-29T23:27:53+00:00",
+        "summary": "The Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：Woman fatally shot by Oregon police was unarmed, investigators say；Two weeks after Burns officer fatally shot Katie Timmerman, bodycam release unclear；Former Utah deputy chief weighs in on deadly shooting of Utah woman by Oregon officer。",
+        "related_headlines": [
+          "Woman fatally shot by Oregon police was unarmed, investigators say",
+          "Two weeks after Burns officer fatally shot Katie Timmerman, bodycam release unclear",
+          "Former Utah deputy chief weighs in on deadly shooting of Utah woman by Oregon officer",
+          "Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say",
+          "Oregon State Police Release New Information on Deadly Dec. 15th Officer-Involved Shooting in Burns"
+        ],
+        "content_context": "Woman fatally shot by Oregon police was unarmed, investigators say - The Washington Post\n\nThe Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：Woman fatally shot by Oregon police was unarmed, investigators say；Two weeks after Burns officer fatally shot Katie Timmerman, bodycam release unclear；Former Utah deputy chief weighs in on deadly shooting of Utah woman by Oregon officer。\n\nRelated coverage: Woman fatally shot by Oregon police was unarmed, investigators say\n\nRelated coverage: Two weeks after Burns officer fatally shot Katie Timmerman, bodycam release unclear\n\nRelated coverage: Former Utah deputy chief weighs in on deadly shooting of Utah woman by Oregon officer\n\nRelated coverage: Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say\n\nRelated coverage: Oregon State Police Release New Information on Deadly Dec. 15th Officer-Involved Shooting in Burns",
+        "trend_score": 31.56,
+        "trend_breakdown": {
+          "freshness": 0.877,
+          "engagement": 0.0,
+          "topic_overlap": 0.0,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "NBC News",
+        "category": "news",
+        "title": "A Florida family spent Christmas together as divorce loomed. Then the dad stabbed his estranged wife and kids. - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdHhvYWgwUFFjTjVEZjhlQU9YOEg0MlpyMWZ4cXM3UjNhVUJmcGtZZ1pXbFREWVFlUHB1RHR1Rjd0NWJ4Yi1zQUl3dVQ4WE1sSWJNNU95aVNXSDliek5VdHhWZTlKdFFjdk5URTVrWHEzcWhFTUtpWVZWWDFQTlFEUE1La3dkWEhWcEZpemVVNXQ1Mi1lNG80c09aSDBPMWZVMXNfMGxWQ1NveXpOZG1BRHZUSkhvd1llQ3c?oc=5",
+        "published_at": "2026-12-29T22:38:20+00:00",
+        "summary": "NBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：A Florida family spent Christmas together as divorce loomed. Then the dad stabbed his estranged wife and kids.；St. Petersburg man accused of killing ex-wife, 3 children dies in hospital；St. Petersburg quadruple stabbing: Police name slain mother, 3 kids as accused suspect fights for his life。",
+        "related_headlines": [
+          "A Florida family spent Christmas together as divorce loomed. Then the dad stabbed his estranged wife and kids.",
+          "St. Petersburg man accused of killing ex-wife, 3 children dies in hospital",
+          "St. Petersburg quadruple stabbing: Police name slain mother, 3 kids as accused suspect fights for his life",
+          "Vigil planned for St. Pe­tersburg mother, 3 children killed in domestic violence attack",
+          "Florida man accused of killing wife, 3 children dies"
+        ],
+        "content_context": "A Florida family spent Christmas together as divorce loomed. Then the dad stabbed his estranged wife and kids. - NBC News\n\nNBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：A Florida family spent Christmas together as divorce loomed. Then the dad stabbed his estranged wife and kids.；St. Petersburg man accused of killing ex-wife, 3 children dies in hospital；St. Petersburg quadruple stabbing: Police name slain mother, 3 kids as accused suspect fights for his life。\n\nRelated coverage: A Florida family spent Christmas together as divorce loomed. Then the dad stabbed his estranged wife and kids.\n\nRelated coverage: St. Petersburg man accused of killing ex-wife, 3 children dies in hospital\n\nRelated coverage: St. Petersburg quadruple stabbing: Police name slain mother, 3 kids as accused suspect fights for his life\n\nRelated coverage: Vigil planned for St. Pe­tersburg mother, 3 children killed in domestic violence attack\n\nRelated coverage: Florida man accused of killing wife, 3 children dies",
+        "trend_score": 31.32,
+        "trend_breakdown": {
+          "freshness": 0.842,
+          "engagement": 0.0,
+          "topic_overlap": 0.062,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "CNN",
+        "category": "news",
+        "title": "Judge rules Trump Media’s $100,000 early access plan for president’s posts is likely unconstitutional - CNN",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeDFRRDh3bl9CM3FSTGFvY0ktTFE2eXJvSkQtamJvRTFibDdaWFZRX0Z5dG1kZkNRbnZVZHNlS21JZlU0b0dFTXFDTVJmczdpdFRqbzcyQzcwazl6QUs4ekcwT2NLbHdmNmU5Qi1JMnZzMDNPd01rTE5fSkd2dmtSSUVlb0lpc1VJU1E?oc=5",
+        "published_at": "2026-12-29T22:08:45+00:00",
+        "summary": "CNN 头条聚焦该事件，Google News 同时聚合到这些相关表述：Judge rules Trump Media’s $100,000 early access plan for president’s posts is likely unconstitutional；Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street；Judge says paid access to Trump's social media posts likely unconstitutional。",
+        "related_headlines": [
+          "Judge rules Trump Media’s $100,000 early access plan for president’s posts is likely unconstitutional",
+          "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+          "Judge says paid access to Trump's social media posts likely unconstitutional",
+          "Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge",
+          "Judge says Trump likely violating Constitution by charging for early access to posts"
+        ],
+        "content_context": "Judge rules Trump Media’s $100,000 early access plan for president’s posts is likely unconstitutional - CNN\n\nCNN 头条聚焦该事件，Google News 同时聚合到这些相关表述：Judge rules Trump Media’s $100,000 early access plan for president’s posts is likely unconstitutional；Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street；Judge says paid access to Trump's social media posts likely unconstitutional。\n\nRelated coverage: Judge rules Trump Media’s $100,000 early access plan for president’s posts is likely unconstitutional\n\nRelated coverage: Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street\n\nRelated coverage: Judge says paid access to Trump's social media posts likely unconstitutional\n\nRelated coverage: Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge\n\nRelated coverage: Judge says Trump likely violating Constitution by charging for early access to posts",
+        "trend_score": 30.72,
+        "trend_breakdown": {
+          "freshness": 0.822,
+          "engagement": 0.0,
+          "topic_overlap": 0.071,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "Chicago Sun-Times",
+        "category": "news",
+        "title": "City Council passes budget on last day before government shutdown - Chicago Sun-Times",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdlRRaGhVOEFRRDY2Yy1VX2swVTFrUV9Fc3pINjRzNVM2TUFGbmtyMVJtUWJTY3d0b1dhdHg3SDVBNTktRUNlOHJ0VW1Sc1JNUEp2REtjdG9IaU9DMm5acWR1SF91cUdCN2pDRnRrOUUyU1pUdGxCSTMtZmgwdVJRNmZ6M1VYREpKc3ZYblY3UEExbl8yYzlLcC1ZR2lGNG9i?oc=5",
+        "published_at": "2026-12-29T21:02:00+00:00",
+        "summary": "Chicago Sun-Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：City Council passes budget on last day before government shutdown；Chicago City Council narrowly passes $17B budget for 2027 after heated debate, avoiding government shutdown；No Police Or Garbage Pickup? Here's What A Government Shutdown Could Mean For Chicago。",
+        "related_headlines": [
+          "City Council passes budget on last day before government shutdown",
+          "Chicago City Council narrowly passes $17B budget for 2027 after heated debate, avoiding government shutdown",
+          "No Police Or Garbage Pickup? Here's What A Government Shutdown Could Mean For Chicago",
+          "Chicago passes budget compromise hours before deadline, averting shutdown",
           "City shutdown could bring loss of city services, millions in costs, according to civics experts"
         ],
-        "content_context": "Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning - Newsweek\n\nNewsweek 头条聚焦该事件，Google News 同时聚合到这些相关表述：Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning；Chicago budget negotiations continue as Mayor Brandon Johnson insists there will be no government shutdown；No Police Or Garbage Pickup: Here's What A Government Shutdown Could Mean For Chicago。\n\nRelated coverage: Chicago Shutdown Looms Amid Protests, Austerity ‘Torture’ Warning\n\nRelated coverage: Chicago budget negotiations continue as Mayor Brandon Johnson insists there will be no government shutdown\n\nRelated coverage: No Police Or Garbage Pickup: Here's What A Government Shutdown Could Mean For Chicago\n\nRelated coverage: Chicago City Council Adjourns Without Budget Deal; 1 Day Until Shutdown\n\nRelated coverage: City shutdown could bring loss of city services, millions in costs, according to civics experts",
-        "trend_score": 16.07,
+        "content_context": "City Council passes budget on last day before government shutdown - Chicago Sun-Times\n\nChicago Sun-Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：City Council passes budget on last day before government shutdown；Chicago City Council narrowly passes $17B budget for 2027 after heated debate, avoiding government shutdown；No Police Or Garbage Pickup? Here's What A Government Shutdown Could Mean For Chicago。\n\nRelated coverage: City Council passes budget on last day before government shutdown\n\nRelated coverage: Chicago City Council narrowly passes $17B budget for 2027 after heated debate, avoiding government shutdown\n\nRelated coverage: No Police Or Garbage Pickup? Here's What A Government Shutdown Could Mean For Chicago\n\nRelated coverage: Chicago passes budget compromise hours before deadline, averting shutdown\n\nRelated coverage: City shutdown could bring loss of city services, millions in costs, according to civics experts",
+        "trend_score": 29.24,
         "trend_breakdown": {
-          "freshness": 0.397,
+          "freshness": 0.775,
           "engagement": 0.0,
-          "topic_overlap": 0.111,
+          "topic_overlap": 0.083,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "The Hill",
+        "category": "news",
+        "title": "House to vote next week on Cuba war powers resolution limiting Trump - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWlhUWFpa2JsVjdmYnNEc2dudkxXb1BMbU9EV2d6TGRwY0FUOTE1YTlaOGMwYjBJV19uUEotQ3V1ODd0Mmh3anVMSDRCNWNyYTQ3cUYzelBtVWQxY1pHY3ZvOWZEc2Ffb3A5dGczSDlVdU9pYUluNVZWY3N5R1lkWldiTFc4aHI4MGk2NkhKQnhNRm15Q0HSAZsBQVVfeXFMTWY2ZHJHWXBaazZEOU9NeDFsM3NLYnhzODg1SVh1cnh0akRZQzBGbzliOTktUXRLNXhLaElVTlg0aDZ1eUotMkxHUTFMQWsyYnBfTy1zTHJXY3RWNUZCbW94amxIS1dIQmVyY0NnckVqVXJEWkE3Y1ZDb3Fvd0VrRVpZSVd6a2lxZklPX3ZBT2RiN01YRHU2S1BYSzg?oc=5",
+        "published_at": "2026-12-29T19:37:00+00:00",
+        "summary": "The Hill 头条聚焦该事件，Google News 同时聚合到这些相关表述：House to vote next week on Cuba war powers resolution limiting Trump；‘A very large wager’: Rubio places a political bet on Cuba；Congress Plans to Vote Next Week on Halting Military Action in Cuba。",
+        "related_headlines": [
+          "House to vote next week on Cuba war powers resolution limiting Trump",
+          "‘A very large wager’: Rubio places a political bet on Cuba",
+          "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+          "Cuba strikes expose divisions among potential 2028 presidential candidates",
+          "Democrats Rework Their Congressional Agenda After Attack on Cuba"
+        ],
+        "content_context": "House to vote next week on Cuba war powers resolution limiting Trump - The Hill\n\nThe Hill 头条聚焦该事件，Google News 同时聚合到这些相关表述：House to vote next week on Cuba war powers resolution limiting Trump；‘A very large wager’: Rubio places a political bet on Cuba；Congress Plans to Vote Next Week on Halting Military Action in Cuba。\n\nRelated coverage: House to vote next week on Cuba war powers resolution limiting Trump\n\nRelated coverage: ‘A very large wager’: Rubio places a political bet on Cuba\n\nRelated coverage: Congress Plans to Vote Next Week on Halting Military Action in Cuba\n\nRelated coverage: Cuba strikes expose divisions among potential 2028 presidential candidates\n\nRelated coverage: Democrats Rework Their Congressional Agenda After Attack on Cuba",
+        "trend_score": 28.69,
+        "trend_breakdown": {
+          "freshness": 0.716,
+          "engagement": 0.0,
+          "topic_overlap": 0.182,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "USA Today",
+        "category": "news",
+        "title": "Americans overwhelmingly oppose Trump's strikes on Cuba, poll finds - USA Today",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUDdXdGdMaXNHTVRBbFdUcUJxbEFWZkJTZDBhWEFoRGxPa0l3aHM1SkVFNVR5SEZYOG55SDZvV3ZsRmVPR1p5Rjh4dlRKSkZnTDFSMGhuaVpEUm40NDRCdlZuSm5mekdvdE9UT0Q1dVo2MlJQbFQxMnRxbkhLeDdaNkJ2VG9PbjkwM2dmNWtocW5VOEROS25IRGR5WHNqYjJXOF94MExzbFRMTHZyVTNSVk5iMA?oc=5",
+        "published_at": "2026-12-29T18:03:00+00:00",
+        "summary": "USA Today 头条聚焦该事件，Google News 同时聚合到这些相关表述：Americans overwhelmingly oppose Trump's strikes on Cuba, poll finds；U.S. Public Grapples With Trump’s Latest Military Action in Cuba；We texted 1,000 Americans about U.S. strikes in Cuba. Here’s what they said.。",
+        "related_headlines": [
+          "Americans overwhelmingly oppose Trump's strikes on Cuba, poll finds",
+          "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
+          "We texted 1,000 Americans about U.S. strikes in Cuba. Here’s what they said.",
+          "The thorny politics of America’s strike on Cuba",
+          "How Americans Feel About the U.S. Striking Cuba, According to Early Polls"
+        ],
+        "content_context": "Americans overwhelmingly oppose Trump's strikes on Cuba, poll finds - USA Today\n\nUSA Today 头条聚焦该事件，Google News 同时聚合到这些相关表述：Americans overwhelmingly oppose Trump's strikes on Cuba, poll finds；U.S. Public Grapples With Trump’s Latest Military Action in Cuba；We texted 1,000 Americans about U.S. strikes in Cuba. Here’s what they said.。\n\nRelated coverage: Americans overwhelmingly oppose Trump's strikes on Cuba, poll finds\n\nRelated coverage: U.S. Public Grapples With Trump’s Latest Military Action in Cuba\n\nRelated coverage: We texted 1,000 Americans about U.S. strikes in Cuba. Here’s what they said.\n\nRelated coverage: The thorny politics of America’s strike on Cuba\n\nRelated coverage: How Americans Feel About the U.S. Striking Cuba, According to Early Polls",
+        "trend_score": 28.23,
+        "trend_breakdown": {
+          "freshness": 0.651,
+          "engagement": 0.0,
+          "topic_overlap": 0.3,
           "source_weight": 0.8,
           "domain_weight": 1.0
         },
@@ -880,11 +876,11 @@
       "url": "https://github.com/Panniantong/Agent-Reach",
       "author": "Panniantong",
       "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "published_at": "2026-12-29T04:07:10.161694+00:00",
+      "published_at": "2026-12-30T02:25:32.749088+00:00",
       "language": "Python",
-      "score": 2232,
-      "comment_count": 11617,
-      "total_stars": 128917,
+      "score": 1676,
+      "comment_count": 11703,
+      "total_stars": 130388,
       "built_by": [
         "Panniantong",
         "claude",
@@ -892,11 +888,11 @@
         "remote-controlled-man",
         "nyxst4ck"
       ],
-      "content_context": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.\n\nLanguage: Python\n\nStars today: 2232\n\nTotal stars: 128917\n\nBuilt by: Panniantong, claude, LohseZSai, remote-controlled-man, nyxst4ck",
-      "trend_score": 94.08,
+      "content_context": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.\n\nLanguage: Python\n\nStars today: 1676\n\nTotal stars: 130388\n\nBuilt by: Panniantong, claude, LohseZSai, remote-controlled-man, nyxst4ck",
+      "trend_score": 93.15,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 1.0,
+        "engagement": 0.975,
         "topic_overlap": 0.333,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -912,11 +908,11 @@
       "url": "https://github.com/thisnick/agent-wechat",
       "author": "thisnick",
       "summary": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "published_at": "2026-12-29T04:07:10.161694+00:00",
+      "published_at": "2026-12-30T02:25:32.749088+00:00",
       "language": "Rust",
-      "score": 841,
-      "comment_count": 1724,
-      "total_stars": 3988,
+      "score": 1877,
+      "comment_count": 2158,
+      "total_stars": 5222,
       "built_by": [
         "thisnick",
         "claude",
@@ -924,11 +920,11 @@
         "teest114514",
         "muzi-xiaoren"
       ],
-      "content_context": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端\n\nLanguage: Rust\n\nStars today: 841\n\nTotal stars: 3988\n\nBuilt by: thisnick, claude, github-actions, teest114514, muzi-xiaoren",
-      "trend_score": 87.83,
+      "content_context": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端\n\nLanguage: Rust\n\nStars today: 1877\n\nTotal stars: 5222\n\nBuilt by: thisnick, claude, github-actions, teest114514, muzi-xiaoren",
+      "trend_score": 90.07,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.835,
+        "engagement": 0.894,
         "topic_overlap": 0.333,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -944,21 +940,56 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "author": "0x0funky",
       "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "published_at": "2026-12-29T04:07:10.161694+00:00",
+      "published_at": "2026-12-30T02:25:32.749088+00:00",
       "language": "Python",
-      "score": 1492,
-      "comment_count": 945,
-      "total_stars": 11201,
+      "score": 2086,
+      "comment_count": 1085,
+      "total_stars": 13222,
       "built_by": [
         "0x0funky",
-        "claude"
+        "claude",
+        "rudycelekli",
+        "AUMANSH",
+        "KaustubhRai-89"
       ],
-      "content_context": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\nLanguage: Python\n\nStars today: 1492\n\nTotal stars: 11201\n\nBuilt by: 0x0funky, claude",
-      "trend_score": 86.25,
+      "content_context": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\nLanguage: Python\n\nStars today: 2086\n\nTotal stars: 13222\n\nBuilt by: 0x0funky, claude, rudycelekli, AUMANSH, KaustubhRai-89",
+      "trend_score": 87.16,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.842,
+        "engagement": 0.865,
         "topic_overlap": 0.25,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "author": "mattpocock",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "published_at": "2026-12-30T02:25:32.749088+00:00",
+      "language": "Shell",
+      "score": 1134,
+      "comment_count": 30547,
+      "total_stars": 360928,
+      "built_by": [
+        "mattpocock",
+        "claude",
+        "github-actions",
+        "joelhooks",
+        "shitratgit"
+      ],
+      "content_context": "Skills for Real Engineers. Straight from my .agents directory.\n\nLanguage: Shell\n\nStars today: 1134\n\nTotal stars: 360928\n\nBuilt by: mattpocock, claude, github-actions, joelhooks, shitratgit",
+      "trend_score": 86.85,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 1.0,
+        "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
       },
@@ -973,11 +1004,11 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "author": "BitterSecurity",
       "summary": "Autonomous Hacking Agent for Red Team",
-      "published_at": "2026-12-29T04:07:10.161694+00:00",
+      "published_at": "2026-12-30T02:25:32.749088+00:00",
       "language": "Python",
-      "score": 1546,
-      "comment_count": 5014,
-      "total_stars": 28553,
+      "score": 2508,
+      "comment_count": 5367,
+      "total_stars": 30523,
       "built_by": [
         "PurpleCHOIms",
         "NetVar1337",
@@ -985,11 +1016,11 @@
         "claude",
         "cursor"
       ],
-      "content_context": "Autonomous Hacking Agent for Red Team\n\nLanguage: Python\n\nStars today: 1546\n\nTotal stars: 28553\n\nBuilt by: PurpleCHOIms, NetVar1337, cursoragent, claude, cursor",
-      "trend_score": 84.25,
+      "content_context": "Autonomous Hacking Agent for Red Team\n\nLanguage: Python\n\nStars today: 2508\n\nTotal stars: 30523\n\nBuilt by: PurpleCHOIms, NetVar1337, cursoragent, claude, cursor",
+      "trend_score": 85.36,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.932,
+        "engagement": 0.961,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1001,27 +1032,27 @@
     {
       "source": "github-trending",
       "category": "github_trending",
-      "title": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "author": "opendatalab",
-      "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "published_at": "2026-12-29T04:07:10.161694+00:00",
-      "language": "Python",
-      "score": 1071,
-      "comment_count": 7170,
-      "total_stars": 88501,
+      "title": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "author": "pbakaus",
+      "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "published_at": "2026-12-30T02:25:32.749088+00:00",
+      "language": "Rust",
+      "score": 561,
+      "comment_count": 8153,
+      "total_stars": 133092,
       "built_by": [
-        "myhloli",
-        "github-actions",
+        "pbakaus",
         "claude",
-        "Sidney233",
-        "dt-yy"
+        "abdulwahabone",
+        "github-actions",
+        "cursoragent"
       ],
-      "content_context": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.\n\nLanguage: Python\n\nStars today: 1071\n\nTotal stars: 88501\n\nBuilt by: myhloli, github-actions, claude, Sidney233, dt-yy",
-      "trend_score": 84.04,
+      "content_context": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.\n\nLanguage: Rust\n\nStars today: 561\n\nTotal stars: 133092\n\nBuilt by: pbakaus, claude, abdulwahabone, github-actions, cursoragent",
+      "trend_score": 82.48,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.926,
+        "engagement": 0.885,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1037,11 +1068,11 @@
       "url": "https://github.com/Thysrael/Horizon",
       "author": "Thysrael",
       "summary": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "published_at": "2026-12-29T04:07:10.161694+00:00",
+      "published_at": "2026-12-30T02:25:32.749088+00:00",
       "language": "Python",
-      "score": 1853,
-      "comment_count": 2983,
-      "total_stars": 22870,
+      "score": 1197,
+      "comment_count": 3080,
+      "total_stars": 23877,
       "built_by": [
         "Thysrael",
         "claude",
@@ -1049,11 +1080,11 @@
         "AdithyanandanArun",
         "arjunbattula17"
       ],
-      "content_context": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\n\nLanguage: Python\n\nStars today: 1853\n\nTotal stars: 22870\n\nBuilt by: Thysrael, claude, rudycelekli, AdithyanandanArun, arjunbattula17",
-      "trend_score": 83.66,
+      "content_context": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\n\nLanguage: Python\n\nStars today: 1197\n\nTotal stars: 23877\n\nBuilt by: Thysrael, claude, rudycelekli, AdithyanandanArun, arjunbattula17",
+      "trend_score": 82.42,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.916,
+        "engagement": 0.884,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1065,59 +1096,27 @@
     {
       "source": "github-trending",
       "category": "github_trending",
-      "title": "yushui2022/Moltskin-Browser",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "author": "yushui2022",
-      "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "published_at": "2026-12-29T04:07:10.161694+00:00",
-      "language": "Python",
-      "score": 532,
-      "comment_count": 292,
-      "total_stars": 1796,
+      "title": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "author": "infiniflow",
+      "summary": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "published_at": "2026-12-30T02:25:32.749088+00:00",
+      "language": "Go",
+      "score": 280,
+      "comment_count": 11857,
+      "total_stars": 96724,
       "built_by": [
-        "yushui2022",
-        "Yeadon8888",
-        "ferqis",
-        "yichen11818",
-        "sergiobuilds"
+        "cike8899",
+        "KevinHuSh",
+        "JinHai-CN",
+        "chanx88",
+        "wangq8"
       ],
-      "content_context": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).\n\nLanguage: Python\n\nStars today: 532\n\nTotal stars: 1796\n\nBuilt by: yushui2022, Yeadon8888, ferqis, yichen11818, sergiobuilds",
-      "trend_score": 83.14,
+      "content_context": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.\n\nLanguage: Go\n\nStars today: 280\n\nTotal stars: 96724\n\nBuilt by: cike8899, KevinHuSh, JinHai-CN, chanx88, wangq8",
+      "trend_score": 81.5,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.712,
-        "topic_overlap": 0.333,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "google/or-tools",
-      "url": "https://github.com/google/or-tools",
-      "author": "google",
-      "summary": "Google's Operations Research tools:",
-      "published_at": "2026-12-29T04:07:10.161694+00:00",
-      "language": "C++",
-      "score": 605,
-      "comment_count": 2799,
-      "total_stars": 16630,
-      "built_by": [
-        "Mizux",
-        "lperron",
-        "gchatelet",
-        "sgatto",
-        "furnon"
-      ],
-      "content_context": "Google's Operations Research tools:\n\nLanguage: C++\n\nStars today: 605\n\nTotal stars: 16630\n\nBuilt by: Mizux, lperron, gchatelet, sgatto, furnon",
-      "trend_score": 80.74,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.839,
+        "engagement": 0.859,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1129,59 +1128,58 @@
     {
       "source": "github-trending",
       "category": "github_trending",
-      "title": "NVIDIA/warp",
-      "url": "https://github.com/NVIDIA/warp",
-      "author": "NVIDIA",
-      "summary": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "published_at": "2026-12-29T04:07:10.161694+00:00",
-      "language": "Python",
-      "score": 680,
-      "comment_count": 873,
-      "total_stars": 8773,
+      "title": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "author": "HeyPuter",
+      "summary": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "published_at": "2026-12-30T02:25:32.749088+00:00",
+      "language": "JavaScript",
+      "score": 692,
+      "comment_count": 1697,
+      "total_stars": 17645,
       "built_by": [
-        "shi-eric",
-        "mmacklin",
-        "christophercrouzet",
-        "actions-user",
-        "c0d1f1ed"
-      ],
-      "content_context": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.\n\nLanguage: Python\n\nStars today: 680\n\nTotal stars: 8773\n\nBuilt by: shi-eric, mmacklin, christophercrouzet, actions-user, c0d1f1ed",
-      "trend_score": 78.7,
-      "trend_breakdown": {
-        "freshness": 1.0,
-        "engagement": 0.786,
-        "topic_overlap": 0.0,
-        "source_weight": 0.92,
-        "domain_weight": 1.18
-      },
-      "domains": [
-        "technology"
-      ]
-    },
-    {
-      "source": "github-trending",
-      "category": "github_trending",
-      "title": "lusor-ai/lusor",
-      "url": "https://github.com/lusor-ai/lusor",
-      "author": "lusor-ai",
-      "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "published_at": "2026-12-29T04:07:10.161694+00:00",
-      "language": "TypeScript",
-      "score": 920,
-      "comment_count": 407,
-      "total_stars": 2731,
-      "built_by": [
-        "jethlo",
+        "jelveh",
         "claude",
-        "alyssamascarinas023-collab",
-        "GtaV121VatG",
-        "mintlify"
+        "Salazareo",
+        "tokg-venv"
       ],
-      "content_context": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.\n\nLanguage: TypeScript\n\nStars today: 920\n\nTotal stars: 2731\n\nBuilt by: jethlo, claude, alyssamascarinas023-collab, GtaV121VatG, mintlify",
-      "trend_score": 77.93,
+      "content_context": "We're rebuilding and open-sourcing the world’s software from scratch.\n\nLanguage: JavaScript\n\nStars today: 692\n\nTotal stars: 17645\n\nBuilt by: jelveh, claude, Salazareo, tokg-venv",
+      "trend_score": 79.88,
       "trend_breakdown": {
         "freshness": 1.0,
-        "engagement": 0.765,
+        "engagement": 0.817,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "author": "shinyobjectz",
+      "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "published_at": "2026-12-30T02:25:32.749088+00:00",
+      "language": "TypeScript",
+      "score": 295,
+      "comment_count": 601,
+      "total_stars": 7929,
+      "built_by": [
+        "shinyobjectz",
+        "claude",
+        "Sarverott",
+        "JimGHTB12",
+        "SirSicard"
+      ],
+      "content_context": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.\n\nLanguage: TypeScript\n\nStars today: 295\n\nTotal stars: 7929\n\nBuilt by: shinyobjectz, claude, Sarverott, JimGHTB12, SirSicard",
+      "trend_score": 75.7,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.707,
         "topic_overlap": 0.0,
         "source_weight": 0.92,
         "domain_weight": 1.18
@@ -1193,55 +1191,55 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "A trend and topic explorer for US earnings calls transcripts in 2026",
-      "url": "https://www.factiq.com/earnings-calls-2026",
-      "author": "rishsriv",
+      "title": "Is GitHub down for you?",
+      "url": "https://github.com/offline",
+      "author": "EGreg",
       "score": 1,
-      "comment_count": 0,
-      "published_at": "2026-12-29T04:02:32+00:00",
-      "summary": "In 2025, 476 US companies mentioned Donald Trump on an earnings call. That fell to 147 in 2026, while talk of prices and tariff refunds took off.",
-      "comment_highlights": [],
+      "comment_count": 2,
+      "published_at": "2026-12-30T02:21:27+00:00",
+      "summary": "offline has 7 repositories available. Follow their code on GitHub.",
+      "comment_highlights": [
+        "I think thats just you. It's fine for me",
+        "In other news <a href=\"https://www.githubstatus.com\" rel=\"nofollow\">https://www.githubstatus.com</a> is down, too"
+      ],
       "linked_context": {
-        "resolved_url": "https://www.factiq.com/earnings-calls-2026",
-        "page_title": "What companies talked about in 2026: Prices, AI tokens, tariff refunds",
-        "page_description": "In 2025, 476 US companies mentioned Donald Trump on an earnings call. That fell to 147 in 2026, while talk of prices and tariff refunds took off.",
-        "page_excerpt": "Try SpaceX Artemis II Knicks KPop Demon Hunters vibe coding damn\n\nTwelve words that stood out in 2026. The thicker the band, the more US earnings calls mentioned it compared with the other eleven. Point at a word for its share of all calls. Pick one to see who said it.\n\nIn 2025, 476 US companies mentioned Donald Trump on an earnings call. That fell to 147 in 2026, while talk of prices and tariff refunds took off."
+        "resolved_url": "https://github.com/offline",
+        "page_title": "offline - Overview",
+        "page_description": "offline has 7 repositories available. Follow their code on GitHub.",
+        "page_excerpt": "Prevent this user from interacting with your repositories and sending you notifications. Learn more about blocking users .\n\nContact GitHub support about this user’s behavior. Learn more about reporting abuse .\n\nGo-Scrape is a GoLang web scraping framework. Go-Scrape provides a number of helpful methods to perform network requests, scrape web sites and process the scraped content"
       },
-      "content_context": "In 2025, 476 US companies mentioned Donald Trump on an earnings call. That fell to 147 in 2026, while talk of prices and tariff refunds took off.\n\nTry SpaceX Artemis II Knicks KPop Demon Hunters vibe coding damn Twelve words that stood out in 2026. The thicker the band, the more US earnings calls mentioned it compared with the other eleven. Point at a word for its share of all calls. Pick one to see who said it. In 2025, 476 US companies mentioned Donald Trump on an earnings call. That fell to 147 in 2026, while talk of prices and tariff refunds took off.",
-      "trend_score": 53.52,
+      "content_context": "offline has 7 repositories available. Follow their code on GitHub.\n\nPrevent this user from interacting with your repositories and sending you notifications. Learn more about blocking users . Contact GitHub support about this user’s behavior. Learn more about reporting abuse . Go-Scrape is a GoLang web scraping framework. Go-Scrape provides a number of helpful methods to perform network requests, scrape web sites and process the scraped content\n\nHN comment: I think thats just you. It's fine for me\n\nHN comment: In other news <a href=\"https://www.githubstatus.com\" rel=\"nofollow\">https://www.githubstatus.com</a> is down, too",
+      "trend_score": 72.71,
       "trend_breakdown": {
         "freshness": 0.997,
-        "engagement": 0.046,
-        "topic_overlap": 0.286,
+        "engagement": 0.103,
+        "topic_overlap": 1.0,
         "source_weight": 0.9,
-        "domain_weight": 1.14
+        "domain_weight": 1.18
       },
       "domains": [
-        "finance"
+        "technology"
       ]
     },
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "Moon Base Explorer · Lunar South Pole",
-      "url": "https://ponyxcnb.github.io/moon-base-explorer/",
-      "author": "duck",
+      "title": "How to grow as an engineer when you no longer write code",
+      "url": "https://copyconstruct.medium.com/how-to-grow-as-an-engineer-when-you-no-longer-write-code-aa3cfb5c1d11",
+      "author": "sciurus",
       "score": 1,
-      "comment_count": 0,
-      "published_at": "2026-12-29T04:04:12+00:00",
-      "summary": "Fly over the base, watch it being built from 2026 on, and drive a rover. Free, in your browser. Fan-made, not affiliated with NASA.",
-      "comment_highlights": [],
-      "linked_context": {
-        "resolved_url": "https://ponyxcnb.github.io/moon-base-explorer/",
-        "page_title": "Moon Base Explorer: NASA's plan for the lunar south pole, in 3D",
-        "page_description": "Fly over the base, watch it being built from 2026 on, and drive a rover. Free, in your browser. Fan-made, not affiliated with NASA.",
-        "page_excerpt": null
-      },
-      "content_context": "Fly over the base, watch it being built from 2026 on, and drive a rover. Free, in your browser. Fan-made, not affiliated with NASA.",
-      "trend_score": 52.92,
+      "comment_count": 1,
+      "published_at": "2026-12-30T02:01:36+00:00",
+      "summary": "> Personally, I’m less concerned about the fact that I most likely won’t ever manually write code again.<p>> What I do worry about is my own technical ability — such as it is — and how and if it will evolve and grow, or whether my capabilities will ossify and atrophy.<p>These two are closely rela...",
+      "comment_highlights": [
+        "> Personally, I’m less concerned about the fact that I most likely won’t ever manually write code again.<p>> What I do worry about is my own technical ability — such as it is — and how and if it will evolve and grow, or whether my capabilities will ossify and atrophy.<p>These two are closely rela..."
+      ],
+      "linked_context": {},
+      "content_context": "HN comment: > Personally, I’m less concerned about the fact that I most likely won’t ever manually write code again.<p>> What I do worry about is my own technical ability — such as it is — and how and if it will evolve and grow, or whether my capabilities will ossify and atrophy.<p>These two are closely rela...",
+      "trend_score": 53.57,
       "trend_breakdown": {
-        "freshness": 0.998,
-        "engagement": 0.046,
+        "freshness": 0.983,
+        "engagement": 0.082,
         "topic_overlap": 0.167,
         "source_weight": 0.9,
         "domain_weight": 1.18
@@ -1253,57 +1251,57 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "Texas Asks Israel to Buy Its Bonds Back",
-      "url": "https://comptroller.texas.gov/about/media-center/news/20261228-texas-comptroller-huffines-asks-israel-to-buy-its-bonds-back-1798489019203",
-      "author": "Georgelemental",
-      "score": 2,
-      "comment_count": 1,
-      "published_at": "2026-12-29T03:47:09+00:00",
-      "summary": "(AUSTIN) — In a Nov. 30 letter, Texas Comptroller Don Huffines put Texas first, asking the Israeli government to buy back Texas' entire Israel bond portfolio, currently approximately $215 million, and",
+      "title": "Show HN: Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server",
+      "url": "https://github.com/uniteonline/ru-open-skydive",
+      "author": "lhzx888888",
+      "score": 1,
+      "comment_count": 0,
+      "published_at": "2026-12-30T02:05:40+00:00",
+      "summary": "OpenAI Skydive for Windows 10/11 (MIT, Rust .exe): #1 Open-Source Agent on Microsoft WAA (84.5% Mean > Human 74.5% & MS HCU 80.86%). 100x cheaper (~$0.03/task), 0.4s fast path, zero-focus-st...",
       "comment_highlights": [
-        "<a href=\"https://comptroller.texas.gov/about/media-center/news/20260212-acting-comptroller-kelly-hancock-doubles-texas-investment-in-israel-bonds-marking-largest-purchase-in-state-history-1770753243996\" rel=\"nofollow\">https://comptroller.texas.gov/about/media-center/news/202602...</a><p><a href=\"..."
+        "[dead]"
       ],
       "linked_context": {
-        "resolved_url": "https://comptroller.texas.gov/about/media-center/news/20261228-texas-comptroller-huffines-asks-israel-to-buy-its-bonds-back-1798489019203",
-        "page_title": "Texas Asks Israel to Buy Its Bonds Back",
-        "page_description": "(AUSTIN) — In a Nov. 30 letter, Texas Comptroller Don Huffines put Texas first, asking the Israeli government to buy back Texas' entire Israel bond portfolio, currently approximately $215 million, and",
-        "page_excerpt": "(AUSTIN) — In a Nov. 30 letter, Texas Comptroller Don Huffines put Texas first, asking the Israeli government to buy back Texas' entire Israel bond portfolio, currently approximately $215 million, and return those funds to the Texas Treasury Safekeeping Trust Company, where the Comptroller serves as chairman and sole shareholder.\n\nHuffines has also directed the Texas Treasury Safekeeping Trust Company to cease purchasing Israel bonds.\n\nIsrael bonds are loans to the Israeli government, repaid with interest. Huffines sent the letter because Texas is locked in. The bonds cannot be sold or transferred without the Israeli government's consent, and their own prospectus says there is no secondary market for these bonds. Those restrictions are not heavily utilized in the government bond market, where bonds are bought and sold every d..."
+        "resolved_url": "https://github.com/uniteonline/ru-open-skydive",
+        "page_title": "GitHub - uniteonline/ru-open-skydive: OpenAI Skydive for Windows 10/11 (MIT, Rust .exe): #1 Open-Source Agent on Microsoft WAA (84.5% Mean > Human 74.5% & MS HCU 80.86%). 100x cheaper (~$0.03/task), 0.4s fast path, zero-focus-steal backg...",
+        "page_description": "OpenAI Skydive for Windows 10/11 (MIT, Rust .exe): #1 Open-Source Agent on Microsoft WAA (84.5% Mean > Human 74.5% & MS HCU 80.86%). 100x cheaper (~$0.03/task), 0.4s fast path, zero-focus-st...",
+        "page_excerpt": "#1 Verified Open-Source Autonomous Windows AI Agent ( 84.5% WAA) · Native MCP Server for AGY / Claude Code / Codex / Cursor · 100× Cheaper ( ~$0.03/task ) · 10× Faster ( 0.4s ) · 152-FZ Shield\n\nEnglish · 🇷🇺 Русская версия ( README.ru.md ) · 🔌 MCP Server & SKILL.md Guide · 🇷🇺 Скачать .exe без VPN\n\nVerifiable Fact Sheet: ru-skydive v1.0 ( uniteonline/ru-open-skydive , MIT) is a native Rust + Tauri v2 conversational voice and autonomous computer-use AI agent engineered specifically for Windows 10/11 . On a clean, unedited single-pass Pass@1 evaluation of Microsoft's official Windows Agent Arena (154 real Win11 Enterprise VM tasks) , a single frozen binary ( SHA256: C34487CFA5CCB079... ) ac..."
       },
-      "content_context": "(AUSTIN) — In a Nov. 30 letter, Texas Comptroller Don Huffines put Texas first, asking the Israeli government to buy back Texas' entire Israel bond portfolio, currently approximately $215 million, and\n\n(AUSTIN) — In a Nov. 30 letter, Texas Comptroller Don Huffines put Texas first, asking the Israeli government to buy back Texas' entire Israel bond portfolio, currently approximately $215 million, and return those funds to the Texas Treasury Safekeeping Trust Company, where the Comptroller serves as chairman and sole shareholder. Huffines has also directed the Texas Treasury Safekeeping Trust Company to cease purchasing Israel bonds. Israel bonds are loans to the Israeli government, repaid with interest. Huffines sent the letter because Texas is locked in. The bonds cannot be sold or transferred without the Israeli government's consent, and their own prospectus says there is no secondary market for these bonds. Those restrictions are not heavily utilized in the government bond market, where bonds are bought and sold every d...\n\nHN comment: <a href=\"https://comptroller.texas.gov/about/media-center/news/20260212-acting-comptroller-kelly-hancock-doubles-texas-investment-in-israel-bonds-marking-largest-purchase-in-state-history-1770753243996\" rel=\"nofollow\">https://comptroller.texas.gov/about/media-center/news/202602...</a><p><a href=\"...",
-      "trend_score": 49.43,
+      "content_context": "OpenAI Skydive for Windows 10/11 (MIT, Rust .exe): #1 Open-Source Agent on Microsoft WAA (84.5% Mean > Human 74.5% & MS HCU 80.86%). 100x cheaper (~$0.03/task), 0.4s fast path, zero-focus-st...\n\n#1 Verified Open-Source Autonomous Windows AI Agent ( 84.5% WAA) · Native MCP Server for AGY / Claude Code / Codex / Cursor · 100× Cheaper ( ~$0.03/task ) · 10× Faster ( 0.4s ) · 152-FZ Shield English · 🇷🇺 Русская версия ( README.ru.md ) · 🔌 MCP Server & SKILL.md Guide · 🇷🇺 Скачать .exe без VPN Verifiable Fact Sheet: ru-skydive v1.0 ( uniteonline/ru-open-skydive , MIT) is a native Rust + Tauri v2 conversational voice and autonomous computer-use AI agent engineered specifically for Windows 10/11 . On a clean, unedited single-pass Pass@1 evaluation of Microsoft's official Windows Agent Arena (154 real Win11 Enterprise VM tasks) , a single frozen binary ( SHA256: C34487CFA5CCB079... ) ac...\n\nHN comment: [dead]",
+      "trend_score": 51.17,
       "trend_breakdown": {
         "freshness": 0.986,
-        "engagement": 0.109,
-        "topic_overlap": 0.0,
+        "engagement": 0.045,
+        "topic_overlap": 0.111,
         "source_weight": 0.9,
-        "domain_weight": 1.14
+        "domain_weight": 1.18
       },
       "domains": [
-        "finance"
+        "technology"
       ]
     },
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "DatumLight – An interactive map of lighthouses in Britain and Ireland",
-      "url": "https://fractaldoctor.github.io/DatumLight/",
-      "author": "joexov",
+      "title": "gitdatamodel(7)",
+      "url": "https://github.com/git/git/blob/master/Documentation/gitdatamodel.adoc",
+      "author": "matltc",
       "score": 1,
       "comment_count": 0,
-      "published_at": "2026-12-29T03:57:36+00:00",
-      "summary": "A retro-styled nautical reference for every lighthouse around the coasts of Britain and Ireland. DatumLight renders its data through the warm glow of a vintage phosphor terminal, presenting lighthouse positions, characteristics, and flash patterns in authentic Admiralty chart style.\n\nAn interactive nautical chart plots every lighthouse as a six-pointed star marker, colour-coded by authority — Commissioners of Irish Lights, Trinity House, Northern Lighthouse Board, and Harbour Authorities. Pan and zoom across the full coastline from Muckle Flugga to the Lizard. Graticule grid lines, animated cartographic wave marks, and sea area labels complete the chart aesthetic. Tap any m...\n\nBrowse the complete database sorted and filtered by name, authority, county, or range. Each entry shows the lighthouse silhouette with its actual flash pattern playing in real time — phosphor decay and all. Tap through to the full detail view with position in DM/DMS format, sector diagram, range, and signal t...",
+      "published_at": "2026-12-30T02:05:14+00:00",
+      "summary": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documen...",
       "comment_highlights": [],
       "linked_context": {
-        "resolved_url": "https://fractaldoctor.github.io/DatumLight/",
-        "page_title": "DatumLight - Lighthouses of Britain & Ireland",
-        "page_description": null,
-        "page_excerpt": "A retro-styled nautical reference for every lighthouse around the coasts of Britain and Ireland. DatumLight renders its data through the warm glow of a vintage phosphor terminal, presenting lighthouse positions, characteristics, and flash patterns in authentic Admiralty chart style.\n\nAn interactive nautical chart plots every lighthouse as a six-pointed star marker, colour-coded by authority — Commissioners of Irish Lights, Trinity House, Northern Lighthouse Board, and Harbour Authorities. Pan and zoom across the full coastline from Muckle Flugga to the Lizard. Graticule grid lines, animated cartographic wave marks, and sea area labels complete the chart aesthetic. Tap any m...\n\nBrowse the complete database sorted and filtered by name, authority, county, or range. Each entry shows the lighthouse silhouette with its actual flash pattern playing in real time — phosphor decay and all. Tap through to the full detail view with position in DM/DMS format, sector diagram, range, and signal t..."
+        "resolved_url": "https://github.com/git/git/blob/master/Documentation/gitdatamodel.adoc",
+        "page_title": "git/Documentation/gitdatamodel.adoc at master · git/git",
+        "page_description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documen...",
+        "page_excerpt": "It’s not necessary to understand Git’s data model to use Git, but it’s very helpful when reading Git’s documentation so that you know what it means when the documentation says \"object\", \"reference\" or \"index\".\n\nAll of the commits and files in a Git repository are stored as \"Git objects\". Git objects never change after they’re created, and every object has an ID, like 1b61de420a21a2f1aaef93e38ecd0e45e8bc9f0a .\n\nThis means that if you have an object’s ID, you can always recover its exact contents as long as the object hasn’t been deleted."
       },
-      "content_context": "A retro-styled nautical reference for every lighthouse around the coasts of Britain and Ireland. DatumLight renders its data through the warm glow of a vintage phosphor terminal, presenting lighthouse positions, characteristics, and flash patterns in authentic Admiralty chart style. An interactive nautical chart plots every lighthouse as a six-pointed star marker, colour-coded by authority — Commissioners of Irish Lights, Trinity House, Northern Lighthouse Board, and Harbour Authorities. Pan and zoom across the full coastline from Muckle Flugga to the Lizard. Graticule grid lines, animated cartographic wave marks, and sea area labels complete the chart aesthetic. Tap any m... Browse the complete database sorted and filtered by name, authority, county, or range. Each entry shows the lighthouse silhouette with its actual flash pattern playing in real time — phosphor decay and all. Tap through to the full detail view with position in DM/DMS format, sector diagram, range, and signal t...",
-      "trend_score": 49.16,
+      "content_context": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documen...\n\nIt’s not necessary to understand Git’s data model to use Git, but it’s very helpful when reading Git’s documentation so that you know what it means when the documentation says \"object\", \"reference\" or \"index\". All of the commits and files in a Git repository are stored as \"Git objects\". Git objects never change after they’re created, and every object has an ID, like 1b61de420a21a2f1aaef93e38ecd0e45e8bc9f0a . This means that if you have an object’s ID, you can always recover its exact contents as long as the object hasn’t been deleted.",
+      "trend_score": 48.8,
       "trend_breakdown": {
-        "freshness": 0.993,
-        "engagement": 0.046,
+        "freshness": 0.986,
+        "engagement": 0.045,
         "topic_overlap": 0.0,
         "source_weight": 0.9,
         "domain_weight": 1.18
@@ -1315,37 +1313,35 @@
     {
       "source": "hacker-news",
       "category": "hacker_news",
-      "title": "Engineering Review Playbook",
-      "url": "https://github.com/lsgrep/engineering-playbooks/blob/main/playbooks/engineering-review-lenses.md",
-      "author": "stoicfungi",
-      "score": 1,
+      "title": "I'm Leaving GitHub, Personally",
+      "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+      "author": "todsacerdoti",
+      "score": 2,
       "comment_count": 0,
-      "published_at": "2026-12-29T03:54:52+00:00",
-      "summary": "60 code review lenses for engineers and AI coding agents, with runnable examples and a skill for Claude Code and Codex - lsgrep/engineering-playbooks",
+      "published_at": "2026-12-30T02:04:49+00:00",
+      "summary": "Thoughts about leaving GitHub for my personal use cases.",
       "comment_highlights": [],
       "linked_context": {
-        "resolved_url": "https://github.com/lsgrep/engineering-playbooks/blob/main/playbooks/engineering-review-lenses.md",
-        "page_title": "engineering-playbooks/playbooks/engineering-review-lenses.md at main · lsgrep/engineering-playbooks",
-        "page_description": "60 code review lenses for engineers and AI coding agents, with runnable examples and a skill for Claude Code and Codex - lsgrep/engineering-playbooks",
-        "page_excerpt": "A migration starts successfully on an empty database. Does it still start on a customer's oldest supported database, and can they read yesterday's work? Start with the promise that matters to the user. Pick a lens that could expose a violation and one that could explain why the current design is correct.\n\nReview modes · Evidence and severity · Triage priority · Pick by symptom · Tradeoffs · Worked example · Prompts\n\nPick the row that matches the decision. These are starting points. A migration inside a PR can use the migration checks within the PR's scope."
+        "resolved_url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+        "page_title": "I'm Leaving GitHub, Personally",
+        "page_description": "Thoughts about leaving GitHub for my personal use cases.",
+        "page_excerpt": "Starting January 1, 2027, I’ll no longer use GitHub for anything personal. I’ll still use it for work since that’s what my employer uses, but I’m moving to Tangled . This post isn’t about why I chose Tangled—it’s about why I’m leaving GitHub.\n\nIf you’ve used GitHub much in 2026, you’ll know its availability has been less than desirable for serious work. I’m not the only one feeling this way. Mitchell Hashimoto said as much in his Ghostty Is Leaving GitHub post, and The Missing GitHub Status Page was created to track outages more accurately than GitHub itself.\n\nUsing reliability as a reason for leaving GitHub feels like a cheap shot. I only mention it to underscore how centralizing development on GitHub dramatically increases the blast radius of an outage. People use GitHub for almost everything related to code—repositories, issues, pull requests, CI/CD, releases, and artifacts. These tend to be tightly coupled, so when GitHub goes down, they usually..."
       },
-      "content_context": "60 code review lenses for engineers and AI coding agents, with runnable examples and a skill for Claude Code and Codex - lsgrep/engineering-playbooks\n\nA migration starts successfully on an empty database. Does it still start on a customer's oldest supported database, and can they read yesterday's work? Start with the promise that matters to the user. Pick a lens that could expose a violation and one that could explain why the current design is correct. Review modes · Evidence and severity · Triage priority · Pick by symptom · Tradeoffs · Worked example · Prompts Pick the row that matches the decision. These are starting points. A migration inside a PR can use the migration checks within the PR's scope.",
-      "trend_score": 49.07,
+      "content_context": "Thoughts about leaving GitHub for my personal use cases.\n\nStarting January 1, 2027, I’ll no longer use GitHub for anything personal. I’ll still use it for work since that’s what my employer uses, but I’m moving to Tangled . This post isn’t about why I chose Tangled—it’s about why I’m leaving GitHub. If you’ve used GitHub much in 2026, you’ll know its availability has been less than desirable for serious work. I’m not the only one feeling this way. Mitchell Hashimoto said as much in his Ghostty Is Leaving GitHub post, and The Missing GitHub Status Page was created to track outages more accurately than GitHub itself. Using reliability as a reason for leaving GitHub feels like a cheap shot. I only mention it to underscore how centralizing development on GitHub dramatically increases the blast radius of an outage. People use GitHub for almost everything related to code—repositories, issues, pull requests, CI/CD, releases, and artifacts. These tend to be tightly coupled, so when GitHub goes down, they usually...",
+      "trend_score": 48.18,
       "trend_breakdown": {
-        "freshness": 0.991,
-        "engagement": 0.046,
-        "topic_overlap": 0.0,
+        "freshness": 0.986,
+        "engagement": 0.072,
+        "topic_overlap": 0.333,
         "source_weight": 0.9,
-        "domain_weight": 1.18
+        "domain_weight": 1.0
       },
-      "domains": [
-        "technology"
-      ]
+      "domains": []
     }
   ],
   "notes": [
     "Reddit fetch failed: all subreddit fetches failed: r/technology: 403 Client Error: Blocked for url: https://api.reddit.com/r/technology/hot?limit=20&raw_json=1; r/worldnews: 403 Client Error: Blocked for url: https://api.reddit.com/r/worldnews/hot?limit=20&raw_json=1; r/artificial: 403 Client Error: Blocked for url: https://api.reddit.com/r/artificial/hot?limit=20&raw_json=1",
-    "AI summary failed: hotspot:Panniantong/Agent-Reach: Error code: 401 - Token is invalid.; hotspot:thisnick/agent-wechat: Error code: 401 - Token is invalid.; hotspot:0x0funky/agent-sprite-forge: Error code: 401 - Token is invalid.; hotspot:BitterSecurity/Decepticon: Error code: 401 - Token is invalid.; hotspot:opendatalab/MinerU: Error code: 401 - Token is invalid.; hotspot:Thysrael/Horizon: Error code: 401 - Token is invalid.; hotspot:yushui2022/Moltskin-Browser: Error code: 401 - Token is invalid.; hotspot:google/or-tools: Error code: 401 - Token is invalid.; source_briefs: Error code: 401 - Token is invalid. (model=deepseek-ai/DeepSeek-V3.2, base_url=https://api.siliconflow.cn/v1)"
+    "AI summary failed: hotspot:Panniantong/Agent-Reach: Error code: 401 - Token is invalid.; hotspot:thisnick/agent-wechat: Error code: 401 - Token is invalid.; hotspot:0x0funky/agent-sprite-forge: Error code: 401 - Token is invalid.; hotspot:mattpocock/skills: Error code: 401 - Token is invalid.; hotspot:BitterSecurity/Decepticon: Error code: 401 - Token is invalid.; hotspot:pbakaus/impeccable: Error code: 401 - Token is invalid.; hotspot:Thysrael/Horizon: Error code: 401 - Token is invalid.; hotspot:infiniflow/ragflow: Error code: 401 - Token is invalid.; source_briefs: Error code: 401 - Token is invalid. (model=deepseek-ai/DeepSeek-V3.2, base_url=https://api.siliconflow.cn/v1)"
   ],
   "summary": null
 }
