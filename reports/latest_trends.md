@@ -1,9 +1,9 @@
 # AI 热点日报
 
-> 更新时间：2026-12-30 10:25（北京时间）
+> 更新时间：2026-12-31 10:08（北京时间）
 
 ## 今日一句话
-今日 AI 热点主要集中在 Panniantong/Agent-Reach、thisnick/agent-wechat、0x0funky/agent-sprite-forge，GitHub Trending 与 Reddit 仍是主要热度来源。
+今日 AI 热点主要集中在 thisnick/agent-wechat、mattpocock/skills、0x0funky/agent-sprite-forge，GitHub Trending 与 Reddit 仍是主要热度来源。
 
 ## 数据概览
 - GitHub Trending：10
@@ -15,50 +15,50 @@
 - AI 摘要本次未启用或调用失败，下方内容为基于规则整理的热点日报。
 
 ## GitHub Trending 观察
-### 1. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
-- 热度：trend_score=93.15 | 语言=Python | 今日星标=1676 | 总星标=130388 | forks=11703
-- 看点：Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-### 2. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
-- 热度：trend_score=90.07 | 语言=Rust | 今日星标=1877 | 总星标=5222 | forks=2158
-- 看点：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
+### 1. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
+- 热度：trend_score=87.89 | 语言=HTML | 今日星标=1024 | 总星标=5782 | forks=2341
+- 看点：Paused. Updates: thisnick.me/updates
+### 2. [mattpocock/skills](https://github.com/mattpocock/skills)
+- 热度：trend_score=86.85 | 语言=Shell | 今日星标=1689 | 总星标=362478 | forks=30649
+- 看点：Skills for Real Engineers. Straight from my .agents directory.
 ### 3. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
-- 热度：trend_score=87.16 | 语言=Python | 今日星标=2086 | 总星标=13222 | forks=1085
+- 热度：trend_score=86.76 | 语言=Python | 今日星标=2326 | 总星标=14862 | forks=1193
 - 看点：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 
 ## Hacker News 观察
-### 1. [Is GitHub down for you?](https://github.com/offline)
-- 热度：trend_score=72.71 | 热度分=1 | 评论=2 | 来源=hacker-news
-- 看点：offline has 7 repositories available. Follow their code on GitHub.
-### 2. [How to grow as an engineer when you no longer write code](https://copyconstruct.medium.com/how-to-grow-as-an-engineer-when-you-no-longer-write-code-aa3cfb5c1d11)
-- 热度：trend_score=53.57 | 热度分=1 | 评论=1 | 来源=hacker-news
-- 看点：> Personally, I’m less concerned about the fact that I most likely won’t ever manually write code again.<p>> What I do worry about is my own technical ability — such as it is — and how and if it will evolve and grow, or whether my capabilities will ossify and atrophy.<p>These two are closely rela...
-### 3. [Show HN: Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server](https://github.com/uniteonline/ru-open-skydive)
-- 热度：trend_score=51.17 | 热度分=1 | 评论=0 | 来源=hacker-news
-- 看点：OpenAI Skydive for Windows 10/11 (MIT, Rust .exe): #1 Open-Source Agent on Microsoft WAA (84.5% Mean > Human 74.5% & MS HCU 80.86%). 100x cheaper (~$0.03/task), 0.4s fast path, zero-focus-st...
+### 1. [Show HN: Battlemat-atlas: Draw fantasy world maps, scenes, and dungeons](https://github.com/battlecorp/battlemat-atlas)
+- 热度：trend_score=53.42 | 热度分=1 | 评论=0 | 来源=hacker-news
+- 看点：A library to draw fantasy world maps, battle maps, and dungeons - battlecorp/battlemat-atlas
+### 2. [Show HN: Code with Dory 2 (looped) on Mac 92 tps](https://github.com/maralski/dory2-metal)
+- 热度：trend_score=52.92 | 热度分=1 | 评论=0 | 来源=hacker-news
+- 看点：NVIDIA Nemotron-Labs Dory2.0-4B on the GPU of Apple silicon Macs: CLI, Swift package, and a server for OpenAI, Anthropic and Ollama clients. No dependencies. - maralski/dory2-metal
+### 3. [Show HN: iOS-OTA-Deploy – Zero-VPN iOS OTA Installs on Cloudflare Workers](https://github.com/zacalex/ios-ota-deploy)
+- 热度：trend_score=51.97 | 热度分=2 | 评论=0 | 来源=hacker-news
+- 看点：Agent skill & Google Antigravity plugin for zero-VPN iOS/CarPlay/WidgetKit Over-The-Air (itms-services://) device builds on Cloudflare Workers Static Assets - zacalex/ios-ota-deploy
 
 ## 新闻头条观察
-### 1. [Cuba Live Updates: U.N. chief, U.S. allies condemn Trump strikes at emergency meeting - CBS News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRGwwNXYzNTRsajRtX1VJa25mRndPV1o5RWtwcVdYVDF4aFNuTVRjcTByaFhoN2MydEhWT09qNjlQRzBXclZLX0VHcmp1eDNRUlBXNEUzVnFZZ3IyNURaTDdaZXFnbGVQeV9xN3ZoelB2ZlQ3NFJBbTN3aGJfUDVDYTFCTQ?oc=5)
-- 热度：trend_score=44.72 | 来源=CBS News
-- 看点：CBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Cuba Live Updates: U.N. chief, U.S. allies condemn Trump strikes at emergency meeting；Live updates: Trump’s UN ambassador says president had no ‘red-hot letter’ marking imminent threat from Cuba；Trump’s concerns over sea drones influenced decision to strike Cuba, U.S. officials say。
-### 2. [Fidel Castro's daughter, living in exile, says Cuba's government needs to be "pushed out" - CBS News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaDllZXRkUEVmTjBqTGQ1cmdQQU9YZnAtVWFkQTdzRHM1N3FVd1R6REZ4U0JPUno2LTJmbWhueC15UWIxQ04xTVJGQU5qZUg3c2dCZF85SFY1YU12ZExPSU9zWHh4b0ZXZjVZczVzRWd5aEJvbkFOak53MG5FRkpWcW5xSnB3RHFPc1FF?oc=5)
-- 热度：trend_score=37.8 | 来源=CBS News
-- 看点：CBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Fidel Castro's daughter, living in exile, says Cuba's government needs to be "pushed out"；Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power；Exclusive | Fidel Castro’s exiled daughter sends powerful message to family still in Cuba: ‘Realize you have lost’。
-### 3. [Nor’easter aftermath (live updates): Mass. cleans up after storm leaves widespread damage, outages - Boston 25 News](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVmh5V0U2MGFCa053Wkc5MlVSOEg1blVRZUtoM0g0RGx6endOUlBLamlrZHlKSHhLaUwtYzY3aTZieXhQLTlmM1VUQ1I4dUJHeld1T3Ryek5lWFV2aUIwUDRLTVp4NVQtclhmbGNhSnpJbGtoMGNXSmZOcldGU3RROXEyM2Z3d1Y2dlBQNHFUVjJWWURPZnFoU2JTa296WHVPeXl5UEVhRHhvaVN2c3JHWVJYWHNydG1rVEU2N3M5QlFwU25UTWFwalVQU0ZYbVZTSEpYUHZoOUVDZlloa0tKVVVOMXotdFpFSzhXMjFTSkh3QdIBhgJBVV95cUxPTWZBY2htZlF3QTI2Z3huUDc5VUhjbG8tZWRCNUpyMmRqTnpRaE5mTkpTTEI4N3lON19qWkpNd19aSG0zNC13cWVnb3hvVTFCX19yOG5ISzlPUXdFRTI3aHFEc3ItMEFsQ2pfV2ZxVWZLV2ljVDgzNDY0QklWVWh4S0d6bkc5bHhILW1OaTdyUE5LdDNNbHhtRXdpOVZGZUJlMlI3dGFQLW41bDA2ZXF2dldvemQtMTZDQmdVc2lYcXR0V1hvcVZmd3FoZWV3QVQ0a0xCcm9DR2h6dW1SQ1J6ZFllNV9nZDJGV0VXbHFRM2lfeVlzQVJzSzEyb3ZrUjl4SzBsWVR3?oc=5)
-- 热度：trend_score=33.86 | 来源=Boston 25 News
-- 看点：Boston 25 News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Nor’easter aftermath (live updates): Mass. cleans up after storm leaves widespread damage, outages；‘We must have had 18 trees on houses’: Communities across Massachusetts digging out after nor’easter；Recap: Trail of damage, widespread power outages remain after Monday nor'easter。
+### 1. [Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes - The Guardian](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUh6TnFsTEFwUmxBcFpLSnhxTXFvUXI1a2g1cUx1cGIwRngxbEVsUXptYldpU1B2WWJ2X3ZpcTFOUk9uSTNXd1VWQkRoTHlrSDVEZ0phdDVYYmYxNk85T09xQWQ5MDNOV2lweHQ3MVpsMlBCYV8yTGJ2S05iZGlYS1NxQ01acEdZdTVEY3lxSGpXdmsydWpvbGk4VmNBOW5OazZRR2ViQjFtT2k4cDFGd0FVbVJlR0FBNWZzODJZeXR5TnRMRXc?oc=5)
+- 热度：trend_score=37.04 | 来源=The Guardian
+- 看点：The Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes；Likely Illegal, Hard to Stop；The US says Cuba's weapons are a ‘deadly’ threat. Here is what Cuba has.。
+### 2. [Judge allows planning commission meeting to move forward to approve Trump-supported projects - AP News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPelpQZVhWX0ZzNENTa2RUZ09Cbm1MMy1wYTdDSm0yaUZUdTZkejJsMkVpaU9DMDdEZXlaLVBkcVlrUkxpbGg5bUFfYWpISDNhbmQ3U1c4SEZ4MjVDQ2tJV2tFLVlaNExjV2pjTDFkWEFabFNZTlFJSlY5bHFyNGVwZEV3WDExLW9sUF9rMGlNeXdxbjdnV2w0WXk4ZnRjOTZ2WHVOZnlYbnk?oc=5)
+- 热度：trend_score=35.82 | 来源=AP News
+- 看点：AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Judge allows planning commission meeting to move forward to approve Trump-supported projects；Federal judge declines to block meeting with votes on Trump’s DC projects；A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve。
+### 3. [Trump convenes Iran meeting as he considers fresh strikes - Axios](https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5)
+- 热度：trend_score=34.56 | 来源=Axios
+- 看点：Axios 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump convenes Iran meeting as he considers fresh strikes；Trump Weighing New Round of Major Strikes Against Iran；Live updates: Cuba ‘less willing’ to make a deal following strikes, as Trump says US has delivered ‘our terms’。
 
 ## 热榜 Top 10
-1. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | github-trending | trend_score=93.15
-2. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | github-trending | trend_score=90.07
-3. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | github-trending | trend_score=87.16
-4. [mattpocock/skills](https://github.com/mattpocock/skills) | github-trending | trend_score=86.85
-5. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | github-trending | trend_score=85.36
-6. [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | github-trending | trend_score=82.48
-7. [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | github-trending | trend_score=82.42
-8. [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | github-trending | trend_score=81.5
-9. [HeyPuter/everything](https://github.com/HeyPuter/everything) | github-trending | trend_score=79.88
-10. [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | github-trending | trend_score=75.7
+1. [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | github-trending | trend_score=87.89
+2. [mattpocock/skills](https://github.com/mattpocock/skills) | github-trending | trend_score=86.85
+3. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | github-trending | trend_score=86.76
+4. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | github-trending | trend_score=84.05
+5. [cursor/plugins](https://github.com/cursor/plugins) | github-trending | trend_score=83.65
+6. [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | github-trending | trend_score=83.18
+7. [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | github-trending | trend_score=82.65
+8. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | github-trending | trend_score=80.69
+9. [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | github-trending | trend_score=80.59
+10. [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | github-trending | trend_score=80.48
 
 ## 备注
 - Reddit fetch failed: all subreddit fetches failed: r/technology: 403 Client Error: Blocked for url: https://api.reddit.com/r/technology/hot?limit=20&raw_json=1; r/worldnews: 403 Client Error: Blocked for url: https://api.reddit.com/r/worldnews/hot?limit=20&raw_json=1; r/artificial: 403 Client Error: Blocked for url: https://api.reddit.com/r/artificial/hot?limit=20&raw_json=1
-- AI summary failed: hotspot:Panniantong/Agent-Reach: Error code: 401 - Token is invalid.; hotspot:thisnick/agent-wechat: Error code: 401 - Token is invalid.; hotspot:0x0funky/agent-sprite-forge: Error code: 401 - Token is invalid.; hotspot:mattpocock/skills: Error code: 401 - Token is invalid.; hotspot:BitterSecurity/Decepticon: Error code: 401 - Token is invalid.; hotspot:pbakaus/impeccable: Error code: 401 - Token is invalid.; hotspot:Thysrael/Horizon: Error code: 401 - Token is invalid.; hotspot:infiniflow/ragflow: Error code: 401 - Token is invalid.; source_briefs: Error code: 401 - Token is invalid. (model=deepseek-ai/DeepSeek-V3.2, base_url=https://api.siliconflow.cn/v1)
+- AI summary failed: hotspot:thisnick/agent-wechat: Error code: 401 - Token is invalid.; hotspot:mattpocock/skills: Error code: 401 - Token is invalid.; hotspot:0x0funky/agent-sprite-forge: Error code: 401 - Token is invalid.; hotspot:BitterSecurity/Decepticon: Error code: 401 - Token is invalid.; hotspot:cursor/plugins: Error code: 401 - Token is invalid.; hotspot:pbakaus/impeccable: Error code: 401 - Token is invalid.; hotspot:infiniflow/ragflow: Error code: 401 - Token is invalid.; hotspot:coreyhaines31/marketingskills: Error code: 401 - Token is invalid.; source_briefs: Error code: 401 - Token is invalid. (model=deepseek-ai/DeepSeek-V3.2, base_url=https://api.siliconflow.cn/v1)
