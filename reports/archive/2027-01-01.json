@@ -1,0 +1,1333 @@
+{
+  "generated_at": "2027-01-01T02:26:21.270459+00:00",
+  "counts": {
+    "github_trending": 10,
+    "reddit": 0,
+    "hacker_news": 10,
+    "news": 10
+  },
+  "items": {
+    "github_trending": [
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "author": "mattpocock",
+        "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+        "published_at": "2027-01-01T02:26:17.418217+00:00",
+        "language": "Shell",
+        "score": 1489,
+        "comment_count": 30750,
+        "total_stars": 363650,
+        "built_by": [
+          "mattpocock",
+          "claude",
+          "github-actions",
+          "joelhooks",
+          "shitratgit"
+        ],
+        "content_context": "Skills for Real Engineers. Straight from my .agents directory.\n\nLanguage: Shell\n\nStars today: 1489\n\nTotal stars: 363650\n\nBuilt by: mattpocock, claude, github-actions, joelhooks, shitratgit",
+        "trend_score": 86.85,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 1.0,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "author": "firecrawl",
+        "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "published_at": "2027-01-01T02:26:17.418217+00:00",
+        "language": "TypeScript",
+        "score": 1189,
+        "comment_count": 11856,
+        "total_stars": 227420,
+        "built_by": [
+          "mogery",
+          "nickscamara",
+          "rafaelsideguide",
+          "abimaelmartell",
+          "capy-ai"
+        ],
+        "content_context": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.\n\nLanguage: TypeScript\n\nStars today: 1189\n\nTotal stars: 227420\n\nBuilt by: mogery, nickscamara, rafaelsideguide, abimaelmartell, capy-ai",
+        "trend_score": 84.44,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.937,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "opendatalab/MinerU",
+        "url": "https://github.com/opendatalab/MinerU",
+        "author": "opendatalab",
+        "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "published_at": "2027-01-01T02:26:17.418217+00:00",
+        "language": "Python",
+        "score": 968,
+        "comment_count": 7272,
+        "total_stars": 90625,
+        "built_by": [
+          "myhloli",
+          "github-actions",
+          "claude",
+          "Sidney233",
+          "dt-yy"
+        ],
+        "content_context": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.\n\nLanguage: Python\n\nStars today: 968\n\nTotal stars: 90625\n\nBuilt by: myhloli, github-actions, claude, Sidney233, dt-yy",
+        "trend_score": 82.98,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.898,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "bytedance/deer-flow",
+        "url": "https://github.com/bytedance/deer-flow",
+        "author": "bytedance",
+        "summary": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+        "published_at": "2027-01-01T02:26:17.418217+00:00",
+        "language": "Python",
+        "score": 376,
+        "comment_count": 12654,
+        "total_stars": 88319,
+        "built_by": [
+          "WillemJiang",
+          "MagicCube",
+          "claude",
+          "hetaoBackend",
+          "henry-byted"
+        ],
+        "content_context": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.\n\nLanguage: Python\n\nStars today: 376\n\nTotal stars: 88319\n\nBuilt by: WillemJiang, MagicCube, claude, hetaoBackend, henry-byted",
+        "trend_score": 81.76,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.866,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "0x0funky/agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "author": "0x0funky",
+        "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "published_at": "2027-01-01T02:26:17.418217+00:00",
+        "language": "Python",
+        "score": 1260,
+        "comment_count": 1297,
+        "total_stars": 15998,
+        "built_by": [
+          "0x0funky",
+          "claude",
+          "hwl668",
+          "freespace8",
+          "rudycelekli"
+        ],
+        "content_context": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\nLanguage: Python\n\nStars today: 1260\n\nTotal stars: 15998\n\nBuilt by: 0x0funky, claude, hwl668, freespace8, rudycelekli",
+        "trend_score": 80.26,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.827,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "physicsdolphin/nv-uefi-unlocker",
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+        "author": "physicsdolphin",
+        "summary": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "published_at": "2027-01-01T02:26:17.418217+00:00",
+        "language": "Rust",
+        "score": 1774,
+        "comment_count": 557,
+        "total_stars": 7858,
+        "built_by": [
+          "physicsdolphin",
+          "claude",
+          "Catnip202X",
+          "steppergg",
+          "Unbistrackted"
+        ],
+        "content_context": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.\n\nLanguage: Rust\n\nStars today: 1774\n\nTotal stars: 7858\n\nBuilt by: physicsdolphin, claude, Catnip202X, steppergg, Unbistrackted",
+        "trend_score": 79.45,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.805,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "KeygraphHQ/shannon",
+        "url": "https://github.com/KeygraphHQ/shannon",
+        "author": "KeygraphHQ",
+        "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "published_at": "2027-01-01T02:26:17.418217+00:00",
+        "language": "TypeScript",
+        "score": 207,
+        "comment_count": 6614,
+        "total_stars": 56026,
+        "built_by": [
+          "ajmallesh",
+          "ezl-keygraph",
+          "claude",
+          "keygraphVarun",
+          "george-keygraph"
+        ],
+        "content_context": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.\n\nLanguage: TypeScript\n\nStars today: 207\n\nTotal stars: 56026\n\nBuilt by: ajmallesh, ezl-keygraph, claude, keygraphVarun, george-keygraph",
+        "trend_score": 79.04,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.795,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "soxoj/maigret",
+        "url": "https://github.com/soxoj/maigret",
+        "author": "soxoj",
+        "summary": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "published_at": "2027-01-01T02:26:17.418217+00:00",
+        "language": "Python",
+        "score": 152,
+        "comment_count": 3577,
+        "total_stars": 42990,
+        "built_by": [
+          "soxoj",
+          "dependabot",
+          "kustermariocoding",
+          "GeneralTony007"
+        ],
+        "content_context": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites\n\nLanguage: Python\n\nStars today: 152\n\nTotal stars: 42990\n\nBuilt by: soxoj, dependabot, kustermariocoding, GeneralTony007",
+        "trend_score": 77.09,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.743,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "shinyobjectz/raea",
+        "url": "https://github.com/shinyobjectz/raea",
+        "author": "shinyobjectz",
+        "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "published_at": "2027-01-01T02:26:17.418217+00:00",
+        "language": "TypeScript",
+        "score": 318,
+        "comment_count": 690,
+        "total_stars": 9633,
+        "built_by": [
+          "shinyobjectz",
+          "claude",
+          "Sarverott",
+          "JimGHTB12",
+          "SirSicard"
+        ],
+        "content_context": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.\n\nLanguage: TypeScript\n\nStars today: 318\n\nTotal stars: 9633\n\nBuilt by: shinyobjectz, claude, Sarverott, JimGHTB12, SirSicard",
+        "trend_score": 75.68,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.706,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "hatchet-dev/hatchet",
+        "url": "https://github.com/hatchet-dev/hatchet",
+        "author": "hatchet-dev",
+        "summary": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "published_at": "2027-01-01T02:26:17.418217+00:00",
+        "language": "Go",
+        "score": 35,
+        "comment_count": 600,
+        "total_stars": 8787,
+        "built_by": [
+          "dependabot",
+          "abelanger5",
+          "mrkaye97",
+          "grutt",
+          "mnafees"
+        ],
+        "content_context": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows\n\nLanguage: Go\n\nStars today: 35\n\nTotal stars: 8787\n\nBuilt by: dependabot, abelanger5, mrkaye97, grutt, mnafees",
+        "trend_score": 70.08,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.559,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      }
+    ],
+    "reddit": [],
+    "hacker_news": [
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "New Local LLM Application for Windows and macOS",
+        "url": "https://aukenid.com/",
+        "author": "jaimeolivares",
+        "score": 1,
+        "comment_count": 1,
+        "published_at": "2027-01-01T02:10:44+00:00",
+        "summary": "Chat, read documents, and look things up. The model stays on your machine.",
+        "comment_highlights": [
+          "interesting"
+        ],
+        "linked_context": {
+          "resolved_url": "https://aukenid.com/",
+          "page_title": "Aukenid AI â Private AI on your own computer",
+          "page_description": "Chat, read documents, and look things up. The model stays on your machine.",
+          "page_excerpt": "Did you know that an AI chat bot can run entirely locally in a mid-sized personal computer? We call that Personal AI.\n\nChat, summarize PDFs, and draft side-by-side. Inference stays on your Mac or PC. But more important, you are in control of your private information.\n\nA private AI workspace that runs locally â in your language."
+        },
+        "content_context": "Chat, read documents, and look things up. The model stays on your machine.\n\nDid you know that an AI chat bot can run entirely locally in a mid-sized personal computer? We call that Personal AI. Chat, summarize PDFs, and draft side-by-side. Inference stays on your Mac or PC. But more important, you are in control of your private information. A private AI workspace that runs locally â in your language.\n\nHN comment: interesting",
+        "trend_score": 53.79,
+        "trend_breakdown": {
+          "freshness": 0.989,
+          "engagement": 0.08,
+          "topic_overlap": 0.167,
+          "source_weight": 0.9,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Ask HN: About Those Codex Resets",
+        "url": "https://news.ycombinator.com/item?id=51141818",
+        "author": "none2022",
+        "score": 1,
+        "comment_count": 1,
+        "published_at": "2027-01-01T02:13:44+00:00",
+        "summary": "You need to follow this guy on Twitter/X: <a href=\"https://x.com/thsottiaux\" rel=\"nofollow\">https://x.com/thsottiaux</a><p>Then you get some measure of advance notice.<p>There's even a waiting room of sorts. <a href=\"https://sidiment.github.io/Tibo-Clock/\" rel=\"nofollow\">https://sidiment.github.i...",
+        "comment_highlights": [
+          "You need to follow this guy on Twitter/X: <a href=\"https://x.com/thsottiaux\" rel=\"nofollow\">https://x.com/thsottiaux</a><p>Then you get some measure of advance notice.<p>There's even a waiting room of sorts. <a href=\"https://sidiment.github.io/Tibo-Clock/\" rel=\"nofollow\">https://sidiment.github.i..."
+        ],
+        "linked_context": {},
+        "content_context": "I find Codex resets often inconvenient. I don't grind equal amounts every day and often space my usage (100$ plan) so that I've used by credits right around the time for my next reset.<p>When the resets happen without warning, I usually don't get much benefit and it actually can make things worse because now the reset that would have really made a difference is pushed out further. I am actually losing usage with this.<p>Anyone have that experience. For anyone at Open AI listening, how about the option to trade auto resets for banked resets. Even a 3 for 1 would be great.\n\nHN comment: You need to follow this guy on Twitter/X: <a href=\"https://x.com/thsottiaux\" rel=\"nofollow\">https://x.com/thsottiaux</a><p>Then you get some measure of advance notice.<p>There's even a waiting room of sorts. <a href=\"https://sidiment.github.io/Tibo-Clock/\" rel=\"nofollow\">https://sidiment.github.i...",
+        "trend_score": 50.35,
+        "trend_breakdown": {
+          "freshness": 0.991,
+          "engagement": 0.08,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "author": "frabjoused",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2027-01-01T02:25:31+00:00",
+        "summary": "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud. In some limited cases we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it. We're fixing the issue for all users, and Sift is working with us to promptly delete the relevant data from their systems.\n\nChat titles. In most cases these are short summaries automatically generated by Claude, but they can also quote prompts word-for-word, and be edited by users directly. Sift has assured us it does not use this title data to train its models. Full conversations were not shared. Titles were not shared from the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the term...\n\nClaude on the web and Claude Desktop, all plans: June 2024 to December 2026",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "page_title": "Chat titles and location data erroneously shared with our fraud prevention provider | Claude Help Center",
+          "page_description": null,
+          "page_excerpt": "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud. In some limited cases we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it. We're fixing the issue for all users, and Sift is working with us to promptly delete the relevant data from their systems.\n\nChat titles. In most cases these are short summaries automatically generated by Claude, but they can also quote prompts word-for-word, and be edited by users directly. Sift has assured us it does not use this title data to train its models. Full conversations were not shared. Titles were not shared from the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the term...\n\nClaude on the web and Claude Desktop, all plans: June 2024 to December 2026"
+        },
+        "content_context": "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud. In some limited cases we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it. We're fixing the issue for all users, and Sift is working with us to promptly delete the relevant data from their systems. Chat titles. In most cases these are short summaries automatically generated by Claude, but they can also quote prompts word-for-word, and be edited by users directly. Sift has assured us it does not use this title data to train its models. Full conversations were not shared. Titles were not shared from the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the term... Claude on the web and Claude Desktop, all plans: June 2024 to December 2026",
+        "trend_score": 49.42,
+        "trend_breakdown": {
+          "freshness": 0.999,
+          "engagement": 0.045,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Trump signs legislation banning Chinese cars through 2042",
+        "url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
+        "author": "NordStreamYacht",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2027-01-01T02:23:46+00:00",
+        "summary": null,
+        "comment_highlights": [],
+        "linked_context": {},
+        "content_context": null,
+        "trend_score": 46.33,
+        "trend_breakdown": {
+          "freshness": 0.998,
+          "engagement": 0.045,
+          "topic_overlap": 0.25,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "VR glasses, new Xbox and 116-inch TVs – five gadgets to look out for in 2027",
+        "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno",
+        "author": "camillelefevre",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2027-01-01T02:19:42+00:00",
+        "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno",
+          "page_title": "VR glasses, Xbox's Project Helix and 116-inch TVs - five gadgets to look out for in 2027",
+          "page_description": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+          "page_excerpt": "Andrew Bosworth, head of Reality Labs at Meta, using the firm's upcoming VR glasses\n\nFrom smart glasses to game consoles, 2027 is shaping up to be another bumper year for gadget fans.\n\nIn January, the Consumer Electronics Show (CES) - the Las Vegas industry event where companies big and small debut their new tech - will once again kick off the year with some exciting showcases."
+        },
+        "content_context": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.\n\nAndrew Bosworth, head of Reality Labs at Meta, using the firm's upcoming VR glasses From smart glasses to game consoles, 2027 is shaping up to be another bumper year for gadget fans. In January, the Consumer Electronics Show (CES) - the Las Vegas industry event where companies big and small debut their new tech - will once again kick off the year with some exciting showcases.",
+        "trend_score": 44.99,
+        "trend_breakdown": {
+          "freshness": 0.995,
+          "engagement": 0.045,
+          "topic_overlap": 0.182,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "NSA Warns of A.I.'S Threat to Encryption for Messaging, Banking and More",
+        "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
+        "author": "jbegley",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2027-01-01T02:08:18+00:00",
+        "summary": null,
+        "comment_highlights": [],
+        "linked_context": {},
+        "content_context": null,
+        "trend_score": 43.97,
+        "trend_breakdown": {
+          "freshness": 0.987,
+          "engagement": 0.045,
+          "topic_overlap": 0.143,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Hacking dnethack (infinite gold/score, life, max AC, max weapon dmg and more)",
+        "url": "https://josephthacker.com/hacking/2026/12/31/breaking-dnethack-with-demo.html",
+        "author": "rez0123",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2027-01-01T02:25:27+00:00",
+        "summary": "The dNetHack bugs Demo and I explored, what it took to use them in a real run, and where AI helped.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://josephthacker.com/hacking/2026/12/31/breaking-dnethack-with-demo.html",
+          "page_title": "Breaking dNetHack with Demo",
+          "page_description": "The dNetHack bugs Demo and I explored, what it took to use them in a real run, and where AI helped.",
+          "page_excerpt": "Like I mentioned in my last nethack hacking post , top AI models are really good at finding vulnerabilities. That’s only accelerating these days, but even a couple months ago they were still quite good.\n\nAfter finding those good bugs on nethack in the last post, Demo and I thought it sounded fun to try and break Demo’s favorite nethack fork, dnethack. Almost all of these were found with GPT 5.6 sol ultra with daybreak blue. The tldr here is pretty insane, but we’ll go into depth too :)\n\ndNethack is a REALLY fun fork of nethack. It’s basically NetHack cranked to eleven: you can be a time traveling Anachrononaut swinging a Jedi lightsaber battling through a Zelda flavored dungeon full of hidden treasure, lose your mind to straight up Cthulhu horrors in the drowned city of R’lyeh, and stumble on hundreds of unique artifacts, monsters, and fight pirates on a shipwreck to find buri..."
+        },
+        "content_context": "The dNetHack bugs Demo and I explored, what it took to use them in a real run, and where AI helped.\n\nLike I mentioned in my last nethack hacking post , top AI models are really good at finding vulnerabilities. That’s only accelerating these days, but even a couple months ago they were still quite good. After finding those good bugs on nethack in the last post, Demo and I thought it sounded fun to try and break Demo’s favorite nethack fork, dnethack. Almost all of these were found with GPT 5.6 sol ultra with daybreak blue. The tldr here is pretty insane, but we’ll go into depth too :) dNethack is a REALLY fun fork of nethack. It’s basically NetHack cranked to eleven: you can be a time traveling Anachrononaut swinging a Jedi lightsaber battling through a Zelda flavored dungeon full of hidden treasure, lose your mind to straight up Cthulhu horrors in the drowned city of R’lyeh, and stumble on hundreds of unique artifacts, monsters, and fight pirates on a shipwreck to find buri...",
+        "trend_score": 43.68,
+        "trend_breakdown": {
+          "freshness": 0.999,
+          "engagement": 0.045,
+          "topic_overlap": 0.1,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Hi, I am Rahul Patil and I lead engineering here at Anthropic",
+        "url": "https://twitter.com/anthropicai/status/2138823724597948788",
+        "author": "georgehill",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2027-01-01T02:25:45+00:00",
+        "summary": "We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.\n\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://x.com/anthropicai/status/2138823724597948788",
+          "page_title": "X",
+          "page_description": null,
+          "page_excerpt": "We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.\n\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp."
+        },
+        "content_context": "We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center. Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.",
+        "trend_score": 41.89,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.045,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "AI Ajax[video]",
+        "url": "https://www.youtube.com/watch?v=49tQU4oochw",
+        "author": "kburym",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2027-01-01T02:13:31+00:00",
+        "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://www.youtube.com/watch?v=49tQU4oochw",
+          "page_title": "- YouTube",
+          "page_description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "page_excerpt": null
+        },
+        "content_context": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "trend_score": 41.54,
+        "trend_breakdown": {
+          "freshness": 0.991,
+          "engagement": 0.045,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Decorate-sort-undecorate",
+        "url": "https://en.wikipedia.org/wiki/Schwartzian_transform",
+        "author": "faresahmed",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2027-01-01T02:08:04+00:00",
+        "summary": "In computer programming , the Schwartzian transform is a technique used to improve the efficiency of sorting a list of items. This idiom [ 1 ] is appropriate for comparison-based sorting when the ordering is actually based on the ordering of a certain property (the key ) of the elements, where computing that property is an expensive operation that should be performed a minimal number of times....\n\nThe Schwartzian transform is a version of a Lisp idiom known as decorate-sort-undecorate , which avoids recomputing the sort keys by temporarily associating them with the input items. This approach is similar to memoization , which avoids repeating the calculation of the key corresponding to a specific input value. By comparison, this idiom assures that each input item's key is calculated exact...\n\nThe idiom is named after Randal L. Schwartz , who first demonstrated it in Perl shortly after the release of Perl 5 in 1994. The term \"Schwartzian transform\" applied solely to Perl programming f...",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://en.wikipedia.org/wiki/Schwartzian_transform",
+          "page_title": "Schwartzian transform - Wikipedia",
+          "page_description": null,
+          "page_excerpt": "In computer programming , the Schwartzian transform is a technique used to improve the efficiency of sorting a list of items. This idiom [ 1 ] is appropriate for comparison-based sorting when the ordering is actually based on the ordering of a certain property (the key ) of the elements, where computing that property is an expensive operation that should be performed a minimal number of times....\n\nThe Schwartzian transform is a version of a Lisp idiom known as decorate-sort-undecorate , which avoids recomputing the sort keys by temporarily associating them with the input items. This approach is similar to memoization , which avoids repeating the calculation of the key corresponding to a specific input value. By comparison, this idiom assures that each input item's key is calculated exact...\n\nThe idiom is named after Randal L. Schwartz , who first demonstrated it in Perl shortly after the release of Perl 5 in 1994. The term \"Schwartzian transform\" applied solely to Perl programming f..."
+        },
+        "content_context": "In computer programming , the Schwartzian transform is a technique used to improve the efficiency of sorting a list of items. This idiom [ 1 ] is appropriate for comparison-based sorting when the ordering is actually based on the ordering of a certain property (the key ) of the elements, where computing that property is an expensive operation that should be performed a minimal number of times.... The Schwartzian transform is a version of a Lisp idiom known as decorate-sort-undecorate , which avoids recomputing the sort keys by temporarily associating them with the input items. This approach is similar to memoization , which avoids repeating the calculation of the key corresponding to a specific input value. By comparison, this idiom assures that each input item's key is calculated exact... The idiom is named after Randal L. Schwartz , who first demonstrated it in Perl shortly after the release of Perl 5 in 1994. The term \"Schwartzian transform\" applied solely to Perl programming f...",
+        "trend_score": 41.39,
+        "trend_breakdown": {
+          "freshness": 0.987,
+          "engagement": 0.045,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      }
+    ],
+    "news": [
+      {
+        "source": "The New York Times",
+        "category": "news",
+        "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
+        "published_at": "2027-01-01T01:16:43+00:00",
+        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War；'Wrong direction': Industry, Democrats slam Trump Canada tariff hike；Trump Plans 35% Tariff on Canadian Vehicles and Parts。",
+        "related_headlines": [
+          "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+          "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike",
+          "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
+          "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
+          "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war"
+        ],
+        "content_context": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War；'Wrong direction': Industry, Democrats slam Trump Canada tariff hike；Trump Plans 35% Tariff on Canadian Vehicles and Parts。\n\nRelated coverage: Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War\n\nRelated coverage: 'Wrong direction': Industry, Democrats slam Trump Canada tariff hike\n\nRelated coverage: Trump Plans 35% Tariff on Canadian Vehicles and Parts\n\nRelated coverage: Trump hits Canada with 35% auto tariffs. Americans are set to pay the price\n\nRelated coverage: Trump hikes tariffs on Canadian cars to 35%, reigniting trade war",
+        "trend_score": 47.35,
+        "trend_breakdown": {
+          "freshness": 0.952,
+          "engagement": 0.0,
+          "topic_overlap": 0.455,
+          "source_weight": 0.8,
+          "domain_weight": 1.14
+        },
+        "domains": [
+          "finance"
+        ]
+      },
+      {
+        "source": "CBS News",
+        "category": "news",
+        "title": "Planning commission approves Trump's D.C. golf course overhaul in New Year's Eve hearing - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeXNlaXdXRGJqd3J5T3BneVBtcWxtWk1sZ3BtN3k5WTMtLTI3aFFXVGVJTzN1M0wtMWJwV2IzUkpzeVdab01LQ3d3WWhYcjlhenZNOElDSnBhOEJrSjFCWFZCaGxub1hBN3BvU1A0RnItT3JXZ3JpalRGQUJnM3lxUGpTcTc2Wl94c2p6TGdnZFpVZXNRLW5NSmZ3?oc=5",
+        "published_at": "2027-01-01T00:23:00+00:00",
+        "summary": "CBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Planning commission approves Trump's D.C. golf course overhaul in New Year's Eve hearing；Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control；Federal panel advances Trump’s planned promenade at Lincoln Memorial。",
+        "related_headlines": [
+          "Planning commission approves Trump's D.C. golf course overhaul in New Year's Eve hearing",
+          "Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control",
+          "Federal panel advances Trump’s planned promenade at Lincoln Memorial",
+          "Commission approves Trump’s DC golf course renovation in last-ditch New Year’s Eve meeting",
+          "Judge refuses to halt New Year's Eve vote on East Potomac golf course, Lincoln Memorial promenade"
+        ],
+        "content_context": "Planning commission approves Trump's D.C. golf course overhaul in New Year's Eve hearing - CBS News\n\nCBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Planning commission approves Trump's D.C. golf course overhaul in New Year's Eve hearing；Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control；Federal panel advances Trump’s planned promenade at Lincoln Memorial。\n\nRelated coverage: Planning commission approves Trump's D.C. golf course overhaul in New Year's Eve hearing\n\nRelated coverage: Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control\n\nRelated coverage: Federal panel advances Trump’s planned promenade at Lincoln Memorial\n\nRelated coverage: Commission approves Trump’s DC golf course renovation in last-ditch New Year’s Eve meeting\n\nRelated coverage: Judge refuses to halt New Year's Eve vote on East Potomac golf course, Lincoln Memorial promenade",
+        "trend_score": 40.3,
+        "trend_breakdown": {
+          "freshness": 0.914,
+          "engagement": 0.0,
+          "topic_overlap": 0.462,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "The New York Times",
+        "category": "news",
+        "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N. - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbmxmLUZJYjVNYmFSQ1h5cVBIU2tuS25ka3RwdjFsdkYtaGVmaGQ2M2d2aWVFc0JScTJGV05uVmd6SWhMblFkbzloS1NBaGNTclVtaVJ2R2lGUjV6STR1NE1MSkhneGNBbnQ1bjh4R2VxY1dPSFpINEZDUXVHSkNwbk1ic1F1TUFYdkkwa1hVMHA?oc=5",
+        "published_at": "2026-12-31T22:59:52+00:00",
+        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.；Lee Zeldin appointed acting US ambassador to the crisis-stricken UN；Live updates: Donald Trump's DC plans face hearing; Lee Zeldin named acting UN ambassador。",
+        "related_headlines": [
+          "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+          "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN",
+          "Live updates: Donald Trump's DC plans face hearing; Lee Zeldin named acting UN ambassador",
+          "Trump names Lee Zeldin as new UN ambassador",
+          "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz"
+        ],
+        "content_context": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N. - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.；Lee Zeldin appointed acting US ambassador to the crisis-stricken UN；Live updates: Donald Trump's DC plans face hearing; Lee Zeldin named acting UN ambassador。\n\nRelated coverage: Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.\n\nRelated coverage: Lee Zeldin appointed acting US ambassador to the crisis-stricken UN\n\nRelated coverage: Live updates: Donald Trump's DC plans face hearing; Lee Zeldin named acting UN ambassador\n\nRelated coverage: Trump names Lee Zeldin as new UN ambassador\n\nRelated coverage: Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz",
+        "trend_score": 37.24,
+        "trend_breakdown": {
+          "freshness": 0.857,
+          "engagement": 0.0,
+          "topic_overlap": 0.4,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "CBS News",
+        "category": "news",
+        "title": "New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos. - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95aXV5TFlwR2NjbTJTbUhGenRJQWl0QTJvX0hMS0JYcVJobU0zQktWcTVSRDlheUN2cllKbU9mSEppM0ViWnRtVnpKVzI1MlhQOHpwNUZydTYtWXF5ZkZEMmdJdTI4ZWZrSi14YmlOeENBM2JzRjNUWDZKREowQm8?oc=5",
+        "published_at": "2026-12-31T22:36:00+00:00",
+        "summary": "CBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos.；New Year’s 2027: Celebrations Around the World；World Welcomes 2027 With Fireworks, Tight Security。",
+        "related_headlines": [
+          "New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos.",
+          "New Year’s 2027: Celebrations Around the World",
+          "World Welcomes 2027 With Fireworks, Tight Security",
+          "World rings in 2027 after a year of new wars, political upheaval and AI threats",
+          "New Year’s celebrations around the world, in pictures"
+        ],
+        "content_context": "New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos. - CBS News\n\nCBS News 头条聚焦该事件，Google News 同时聚合到这些相关表述：New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos.；New Year’s 2027: Celebrations Around the World；World Welcomes 2027 With Fireworks, Tight Security。\n\nRelated coverage: New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos.\n\nRelated coverage: New Year’s 2027: Celebrations Around the World\n\nRelated coverage: World Welcomes 2027 With Fireworks, Tight Security\n\nRelated coverage: World rings in 2027 after a year of new wars, political upheaval and AI threats\n\nRelated coverage: New Year’s celebrations around the world, in pictures",
+        "trend_score": 36.64,
+        "trend_breakdown": {
+          "freshness": 0.84,
+          "engagement": 0.0,
+          "topic_overlap": 0.4,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "The Washington Post",
+        "category": "news",
+        "title": "Virginia declares state of emergency, deploys National Guard over cyberattacks - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeWEweTlpTnkzUU42bzFKMHlsQjBFUnJNYUFCSVBHYzVadXVONmNJVGd3bHdxcC1XSHpFODl2d1ZnYVRMYzNLbHlzbnZibldYbHhnVWFXc1hYb2RLdzBFQXJxT2FqdUhvdTgzTERmMGJvbll4UkwyQ0VMRWkxUHFoRFZYUW9XS0pQa1ktREZWSm1FSUlrYXFxOF9kekt3b0tKaXFNakJhZGVUVjVqRlFjNmphYlc2bWtxd2xMaEFMalBBd2dq?oc=5",
+        "published_at": "2027-01-01T01:19:09+00:00",
+        "summary": "The Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：Virginia declares state of emergency, deploys National Guard over cyberattacks；Virginia governor declares state of emergency over ‘escalating cyber threats’；Cyberattack impacts DWR’s outdoor license system。",
+        "related_headlines": [
+          "Virginia declares state of emergency, deploys National Guard over cyberattacks",
+          "Virginia governor declares state of emergency over ‘escalating cyber threats’",
+          "Cyberattack impacts DWR’s outdoor license system",
+          "Virginia Declares Cybersecurity Emergency as AI-Powered Attacks Mount",
+          "Virginia becomes 5th state this month to declare emergency due to escalating cyberattacks"
+        ],
+        "content_context": "Virginia declares state of emergency, deploys National Guard over cyberattacks - The Washington Post\n\nThe Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：Virginia declares state of emergency, deploys National Guard over cyberattacks；Virginia governor declares state of emergency over ‘escalating cyber threats’；Cyberattack impacts DWR’s outdoor license system。\n\nRelated coverage: Virginia declares state of emergency, deploys National Guard over cyberattacks\n\nRelated coverage: Virginia governor declares state of emergency over ‘escalating cyber threats’\n\nRelated coverage: Cyberattack impacts DWR’s outdoor license system\n\nRelated coverage: Virginia Declares Cybersecurity Emergency as AI-Powered Attacks Mount\n\nRelated coverage: Virginia becomes 5th state this month to declare emergency due to escalating cyberattacks",
+        "trend_score": 35.77,
+        "trend_breakdown": {
+          "freshness": 0.953,
+          "engagement": 0.0,
+          "topic_overlap": 0.091,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "Reuters",
+        "category": "news",
+        "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+        "published_at": "2026-12-31T22:09:32+00:00",
+        "summary": "Reuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：US intelligence has not found that Cuba is developing missiles cited by Trump, sources say；White House sends war powers notification on Cuba to Congress；Trump’s Warnings on Phase Two For Cuba: What He’s Said on Further Strikes。",
+        "related_headlines": [
+          "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+          "White House sends war powers notification on Cuba to Congress",
+          "Trump’s Warnings on Phase Two For Cuba: What He’s Said on Further Strikes",
+          "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
+          "Trump has few paths to victory in Cuba"
+        ],
+        "content_context": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters\n\nReuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：US intelligence has not found that Cuba is developing missiles cited by Trump, sources say；White House sends war powers notification on Cuba to Congress；Trump’s Warnings on Phase Two For Cuba: What He’s Said on Further Strikes。\n\nRelated coverage: US intelligence has not found that Cuba is developing missiles cited by Trump, sources say\n\nRelated coverage: White House sends war powers notification on Cuba to Congress\n\nRelated coverage: Trump’s Warnings on Phase Two For Cuba: What He’s Said on Further Strikes\n\nRelated coverage: Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes\n\nRelated coverage: Trump has few paths to victory in Cuba",
+        "trend_score": 35.24,
+        "trend_breakdown": {
+          "freshness": 0.822,
+          "engagement": 0.0,
+          "topic_overlap": 0.083,
+          "source_weight": 0.8,
+          "domain_weight": 1.14
+        },
+        "domains": [
+          "finance"
+        ]
+      },
+      {
+        "source": "NBC News",
+        "category": "news",
+        "title": "Chief Justice John Roberts calls for ‘mutual respect’ in divided Washington - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNmkyVU5JbGpjN0gtbWdPOC1xWktaRnZvNVFfX09qUFQ5WkJJUTJZbVd2cXptRkVTd0puREtEOWtvQUh5MkFZYUc4bEJXWXZ2b0N2QW93Y0lTZnNxbWVMVjdPLUViQnBjZHYtSFI0aUlwRFFZTnNQdGF2WXpydzg0YjU0SHdtM2JRZlphOUtJOFBRS00tQ1ZGYUFfUUFqS2xiMWxqQmZ0cWoyZGZxSWFTQzZFM0FCbUI5b3czcnF5bGIxdw?oc=5",
+        "published_at": "2026-12-31T23:00:39+00:00",
+        "summary": "NBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Chief Justice John Roberts calls for ‘mutual respect’ in divided Washington；Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court；On New Year’s Eve, Chief Justice John Roberts praises a president who held his tongue。",
+        "related_headlines": [
+          "Chief Justice John Roberts calls for ‘mutual respect’ in divided Washington",
+          "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
+          "On New Year’s Eve, Chief Justice John Roberts praises a president who held his tongue",
+          "Chief justice’s year-end report warns against “intemperate criticism” of the judiciary",
+          "Chief justice urges mutual respect among branches heading into 2027"
+        ],
+        "content_context": "Chief Justice John Roberts calls for ‘mutual respect’ in divided Washington - NBC News\n\nNBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Chief Justice John Roberts calls for ‘mutual respect’ in divided Washington；Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court；On New Year’s Eve, Chief Justice John Roberts praises a president who held his tongue。\n\nRelated coverage: Chief Justice John Roberts calls for ‘mutual respect’ in divided Washington\n\nRelated coverage: Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court\n\nRelated coverage: On New Year’s Eve, Chief Justice John Roberts praises a president who held his tongue\n\nRelated coverage: Chief justice’s year-end report warns against “intemperate criticism” of the judiciary\n\nRelated coverage: Chief justice urges mutual respect among branches heading into 2027",
+        "trend_score": 33.77,
+        "trend_breakdown": {
+          "freshness": 0.857,
+          "engagement": 0.0,
+          "topic_overlap": 0.182,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "WSJ",
+        "category": "news",
+        "title": "Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5",
+        "published_at": "2026-12-31T21:56:00+00:00",
+        "summary": "WSJ 头条聚焦该事件，Google News 同时聚合到这些相关表述：Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes；Trump Weighs New Round of Major Strikes Against Iran；Iran threatens ‘painful’ Middle East war as Trump mulls new strikes。",
+        "related_headlines": [
+          "Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes",
+          "Trump Weighs New Round of Major Strikes Against Iran",
+          "Iran threatens ‘painful’ Middle East war as Trump mulls new strikes",
+          "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+          "Iran’s foreign minister says country is primed for more war in 2027"
+        ],
+        "content_context": "Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes - WSJ\n\nWSJ 头条聚焦该事件，Google News 同时聚合到这些相关表述：Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes；Trump Weighs New Round of Major Strikes Against Iran；Iran threatens ‘painful’ Middle East war as Trump mulls new strikes。\n\nRelated coverage: Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes\n\nRelated coverage: Trump Weighs New Round of Major Strikes Against Iran\n\nRelated coverage: Iran threatens ‘painful’ Middle East war as Trump mulls new strikes\n\nRelated coverage: Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes\n\nRelated coverage: Iran’s foreign minister says country is primed for more war in 2027",
+        "trend_score": 33.33,
+        "trend_breakdown": {
+          "freshness": 0.812,
+          "engagement": 0.0,
+          "topic_overlap": 0.0,
+          "source_weight": 0.8,
+          "domain_weight": 1.14
+        },
+        "domains": [
+          "finance"
+        ]
+      },
+      {
+        "source": "Axios",
+        "category": "news",
+        "title": "Trump revives a Red Scare law that sought to outlaw an American political party - Axios",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVBnWGJrYzN4VHVqdl8xd2VwVEJENEZfejVDeElEM2NvX1V5ZFJRQ1J2Z01iVy1SVmptUzZqSzN2YURHUVQyeDJJZGNmWVctSS1fdVlWdFh0bURPVDg1WjJfTlh6NXdOcHlsRFc5S0pfYjJ1SWM4RWl2eFBLSWhHMA?oc=5",
+        "published_at": "2026-12-31T23:14:55+00:00",
+        "summary": "Axios 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump revives a Red Scare law that sought to outlaw an American political party；DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats；DSA’s Responses to Russia Invading Ukraine and US Striking Cuba Compared。",
+        "related_headlines": [
+          "Trump revives a Red Scare law that sought to outlaw an American political party",
+          "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
+          "DSA’s Responses to Russia Invading Ukraine and US Striking Cuba Compared",
+          "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
+          "Trump Urges Federal Probes Using Cold War-Era Law That Outlawed Communist Party"
+        ],
+        "content_context": "Trump revives a Red Scare law that sought to outlaw an American political party - Axios\n\nAxios 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump revives a Red Scare law that sought to outlaw an American political party；DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats；DSA’s Responses to Russia Invading Ukraine and US Striking Cuba Compared。\n\nRelated coverage: Trump revives a Red Scare law that sought to outlaw an American political party\n\nRelated coverage: DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats\n\nRelated coverage: DSA’s Responses to Russia Invading Ukraine and US Striking Cuba Compared\n\nRelated coverage: The D.S.A. Extols the Cuban Government, and Some Democrats Wince\n\nRelated coverage: Trump Urges Federal Probes Using Cold War-Era Law That Outlawed Communist Party",
+        "trend_score": 32.67,
+        "trend_breakdown": {
+          "freshness": 0.867,
+          "engagement": 0.0,
+          "topic_overlap": 0.091,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "Los Angeles Times",
+        "category": "news",
+        "title": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado - Los Angeles Times",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pRXlHM2dJNm51YVZwcFNYRVpKajRpc3lyNHlWbE9PLWMzaE84TG9ZaUtXN1NWdmhjdmRVRGc2aHY4anVhUTFSalJYd0VDMzVMUERGR2ZPbFROdHgyUDVnZ3d1UkZPdnNNZEpuM2swQmJSNE1QNV9ITVBxZXZhdw?oc=5",
+        "published_at": "2026-12-31T22:41:00+00:00",
+        "summary": "Los Angeles Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：El Niño-fueled superstorm tears up SoCal with mudslides, tornado；California storm a New Year's high risk flood danger for LA；Live updates: LA at high risk for excessive rainfall on New Year's Day。",
+        "related_headlines": [
+          "El Niño-fueled superstorm tears up SoCal with mudslides, tornado",
+          "California storm a New Year's high risk flood danger for LA",
+          "Live updates: LA at high risk for excessive rainfall on New Year's Day",
+          "California storms live updates: Severe weather expected to peak overnight Thursday, creating potentially ‘extreme, life-threatening’ conditions",
+          "Southern California storm update: Heaviest rain yet to ring in the new year"
+        ],
+        "content_context": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado - Los Angeles Times\n\nLos Angeles Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：El Niño-fueled superstorm tears up SoCal with mudslides, tornado；California storm a New Year's high risk flood danger for LA；Live updates: LA at high risk for excessive rainfall on New Year's Day。\n\nRelated coverage: El Niño-fueled superstorm tears up SoCal with mudslides, tornado\n\nRelated coverage: California storm a New Year's high risk flood danger for LA\n\nRelated coverage: Live updates: LA at high risk for excessive rainfall on New Year's Day\n\nRelated coverage: California storms live updates: Severe weather expected to peak overnight Thursday, creating potentially ‘extreme, life-threatening’ conditions\n\nRelated coverage: Southern California storm update: Heaviest rain yet to ring in the new year",
+        "trend_score": 32.14,
+        "trend_breakdown": {
+          "freshness": 0.844,
+          "engagement": 0.0,
+          "topic_overlap": 0.111,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      }
+    ]
+  },
+  "top_trends": [
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "author": "mattpocock",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "published_at": "2027-01-01T02:26:17.418217+00:00",
+      "language": "Shell",
+      "score": 1489,
+      "comment_count": 30750,
+      "total_stars": 363650,
+      "built_by": [
+        "mattpocock",
+        "claude",
+        "github-actions",
+        "joelhooks",
+        "shitratgit"
+      ],
+      "content_context": "Skills for Real Engineers. Straight from my .agents directory.\n\nLanguage: Shell\n\nStars today: 1489\n\nTotal stars: 363650\n\nBuilt by: mattpocock, claude, github-actions, joelhooks, shitratgit",
+      "trend_score": 86.85,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 1.0,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "author": "firecrawl",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "published_at": "2027-01-01T02:26:17.418217+00:00",
+      "language": "TypeScript",
+      "score": 1189,
+      "comment_count": 11856,
+      "total_stars": 227420,
+      "built_by": [
+        "mogery",
+        "nickscamara",
+        "rafaelsideguide",
+        "abimaelmartell",
+        "capy-ai"
+      ],
+      "content_context": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.\n\nLanguage: TypeScript\n\nStars today: 1189\n\nTotal stars: 227420\n\nBuilt by: mogery, nickscamara, rafaelsideguide, abimaelmartell, capy-ai",
+      "trend_score": 84.44,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.937,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "author": "opendatalab",
+      "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "published_at": "2027-01-01T02:26:17.418217+00:00",
+      "language": "Python",
+      "score": 968,
+      "comment_count": 7272,
+      "total_stars": 90625,
+      "built_by": [
+        "myhloli",
+        "github-actions",
+        "claude",
+        "Sidney233",
+        "dt-yy"
+      ],
+      "content_context": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.\n\nLanguage: Python\n\nStars today: 968\n\nTotal stars: 90625\n\nBuilt by: myhloli, github-actions, claude, Sidney233, dt-yy",
+      "trend_score": 82.98,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.898,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "author": "bytedance",
+      "summary": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "published_at": "2027-01-01T02:26:17.418217+00:00",
+      "language": "Python",
+      "score": 376,
+      "comment_count": 12654,
+      "total_stars": 88319,
+      "built_by": [
+        "WillemJiang",
+        "MagicCube",
+        "claude",
+        "hetaoBackend",
+        "henry-byted"
+      ],
+      "content_context": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.\n\nLanguage: Python\n\nStars today: 376\n\nTotal stars: 88319\n\nBuilt by: WillemJiang, MagicCube, claude, hetaoBackend, henry-byted",
+      "trend_score": 81.76,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.866,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "author": "0x0funky",
+      "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "published_at": "2027-01-01T02:26:17.418217+00:00",
+      "language": "Python",
+      "score": 1260,
+      "comment_count": 1297,
+      "total_stars": 15998,
+      "built_by": [
+        "0x0funky",
+        "claude",
+        "hwl668",
+        "freespace8",
+        "rudycelekli"
+      ],
+      "content_context": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\nLanguage: Python\n\nStars today: 1260\n\nTotal stars: 15998\n\nBuilt by: 0x0funky, claude, hwl668, freespace8, rudycelekli",
+      "trend_score": 80.26,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.827,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "author": "physicsdolphin",
+      "summary": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "published_at": "2027-01-01T02:26:17.418217+00:00",
+      "language": "Rust",
+      "score": 1774,
+      "comment_count": 557,
+      "total_stars": 7858,
+      "built_by": [
+        "physicsdolphin",
+        "claude",
+        "Catnip202X",
+        "steppergg",
+        "Unbistrackted"
+      ],
+      "content_context": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.\n\nLanguage: Rust\n\nStars today: 1774\n\nTotal stars: 7858\n\nBuilt by: physicsdolphin, claude, Catnip202X, steppergg, Unbistrackted",
+      "trend_score": 79.45,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.805,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "author": "KeygraphHQ",
+      "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "published_at": "2027-01-01T02:26:17.418217+00:00",
+      "language": "TypeScript",
+      "score": 207,
+      "comment_count": 6614,
+      "total_stars": 56026,
+      "built_by": [
+        "ajmallesh",
+        "ezl-keygraph",
+        "claude",
+        "keygraphVarun",
+        "george-keygraph"
+      ],
+      "content_context": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.\n\nLanguage: TypeScript\n\nStars today: 207\n\nTotal stars: 56026\n\nBuilt by: ajmallesh, ezl-keygraph, claude, keygraphVarun, george-keygraph",
+      "trend_score": 79.04,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.795,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "author": "soxoj",
+      "summary": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "published_at": "2027-01-01T02:26:17.418217+00:00",
+      "language": "Python",
+      "score": 152,
+      "comment_count": 3577,
+      "total_stars": 42990,
+      "built_by": [
+        "soxoj",
+        "dependabot",
+        "kustermariocoding",
+        "GeneralTony007"
+      ],
+      "content_context": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites\n\nLanguage: Python\n\nStars today: 152\n\nTotal stars: 42990\n\nBuilt by: soxoj, dependabot, kustermariocoding, GeneralTony007",
+      "trend_score": 77.09,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.743,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "author": "shinyobjectz",
+      "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "published_at": "2027-01-01T02:26:17.418217+00:00",
+      "language": "TypeScript",
+      "score": 318,
+      "comment_count": 690,
+      "total_stars": 9633,
+      "built_by": [
+        "shinyobjectz",
+        "claude",
+        "Sarverott",
+        "JimGHTB12",
+        "SirSicard"
+      ],
+      "content_context": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.\n\nLanguage: TypeScript\n\nStars today: 318\n\nTotal stars: 9633\n\nBuilt by: shinyobjectz, claude, Sarverott, JimGHTB12, SirSicard",
+      "trend_score": 75.68,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.706,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "author": "hatchet-dev",
+      "summary": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "published_at": "2027-01-01T02:26:17.418217+00:00",
+      "language": "Go",
+      "score": 35,
+      "comment_count": 600,
+      "total_stars": 8787,
+      "built_by": [
+        "dependabot",
+        "abelanger5",
+        "mrkaye97",
+        "grutt",
+        "mnafees"
+      ],
+      "content_context": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows\n\nLanguage: Go\n\nStars today: 35\n\nTotal stars: 8787\n\nBuilt by: dependabot, abelanger5, mrkaye97, grutt, mnafees",
+      "trend_score": 70.08,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.559,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "New Local LLM Application for Windows and macOS",
+      "url": "https://aukenid.com/",
+      "author": "jaimeolivares",
+      "score": 1,
+      "comment_count": 1,
+      "published_at": "2027-01-01T02:10:44+00:00",
+      "summary": "Chat, read documents, and look things up. The model stays on your machine.",
+      "comment_highlights": [
+        "interesting"
+      ],
+      "linked_context": {
+        "resolved_url": "https://aukenid.com/",
+        "page_title": "Aukenid AI â Private AI on your own computer",
+        "page_description": "Chat, read documents, and look things up. The model stays on your machine.",
+        "page_excerpt": "Did you know that an AI chat bot can run entirely locally in a mid-sized personal computer? We call that Personal AI.\n\nChat, summarize PDFs, and draft side-by-side. Inference stays on your Mac or PC. But more important, you are in control of your private information.\n\nA private AI workspace that runs locally â in your language."
+      },
+      "content_context": "Chat, read documents, and look things up. The model stays on your machine.\n\nDid you know that an AI chat bot can run entirely locally in a mid-sized personal computer? We call that Personal AI. Chat, summarize PDFs, and draft side-by-side. Inference stays on your Mac or PC. But more important, you are in control of your private information. A private AI workspace that runs locally â in your language.\n\nHN comment: interesting",
+      "trend_score": 53.79,
+      "trend_breakdown": {
+        "freshness": 0.989,
+        "engagement": 0.08,
+        "topic_overlap": 0.167,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "Ask HN: About Those Codex Resets",
+      "url": "https://news.ycombinator.com/item?id=51141818",
+      "author": "none2022",
+      "score": 1,
+      "comment_count": 1,
+      "published_at": "2027-01-01T02:13:44+00:00",
+      "summary": "You need to follow this guy on Twitter/X: <a href=\"https://x.com/thsottiaux\" rel=\"nofollow\">https://x.com/thsottiaux</a><p>Then you get some measure of advance notice.<p>There's even a waiting room of sorts. <a href=\"https://sidiment.github.io/Tibo-Clock/\" rel=\"nofollow\">https://sidiment.github.i...",
+      "comment_highlights": [
+        "You need to follow this guy on Twitter/X: <a href=\"https://x.com/thsottiaux\" rel=\"nofollow\">https://x.com/thsottiaux</a><p>Then you get some measure of advance notice.<p>There's even a waiting room of sorts. <a href=\"https://sidiment.github.io/Tibo-Clock/\" rel=\"nofollow\">https://sidiment.github.i..."
+      ],
+      "linked_context": {},
+      "content_context": "I find Codex resets often inconvenient. I don't grind equal amounts every day and often space my usage (100$ plan) so that I've used by credits right around the time for my next reset.<p>When the resets happen without warning, I usually don't get much benefit and it actually can make things worse because now the reset that would have really made a difference is pushed out further. I am actually losing usage with this.<p>Anyone have that experience. For anyone at Open AI listening, how about the option to trade auto resets for banked resets. Even a 3 for 1 would be great.\n\nHN comment: You need to follow this guy on Twitter/X: <a href=\"https://x.com/thsottiaux\" rel=\"nofollow\">https://x.com/thsottiaux</a><p>Then you get some measure of advance notice.<p>There's even a waiting room of sorts. <a href=\"https://sidiment.github.io/Tibo-Clock/\" rel=\"nofollow\">https://sidiment.github.i...",
+      "trend_score": 50.35,
+      "trend_breakdown": {
+        "freshness": 0.991,
+        "engagement": 0.08,
+        "topic_overlap": 0.0,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "author": "frabjoused",
+      "score": 1,
+      "comment_count": 0,
+      "published_at": "2027-01-01T02:25:31+00:00",
+      "summary": "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud. In some limited cases we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it. We're fixing the issue for all users, and Sift is working with us to promptly delete the relevant data from their systems.\n\nChat titles. In most cases these are short summaries automatically generated by Claude, but they can also quote prompts word-for-word, and be edited by users directly. Sift has assured us it does not use this title data to train its models. Full conversations were not shared. Titles were not shared from the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the term...\n\nClaude on the web and Claude Desktop, all plans: June 2024 to December 2026",
+      "comment_highlights": [],
+      "linked_context": {
+        "resolved_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "page_title": "Chat titles and location data erroneously shared with our fraud prevention provider | Claude Help Center",
+        "page_description": null,
+        "page_excerpt": "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud. In some limited cases we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it. We're fixing the issue for all users, and Sift is working with us to promptly delete the relevant data from their systems.\n\nChat titles. In most cases these are short summaries automatically generated by Claude, but they can also quote prompts word-for-word, and be edited by users directly. Sift has assured us it does not use this title data to train its models. Full conversations were not shared. Titles were not shared from the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the term...\n\nClaude on the web and Claude Desktop, all plans: June 2024 to December 2026"
+      },
+      "content_context": "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud. In some limited cases we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it. We're fixing the issue for all users, and Sift is working with us to promptly delete the relevant data from their systems. Chat titles. In most cases these are short summaries automatically generated by Claude, but they can also quote prompts word-for-word, and be edited by users directly. Sift has assured us it does not use this title data to train its models. Full conversations were not shared. Titles were not shared from the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the term... Claude on the web and Claude Desktop, all plans: June 2024 to December 2026",
+      "trend_score": 49.42,
+      "trend_breakdown": {
+        "freshness": 0.999,
+        "engagement": 0.045,
+        "topic_overlap": 0.0,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "category": "news",
+      "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
+      "published_at": "2027-01-01T01:16:43+00:00",
+      "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War；'Wrong direction': Industry, Democrats slam Trump Canada tariff hike；Trump Plans 35% Tariff on Canadian Vehicles and Parts。",
+      "related_headlines": [
+        "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+        "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike",
+        "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
+        "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
+        "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war"
+      ],
+      "content_context": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War；'Wrong direction': Industry, Democrats slam Trump Canada tariff hike；Trump Plans 35% Tariff on Canadian Vehicles and Parts。\n\nRelated coverage: Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War\n\nRelated coverage: 'Wrong direction': Industry, Democrats slam Trump Canada tariff hike\n\nRelated coverage: Trump Plans 35% Tariff on Canadian Vehicles and Parts\n\nRelated coverage: Trump hits Canada with 35% auto tariffs. Americans are set to pay the price\n\nRelated coverage: Trump hikes tariffs on Canadian cars to 35%, reigniting trade war",
+      "trend_score": 47.35,
+      "trend_breakdown": {
+        "freshness": 0.952,
+        "engagement": 0.0,
+        "topic_overlap": 0.455,
+        "source_weight": 0.8,
+        "domain_weight": 1.14
+      },
+      "domains": [
+        "finance"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "Trump signs legislation banning Chinese cars through 2042",
+      "url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
+      "author": "NordStreamYacht",
+      "score": 1,
+      "comment_count": 0,
+      "published_at": "2027-01-01T02:23:46+00:00",
+      "summary": null,
+      "comment_highlights": [],
+      "linked_context": {},
+      "content_context": null,
+      "trend_score": 46.33,
+      "trend_breakdown": {
+        "freshness": 0.998,
+        "engagement": 0.045,
+        "topic_overlap": 0.25,
+        "source_weight": 0.9,
+        "domain_weight": 1.0
+      },
+      "domains": []
+    }
+  ],
+  "notes": [
+    "Reddit fetch failed: all subreddit fetches failed: r/technology: 403 Client Error: Blocked for url: https://api.reddit.com/r/technology/hot?limit=20&raw_json=1; r/worldnews: 403 Client Error: Blocked for url: https://api.reddit.com/r/worldnews/hot?limit=20&raw_json=1; r/artificial: 403 Client Error: Blocked for url: https://api.reddit.com/r/artificial/hot?limit=20&raw_json=1",
+    "AI summary failed: hotspot:mattpocock/skills: Error code: 401 - Token is invalid.; hotspot:firecrawl/firecrawl: Error code: 401 - Token is invalid.; hotspot:opendatalab/MinerU: Error code: 401 - Token is invalid.; hotspot:bytedance/deer-flow: Error code: 401 - Token is invalid.; hotspot:0x0funky/agent-sprite-forge: Error code: 401 - Token is invalid.; hotspot:physicsdolphin/nv-uefi-unlocker: Error code: 401 - Token is invalid.; hotspot:KeygraphHQ/shannon: Error code: 401 - Token is invalid.; hotspot:soxoj/maigret: Error code: 401 - Token is invalid.; source_briefs: Error code: 401 - Token is invalid. (model=deepseek-ai/DeepSeek-V3.2, base_url=https://api.siliconflow.cn/v1)"
+  ],
+  "summary": null
+}
