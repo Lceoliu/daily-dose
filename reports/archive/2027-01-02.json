@@ -1,0 +1,1364 @@
+{
+  "generated_at": "2027-01-02T02:24:45.093692+00:00",
+  "counts": {
+    "github_trending": 10,
+    "reddit": 0,
+    "hacker_news": 10,
+    "news": 10
+  },
+  "items": {
+    "github_trending": [
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "author": "mattpocock",
+        "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+        "published_at": "2027-01-02T02:24:41.214725+00:00",
+        "language": "Shell",
+        "score": 1051,
+        "comment_count": 30857,
+        "total_stars": 364928,
+        "built_by": [
+          "mattpocock",
+          "claude",
+          "github-actions",
+          "joelhooks",
+          "shitratgit"
+        ],
+        "content_context": "Skills for Real Engineers. Straight from my .agents directory.\n\nLanguage: Shell\n\nStars today: 1051\n\nTotal stars: 364928\n\nBuilt by: mattpocock, claude, github-actions, joelhooks, shitratgit",
+        "trend_score": 86.85,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 1.0,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "author": "firecrawl",
+        "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "published_at": "2027-01-02T02:24:41.214725+00:00",
+        "language": "TypeScript",
+        "score": 909,
+        "comment_count": 11927,
+        "total_stars": 228408,
+        "built_by": [
+          "mogery",
+          "nickscamara",
+          "rafaelsideguide",
+          "abimaelmartell",
+          "capy-ai"
+        ],
+        "content_context": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.\n\nLanguage: TypeScript\n\nStars today: 909\n\nTotal stars: 228408\n\nBuilt by: mogery, nickscamara, rafaelsideguide, abimaelmartell, capy-ai",
+        "trend_score": 84.59,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.941,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "KeygraphHQ/shannon",
+        "url": "https://github.com/KeygraphHQ/shannon",
+        "author": "KeygraphHQ",
+        "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "published_at": "2027-01-02T02:24:41.214725+00:00",
+        "language": "TypeScript",
+        "score": 444,
+        "comment_count": 6655,
+        "total_stars": 56501,
+        "built_by": [
+          "ajmallesh",
+          "ezl-keygraph",
+          "claude",
+          "keygraphVarun",
+          "george-keygraph"
+        ],
+        "content_context": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.\n\nLanguage: TypeScript\n\nStars today: 444\n\nTotal stars: 56501\n\nBuilt by: ajmallesh, ezl-keygraph, claude, keygraphVarun, george-keygraph",
+        "trend_score": 81.64,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.863,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "soxoj/maigret",
+        "url": "https://github.com/soxoj/maigret",
+        "author": "soxoj",
+        "summary": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "published_at": "2027-01-02T02:24:41.214725+00:00",
+        "language": "Python",
+        "score": 684,
+        "comment_count": 3632,
+        "total_stars": 43815,
+        "built_by": [
+          "soxoj",
+          "dependabot",
+          "kustermariocoding",
+          "GeneralTony007"
+        ],
+        "content_context": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites\n\nLanguage: Python\n\nStars today: 684\n\nTotal stars: 43815\n\nBuilt by: soxoj, dependabot, kustermariocoding, GeneralTony007",
+        "trend_score": 81.51,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.859,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "physicsdolphin/nv-uefi-unlocker",
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+        "author": "physicsdolphin",
+        "summary": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "published_at": "2027-01-02T02:24:41.214725+00:00",
+        "language": "Rust",
+        "score": 1564,
+        "comment_count": 656,
+        "total_stars": 9705,
+        "built_by": [
+          "physicsdolphin",
+          "claude",
+          "Catnip202X",
+          "steppergg",
+          "Unbistrackted"
+        ],
+        "content_context": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.\n\nLanguage: Rust\n\nStars today: 1564\n\nTotal stars: 9705\n\nBuilt by: physicsdolphin, claude, Catnip202X, steppergg, Unbistrackted",
+        "trend_score": 80.15,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.824,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "OpenBMB/MiniCPM-o",
+        "url": "https://github.com/OpenBMB/MiniCPM-o",
+        "author": "OpenBMB",
+        "summary": "See, listen, and speak while thinking and acting.",
+        "published_at": "2027-01-02T02:24:41.214725+00:00",
+        "language": "Python",
+        "score": 362,
+        "comment_count": 2229,
+        "total_stars": 28396,
+        "built_by": [
+          "yiranyyu",
+          "tc-mb",
+          "iceflame89",
+          "yaoyuanTHU",
+          "YuzaChongyi"
+        ],
+        "content_context": "See, listen, and speak while thinking and acting.\n\nLanguage: Python\n\nStars today: 362\n\nTotal stars: 28396\n\nBuilt by: yiranyyu, tc-mb, iceflame89, yaoyuanTHU, YuzaChongyi",
+        "trend_score": 78.95,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.792,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "LadybirdBrowser/ladybird",
+        "url": "https://github.com/LadybirdBrowser/ladybird",
+        "author": "LadybirdBrowser",
+        "summary": "Truly independent web browser",
+        "published_at": "2027-01-02T02:24:41.214725+00:00",
+        "language": "Rust",
+        "score": 161,
+        "comment_count": 3564,
+        "total_stars": 73650,
+        "built_by": [
+          "awesomekling",
+          "trflynn89",
+          "kalenikaliaksandr",
+          "shannonbooth",
+          "AtkinsSJ"
+        ],
+        "content_context": "Truly independent web browser\n\nLanguage: Rust\n\nStars today: 161\n\nTotal stars: 73650\n\nBuilt by: awesomekling, trflynn89, kalenikaliaksandr, shannonbooth, AtkinsSJ",
+        "trend_score": 77.87,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.764,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "google/osv-scanner",
+        "url": "https://github.com/google/osv-scanner",
+        "author": "google",
+        "summary": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+        "published_at": "2027-01-02T02:24:41.214725+00:00",
+        "language": "Go",
+        "score": 144,
+        "comment_count": 981,
+        "total_stars": 12671,
+        "built_by": [
+          "G-Rath",
+          "another-rex",
+          "renovate-bot",
+          "osv-robot",
+          "cuixq"
+        ],
+        "content_context": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev\n\nLanguage: Go\n\nStars today: 144\n\nTotal stars: 12671\n\nBuilt by: G-Rath, another-rex, renovate-bot, osv-robot, cuixq",
+        "trend_score": 75.02,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.689,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "AlexsJones/llmfit",
+        "url": "https://github.com/AlexsJones/llmfit",
+        "author": "AlexsJones",
+        "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "published_at": "2027-01-02T02:24:41.214725+00:00",
+        "language": "Rust",
+        "score": 45,
+        "comment_count": 2813,
+        "total_stars": 42504,
+        "built_by": [
+          "AlexsJones",
+          "claude",
+          "dependabot",
+          "github-actions",
+          "three-foxes-in-a-trenchcoat"
+        ],
+        "content_context": "Hundreds of models & providers. One command to find what runs on your hardware.\n\nLanguage: Rust\n\nStars today: 45\n\nTotal stars: 42504\n\nBuilt by: AlexsJones, claude, dependabot, github-actions, three-foxes-in-a-trenchcoat",
+        "trend_score": 74.26,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.669,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "github-trending",
+        "category": "github_trending",
+        "title": "t8y2/motty",
+        "url": "https://github.com/t8y2/motty",
+        "author": "t8y2",
+        "summary": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "published_at": "2027-01-02T02:24:41.214725+00:00",
+        "language": "Go",
+        "score": 124,
+        "comment_count": 630,
+        "total_stars": 6957,
+        "built_by": [
+          "t8y2",
+          "DeanCen",
+          "Ezreal-byte",
+          "docooler",
+          "ken0912"
+        ],
+        "content_context": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.\n\nLanguage: Go\n\nStars today: 124\n\nTotal stars: 6957\n\nBuilt by: t8y2, DeanCen, Ezreal-byte, docooler, ken0912",
+        "trend_score": 73.77,
+        "trend_breakdown": {
+          "freshness": 1.0,
+          "engagement": 0.656,
+          "topic_overlap": 0.0,
+          "source_weight": 0.92,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      }
+    ],
+    "reddit": [],
+    "hacker_news": [
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Show HN: Vision X",
+        "url": "https://github.com/mrdulasolutions/VisionX",
+        "author": "mattdula",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2027-01-02T02:14:25+00:00",
+        "summary": "Hands-free eyes and ears for any AI coding agent — iPhone, Android, Meta Ray-Ban, Oakley HSTN & Mentra glasses for Claude Code, Codex, OpenCode, Grok, Gemini & more. - mrdulasolutions/VisionX",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://github.com/mrdulasolutions/VisionX",
+          "page_title": "GitHub - mrdulasolutions/VisionX: Hands-free eyes and ears for any AI coding agent — iPhone, Android, Meta Ray-Ban, Oakley HSTN & Mentra glasses for Claude Code, Codex, OpenCode, Grok, Gemini & more.",
+          "page_description": "Hands-free eyes and ears for any AI coding agent — iPhone, Android, Meta Ray-Ban, Oakley HSTN & Mentra glasses for Claude Code, Codex, OpenCode, Grok, Gemini & more. - mrdulasolutions/VisionX",
+          "page_excerpt": "Hands-free eyes and ears for any AI coding agent iPhone · Android · Meta Ray-Ban & Oakley HSTN · Mentra Live & Display → Claude Code · Claude Desktop · Codex · OpenCode · Grok · Gemini · Cursor · Windsurf · VS Code · Antigravity · Direct APIs Created by M.R. Dula Enterprise, LLC ( @mrdulasolutions ) and contributors · Full Documentation Wiki\n\nVisionX (formerly VisionClaude ) turns your iPhone , Android phone , Meta Ray-Ban / Oakley Meta HSTN , or Mentra Live / Mentra Display (Even G2 / NIMO) smart glasses into the eyes and ears of any AI coding agent — Claude Code, OpenAI Codex CLI, OpenCode, Grok Build, Gemini CLI, Cursor, Antigravity , or direct LLM APIs ( Anthropic, OpenAI, xAI/Grok, and local Ollama ).\n\nSpeak naturally while looking at hardware, whiteboards, error screens, documents, or anything in the physical world. VisionX streams your camera frame and voice transcription to VisionX Hub on your workstation, routes it to your preferred AI agent with full access to your local c..."
+        },
+        "content_context": "eyes and ears for any AI coding agent — iPhone, Android, Meta Ray-Ban, Oakley HSTN & Mentra glasses for Claude Code, Codex, OpenCode, Grok, Gemini & more.\n\nHands-free eyes and ears for any AI coding agent — iPhone, Android, Meta Ray-Ban, Oakley HSTN & Mentra glasses for Claude Code, Codex, OpenCode, Grok, Gemini & more. - mrdulasolutions/VisionX\n\nHands-free eyes and ears for any AI coding agent iPhone · Android · Meta Ray-Ban & Oakley HSTN · Mentra Live & Display → Claude Code · Claude Desktop · Codex · OpenCode · Grok · Gemini · Cursor · Windsurf · VS Code · Antigravity · Direct APIs Created by M.R. Dula Enterprise, LLC ( @mrdulasolutions ) and contributors · Full Documentation Wiki VisionX (formerly VisionClaude ) turns your iPhone , Android phone , Meta Ray-Ban / Oakley Meta HSTN , or Mentra Live / Mentra Display (Even G2 / NIMO) smart glasses into the eyes and ears of any AI coding agent — Claude Code, OpenAI Codex CLI, OpenCode, Grok Build, Gemini CLI, Cursor, Antigravity , or direct LLM APIs ( Anthropic, OpenAI, xAI/Grok, and local Ollama ). Speak naturally while looking at hardware, whiteboards, error screens, documents, or anything in the physical world. VisionX streams your camera frame and voice transcription to VisionX Hub on your workstation, routes it to your preferred AI agent with full access to your local c...",
+        "trend_score": 59.76,
+        "trend_breakdown": {
+          "freshness": 0.993,
+          "engagement": 0.046,
+          "topic_overlap": 0.5,
+          "source_weight": 0.9,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Show HN: AgentCarry – Local CLI blocking weakened tests from coding agents",
+        "url": "https://github.com/cheah505-cyber/AgentCarry",
+        "author": "cheah505",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2027-01-02T02:18:30+00:00",
+        "summary": "Hand off work between Claude Code, Codex, OpenCode, Cursor & Antigravity locally — with verified task completion. - cheah505-cyber/AgentCarry",
+        "comment_highlights": [
+          "[dead]"
+        ],
+        "linked_context": {
+          "resolved_url": "https://github.com/cheah505-cyber/AgentCarry",
+          "page_title": "GitHub - cheah505-cyber/AgentCarry: Hand off work between Claude Code, Codex, OpenCode, Cursor & Antigravity locally — with verified task completion.",
+          "page_description": "Hand off work between Claude Code, Codex, OpenCode, Cursor & Antigravity locally — with verified task completion. - cheah505-cyber/AgentCarry",
+          "page_excerpt": "Block weakened tests and stale \"done\" claims — even when git status is clean and npm test is green.\n\nAgentCarry is a local CLI ( ac ) and 7-tool MCP server backed by local SQLite, scoped per Git clone, worktree, and branch. It locks human-approved acceptance baselines so coding agents cannot quietly weaken tests, edit code after passing checks, or close tasks on stale results — with zero-false-positive verification, pre-authorized test-edit exception logs ( --allow-protected-path ), and scoped...\n\n60-second tamper-block demo · When a Git hook is enough · Scoped handoffs · Connect your tools"
+        },
+        "content_context": "Hand off work between Claude Code, Codex, OpenCode, Cursor & Antigravity locally — with verified task completion. - cheah505-cyber/AgentCarry\n\nBlock weakened tests and stale \"done\" claims — even when git status is clean and npm test is green. AgentCarry is a local CLI ( ac ) and 7-tool MCP server backed by local SQLite, scoped per Git clone, worktree, and branch. It locks human-approved acceptance baselines so coding agents cannot quietly weaken tests, edit code after passing checks, or close tasks on stale results — with zero-false-positive verification, pre-authorized test-edit exception logs ( --allow-protected-path ), and scoped... 60-second tamper-block demo · When a Git hook is enough · Scoped handoffs · Connect your tools\n\nHN comment: [dead]",
+        "trend_score": 51.63,
+        "trend_breakdown": {
+          "freshness": 0.996,
+          "engagement": 0.046,
+          "topic_overlap": 0.111,
+          "source_weight": 0.9,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Tiny 2B model trained in Lean and Python semantics",
+        "url": "https://huggingface.co/Vlaus/MiniCPM-VL",
+        "author": "caotic123",
+        "score": 1,
+        "comment_count": 1,
+        "published_at": "2027-01-02T02:16:46+00:00",
+        "summary": "Text Generation model with 3B parameters. Download, explore files and run it on Hugging Face.",
+        "comment_highlights": [
+          "MiniCPM-VL is a very small (2.52B, LlamaForCausalLM) open-weight Apache-2.0 specialist model for formal verification, Lean 4 theorem proving, agentic tool-calling, and Python semantics reasoning, post-trained from openbmb/MiniCPM5-2B."
+        ],
+        "linked_context": {
+          "resolved_url": "https://huggingface.co/Vlaus/MiniCPM-VL",
+          "page_title": "Vlaus/MiniCPM-VL · Hugging Face",
+          "page_description": "Text Generation model with 3B parameters. Download, explore files and run it on Hugging Face.",
+          "page_excerpt": "Run Vlaus/MiniCPM-VL on Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done.\n\nWebsite · Release Post (X / Twitter) · miniCodeProps-40 Manifest & Proofs\n\nMiniCPM-VL is a very small ( 2.52B , LlamaForCausalLM ) open-weight Apache-2.0 specialist model for formal verification, Lean 4 theorem proving, agentic tool-calling, and Python semantics reasoning, post-trained from openbmb/MiniCPM5-2B by Vlaus ."
+        },
+        "content_context": "Text Generation model with 3B parameters. Download, explore files and run it on Hugging Face.\n\nRun Vlaus/MiniCPM-VL on Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done. Website · Release Post (X / Twitter) · miniCodeProps-40 Manifest & Proofs MiniCPM-VL is a very small ( 2.52B , LlamaForCausalLM ) open-weight Apache-2.0 specialist model for formal verification, Lean 4 theorem proving, agentic tool-calling, and Python semantics reasoning, post-trained from openbmb/MiniCPM5-2B by Vlaus .\n\nHN comment: MiniCPM-VL is a very small (2.52B, LlamaForCausalLM) open-weight Apache-2.0 specialist model for formal verification, Lean 4 theorem proving, agentic tool-calling, and Python semantics reasoning, post-trained from openbmb/MiniCPM5-2B.",
+        "trend_score": 50.57,
+        "trend_breakdown": {
+          "freshness": 0.994,
+          "engagement": 0.082,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Anthropic pledged to \"be transparent\" about their data collection in the future",
+        "url": "https://twitter.com/AnthropicAI/status/2138823724597948788",
+        "author": "yuanBuilds",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2027-01-02T02:16:00+00:00",
+        "summary": "We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.\n\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2027 X Corp.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://x.com/AnthropicAI/status/2138823724597948788",
+          "page_title": "X",
+          "page_description": null,
+          "page_excerpt": "We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.\n\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2027 X Corp."
+        },
+        "content_context": "We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center. Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2027 X Corp.",
+        "trend_score": 49.19,
+        "trend_breakdown": {
+          "freshness": 0.994,
+          "engagement": 0.046,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "A hand-built reflex agent that learns NieR:Automata on Linux",
+        "url": "https://github.com/VeritySH/zafarayla",
+        "author": "VeritySH",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2027-01-02T02:14:05+00:00",
+        "summary": "Contribute to VeritySH/zafarayla development by creating an account on GitHub.",
+        "comment_highlights": [
+          "[dead]"
+        ],
+        "linked_context": {
+          "resolved_url": "https://github.com/VeritySH/zafarayla",
+          "page_title": "GitHub - VeritySH/zafarayla",
+          "page_description": "Contribute to VeritySH/zafarayla development by creating an account on GitHub.",
+          "page_excerpt": "A hand-built reflex agent that learns to play NieR:Automata on Linux — shared human/machine control, online self-imitation, and a kernel-level kill switch. Author: VeritySH . Single-machine research prototype.\n\nAll machine-specific values resolve from $HOME at runtime; the audio monitor name and panel geometry are constants near the top of each file — adjust yours.\n\nGNU Affero General Public License v3.0 only (AGPL-3.0-only) , with additional attribution terms under section 7 — see NOTICE and the headers in every source file."
+        },
+        "content_context": "Contribute to VeritySH/zafarayla development by creating an account on GitHub.\n\nA hand-built reflex agent that learns to play NieR:Automata on Linux — shared human/machine control, online self-imitation, and a kernel-level kill switch. Author: VeritySH . Single-machine research prototype. All machine-specific values resolve from $HOME at runtime; the audio monitor name and panel geometry are constants near the top of each file — adjust yours. GNU Affero General Public License v3.0 only (AGPL-3.0-only) , with additional attribution terms under section 7 — see NOTICE and the headers in every source file.\n\nHN comment: [dead]",
+        "trend_score": 49.13,
+        "trend_breakdown": {
+          "freshness": 0.993,
+          "engagement": 0.046,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Ask HN: When did OpenRouter start charging sales tax?",
+        "url": "https://news.ycombinator.com/item?id=51155315",
+        "author": "0x0000F8",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2027-01-02T02:14:04+00:00",
+        "summary": null,
+        "comment_highlights": [],
+        "linked_context": {},
+        "content_context": "I just topped up $50 and it cost me ~$57 all-in. That's wild. It was ~$52 before. I'm trying to get out of the Anthropic ecosystem, but every penny counts (token-wise).<p>If not openrouter, what else are people using?",
+        "trend_score": 49.13,
+        "trend_breakdown": {
+          "freshness": 0.993,
+          "engagement": 0.046,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.18
+        },
+        "domains": [
+          "technology"
+        ]
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Show HN: Mushroom Designer",
+        "url": "https://benwinding.com/mushroom-designer/?v=2&seed=ooBMWzPDwzPvdukJ1c1gZxb9e2ZSwDYSdKry9JYDaqWqt53GKo4&c=5QCmaZoAebb1iRl2FDN4SjBQbWJIXmBfUCXH4xX6AXXA&grow=1",
+        "author": "gitgud",
+        "score": 2,
+        "comment_count": 0,
+        "published_at": "2027-01-02T02:03:35+00:00",
+        "summary": null,
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://benwinding.com/mushroom-designer/?v=2&seed=ooBMWzPDwzPvdukJ1c1gZxb9e2ZSwDYSdKry9JYDaqWqt53GKo4&c=5QCmaZoAebb1iRl2FDN4SjBQbWJIXmBfUCXH4xX6AXXA&grow=1",
+          "page_title": "Benny's Mushroom Configurator",
+          "page_description": null,
+          "page_excerpt": null
+        },
+        "content_context": "A few years ago I saw [1] this article about generating images of mushrooms and loved it<p>Finally with the help of some ai, I was able to make a version that animates growth and allows you to configure your own mushrooms<p>What’s it’s purpose?… I thought it would be cool<p>[1] <a href=\"https://hackernoon.com/how-to-draw-generative-nft-mushrooms-with-threejs\" rel=\"nofollow\">https://hackernoon.com/how-to-draw-generative-nft-mushrooms-...</a>",
+        "trend_score": 48.18,
+        "trend_breakdown": {
+          "freshness": 0.985,
+          "engagement": 0.072,
+          "topic_overlap": 0.333,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Show HN: Jigsaw, a Mac app that draws a codebase as a map you can click through",
+        "url": "https://jigsaw.town",
+        "author": "mrchant4365",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2027-01-02T02:18:11+00:00",
+        "summary": "See how a codebase works before you read it.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://jigsaw.town/",
+          "page_title": "Jigsaw",
+          "page_description": "See how a codebase works before you read it.",
+          "page_excerpt": "Open any part to see what it's made of, down to the tables it uses.\n\nSay what you want. Claude makes it in a copy, and you keep it or undo it."
+        },
+        "content_context": "See how a codebase works before you read it.\n\nOpen any part to see what it's made of, down to the tables it uses. Say what you want. Claude makes it in a copy, and you keep it or undo it.",
+        "trend_score": 43.39,
+        "trend_breakdown": {
+          "freshness": 0.995,
+          "engagement": 0.046,
+          "topic_overlap": 0.091,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "Go Up and Down",
+        "url": "https://wenhaochai.com/blogs/go-up-and-down.html",
+        "author": "jxmorris12",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2027-01-02T02:17:32+00:00",
+        "summary": "Two ways to study compute with Go. Scale down: reproduce AlphaGo Zero on 9x9 with 1/105,600 of the compute. Scale up: take on KataGo on the full 19x19 board.",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://wenhaochai.com/blogs/go-up-and-down.html",
+          "page_title": "GO Up and Down",
+          "page_description": "Two ways to study compute with Go. Scale down: reproduce AlphaGo Zero on 9x9 with 1/105,600 of the compute. Scale up: take on KataGo on the full 19x19 board.",
+          "page_excerpt": "Everyone cares about scaling up, but scaling down is really fun too. Ten years after AlphaGo Zero , we reproduced it on 9x9 with 24M parameters and 400 searches per move, at a cost of 6.55e19 FLOPs, a little under four days on one H100. Our final recipe reaches the same strength with 635K parameters and 6.2e14 FLOPs, 18 minutes on a single GPU. That is 1/105,600 of the compute (Figure 1).\n\n大家都关心 scale up，其实 scale down 也很有趣。 AlphaGo Zero 发表已经十年，我们在 9x9 上复现了它：24M 参数，每手搜索 400 次，总共 6.55e19 FLOPs，单张 H100 要训练近四天。到了我们最后的配方，同样的棋力只需要 635K 参数和 6.2e14 FLOPs，单卡 18 分钟训练完，算力是原来的 1/105,600（图 1）。\n\nI have played Go since I was a kid and am an amateur 1 dan, and on 9x9 this 635K network now beats me. This post first asks where the 105,600x comes from, then whether a network trained only on 9x9 can play on 19x19, and finally how much of the advantage is left when we scale up on 19x19. Code and trained models are on GitHub ."
+        },
+        "content_context": "Two ways to study compute with Go. Scale down: reproduce AlphaGo Zero on 9x9 with 1/105,600 of the compute. Scale up: take on KataGo on the full 19x19 board.\n\nEveryone cares about scaling up, but scaling down is really fun too. Ten years after AlphaGo Zero , we reproduced it on 9x9 with 24M parameters and 400 searches per move, at a cost of 6.55e19 FLOPs, a little under four days on one H100. Our final recipe reaches the same strength with 635K parameters and 6.2e14 FLOPs, 18 minutes on a single GPU. That is 1/105,600 of the compute (Figure 1). 大家都关心 scale up，其实 scale down 也很有趣。 AlphaGo Zero 发表已经十年，我们在 9x9 上复现了它：24M 参数，每手搜索 400 次，总共 6.55e19 FLOPs，单张 H100 要训练近四天。到了我们最后的配方，同样的棋力只需要 635K 参数和 6.2e14 FLOPs，单卡 18 分钟训练完，算力是原来的 1/105,600（图 1）。 I have played Go since I was a kid and am an amateur 1 dan, and on 9x9 this 635K network now beats me. This post first asks where the 105,600x comes from, then whether a network trained only on 9x9 can play on 19x19, and finally how much of the advantage is left when we scale up on 19x19. Code and trained models are on GitHub .",
+        "trend_score": 41.73,
+        "trend_breakdown": {
+          "freshness": 0.995,
+          "engagement": 0.046,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "hacker-news",
+        "category": "hacker_news",
+        "title": "From Finding Bugs to Shipping Fixes: Scaling Firefox Security in the Age of LLMs [video]",
+        "url": "https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms",
+        "author": "costco",
+        "score": 1,
+        "comment_count": 0,
+        "published_at": "2027-01-02T02:14:57+00:00",
+        "summary": "In January-August 2026, LLM-driven bug discovery using models such as Claude Mythos Preview became Firefox's largest source of security b...",
+        "comment_highlights": [],
+        "linked_context": {
+          "resolved_url": "https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms",
+          "page_title": "From Finding Bugs to Shipping Fixes: Scaling Firefox Security in the Age of LLMs",
+          "page_description": "In January-August 2026, LLM-driven bug discovery using models such as Claude Mythos Preview became Firefox's largest source of security b...",
+          "page_excerpt": "In January-August 2026, LLM-driven bug discovery using models such as Claude Mythos Preview became Firefox's largest source of security bugs. Overall, security reports increased more than sevenfold compared with the previous year. Most of these findings came from our own tooling: We used our existing threat model to guide discovery and automated verification, which resulted in easily reproducib...\n\nLicensed to the public under http://creativecommons.org/licenses/by/4.0\n\nThis Talk was translated into multiple languages. The files available for download contain all languages as separate audio-tracks. Most desktop video players allow you to choose between them."
+        },
+        "content_context": "In January-August 2026, LLM-driven bug discovery using models such as Claude Mythos Preview became Firefox's largest source of security b...\n\nIn January-August 2026, LLM-driven bug discovery using models such as Claude Mythos Preview became Firefox's largest source of security bugs. Overall, security reports increased more than sevenfold compared with the previous year. Most of these findings came from our own tooling: We used our existing threat model to guide discovery and automated verification, which resulted in easily reproducib... Licensed to the public under http://creativecommons.org/licenses/by/4.0 This Talk was translated into multiple languages. The files available for download contain all languages as separate audio-tracks. Most desktop video players allow you to choose between them.",
+        "trend_score": 41.66,
+        "trend_breakdown": {
+          "freshness": 0.993,
+          "engagement": 0.046,
+          "topic_overlap": 0.0,
+          "source_weight": 0.9,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      }
+    ],
+    "news": [
+      {
+        "source": "The New York Times",
+        "category": "news",
+        "title": "California Storm Live Updates: Rose Bowl Postponed as Rain Pummels Southern California - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR0ZkTUpBdjcyVG51STR3S0ZuMFI1eXFPendxeGtBQ2pCeXB6MGFabDZRY05ZcjNVYm1JdVJ0Z0JUSWxROFMxRHU1SFg4WXNtRzZkX0UzNUFVTnV1aUNCNUxhWUYzNGZOUFRrS3VQQ040d3RpTjVERU1KRFRIZm9JeWx1MEhUdHJ3dFpXT3lR?oc=5",
+        "published_at": "2027-01-02T02:20:00+00:00",
+        "summary": "The New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：California Storm Live Updates: Rose Bowl Postponed as Rain Pummels Southern California；2 Los Angeles County dams spill over during powerful storm；Restoration program ensures LA County dams and reser­voirs are ready for rain。",
+        "related_headlines": [
+          "California Storm Live Updates: Rose Bowl Postponed as Rain Pummels Southern California",
+          "2 Los Angeles County dams spill over during powerful storm",
+          "Restoration program ensures LA County dams and reser­voirs are ready for rain",
+          "LA County Dams Spillover For First Time In Decades",
+          "Are the Pacoima and Tujunga dams safe? LA County says the spillover is by design"
+        ],
+        "content_context": "California Storm Live Updates: Rose Bowl Postponed as Rain Pummels Southern California - The New York Times\n\nThe New York Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：California Storm Live Updates: Rose Bowl Postponed as Rain Pummels Southern California；2 Los Angeles County dams spill over during powerful storm；Restoration program ensures LA County dams and reser­voirs are ready for rain。\n\nRelated coverage: California Storm Live Updates: Rose Bowl Postponed as Rain Pummels Southern California\n\nRelated coverage: 2 Los Angeles County dams spill over during powerful storm\n\nRelated coverage: Restoration program ensures LA County dams and reser­voirs are ready for rain\n\nRelated coverage: LA County Dams Spillover For First Time In Decades\n\nRelated coverage: Are the Pacoima and Tujunga dams safe? LA County says the spillover is by design",
+        "trend_score": 42.04,
+        "trend_breakdown": {
+          "freshness": 0.997,
+          "engagement": 0.0,
+          "topic_overlap": 0.385,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "Reuters",
+        "category": "news",
+        "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+        "published_at": "2027-01-02T00:30:18+00:00",
+        "summary": "Reuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：US, Israel launch new airstrikes against Iran after months-long lull in fighting；U.S. Drops ‘Mother of All Bombs’ on Iran；Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say。",
+        "related_headlines": [
+          "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+          "U.S. Drops ‘Mother of All Bombs’ on Iran",
+          "Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say",
+          "Trump says the U.S. has launched airstrikes against Iran",
+          "US and Israel launch strikes on Iran, Tehran responds with missiles"
+        ],
+        "content_context": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters\n\nReuters 头条聚焦该事件，Google News 同时聚合到这些相关表述：US, Israel launch new airstrikes against Iran after months-long lull in fighting；U.S. Drops ‘Mother of All Bombs’ on Iran；Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say。\n\nRelated coverage: US, Israel launch new airstrikes against Iran after months-long lull in fighting\n\nRelated coverage: U.S. Drops ‘Mother of All Bombs’ on Iran\n\nRelated coverage: Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say\n\nRelated coverage: Trump says the U.S. has launched airstrikes against Iran\n\nRelated coverage: US and Israel launch strikes on Iran, Tehran responds with missiles",
+        "trend_score": 40.82,
+        "trend_breakdown": {
+          "freshness": 0.921,
+          "engagement": 0.0,
+          "topic_overlap": 0.167,
+          "source_weight": 0.8,
+          "domain_weight": 1.14
+        },
+        "domains": [
+          "finance"
+        ]
+      },
+      {
+        "source": "AP News",
+        "category": "news",
+        "title": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard - AP News",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
+        "published_at": "2027-01-02T01:35:00+00:00",
+        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard；Southern California rain totals top 18 inches in some areas. Look up your neighborhood；Flooding, rescue, mud as Southern California bears brunt of storm。",
+        "related_headlines": [
+          "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard",
+          "Southern California rain totals top 18 inches in some areas. Look up your neighborhood",
+          "Flooding, rescue, mud as Southern California bears brunt of storm",
+          "LA, San Diego face highest-level flood risk during relentless storm",
+          "New Year's storm batters California with flash floods and tornadoes"
+        ],
+        "content_context": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard；Southern California rain totals top 18 inches in some areas. Look up your neighborhood；Flooding, rescue, mud as Southern California bears brunt of storm。\n\nRelated coverage: New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard\n\nRelated coverage: Southern California rain totals top 18 inches in some areas. Look up your neighborhood\n\nRelated coverage: Flooding, rescue, mud as Southern California bears brunt of storm\n\nRelated coverage: LA, San Diego face highest-level flood risk during relentless storm\n\nRelated coverage: New Year's storm batters California with flash floods and tornadoes",
+        "trend_score": 40.57,
+        "trend_breakdown": {
+          "freshness": 0.965,
+          "engagement": 0.0,
+          "topic_overlap": 0.364,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "The Washington Post",
+        "category": "news",
+        "title": "A box truck explosion in New York City injures eight people - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDE5bExFdWZfczFpeWVHaEJuaDZjQ1RUY3FGOE9ja3hvaDhBM0ZMMmVDQ3ZkM3ZYWDQzVWc3UURwV0RTWS1OQzZPYm92OTlxLXZMVGJmcXR5SEtwdnFnMFNHdnhyd0Q2bmZXTEFNV2pSNmVDVnN3N2cyWDdOYkRzUWNrM05XNVlIcnNDRWFSZEIxUGJER0l5bmdMb0lsQUJLdi1EczB6WXZqQQ?oc=5",
+        "published_at": "2027-01-01T23:53:20+00:00",
+        "summary": "The Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：A box truck explosion in New York City injures eight people；Truck explosion in New York City injures eight people；Box Truck Explosion in NYC Leaves 8 Injured。",
+        "related_headlines": [
+          "A box truck explosion in New York City injures eight people",
+          "Truck explosion in New York City injures eight people",
+          "Box Truck Explosion in NYC Leaves 8 Injured",
+          "Box truck explodes in Manhattan on New Year's Day, multiple hospitalized: FDNY",
+          "Watch NYC box truck explode, blow out windows in stunning video from East Village street"
+        ],
+        "content_context": "A box truck explosion in New York City injures eight people - The Washington Post\n\nThe Washington Post 头条聚焦该事件，Google News 同时聚合到这些相关表述：A box truck explosion in New York City injures eight people；Truck explosion in New York City injures eight people；Box Truck Explosion in NYC Leaves 8 Injured。\n\nRelated coverage: A box truck explosion in New York City injures eight people\n\nRelated coverage: Truck explosion in New York City injures eight people\n\nRelated coverage: Box Truck Explosion in NYC Leaves 8 Injured\n\nRelated coverage: Box truck explodes in Manhattan on New Year's Day, multiple hospitalized: FDNY\n\nRelated coverage: Watch NYC box truck explode, blow out windows in stunning video from East Village street",
+        "trend_score": 35.12,
+        "trend_breakdown": {
+          "freshness": 0.895,
+          "engagement": 0.0,
+          "topic_overlap": 0.182,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "AP News",
+        "category": "news",
+        "title": "JetBlue plane slides off runway, passengers use slides, after a nose gear failure - AP News",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbW9EeVlkVjluOEpHaUU4UmVBYUotSnJIMnM1Wm1nWkl0dWpqeDhBRFBFek8yRXVYTmVVZzR5NkZBbE9mUEdNcEVUNGN4a2U2YjYyOGt1T0NJSFRtRUpidF83U3NkRmNiWEE4XzRtaFhDSEZZelhmMmhEYjhSZFY2dUxKclVjS1NObTRpbjBMZDJCV3RlYTRGNFIzOU1CLWlOUG9ReG9BMEdObERodS1MMWwwclZiZw?oc=5",
+        "published_at": "2027-01-01T23:18:00+00:00",
+        "summary": "AP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：JetBlue plane slides off runway, passengers use slides, after a nose gear failure；JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up；5 taken to hospital after JetBlue plane slides off Florida runway after landing gear failure。",
+        "related_headlines": [
+          "JetBlue plane slides off runway, passengers use slides, after a nose gear failure",
+          "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+          "5 taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
+          "JetBlue flight lands with front landing gear up at Fort Lauderdale airport",
+          "Passengers use slides to evacuate JetBlue plane that crash-landed at Fort Lauderdale airport"
+        ],
+        "content_context": "JetBlue plane slides off runway, passengers use slides, after a nose gear failure - AP News\n\nAP News 头条聚焦该事件，Google News 同时聚合到这些相关表述：JetBlue plane slides off runway, passengers use slides, after a nose gear failure；JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up；5 taken to hospital after JetBlue plane slides off Florida runway after landing gear failure。\n\nRelated coverage: JetBlue plane slides off runway, passengers use slides, after a nose gear failure\n\nRelated coverage: JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up\n\nRelated coverage: 5 taken to hospital after JetBlue plane slides off Florida runway after landing gear failure\n\nRelated coverage: JetBlue flight lands with front landing gear up at Fort Lauderdale airport\n\nRelated coverage: Passengers use slides to evacuate JetBlue plane that crash-landed at Fort Lauderdale airport",
+        "trend_score": 34.0,
+        "trend_breakdown": {
+          "freshness": 0.87,
+          "engagement": 0.0,
+          "topic_overlap": 0.167,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "Los Angeles Times",
+        "category": "news",
+        "title": "In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more - Los Angeles Times",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTkJDRXVSTXRGbmxpVVNZc2VtMDV5ME5Fa2R3N1Z1R2ZkczVBMmxnU3R2ZTJwMnVPeFNyUk4xVkJ5SW5YbXRWNXlyVnFGbmN4MXNEMW1UUTdwd2VXQkxfMkxSLXlBSTFZQVdRczNXVjBxWm1XYUFfbTFkb0lCc3BzT0l0TkoyLW9LdzNyRElNUzJtMlhYdFA2YUVtV200TTNWQS1oVXhtajhMREJXRWdrSTZBMUpPTWc0?oc=5",
+        "published_at": "2027-01-01T23:38:00+00:00",
+        "summary": "Los Angeles Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more；Gov. Newsom renews mass death penalty commutations request；Newsom Asks California Supreme Court to Reconsider Death Row Decision。",
+        "related_headlines": [
+          "In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more",
+          "Gov. Newsom renews mass death penalty commutations request",
+          "Newsom Asks California Supreme Court to Reconsider Death Row Decision",
+          "California supreme court blocks Newsom’s mass commutations for death row inmates",
+          "Newsom to commute 167 death sentences after California Supreme Court rejects clemency request"
+        ],
+        "content_context": "In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more - Los Angeles Times\n\nLos Angeles Times 头条聚焦该事件，Google News 同时聚合到这些相关表述：In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more；Gov. Newsom renews mass death penalty commutations request；Newsom Asks California Supreme Court to Reconsider Death Row Decision。\n\nRelated coverage: In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more\n\nRelated coverage: Gov. Newsom renews mass death penalty commutations request\n\nRelated coverage: Newsom Asks California Supreme Court to Reconsider Death Row Decision\n\nRelated coverage: California supreme court blocks Newsom’s mass commutations for death row inmates\n\nRelated coverage: Newsom to commute 167 death sentences after California Supreme Court rejects clemency request",
+        "trend_score": 33.96,
+        "trend_breakdown": {
+          "freshness": 0.884,
+          "engagement": 0.0,
+          "topic_overlap": 0.133,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "NBC News",
+        "category": "news",
+        "title": "Trump officials say China, possibly Russia are helping Cuba with drones - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUZ5Z0Z6X0xfaWI1RnY0cjRSQU1ndGZLeS1jNk00cjJZQ0ZRQ3k1OTR1RkZ1LWlnXzZLRTFJNG9PU0VGMmY1NW1rWmRnMEdaU2pib0VDZEs2bzBQQXlFT3FyN2hsNjZRa2Q1UE9zMDVJaHRTLWdFQ3ZNM0hqS1lwR01uYVJhOWhPME90SlAyT1BFaFU1ZkdORTBQTkpwZ25WUkxKRmdsUzlmSmxFangxaGZPVmlPbkM4bEJ5Unl3?oc=5",
+        "published_at": "2027-01-01T21:41:01+00:00",
+        "summary": "NBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump officials say China, possibly Russia are helping Cuba with drones；Inside the Cuban military drone facility hit by US airstrikes；US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack。",
+        "related_headlines": [
+          "Trump officials say China, possibly Russia are helping Cuba with drones",
+          "Inside the Cuban military drone facility hit by US airstrikes",
+          "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+          "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+          "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset"
+        ],
+        "content_context": "Trump officials say China, possibly Russia are helping Cuba with drones - NBC News\n\nNBC News 头条聚焦该事件，Google News 同时聚合到这些相关表述：Trump officials say China, possibly Russia are helping Cuba with drones；Inside the Cuban military drone facility hit by US airstrikes；US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack。\n\nRelated coverage: Trump officials say China, possibly Russia are helping Cuba with drones\n\nRelated coverage: Inside the Cuban military drone facility hit by US airstrikes\n\nRelated coverage: US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack\n\nRelated coverage: U.S. intelligence chiefs warn of Cuba's growing drone capabilities\n\nRelated coverage: Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset",
+        "trend_score": 33.27,
+        "trend_breakdown": {
+          "freshness": 0.803,
+          "engagement": 0.0,
+          "topic_overlap": 0.273,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "The Hill",
+        "category": "news",
+        "title": "China threatens countermeasures after Trump signs car import ban - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQmlrX19wZlZhaC1KQWttRkF0X2pPcm1DdVV2cnF1UnVsVU5vWXdUMkRwU0hrYUxyWjJuSXNvWE9xZm1SbzdBNEwzWTRUVllVTkpmSHNueTdWdGllSEgwQXNnenloWGc2Y0tvaVpFWjMxRUZGRDkwdWJYNVNpR0IzNnhB0gGHAUFVX3lxTE0tQ0Y5dXZILU9CUzVFUHVWcEoxQWY5aGc2NW92SksyYjROTHZVS0FGNnBkN3FkZ19KTFBhQlR5RzhKTkgwM2VhbVdncHYzb2dyNmg0aUxZUERSMkFxYUxYaG1DYTliSUJwVWdYcWE1QldtZ1NhZEpTNEZzMmFPWnRMaUpGV2t3cw?oc=5",
+        "published_at": "2027-01-01T20:08:00+00:00",
+        "summary": "The Hill 头条聚焦该事件，Google News 同时聚合到这些相关表述：China threatens countermeasures after Trump signs car import ban；Opinion | Chinese E.V.s Are Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them?；China vows to retaliate after U.S. bans Chinese cars for at least 15 years。",
+        "related_headlines": [
+          "China threatens countermeasures after Trump signs car import ban",
+          "Opinion | Chinese E.V.s Are Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them?",
+          "China vows to retaliate after U.S. bans Chinese cars for at least 15 years",
+          "Trump signs law banning Chinese cars from US for 15 years",
+          "The U.S. Has Banned Chinese Cars. Here Are Five Things to Know."
+        ],
+        "content_context": "China threatens countermeasures after Trump signs car import ban - The Hill\n\nThe Hill 头条聚焦该事件，Google News 同时聚合到这些相关表述：China threatens countermeasures after Trump signs car import ban；Opinion | Chinese E.V.s Are Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them?；China vows to retaliate after U.S. bans Chinese cars for at least 15 years。\n\nRelated coverage: China threatens countermeasures after Trump signs car import ban\n\nRelated coverage: Opinion | Chinese E.V.s Are Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them?\n\nRelated coverage: China vows to retaliate after U.S. bans Chinese cars for at least 15 years\n\nRelated coverage: Trump signs law banning Chinese cars from US for 15 years\n\nRelated coverage: The U.S. Has Banned Chinese Cars. Here Are Five Things to Know.",
+        "trend_score": 32.98,
+        "trend_breakdown": {
+          "freshness": 0.738,
+          "engagement": 0.0,
+          "topic_overlap": 0.4,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "The Guardian",
+        "category": "news",
+        "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMnBUTU5RU0RJM3NUN2ZFNi1kMTMxVFN5VExqX2tSSGZJRnFYaVRlamgwck1JVHphelptcjhTY3paZUIwQVdmdFpYSXpFaEUtc0VrUVlBMTN0MlJ5anlISWd5djNPM05BcThlekw4TllsLXZUbVpYOVd5d2lfOHBXRFBjTzdvN2tSa2FYbE81SHBTY2RBUnlLMnVNaVAzZkdLbUlYMQ?oc=5",
+        "published_at": "2027-01-02T00:22:00+00:00",
+        "summary": "The Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor；‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor；Brendan Dassey's sentence commuted nearly 20 years after Teresa Halbach murder conviction。",
+        "related_headlines": [
+          "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+          "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+          "Brendan Dassey's sentence commuted nearly 20 years after Teresa Halbach murder conviction",
+          "Brendan Dassey, Who Was Featured in ‘Making a Murderer’, Gets Commutation Nod",
+          "'Making a Murderer' subject gets chance at early parole"
+        ],
+        "content_context": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor - The Guardian\n\nThe Guardian 头条聚焦该事件，Google News 同时聚合到这些相关表述：‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor；‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor；Brendan Dassey's sentence commuted nearly 20 years after Teresa Halbach murder conviction。\n\nRelated coverage: ‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor\n\nRelated coverage: ‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor\n\nRelated coverage: Brendan Dassey's sentence commuted nearly 20 years after Teresa Halbach murder conviction\n\nRelated coverage: Brendan Dassey, Who Was Featured in ‘Making a Murderer’, Gets Commutation Nod\n\nRelated coverage: 'Making a Murderer' subject gets chance at early parole",
+        "trend_score": 32.93,
+        "trend_breakdown": {
+          "freshness": 0.915,
+          "engagement": 0.0,
+          "topic_overlap": 0.0,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      },
+      {
+        "source": "The Hill",
+        "category": "news",
+        "title": "How a Trump appointee is trying to keep power over DC projects - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUGhORmtqWWU1dW1NbU9jTGxISW93TmNyUUEwT20tV21KZ1BTbEFnZ2JQbGltaHFRY1Z4NlRQYjNjVGZjaG1may1TeFBMaWt2d0hPT3FUR3NrdXlVWV9ZenlRczg3NVB3ME95ZTZ5XzRkRS1IbXJLS1NiU1hZc3VSUXh3WlJPcTVsQlN1QTZ30gGTAUFVX3lxTE5yQlN2SHdmNnRaa1lvOHJ0VGRuSWFMdy0wSmVBS2h1WUhVdExzeHB6WFdZUmlOS1dqNGxTbm1Hcm9fOGhidG9WSVdWVnQ4Um1uZVRoLUhRaUNtR05mWDd1NUszODdGcFN0cDBFdkFKRWIyNFJHbzdIbnd2OVV5ZVk3WTJQUlVvYXliNFcxWGpndkw0VQ?oc=5",
+        "published_at": "2027-01-01T11:00:00+00:00",
+        "summary": "The Hill 头条聚焦该事件，Google News 同时聚合到这些相关表述：How a Trump appointee is trying to keep power over DC projects；Planning Board Approves Trump Golf Course and Advances Other Prized Projects；Federal panel rushes to approve projects in Trump's Washington makeover。",
+        "related_headlines": [
+          "How a Trump appointee is trying to keep power over DC projects",
+          "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
+          "Federal panel rushes to approve projects in Trump's Washington makeover",
+          "Board advances four of Trump's controversial DC renovation projects",
+          "White House lawyer seeks to rewrite panel rules to keep Trump’s projects moving"
+        ],
+        "content_context": "How a Trump appointee is trying to keep power over DC projects - The Hill\n\nThe Hill 头条聚焦该事件，Google News 同时聚合到这些相关表述：How a Trump appointee is trying to keep power over DC projects；Planning Board Approves Trump Golf Course and Advances Other Prized Projects；Federal panel rushes to approve projects in Trump's Washington makeover。\n\nRelated coverage: How a Trump appointee is trying to keep power over DC projects\n\nRelated coverage: Planning Board Approves Trump Golf Course and Advances Other Prized Projects\n\nRelated coverage: Federal panel rushes to approve projects in Trump's Washington makeover\n\nRelated coverage: Board advances four of Trump's controversial DC renovation projects\n\nRelated coverage: White House lawyer seeks to rewrite panel rules to keep Trump’s projects moving",
+        "trend_score": 16.88,
+        "trend_breakdown": {
+          "freshness": 0.358,
+          "engagement": 0.0,
+          "topic_overlap": 0.25,
+          "source_weight": 0.8,
+          "domain_weight": 1.0
+        },
+        "domains": []
+      }
+    ]
+  },
+  "top_trends": [
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "author": "mattpocock",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "published_at": "2027-01-02T02:24:41.214725+00:00",
+      "language": "Shell",
+      "score": 1051,
+      "comment_count": 30857,
+      "total_stars": 364928,
+      "built_by": [
+        "mattpocock",
+        "claude",
+        "github-actions",
+        "joelhooks",
+        "shitratgit"
+      ],
+      "content_context": "Skills for Real Engineers. Straight from my .agents directory.\n\nLanguage: Shell\n\nStars today: 1051\n\nTotal stars: 364928\n\nBuilt by: mattpocock, claude, github-actions, joelhooks, shitratgit",
+      "trend_score": 86.85,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 1.0,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "author": "firecrawl",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "published_at": "2027-01-02T02:24:41.214725+00:00",
+      "language": "TypeScript",
+      "score": 909,
+      "comment_count": 11927,
+      "total_stars": 228408,
+      "built_by": [
+        "mogery",
+        "nickscamara",
+        "rafaelsideguide",
+        "abimaelmartell",
+        "capy-ai"
+      ],
+      "content_context": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.\n\nLanguage: TypeScript\n\nStars today: 909\n\nTotal stars: 228408\n\nBuilt by: mogery, nickscamara, rafaelsideguide, abimaelmartell, capy-ai",
+      "trend_score": 84.59,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.941,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "author": "KeygraphHQ",
+      "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "published_at": "2027-01-02T02:24:41.214725+00:00",
+      "language": "TypeScript",
+      "score": 444,
+      "comment_count": 6655,
+      "total_stars": 56501,
+      "built_by": [
+        "ajmallesh",
+        "ezl-keygraph",
+        "claude",
+        "keygraphVarun",
+        "george-keygraph"
+      ],
+      "content_context": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.\n\nLanguage: TypeScript\n\nStars today: 444\n\nTotal stars: 56501\n\nBuilt by: ajmallesh, ezl-keygraph, claude, keygraphVarun, george-keygraph",
+      "trend_score": 81.64,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.863,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "author": "soxoj",
+      "summary": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "published_at": "2027-01-02T02:24:41.214725+00:00",
+      "language": "Python",
+      "score": 684,
+      "comment_count": 3632,
+      "total_stars": 43815,
+      "built_by": [
+        "soxoj",
+        "dependabot",
+        "kustermariocoding",
+        "GeneralTony007"
+      ],
+      "content_context": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites\n\nLanguage: Python\n\nStars today: 684\n\nTotal stars: 43815\n\nBuilt by: soxoj, dependabot, kustermariocoding, GeneralTony007",
+      "trend_score": 81.51,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.859,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "author": "physicsdolphin",
+      "summary": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "published_at": "2027-01-02T02:24:41.214725+00:00",
+      "language": "Rust",
+      "score": 1564,
+      "comment_count": 656,
+      "total_stars": 9705,
+      "built_by": [
+        "physicsdolphin",
+        "claude",
+        "Catnip202X",
+        "steppergg",
+        "Unbistrackted"
+      ],
+      "content_context": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.\n\nLanguage: Rust\n\nStars today: 1564\n\nTotal stars: 9705\n\nBuilt by: physicsdolphin, claude, Catnip202X, steppergg, Unbistrackted",
+      "trend_score": 80.15,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.824,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "author": "OpenBMB",
+      "summary": "See, listen, and speak while thinking and acting.",
+      "published_at": "2027-01-02T02:24:41.214725+00:00",
+      "language": "Python",
+      "score": 362,
+      "comment_count": 2229,
+      "total_stars": 28396,
+      "built_by": [
+        "yiranyyu",
+        "tc-mb",
+        "iceflame89",
+        "yaoyuanTHU",
+        "YuzaChongyi"
+      ],
+      "content_context": "See, listen, and speak while thinking and acting.\n\nLanguage: Python\n\nStars today: 362\n\nTotal stars: 28396\n\nBuilt by: yiranyyu, tc-mb, iceflame89, yaoyuanTHU, YuzaChongyi",
+      "trend_score": 78.95,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.792,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "author": "LadybirdBrowser",
+      "summary": "Truly independent web browser",
+      "published_at": "2027-01-02T02:24:41.214725+00:00",
+      "language": "Rust",
+      "score": 161,
+      "comment_count": 3564,
+      "total_stars": 73650,
+      "built_by": [
+        "awesomekling",
+        "trflynn89",
+        "kalenikaliaksandr",
+        "shannonbooth",
+        "AtkinsSJ"
+      ],
+      "content_context": "Truly independent web browser\n\nLanguage: Rust\n\nStars today: 161\n\nTotal stars: 73650\n\nBuilt by: awesomekling, trflynn89, kalenikaliaksandr, shannonbooth, AtkinsSJ",
+      "trend_score": 77.87,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.764,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "google/osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "author": "google",
+      "summary": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "published_at": "2027-01-02T02:24:41.214725+00:00",
+      "language": "Go",
+      "score": 144,
+      "comment_count": 981,
+      "total_stars": 12671,
+      "built_by": [
+        "G-Rath",
+        "another-rex",
+        "renovate-bot",
+        "osv-robot",
+        "cuixq"
+      ],
+      "content_context": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev\n\nLanguage: Go\n\nStars today: 144\n\nTotal stars: 12671\n\nBuilt by: G-Rath, another-rex, renovate-bot, osv-robot, cuixq",
+      "trend_score": 75.02,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.689,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "author": "AlexsJones",
+      "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "published_at": "2027-01-02T02:24:41.214725+00:00",
+      "language": "Rust",
+      "score": 45,
+      "comment_count": 2813,
+      "total_stars": 42504,
+      "built_by": [
+        "AlexsJones",
+        "claude",
+        "dependabot",
+        "github-actions",
+        "three-foxes-in-a-trenchcoat"
+      ],
+      "content_context": "Hundreds of models & providers. One command to find what runs on your hardware.\n\nLanguage: Rust\n\nStars today: 45\n\nTotal stars: 42504\n\nBuilt by: AlexsJones, claude, dependabot, github-actions, three-foxes-in-a-trenchcoat",
+      "trend_score": 74.26,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.669,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "github-trending",
+      "category": "github_trending",
+      "title": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "author": "t8y2",
+      "summary": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "published_at": "2027-01-02T02:24:41.214725+00:00",
+      "language": "Go",
+      "score": 124,
+      "comment_count": 630,
+      "total_stars": 6957,
+      "built_by": [
+        "t8y2",
+        "DeanCen",
+        "Ezreal-byte",
+        "docooler",
+        "ken0912"
+      ],
+      "content_context": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.\n\nLanguage: Go\n\nStars today: 124\n\nTotal stars: 6957\n\nBuilt by: t8y2, DeanCen, Ezreal-byte, docooler, ken0912",
+      "trend_score": 73.77,
+      "trend_breakdown": {
+        "freshness": 1.0,
+        "engagement": 0.656,
+        "topic_overlap": 0.0,
+        "source_weight": 0.92,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "Show HN: Vision X",
+      "url": "https://github.com/mrdulasolutions/VisionX",
+      "author": "mattdula",
+      "score": 1,
+      "comment_count": 0,
+      "published_at": "2027-01-02T02:14:25+00:00",
+      "summary": "Hands-free eyes and ears for any AI coding agent — iPhone, Android, Meta Ray-Ban, Oakley HSTN & Mentra glasses for Claude Code, Codex, OpenCode, Grok, Gemini & more. - mrdulasolutions/VisionX",
+      "comment_highlights": [],
+      "linked_context": {
+        "resolved_url": "https://github.com/mrdulasolutions/VisionX",
+        "page_title": "GitHub - mrdulasolutions/VisionX: Hands-free eyes and ears for any AI coding agent — iPhone, Android, Meta Ray-Ban, Oakley HSTN & Mentra glasses for Claude Code, Codex, OpenCode, Grok, Gemini & more.",
+        "page_description": "Hands-free eyes and ears for any AI coding agent — iPhone, Android, Meta Ray-Ban, Oakley HSTN & Mentra glasses for Claude Code, Codex, OpenCode, Grok, Gemini & more. - mrdulasolutions/VisionX",
+        "page_excerpt": "Hands-free eyes and ears for any AI coding agent iPhone · Android · Meta Ray-Ban & Oakley HSTN · Mentra Live & Display → Claude Code · Claude Desktop · Codex · OpenCode · Grok · Gemini · Cursor · Windsurf · VS Code · Antigravity · Direct APIs Created by M.R. Dula Enterprise, LLC ( @mrdulasolutions ) and contributors · Full Documentation Wiki\n\nVisionX (formerly VisionClaude ) turns your iPhone , Android phone , Meta Ray-Ban / Oakley Meta HSTN , or Mentra Live / Mentra Display (Even G2 / NIMO) smart glasses into the eyes and ears of any AI coding agent — Claude Code, OpenAI Codex CLI, OpenCode, Grok Build, Gemini CLI, Cursor, Antigravity , or direct LLM APIs ( Anthropic, OpenAI, xAI/Grok, and local Ollama ).\n\nSpeak naturally while looking at hardware, whiteboards, error screens, documents, or anything in the physical world. VisionX streams your camera frame and voice transcription to VisionX Hub on your workstation, routes it to your preferred AI agent with full access to your local c..."
+      },
+      "content_context": "eyes and ears for any AI coding agent — iPhone, Android, Meta Ray-Ban, Oakley HSTN & Mentra glasses for Claude Code, Codex, OpenCode, Grok, Gemini & more.\n\nHands-free eyes and ears for any AI coding agent — iPhone, Android, Meta Ray-Ban, Oakley HSTN & Mentra glasses for Claude Code, Codex, OpenCode, Grok, Gemini & more. - mrdulasolutions/VisionX\n\nHands-free eyes and ears for any AI coding agent iPhone · Android · Meta Ray-Ban & Oakley HSTN · Mentra Live & Display → Claude Code · Claude Desktop · Codex · OpenCode · Grok · Gemini · Cursor · Windsurf · VS Code · Antigravity · Direct APIs Created by M.R. Dula Enterprise, LLC ( @mrdulasolutions ) and contributors · Full Documentation Wiki VisionX (formerly VisionClaude ) turns your iPhone , Android phone , Meta Ray-Ban / Oakley Meta HSTN , or Mentra Live / Mentra Display (Even G2 / NIMO) smart glasses into the eyes and ears of any AI coding agent — Claude Code, OpenAI Codex CLI, OpenCode, Grok Build, Gemini CLI, Cursor, Antigravity , or direct LLM APIs ( Anthropic, OpenAI, xAI/Grok, and local Ollama ). Speak naturally while looking at hardware, whiteboards, error screens, documents, or anything in the physical world. VisionX streams your camera frame and voice transcription to VisionX Hub on your workstation, routes it to your preferred AI agent with full access to your local c...",
+      "trend_score": 59.76,
+      "trend_breakdown": {
+        "freshness": 0.993,
+        "engagement": 0.046,
+        "topic_overlap": 0.5,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "Show HN: AgentCarry – Local CLI blocking weakened tests from coding agents",
+      "url": "https://github.com/cheah505-cyber/AgentCarry",
+      "author": "cheah505",
+      "score": 1,
+      "comment_count": 0,
+      "published_at": "2027-01-02T02:18:30+00:00",
+      "summary": "Hand off work between Claude Code, Codex, OpenCode, Cursor & Antigravity locally — with verified task completion. - cheah505-cyber/AgentCarry",
+      "comment_highlights": [
+        "[dead]"
+      ],
+      "linked_context": {
+        "resolved_url": "https://github.com/cheah505-cyber/AgentCarry",
+        "page_title": "GitHub - cheah505-cyber/AgentCarry: Hand off work between Claude Code, Codex, OpenCode, Cursor & Antigravity locally — with verified task completion.",
+        "page_description": "Hand off work between Claude Code, Codex, OpenCode, Cursor & Antigravity locally — with verified task completion. - cheah505-cyber/AgentCarry",
+        "page_excerpt": "Block weakened tests and stale \"done\" claims — even when git status is clean and npm test is green.\n\nAgentCarry is a local CLI ( ac ) and 7-tool MCP server backed by local SQLite, scoped per Git clone, worktree, and branch. It locks human-approved acceptance baselines so coding agents cannot quietly weaken tests, edit code after passing checks, or close tasks on stale results — with zero-false-positive verification, pre-authorized test-edit exception logs ( --allow-protected-path ), and scoped...\n\n60-second tamper-block demo · When a Git hook is enough · Scoped handoffs · Connect your tools"
+      },
+      "content_context": "Hand off work between Claude Code, Codex, OpenCode, Cursor & Antigravity locally — with verified task completion. - cheah505-cyber/AgentCarry\n\nBlock weakened tests and stale \"done\" claims — even when git status is clean and npm test is green. AgentCarry is a local CLI ( ac ) and 7-tool MCP server backed by local SQLite, scoped per Git clone, worktree, and branch. It locks human-approved acceptance baselines so coding agents cannot quietly weaken tests, edit code after passing checks, or close tasks on stale results — with zero-false-positive verification, pre-authorized test-edit exception logs ( --allow-protected-path ), and scoped... 60-second tamper-block demo · When a Git hook is enough · Scoped handoffs · Connect your tools\n\nHN comment: [dead]",
+      "trend_score": 51.63,
+      "trend_breakdown": {
+        "freshness": 0.996,
+        "engagement": 0.046,
+        "topic_overlap": 0.111,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "Tiny 2B model trained in Lean and Python semantics",
+      "url": "https://huggingface.co/Vlaus/MiniCPM-VL",
+      "author": "caotic123",
+      "score": 1,
+      "comment_count": 1,
+      "published_at": "2027-01-02T02:16:46+00:00",
+      "summary": "Text Generation model with 3B parameters. Download, explore files and run it on Hugging Face.",
+      "comment_highlights": [
+        "MiniCPM-VL is a very small (2.52B, LlamaForCausalLM) open-weight Apache-2.0 specialist model for formal verification, Lean 4 theorem proving, agentic tool-calling, and Python semantics reasoning, post-trained from openbmb/MiniCPM5-2B."
+      ],
+      "linked_context": {
+        "resolved_url": "https://huggingface.co/Vlaus/MiniCPM-VL",
+        "page_title": "Vlaus/MiniCPM-VL · Hugging Face",
+        "page_description": "Text Generation model with 3B parameters. Download, explore files and run it on Hugging Face.",
+        "page_excerpt": "Run Vlaus/MiniCPM-VL on Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done.\n\nWebsite · Release Post (X / Twitter) · miniCodeProps-40 Manifest & Proofs\n\nMiniCPM-VL is a very small ( 2.52B , LlamaForCausalLM ) open-weight Apache-2.0 specialist model for formal verification, Lean 4 theorem proving, agentic tool-calling, and Python semantics reasoning, post-trained from openbmb/MiniCPM5-2B by Vlaus ."
+      },
+      "content_context": "Text Generation model with 3B parameters. Download, explore files and run it on Hugging Face.\n\nRun Vlaus/MiniCPM-VL on Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done. Website · Release Post (X / Twitter) · miniCodeProps-40 Manifest & Proofs MiniCPM-VL is a very small ( 2.52B , LlamaForCausalLM ) open-weight Apache-2.0 specialist model for formal verification, Lean 4 theorem proving, agentic tool-calling, and Python semantics reasoning, post-trained from openbmb/MiniCPM5-2B by Vlaus .\n\nHN comment: MiniCPM-VL is a very small (2.52B, LlamaForCausalLM) open-weight Apache-2.0 specialist model for formal verification, Lean 4 theorem proving, agentic tool-calling, and Python semantics reasoning, post-trained from openbmb/MiniCPM5-2B.",
+      "trend_score": 50.57,
+      "trend_breakdown": {
+        "freshness": 0.994,
+        "engagement": 0.082,
+        "topic_overlap": 0.0,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "Anthropic pledged to \"be transparent\" about their data collection in the future",
+      "url": "https://twitter.com/AnthropicAI/status/2138823724597948788",
+      "author": "yuanBuilds",
+      "score": 1,
+      "comment_count": 0,
+      "published_at": "2027-01-02T02:16:00+00:00",
+      "summary": "We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.\n\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2027 X Corp.",
+      "comment_highlights": [],
+      "linked_context": {
+        "resolved_url": "https://x.com/AnthropicAI/status/2138823724597948788",
+        "page_title": "X",
+        "page_description": null,
+        "page_excerpt": "We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.\n\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2027 X Corp."
+      },
+      "content_context": "We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center. Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2027 X Corp.",
+      "trend_score": 49.19,
+      "trend_breakdown": {
+        "freshness": 0.994,
+        "engagement": 0.046,
+        "topic_overlap": 0.0,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    },
+    {
+      "source": "hacker-news",
+      "category": "hacker_news",
+      "title": "A hand-built reflex agent that learns NieR:Automata on Linux",
+      "url": "https://github.com/VeritySH/zafarayla",
+      "author": "VeritySH",
+      "score": 1,
+      "comment_count": 0,
+      "published_at": "2027-01-02T02:14:05+00:00",
+      "summary": "Contribute to VeritySH/zafarayla development by creating an account on GitHub.",
+      "comment_highlights": [
+        "[dead]"
+      ],
+      "linked_context": {
+        "resolved_url": "https://github.com/VeritySH/zafarayla",
+        "page_title": "GitHub - VeritySH/zafarayla",
+        "page_description": "Contribute to VeritySH/zafarayla development by creating an account on GitHub.",
+        "page_excerpt": "A hand-built reflex agent that learns to play NieR:Automata on Linux — shared human/machine control, online self-imitation, and a kernel-level kill switch. Author: VeritySH . Single-machine research prototype.\n\nAll machine-specific values resolve from $HOME at runtime; the audio monitor name and panel geometry are constants near the top of each file — adjust yours.\n\nGNU Affero General Public License v3.0 only (AGPL-3.0-only) , with additional attribution terms under section 7 — see NOTICE and the headers in every source file."
+      },
+      "content_context": "Contribute to VeritySH/zafarayla development by creating an account on GitHub.\n\nA hand-built reflex agent that learns to play NieR:Automata on Linux — shared human/machine control, online self-imitation, and a kernel-level kill switch. Author: VeritySH . Single-machine research prototype. All machine-specific values resolve from $HOME at runtime; the audio monitor name and panel geometry are constants near the top of each file — adjust yours. GNU Affero General Public License v3.0 only (AGPL-3.0-only) , with additional attribution terms under section 7 — see NOTICE and the headers in every source file.\n\nHN comment: [dead]",
+      "trend_score": 49.13,
+      "trend_breakdown": {
+        "freshness": 0.993,
+        "engagement": 0.046,
+        "topic_overlap": 0.0,
+        "source_weight": 0.9,
+        "domain_weight": 1.18
+      },
+      "domains": [
+        "technology"
+      ]
+    }
+  ],
+  "notes": [
+    "Reddit fetch failed: all subreddit fetches failed: r/technology: 403 Client Error: Blocked for url: https://api.reddit.com/r/technology/hot?limit=20&raw_json=1; r/worldnews: 403 Client Error: Blocked for url: https://api.reddit.com/r/worldnews/hot?limit=20&raw_json=1; r/artificial: 403 Client Error: Blocked for url: https://api.reddit.com/r/artificial/hot?limit=20&raw_json=1",
+    "AI summary failed: hotspot:mattpocock/skills: Error code: 401 - Token is invalid.; hotspot:firecrawl/firecrawl: Error code: 401 - Token is invalid.; hotspot:KeygraphHQ/shannon: Error code: 401 - Token is invalid.; hotspot:soxoj/maigret: Error code: 401 - Token is invalid.; hotspot:physicsdolphin/nv-uefi-unlocker: Error code: 401 - Token is invalid.; hotspot:OpenBMB/MiniCPM-o: Error code: 401 - Token is invalid.; hotspot:LadybirdBrowser/ladybird: Error code: 401 - Token is invalid.; hotspot:google/osv-scanner: Error code: 401 - Token is invalid.; source_briefs: Error code: 401 - Token is invalid. (model=deepseek-ai/DeepSeek-V3.2, base_url=https://api.siliconflow.cn/v1)"
+  ],
+  "summary": null
+}
